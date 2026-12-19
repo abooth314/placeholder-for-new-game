@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/background-survey.hpp",
+  "source_bytes": 182722,
+  "source_sha256": "bcb059a0dcd58887bb45322c2835a23dbad5ffc706afb16edc042f3d35b2ed45",
+  "attachment_bytes": 75558,
+  "attachment_sha256": "10d8f1719f0c49361c773b35dc1e5ce32e88032a23ef32eab356e355e229ce4b",
+  "tables": [
+    {
+      "id": "saltwake/background-survey/heights",
+      "element": "float",
+      "rows": 18876,
+      "scalar": 5,
+      "payload_bytes": 75504,
+      "payload_sha256": "10545b664151d50ed1eaaab10cef461ba599419f36262f0a49dbb144c5a2f834"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numeric background controls; no imported client mesh. See background-survey.json."
+    }
+  ]
+}

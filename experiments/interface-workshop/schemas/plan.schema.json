@@ -1,0 +1,18 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Presentation plan v1",
+  "type":"object","required":["document","patches","requests"],
+  "properties":{
+    "document":{"type":"string"},"focus":{"type":"string"},"capture_key":{"type":"boolean"},
+    "patches":{"type":"array","maxItems":192,"items":{"oneOf":[
+      {"type":"object","required":["op","id","value"],"properties":{"op":{"enum":["text","value"]},"id":{"type":"string"},"value":{"type":"string"}}},
+      {"type":"object","required":["op","id","value"],"properties":{"op":{"enum":["visible","enabled"]},"id":{"type":"string"},"value":{"type":"boolean"}}},
+      {"type":"object","required":["op","id","name","value"],"properties":{"op":{"const":"class"},"id":{"type":"string"},"name":{"type":"string"},"value":{"type":"boolean"}}},
+      {"type":"object","required":["op","id","name","value"],"properties":{"op":{"const":"property"},"id":{"type":"string"},"name":{"type":"string"},"value":{"type":"string","maxLength":256}}},
+      {"type":"object","required":["op","id","value"],"properties":{"op":{"const":"meter"},"id":{"type":"string"},"value":{"type":"number","minimum":0,"maximum":1}}},
+      {"type":"object","required":["op","id","template","rows"],"properties":{"op":{"const":"repeat"},"id":{"type":"string"},"template":{"type":"string"},"rows":{"type":"array","maxItems":128,"items":{"type":"object","additionalProperties":{"type":["string","number","boolean","null"]}}}}}
+    ]}},
+    "requests":{"type":"array","maxItems":8,"items":{"type":"object","required":["type","epoch","revision"],"properties":{"type":{"type":"string"},"epoch":{"type":"integer","minimum":0},"revision":{"type":"integer","minimum":0}}}}
+  },
+  "description":"Native loader and owner admission enforce byte/depth budgets, declared document/template identities, patch targets, parsed style properties, native capabilities and typed request bounds. Schemas are editor documentation; no network schema fetch is required."
+}

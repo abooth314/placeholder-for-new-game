@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "definitions": [
+    {
+      "id": "coppermere:field",
+      "name": "Coppermere",
+      "capabilities": [
+        "control",
+        "respawn"
+      ],
+      "numbers": {
+        "preparation_ticks": 300,
+        "wave_ticks": 900,
+        "pickup_ticks": 5400,
+        "flag_reach": 4.572,
+        "channel_drift": 0.45,
+        "run_speed": 6.4008,
+        "sprint_multiplier": 2,
+        "defend_cost": 40,
+        "attack_cost": 0,
+        "held_site_cost": 155,
+        "claim_cost": 45,
+        "assignment_cost": 29,
+        "existing_order_credit": 24,
+        "defend_contact": 17,
+        "attack_contact": 15,
+        "defend_leash": 20,
+        "attack_spread": 2.75
+      },
+      "labels": {
+        "score": "Resources",
+        "site_0": "Stables",
+        "site_1": "Blacksmith",
+        "site_2": "Farm",
+        "site_3": "Lumber Mill",
+        "site_4": "Gold Mine",
+        "gates": "The gates are open.",
+        "near_victory": "is nearing victory!",
+        "victory": "wins the battle!"
+      },
+      "tables": {
+        "starting_roles": [
+          3,
+          1,
+          2,
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          3,
+          4,
+          5,
+          0,
+          2,
+          5
+        ],
+        "opening_0": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3
+        ],
+        "opening_1": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ]
+      },
+      "preparation_ticks": 300,
+      "wave_ticks": 900,
+      "control": {
+        "teams": 2,
+        "sites": 5,
+        "cap": 2000,
+        "warning": 1800,
+        "channel_ticks": 240,
+        "claim_ticks": 1800,
+        "banner_ticks": 90,
+        "award_order": "income_then_capture",
+        "income_clock": "held_ticks",
+        "lock_due_capture": false,
+        "intervals": [
+          0,
+          360,
+          270,
+          180,
+          90,
+          30
+        ],
+        "income": [
+          0,
+          10,
+          10,
+          10,
+          10,
+          30
+        ],
+        "rewards": {
+          "honor_divisor": 260,
+          "holiday_honor_divisor": 160,
+          "reputation_divisor": 160,
+          "holiday_reputation_divisor": 120,
+          "reputation_amount": 10,
+          "win_marks": 3,
+          "loss_marks": 1,
+          "win_honor": 1
+        }
+      },
+      "pickups": [
+        {
+          "id": "swiftness",
+          "duration_ticks": 300,
+          "modifiers": [
+            {
+              "source": "coppermere:swiftness",
+              "value": "movement.max_speed",
+              "multiplier": 2
+            }
+          ]
+        },
+        {
+          "id": "renewal",
+          "duration_ticks": 300,
+          "period_ticks": 30,
+          "first_ticks": 30,
+          "interrupt_on_damage": true,
+          "restore_fraction": [
+            0.1,
+            0.1,
+            0
+          ]
+        },
+        {
+          "id": "fury",
+          "duration_ticks": 1800,
+          "modifiers": [
+            {
+              "source": "coppermere:fury",
+              "value": "combat.damage_multiplier",
+              "multiplier": 1.3
+            },
+            {
+              "source": "coppermere:fury",
+              "value": "combat.damage_taken_multiplier",
+              "multiplier": 1.1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

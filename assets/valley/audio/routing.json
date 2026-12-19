@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "bindings": [
+    {
+      "id": "valley:gates",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "valley:signal-gate",
+      "priority": 8
+    },
+    {
+      "id": "valley:assault",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "valley:signal-lift",
+      "priority": 8,
+      "alternate": "valley:signal-lift-low"
+    },
+    {
+      "id": "valley:defend",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "valley:signal-defend",
+      "priority": 8,
+      "alternate": "valley:signal-defend-low"
+    },
+    {
+      "id": "valley:secure",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "valley:signal-capture",
+      "priority": 8,
+      "alternate": "valley:signal-capture-low"
+    },
+    {
+      "id": "valley:burn",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "valley:signal-breach",
+      "priority": 8
+    },
+    {
+      "id": "valley:captain",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "valley:signal-warning",
+      "priority": 8
+    },
+    {
+      "id": "valley:result",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "valley:signal-victory",
+      "priority": 9,
+      "alternate": "valley:signal-victory-low"
+    },
+    {
+      "id": "valley:draw",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "valley:signal-draw",
+      "priority": 8
+    },
+    {
+      "id": "valley:outdoors",
+      "cue": "valley:snow-through-needles",
+      "gain": 0.8,
+      "audience": "listener",
+      "ambience": true,
+      "priority": 2.8
+    }
+  ],
+  "areas": [
+    {
+      "id": "valley:field-air",
+      "binding": "valley:outdoors",
+      "underground": false,
+      "source_offset": 37
+    }
+  ]
+}

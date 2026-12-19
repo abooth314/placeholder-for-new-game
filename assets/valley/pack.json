@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "valley",
+  "dependencies": [
+    "core"
+  ],
+  "replace": true,
+  "sessions": [
+    {
+      "id": "valley:rimegate",
+      "name": "Rimegate Valley",
+      "description": "Two armies contest a winter pass. Capture flags and break the enemy general's wards.",
+      "native_rules": "valley",
+      "scenario": "valley:rimegate",
+      "order": 10,
+      "rules": "valley:rimegate"
+    }
+  ],
+  "files": [
+    "structures.json",
+    "southern.json",
+    "mines.json",
+    "iron_fullscale.json",
+    "iron_bunker_faceted.json",
+    "southern_hall_fullscale.json",
+    "southern_tower_fullscale.json",
+    "north_bridge_fullscale.json",
+    "south_footbridge_fullscale.json",
+    "scenery.json",
+    "woodland.json",
+    "landmarks.json",
+    "generals.json",
+    "guards.json"
+  ]
+}

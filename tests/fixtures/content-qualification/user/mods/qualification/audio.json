@@ -1,0 +1,8 @@
+{
+  "schema":1,
+  "abilities":[{"id":"qualification:regrowth","cast":"qualification:cast","impact":"qualification:impact"},{"id":"qualification:pace","cast":"qualification:cast","impact":"qualification:impact"}],
+  "policies":[{"id":"qualification:world","cue":"qualification:","prefix":true,"range":40,"priority":6,"audience":"world"},{"id":"qualification:listener","cue":"qualification:announcement","audience":"listener","range":40,"priority":8}],
+  "bindings":[{"id":"qualification:scored","cue":"qualification:announcement","audience":"listener","phase":"battle"}],
+  "props":[{"id":"qualification:platform","visual":"qualification:platform","anchor":"object","cue":"qualification:platform","offset":[0,0.9,0],"gain":0.15,"range":24,"priority":2}],
+  "music_routes":[{"map":"qualification:field","phase":"","playlist":"qualification:playlist"},{"map":"qualification:field","phase":"battle","playlist":"qualification:playlist"}]
+}

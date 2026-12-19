@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "source": "src/modes/gulch/landform.hpp",
+  "source_bytes": 4206,
+  "source_sha256": "7627b35fc6dc57e5cd03cb4a094521f2fd01a1bce61276c932be3a65b55d489d",
+  "attachment_bytes": 144,
+  "attachment_sha256": "71a08d78f3c605e4b8535353b8ddceee401d4bd4a02e08fa4df6065d10358ce0",
+  "tables": [
+    {
+      "id": "gulch/controls-landform-hpp/tunnel_mouth_legs",
+      "element": "std::size_t",
+      "rows": 2,
+      "scalar": 0,
+      "payload_bytes": 5,
+      "payload_sha256": "bd0a0651ccfbeba3bf2507398e3d12f8b87c643984c65a8868d1a1797290dd25"
+    },
+    {
+      "id": "gulch/controls-landform-hpp/tunnel_floor_pitch",
+      "element": "double",
+      "rows": 2,
+      "scalar": 6,
+      "payload_bytes": 16,
+      "payload_sha256": "9baef982e96a9849c4343d120f1ecb872eced9d1446bcf55ac79a7a27ec864c8"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 30,
+      "note": "Local physical metres shared by the two hall recipes. Positive along"
+    },
+    {
+      "line": 31,
+      "note": "points toward midfield and positive across toward the tunnel's side exit."
+    },
+    {
+      "line": 48,
+      "note": "namespace hall"
+    },
+    {
+      "line": 95,
+      "note": "namespace curved::gulch"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+<button id="session-{{id}}" class="session {{selected}}" data-action="select-session" data-value="{{id}}"><span class="row-title">{{label}}</span><span class="row-description">{{description}}</span></button>

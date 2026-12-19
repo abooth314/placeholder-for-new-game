@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/gulch/liquid.inc",
+  "source_bytes": 4654,
+  "source_sha256": "5314d93a859e316117e2ce09a37dbecd96968f7bd3248e6e1c88e7f61672743c",
+  "attachment_bytes": 3259,
+  "attachment_sha256": "dfae7ec0693a9ab1c05638d02e024d0c2b2a764d3ac383c4b134bb35a9619950",
+  "tables": [
+    {
+      "id": "gulch/liquid/liquid_cells",
+      "element": "LiquidCell",
+      "rows": 153,
+      "scalar": 0,
+      "payload_bytes": 3214,
+      "payload_sha256": "39c0540d5cd156e065d8629e22f7549d29cb80ddf5e05a82472ae423f20d9cc7"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numeric source water cells; tools/gulch/author_liquid.py."
+    }
+  ]
+}

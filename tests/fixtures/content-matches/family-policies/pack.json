@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "policy_variants",
+  "dependencies": [
+    "core"
+  ],
+  "replace": false,
+  "sessions": [
+    {
+      "id": "policy_variants:gulch",
+      "name": "Timberline Gulch policy variant",
+      "native_rules": "gulch",
+      "scenario": "gulch:timberline",
+      "rules": "policy_variants:gulch",
+      "order": 81,
+      "description": "Independent scored policy on the installed native physical field."
+    },
+    {
+      "id": "policy_variants:stormglass",
+      "name": "Stormglass Reach policy variant",
+      "native_rules": "stormglass",
+      "scenario": "stormglass:reach",
+      "rules": "policy_variants:stormglass",
+      "order": 82,
+      "description": "Independent scored policy on the installed native physical field."
+    },
+    {
+      "id": "policy_variants:kilnwater",
+      "name": "Kilnwater Narrows policy variant",
+      "native_rules": "kilnwater",
+      "scenario": "kilnwater:narrows",
+      "rules": "policy_variants:kilnwater",
+      "order": 83,
+      "description": "Independent scored policy on the installed native physical field."
+    },
+    {
+      "id": "policy_variants:cinderlock",
+      "name": "Cinderlock Works policy variant",
+      "native_rules": "cinderlock",
+      "scenario": "cinderlock:works",
+      "rules": "policy_variants:cinderlock",
+      "order": 84,
+      "description": "Independent scored policy on the installed native physical field."
+    },
+    {
+      "id": "policy_variants:valley",
+      "name": "Rimegate Valley policy variant",
+      "native_rules": "valley",
+      "scenario": "valley:rimegate",
+      "rules": "policy_variants:valley",
+      "order": 85,
+      "description": "Independent scored policy on the installed native physical field."
+    },
+    {
+      "id": "policy_variants:saltwake",
+      "name": "Saltwake Strait policy variant",
+      "native_rules": "saltwake",
+      "scenario": "saltwake:strait",
+      "rules": "policy_variants:saltwake",
+      "order": 86,
+      "description": "Independent scored policy on the installed native physical field."
+    }
+  ],
+  "files": []
+}

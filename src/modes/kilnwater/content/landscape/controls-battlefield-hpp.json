@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "source": "src/modes/kilnwater/battlefield.hpp",
+  "source_bytes": 3126,
+  "source_sha256": "f1ff3421e0dd3c4c11caa175fd6e7562348304922e5e4461a50b878a394705e7",
+  "attachment_bytes": 96,
+  "attachment_sha256": "5493bc9dc3404e7b861814091e5b91ca428222565c8434cf1d9799e7cf46305d",
+  "tables": [
+    {
+      "id": "kilnwater/controls-battlefield-hpp/supply_sites",
+      "element": "Site",
+      "rows": 2,
+      "scalar": 0,
+      "payload_bytes": 29,
+      "payload_sha256": "d47ea76c7bc081b5694a76b4e123125825b4f0dab914794227199a066cf74439"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 12,
+      "note": "West is positive Fermi X. Source north is positive Fermi Y. The atlas draws east right."
+    },
+    {
+      "line": 66,
+      "note": "namespace curved::kilnwater"
+    }
+  ]
+}

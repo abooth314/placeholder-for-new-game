@@ -1,0 +1,7 @@
+<div class="menu-stack">
+  <button id="title-battlefields" data-action="navigate" data-value="battlefields">Battlefields</button>
+  <button id="title-models" data-action="navigate" data-value="models">Bot models</button>
+  <button id="title-lobby" data-action="navigate" data-value="lobby">LAN Lobby</button>
+  <button id="title-settings" data-action="navigate" data-value="settings">Settings</button>
+  <button id="title-quit" data-action="application-quit">Exit game</button>
+</div>

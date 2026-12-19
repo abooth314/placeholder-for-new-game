@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "bindings": [
+    {
+      "id": "saltwake:notice:0",
+      "cue": "saltwake:countdown",
+      "gain": 0.75,
+      "audience": "listener",
+      "phase": "preparation"
+    },
+    {
+      "id": "saltwake:notice:1",
+      "cue": "saltwake:signal-gate",
+      "gain": 0.75,
+      "audience": "listener",
+      "phase": "battle",
+      "priority": 8
+    },
+    {
+      "id": "saltwake:notice:2",
+      "cue": "saltwake:signal-lift",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "saltwake:signal-lift-low"
+    },
+    {
+      "id": "saltwake:notice:3",
+      "cue": "saltwake:signal-secure",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "saltwake:signal-secure-low"
+    },
+    {
+      "id": "saltwake:notice:4",
+      "cue": "saltwake:signal-breach",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "saltwake:notice:5",
+      "cue": "saltwake:signal-fuse",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "saltwake:notice:6",
+      "cue": "saltwake:board",
+      "gain": 0.75,
+      "audience": "listener"
+    },
+    {
+      "id": "saltwake:notice:7",
+      "cue": "saltwake:supply",
+      "gain": 0.75,
+      "audience": "listener",
+      "own_team_only": true
+    },
+    {
+      "id": "saltwake:notice:8",
+      "cue": "saltwake:signal-victory",
+      "gain": 0.75,
+      "audience": "listener",
+      "alternate": "saltwake:signal-defeat",
+      "phase": "complete",
+      "priority": 9
+    },
+    {
+      "id": "saltwake:outdoors",
+      "cue": "saltwake:windward-swell",
+      "gain": 0.8,
+      "audience": "listener",
+      "ambience": true,
+      "priority": 2.8
+    },
+    {
+      "id": "saltwake:draw",
+      "cue": "saltwake:signal-draw",
+      "audience": "listener",
+      "gain": 0.74,
+      "priority": 8,
+      "phase": "complete"
+    }
+  ],
+  "areas": [
+    {
+      "id": "saltwake:field-air",
+      "binding": "saltwake:outdoors",
+      "underground": false,
+      "source_offset": 37
+    }
+  ]
+}

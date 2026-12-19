@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/tideglass/reference_placements.inc",
+  "source_bytes": 195743,
+  "source_sha256": "8026309ef520dd6e9e2168b82b42182308c0b6c3306f74eb6d012dd524134cf3",
+  "attachment_bytes": 191817,
+  "attachment_sha256": "6712e6837969ec6179ac5862c8a805971dd2b248f2caff8655effa7684bb7cff",
+  "tables": [
+    {
+      "id": "tideglass/reference_placements/references",
+      "element": "ReferencePlacement",
+      "rows": 1810,
+      "scalar": 0,
+      "payload_bytes": 191756,
+      "payload_sha256": "d25c183e677849fd07850c89b0c2aeca6dc76edae4ec48222ec9609113c836e0"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated from build 70783 numeric placement records."
+    }
+  ]
+}

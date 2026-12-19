@@ -5,6 +5,8 @@
 Import-Module ([IO.Path]::Combine($PSHOME, 'Modules/Microsoft.PowerShell.Management/Microsoft.PowerShell.Management.psd1')) -ErrorAction Stop
 Import-Module ([IO.Path]::Combine($PSHOME, 'Modules/Microsoft.PowerShell.Utility/Microsoft.PowerShell.Utility.psd1')) -ErrorAction Stop
 Set-StrictMode -Version Latest
+$outputStorageScript = Join-Path $PSScriptRoot 'output-storage.ps1'
+if (Test-Path -LiteralPath $outputStorageScript -PathType Leaf) { . $outputStorageScript }
 
 function Write-CurvedJson([string]$Path, $Value) {
     [IO.Directory]::CreateDirectory((Split-Path -Parent $Path)) | Out-Null
@@ -16,7 +18,7 @@ function Read-CurvedJson([string]$Path) {
 }
 
 function Get-CurvedHash([string]$Path) {
-    return (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToLowerInvariant()
+    return (Get-FileHash -LiteralPath $Path -Algorithm SHA256 -ErrorAction Stop).Hash.ToLowerInvariant()
 }
 
 function Get-CurvedManifestHash($Entries) {
@@ -27,23 +29,79 @@ function Get-CurvedManifestHash($Entries) {
     finally { $hasher.Dispose() }
 }
 
-function Join-CurvedOwnedPath([string]$Root, [string]$Relative) {
-    $boundary = [IO.Path]::GetFullPath($Root).TrimEnd('\', '/')
-    $path = [IO.Path]::GetFullPath((Join-Path $boundary $Relative))
-    if (!$path.StartsWith($boundary + [IO.Path]::DirectorySeparatorChar, [StringComparison]::OrdinalIgnoreCase)) { throw "Path escapes its owner: $path" }
-    $ancestor = $path
-    while ($ancestor -and $ancestor.Length -ge $boundary.Length) {
-        if (Test-Path -LiteralPath $ancestor) {
-            if ((Get-Item -LiteralPath $ancestor -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Cannot snapshot a linked path: $ancestor" }
+function Assert-CurvedPathEntry([string]$Path, [IO.FileAttributes]$Attributes, [switch]$AllowManagedOutputAlias) {
+    if (!($Attributes -band [IO.FileAttributes]::ReparsePoint)) { return }
+    if ($AllowManagedOutputAlias -and
+        (Get-Command Test-ProjectOutputStorageAlias -CommandType Function -ErrorAction SilentlyContinue) -and
+        (Test-ProjectOutputStorageAlias -Path $Path)) { return }
+    if (!('Curved.Build.ReparsePoints' -as [type])) {
+        Add-Type -TypeDefinition @'
+using System;
+using System.ComponentModel;
+using System.Runtime.InteropServices;
+
+namespace Curved.Build
+{
+    public static class ReparsePoints
+    {
+        [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
+        private struct FindData
+        {
+            public uint Attributes;
+            public System.Runtime.InteropServices.ComTypes.FILETIME Created, Accessed, Written;
+            public uint SizeHigh, SizeLow, ReparseTag, Reserved;
+            [MarshalAs(UnmanagedType.ByValTStr, SizeConst = 260)] public string Name;
+            [MarshalAs(UnmanagedType.ByValTStr, SizeConst = 14)] public string ShortName;
         }
-        $ancestor = Split-Path -Parent $ancestor
+
+        [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
+        private static extern IntPtr FindFirstFile(string path, out FindData data);
+
+        [DllImport("kernel32.dll")]
+        private static extern bool FindClose(IntPtr handle);
+
+        public static bool IsCloudPlaceholder(uint tag)
+        {
+            // CLOUD and CLOUD_1 through CLOUD_F, plus the older OneDrive tags.
+            return (tag & ~0x0000f000u) == 0x9000001au || tag == 0x80000021u || tag == 0x80000015u;
+        }
+
+        public static bool IsRedirected(string path)
+        {
+            if (!path.StartsWith(@"\\?\", StringComparison.Ordinal))
+                path = path.StartsWith(@"\\", StringComparison.Ordinal) ? @"\\?\UNC\" + path.Substring(2) : @"\\?\" + path;
+            FindData data;
+            IntPtr handle = FindFirstFile(path, out data);
+            if (handle == new IntPtr(-1))
+                throw new Win32Exception(Marshal.GetLastWin32Error(), "Could not inspect reparse point " + path);
+            FindClose(handle);
+            return (data.Attributes & 0x400u) != 0 && !IsCloudPlaceholder(data.ReparseTag);
+        }
+    }
+}
+'@
+    }
+    if ([Curved.Build.ReparsePoints]::IsRedirected($Path)) { throw "Cannot snapshot a linked path: $Path" }
+}
+
+function Join-CurvedOwnedPath([string]$Root, [string]$Relative, [switch]$RejectManagedOutputAliases) {
+    $boundary = [IO.Path]::GetFullPath($Root).TrimEnd('\', '/')
+    $path = [IO.Path]::GetFullPath([IO.Path]::Combine($boundary, $Relative))
+    if (!$path.StartsWith($boundary + [IO.Path]::DirectorySeparatorChar, [StringComparison]::OrdinalIgnoreCase)) { throw "Path escapes its owner: $path" }
+    $ancestor = $boundary
+    try { Assert-CurvedPathEntry $ancestor ([IO.File]::GetAttributes($ancestor)) -AllowManagedOutputAlias:(!$RejectManagedOutputAliases) }
+    catch [IO.FileNotFoundException], [IO.DirectoryNotFoundException] { return $path }
+    foreach ($component in $path.Substring($boundary.Length + 1).Split([IO.Path]::DirectorySeparatorChar)) {
+        $ancestor = [IO.Path]::Combine($ancestor, $component)
+        try { Assert-CurvedPathEntry $ancestor ([IO.File]::GetAttributes($ancestor)) -AllowManagedOutputAlias:(!$RejectManagedOutputAliases) }
+        catch [IO.FileNotFoundException], [IO.DirectoryNotFoundException] { break }
     }
     return $path
 }
 
 function Get-CurvedTreePaths([string]$Root, [string]$Relative, [switch]$AllowMissing) {
-    $start = Join-CurvedOwnedPath $Root $Relative
-    if (!(Test-Path -LiteralPath $start -PathType Container)) {
+    $start = Join-CurvedOwnedPath $Root $Relative -RejectManagedOutputAliases
+    if (![IO.Directory]::Exists($start)) {
         if ($AllowMissing) { return }
         throw "Required source directory is missing: $start"
     }
@@ -51,37 +109,67 @@ function Get-CurvedTreePaths([string]$Root, [string]$Relative, [switch]$AllowMis
     $pending = [Collections.Generic.Stack[string]]::new()
     $pending.Push($start)
     while ($pending.Count) {
-        foreach ($item in Get-ChildItem -LiteralPath $pending.Pop() -Force) {
-            if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Cannot snapshot a linked path: $($item.FullName)" }
-            if ($item.PSIsContainer) {
+        $directory = [IO.DirectoryInfo]::new($pending.Pop())
+        foreach ($item in $directory.EnumerateFileSystemInfos()) {
+            Assert-CurvedPathEntry $item.FullName $item.Attributes
+            if ($item -is [IO.DirectoryInfo]) {
                 if ($item.Name -ne '__pycache__') { $pending.Push($item.FullName) }
             } elseif ($item.Extension -notin @('.pyc', '.pyo')) { $item.FullName.Substring($prefix.Length).Replace('\', '/') }
         }
     }
 }
 
-function Get-CurvedFileManifest([string]$Root, [string[]]$Paths) {
+function Get-CurvedFileManifest([string]$Root, [string[]]$Paths, [switch]$IncludeWriteTimes) {
     $ordered = [string[]]@($Paths)
     [Array]::Sort($ordered, [StringComparer]::Ordinal)
     $seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
-    foreach ($relative in $ordered) {
-        if (!$seen.Add($relative)) { throw "Duplicate manifest path: $relative" }
-        $path = Join-CurvedOwnedPath $Root $relative
-        $item = Get-Item -LiteralPath $path -Force
-        [pscustomobject]@{path=$relative.Replace('\', '/'); length=$item.Length; sha256=(Get-CurvedHash $path)}
-    }
+    $hasher = [Security.Cryptography.SHA256]::Create()
+    try {
+        foreach ($relative in $ordered) {
+            $name = $relative.Replace('\', '/')
+            if (!$seen.Add($name)) { throw "Duplicate manifest path: $relative" }
+            $path = Join-CurvedOwnedPath $Root $name
+            try {
+                $stream = [IO.File]::OpenRead($path)
+                try {
+                    $hash = ([BitConverter]::ToString($hasher.ComputeHash($stream))).Replace('-', '').ToLowerInvariant()
+                    $entry = [ordered]@{path=$name; length=$stream.Length; sha256=$hash}
+                    if ($IncludeWriteTimes) { $entry.writeTimeUtcTicks = [IO.File]::GetLastWriteTimeUtc($path).Ticks }
+                } finally { $stream.Dispose() }
+            } catch {
+                $attributes = [IO.FileInfo]::new($path).Attributes
+                if ([int]$attributes -ne -1 -and ($attributes -band [IO.FileAttributes]::ReparsePoint)) {
+                    throw [IO.IOException]::new("Could not read synced file '$path'. In OneDrive, select 'Always keep on this device' for the project, wait for sync, and retry.", $_.Exception)
+                }
+                throw
+            }
+            [pscustomobject]$entry
+        }
+    } finally { $hasher.Dispose() }
 }
 
-function Get-CurvedSourceManifest([string]$Root, [switch]$AllowMissing) {
+function Get-CurvedSourceManifest([string]$Root, [switch]$AllowMissing, [switch]$IncludeWriteTimes) {
     $paths = @()
     foreach ($name in @('CMakeLists.txt', 'README.md', 'THIRD_PARTY_NOTICES.md', 'user/enabled-mods.json')) {
         if (!$AllowMissing -or (Test-Path -LiteralPath (Join-CurvedOwnedPath $Root $name) -PathType Leaf)) { $paths += $name }
     }
-    foreach ($name in @('AGENTS.md', '.clang-format', '.editorconfig', '.gitattributes', '.gitignore', 'Launch_Prototype.bat', 'Playtest_Prototype.bat')) {
+    foreach ($name in @('AGENTS.md', '.clang-format', '.editorconfig', '.gitattributes', '.gitignore', 'Launch_Prototype.bat',
+                        'Playtest_Prototype.bat', 'Playtest_Valley.bat', 'branding/curved-world-prototype.ico',
+                        'branding/rimegate-valley.ico')) {
         if (Test-Path -LiteralPath (Join-CurvedOwnedPath $Root $name) -PathType Leaf) { $paths += $name }
     }
     foreach ($directory in @('src', 'tests', 'cmake', 'assets', 'notices', 'docs', 'tools', 'user/mods')) { $paths += @(Get-CurvedTreePaths $Root $directory -AllowMissing:$AllowMissing) }
-    Get-CurvedFileManifest $Root $paths
+    # CMake declares interface tests from the workshop even when the playtest
+    # builds only the game. Its test sources and package fixtures must therefore
+    # accompany the rest of the private source copy when they exist.
+    foreach ($directory in @('experiments/interface-workshop/src', 'experiments/interface-workshop/fixtures', 'experiments/interface-workshop/packages')) {
+        $paths += @(Get-CurvedTreePaths $Root $directory -AllowMissing)
+    }
+    Get-CurvedFileManifest $Root $paths -IncludeWriteTimes:$IncludeWriteTimes
+}
+
+function Test-CurvedContentPath([string]$Path) {
+    return $Path.Replace('\', '/') -match '^(assets/|src/modes/[^/]+/content/|user/mods/|user/enabled-mods\.json$)'
 }
 
 function Sync-CurvedSource([string]$Source, [string]$Destination, $Expected, $CompiledInputs) {
@@ -91,28 +179,35 @@ function Sync-CurvedSource([string]$Source, [string]$Destination, $Expected, $Co
         }
     }
     $old = @{}
-    foreach ($entry in @(Get-CurvedSourceManifest $Destination -AllowMissing)) { $old[$entry.path] = $entry }
+    foreach ($entry in @(Get-CurvedSourceManifest $Destination -AllowMissing -IncludeWriteTimes)) { $old[$entry.path] = $entry }
     $compiled = @{}
     foreach ($entry in @($CompiledInputs)) { $compiled[$entry.path] = $entry }
     $wanted = @{}
     foreach ($entry in $Expected) { $wanted[$entry.path] = $true }
     $removed = 0
+    $removedContent = 0
     foreach ($entry in @($old.Values)) {
         if (!$wanted.ContainsKey($entry.path)) {
             $retired = Join-CurvedOwnedPath $Destination $entry.path
             # Delete only a resolved file in the owned private source tree.
             Remove-Item -LiteralPath $retired -Force
             $removed++
+            if (Test-CurvedContentPath $entry.path) { $removedContent++ }
         }
     }
     $copied = 0
+    $copiedContent = 0
     foreach ($entry in $Expected) {
         $to = Join-CurvedOwnedPath $Destination $entry.path
         $previous = $old[$entry.path]
         if ($previous -and $previous.length -eq $entry.length -and $previous.sha256 -ceq $entry.sha256) {
             $prior = $compiled[$entry.path]
-            if ($prior -and $prior.sha256 -ceq $entry.sha256 -and $prior.writeTimeUtcTicks -gt 0) {
-                [IO.File]::SetLastWriteTimeUtc($to, [DateTime]::new([long]$prior.writeTimeUtcTicks, [DateTimeKind]::Utc))
+            if ($prior) {
+                if ($prior.sha256 -cne $entry.sha256) {
+                    [IO.File]::SetLastWriteTimeUtc($to, [DateTime]::UtcNow)
+                } elseif ($prior.writeTimeUtcTicks -gt 0 -and $previous.writeTimeUtcTicks -ne $prior.writeTimeUtcTicks) {
+                    [IO.File]::SetLastWriteTimeUtc($to, [DateTime]::new([long]$prior.writeTimeUtcTicks, [DateTimeKind]::Utc))
+                }
             }
             continue
         }
@@ -125,15 +220,31 @@ function Sync-CurvedSource([string]$Source, [string]$Destination, $Expected, $Co
         # failed build followed by a revert. Unchanged bytes keep their times.
         [IO.File]::SetLastWriteTimeUtc($to, [DateTime]::UtcNow)
         $copied++
+        if (Test-CurvedContentPath $entry.path) { $copiedContent++ }
     }
-    return [pscustomobject]@{copied=$copied; removed=$removed}
+    return [pscustomobject]@{copied=$copied; removed=$removed; copied_content=$copiedContent; removed_content=$removedContent}
 }
 
-function Get-CurvedInputTimes([string]$Root, $Entries) {
-    foreach ($entry in $Entries) {
-        [pscustomobject]@{path=$entry.path; length=$entry.length; sha256=$entry.sha256;
-            writeTimeUtcTicks=[IO.File]::GetLastWriteTimeUtc((Join-CurvedOwnedPath $Root $entry.path)).Ticks}
+function Get-CurvedBuildWork([string]$LogPath = '') {
+    # Count actual CMake/Ninja status records, never source-manifest size or
+    # Ninja's total (which also includes linking, resources and custom steps).
+    $inputs = [Collections.Generic.List[object]]::new()
+    $links = 0
+    $resources = 0
+    $other = 0
+    if ($LogPath -and [IO.File]::Exists($LogPath)) {
+        foreach ($line in [IO.File]::ReadLines($LogPath)) {
+            if ($line -notmatch '^\[Ninja [0-9]+/[0-9]+ steps\] (.*)$') { continue }
+            $description = $matches[1]
+            if ($description -match '^Building (C|CXX|ASM(?:_[A-Za-z0-9_]+)?) object (.+)$') {
+                $inputs.Add([pscustomobject]@{language=$matches[1]; object=$matches[2].Replace('\','/')})
+            } elseif ($description -match '^Building RC object ') { $resources++ }
+            elseif ($description -match '^Linking ') { $links++ }
+            else { $other++ }
+        }
     }
+    return [pscustomobject]@{ninja_invoked=[bool]$LogPath; compile_count=$inputs.Count; compiler_inputs=@($inputs.ToArray());
+        link_count=$links; resource_count=$resources; other_step_count=$other; total_steps=($inputs.Count + $links + $resources + $other)}
 }
 
 function Enter-CurvedLock([string]$Path) {

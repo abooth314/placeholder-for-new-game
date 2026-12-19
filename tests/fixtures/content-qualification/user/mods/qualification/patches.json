@@ -1,0 +1,1 @@
+{"schema":1,"patches":{"qualification:chime":[{"kind":"tone","seconds":0.3,"hz":[440,660],"gain":0.5,"partials":[[1,1],[2,0.3]],"attack":0.01,"release":0.10,"decay":0.2}]}}

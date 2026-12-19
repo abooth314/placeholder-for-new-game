@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "statuses": [
+    {
+      "id": "core:healing_absorb",
+      "observation_id": 4,
+      "beneficial": false,
+      "dispellable": true,
+      "healable": true,
+      "duration": 4,
+      "amount": 14,
+      "reaction": "absorb-healing",
+      "scope": "source"
+    },
+    {
+      "id": "core:renew",
+      "observation_id": 8,
+      "legacy_kind": "renew",
+      "healable": true,
+      "duration": 5,
+      "amount": 4,
+      "period": 1,
+      "first_pulse": 1,
+      "inclusive_end": true,
+      "scale": "healing"
+    },
+    {
+      "id": "core:mending",
+      "observation_id": 9,
+      "presentation_id": "core:prayer_of_mending",
+      "legacy_kind": "prayer-of-mending",
+      "healable": true,
+      "duration": 9,
+      "amount": 12,
+      "radius": 6,
+      "charges": 3,
+      "max_stacks": 3,
+      "reaction": "heal-and-pass",
+      "scale": "healing"
+    },
+    {
+      "id": "core:sacrifice",
+      "observation_id": 10,
+      "presentation_id": "core:blessing_of_sacrifice",
+      "legacy_kind": "blessing-of-sacrifice",
+      "duration": 5,
+      "amount": 26,
+      "factor": 0.3,
+      "range": 8,
+      "reaction": "redirect"
+    },
+    {
+      "id": "core:sap",
+      "observation_id": 11,
+      "legacy_kind": "sap",
+      "beneficial": false,
+      "dispellable": true,
+      "duration": 2,
+      "disable_actions": true,
+      "break_on_damage": true
+    },
+    {
+      "id": "core:frost_nova",
+      "observation_id": 12,
+      "legacy_kind": "frost-nova",
+      "beneficial": false,
+      "dispellable": true,
+      "duration": 1.4,
+      "modifiers": [
+        {
+          "value": "movement.max_speed",
+          "multiplier": 0
+        }
+      ]
+    },
+    {
+      "id": "core:concussive_shot",
+      "observation_id": 13,
+      "legacy_kind": "concussive-shot",
+      "beneficial": false,
+      "dispellable": true,
+      "duration": 2.5,
+      "modifiers": [
+        {
+          "value": "movement.max_speed",
+          "multiplier": 0.55
+        }
+      ]
+    },
+    {
+      "id": "core:glory",
+      "observation_id": 14,
+      "presentation_id": "core:word_of_glory",
+      "legacy_kind": "word-of-glory",
+      "duration": 5
+    },
+    {
+      "id": "core:swiftness",
+      "duration": 10,
+      "modifiers": [
+        {
+          "value": "movement.max_speed",
+          "multiplier": 1.6
+        }
+      ]
+    },
+    {
+      "id": "core:renewal",
+      "healable": true,
+      "duration": 10,
+      "amount": 10,
+      "period": 1,
+      "first_pulse": 1,
+      "inclusive_end": true
+    },
+    {
+      "id": "core:fury",
+      "duration": 10,
+      "modifiers": [
+        {
+          "value": "combat.damage_multiplier",
+          "multiplier": 1.5
+        },
+        {
+          "value": "combat.damage_taken_multiplier",
+          "multiplier": 1.5
+        }
+      ]
+    }
+  ]
+}

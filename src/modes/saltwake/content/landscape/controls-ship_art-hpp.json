@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/ship_art.hpp",
+  "source_bytes": 1105,
+  "source_sha256": "d08450dc1225a1519607ddb9c9e9d12f8cb8e60477c008863d067a0a2514faa6",
+  "attachment_bytes": 265,
+  "attachment_sha256": "7bf76fce3242737bb8c0306c5fd819917fd2605e0516252ad3c06aaabd8f769a",
+  "tables": [
+    {
+      "id": "saltwake/controls-ship_art-hpp/alliance_ship_parts",
+      "element": "ShipArtPart",
+      "rows": 1,
+      "scalar": 0,
+      "payload_bytes": 32,
+      "payload_sha256": "53bddefb4c20750d99a6cdae6811ef9ab314f228d08b9115dd592689f2c5bba4"
+    },
+    {
+      "id": "saltwake/controls-ship_art-hpp/horde_ship_parts",
+      "element": "ShipArtPart",
+      "rows": 3,
+      "scalar": 0,
+      "payload_bytes": 104,
+      "payload_sha256": "a2848a742c222bc02f40b03cd0ebffa7aaa7b2e1601893ffb4a6551afe122578"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 6,
+      "note": "Measured broad deck candidates, checked against the retained source views."
+    },
+    {
+      "line": 7,
+      "note": "Transport control points retain their source root; deck height is not zero."
+    }
+  ]
+}

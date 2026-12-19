@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "attacks": [
+    {"id": "core:oath_hammer", "mode": "melee", "damage": 24, "range": 2.52, "cooldown": 1.4, "sound": "core:steel", "damage_type": "normal", "melee_action": "overhead", "melee_visual": "core:rig_oath_hammer"},
+    {"id": "core:infiltrator_blade", "mode": "melee", "damage": 30, "range": 2.38, "cooldown": 0.78, "sound": "core:steel", "damage_type": "blade", "melee_action": "thrust", "melee_visual": "core:rig_infiltrator_blade"}
+  ],
+  "units": [
+    {"id": "core:oathkeeper", "mount": "sunvow-courser", "name": "Oathkeeper", "attack": "core:oath_hammer", "appearance": "core:soldier", "pose_art": "core:oathkeeper_pose", "rigged": true, "armor": "heavy", "health": 136, "speed": 3.15, "radius": 0.58, "mana": 60, "mana_regen": 5, "formation_depth": 2.4, "weight": 0.82, "capabilities": ["move", "jump", "melee", "judgment"],
+     "extra_abilities": {"right_bumper":"core:consecration","left_bumper":"core:blessing_of_sacrifice","both_bumpers":"core:word_of_glory"}},
+    {"id": "core:infiltrator", "mount": "gloamfang", "name": "Infiltrator", "attack": "core:infiltrator_blade", "appearance": "core:soldier", "pose_art": "core:infiltrator_pose", "offhand_visual": "core:rig_infiltrator_blade", "rigged": true, "armor": "light", "health": 88, "speed": 4.55, "energy": 100, "energy_regen": 10, "radius": 0.58, "formation_depth": 0.5, "weight": 0.68, "capabilities": ["move", "jump", "melee", "sneak"],
+     "extra_abilities": {"right_bumper":"core:wound_poison","left_bumper":"core:shadowstep","both_bumpers":"core:sap"}}
+  ],
+  "sounds": [
+    {"id": "core:judgment_cast", "duration": 0.35, "frequency": 370, "end_frequency": 920, "noise": 0.12, "tone": 0.84, "gain": 0.39, "priority": 4, "brightness": 0.41, "damping": 11},
+    {"id": "core:judgment_hit", "duration": 0.50, "frequency": 580, "end_frequency": 260, "noise": 0.26, "tone": 0.82, "gain": 0.52, "priority": 6, "brightness": 0.34, "damping": 8}
+  ],
+  "visuals": [
+    {
+      "id": "core:radiance_bolt",
+      "parts": [
+        {"primitive": "ellipsoid", "center": [0, 0, 0.04], "size": [0.082, 0.082, 0.18], "color": [1, 0.94, 0.61]},
+        {"primitive": "ellipsoid", "center": [0, 0, 0.02], "size": [0.145, 0.145, 0.25], "color": [1, 0.61, 0.18], "opacity": 0.30},
+        {"primitive": "beam", "center": [0, 0, -0.47], "end": [0, 0, 0.02], "size": [0.024, 0.024, 0.024], "color": [1, 0.72, 0.34]}
+      ]
+    },
+    {
+      "id": "core:ward_shell",
+      "parts": [
+        {"primitive": "ellipsoid", "center": [0, 0, 0], "size": [1.03, 1.18, 1.03], "color": [1, 0.84, 0.46], "opacity": 0.69, "sides": 16, "latitude_bands": 16}
+      ]
+    }
+  ]
+}

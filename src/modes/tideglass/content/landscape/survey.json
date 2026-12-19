@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "source": "src/modes/tideglass/survey.inc",
+  "source_bytes": 1121745,
+  "source_sha256": "64dfffcb7e59fa288852ed8e1713cd415a730329988d92a7bdc9721cfc732033",
+  "attachment_bytes": 672291,
+  "attachment_sha256": "d0f3d7cd86788d202b4b049aecc6aedd1fd868533761558b7e06d3ef98c4b64e",
+  "tables": [
+    {
+      "id": "tideglass/survey/heights",
+      "element": "std::array<std::int16_t,columns>",
+      "rows": 235,
+      "scalar": 3,
+      "payload_bytes": 103400,
+      "payload_sha256": "f3ad0311eb11c98b1cb7e67f1a2e1bdc23d297d044a813cc3a36cfb4366c2768"
+    },
+    {
+      "id": "tideglass/survey/height_centers",
+      "element": "std::array<std::int16_t,columns>",
+      "rows": 235,
+      "scalar": 3,
+      "payload_bytes": 103400,
+      "payload_sha256": "d4239ea6aac3408100539b4a2143a801f49440a2ef2d92526d099f86f3bcdf18"
+    },
+    {
+      "id": "tideglass/survey/water_regions",
+      "element": "std::array<std::uint8_t,columns>",
+      "rows": 235,
+      "scalar": 1,
+      "payload_bytes": 51700,
+      "payload_sha256": "002b2079d352c4e17aafe61e1dac92e34c2dc08a3cdc4934d42f52c0230bf2d8"
+    },
+    {
+      "id": "tideglass/survey/water_corners",
+      "element": "std::array<std::array<std::int16_t,4>,columns>",
+      "rows": 235,
+      "scalar": 3,
+      "payload_bytes": 413600,
+      "payload_sha256": "7cfe5073ef2268c6c393d5ac65a3a4063b52c44d452eeccc8f7b8aa1677d1f58"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated numeric terrain/water controls. See survey.json; no client mesh."
+    },
+    {
+      "line": 953,
+      "note": "namespace survey"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "source": "src/modes/stormglass/road_survey.inc",
+  "source_bytes": 6675,
+  "source_sha256": "05f0db7473e550dea9c00e84b72f4a9ed8ab1721a822bc70d57a6b7aee576fce",
+  "attachment_bytes": 5474,
+  "attachment_sha256": "445c59392cf3fe278e18d1654d135fe421fbe6b000690e8a864e555ea7e0b590",
+  "tables": [
+    {
+      "id": "stormglass/road_survey/painted_road_0",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 185,
+      "payload_sha256": "e3886cadd8e223c98daacd8e51ac293efd82abef7af4140833bef34bc6250ba3"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_1",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 182,
+      "payload_sha256": "e3ef5e76a735e24bddfc798ec1aa74f7b7f7e652655baa44cc51e2672e80f900"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_2",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 181,
+      "payload_sha256": "a40d1bacc84bacf7613fabbe66e29be15b10ffbb781452d8ca83439bd023c201"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_3",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 180,
+      "payload_sha256": "52d43534d3c30b201293e36e6fdb21ee2e8567928ef40139c7ca70aa7fe77b7a"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_4",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 178,
+      "payload_sha256": "c5a7d1aa65314a6f93533c7e3894b267779a88e4f6df51b2956ccdc3c63ef692"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_5",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 174,
+      "payload_sha256": "29b3ff6520bb9412ebf8e3f307f205c3904343b66b93d171b41f6f77f065ad9c"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_6",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 174,
+      "payload_sha256": "d32059f9eff17ad0013831977711ad8667e7af3f20e580e6ab2cd47e79ac93d2"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_7",
+      "element": "Site",
+      "rows": 6,
+      "scalar": 0,
+      "payload_bytes": 221,
+      "payload_sha256": "2201c010c304baa0a82017919d6e03783c72031fbbdee5a0f1847973ef37b8d2"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_8",
+      "element": "Site",
+      "rows": 3,
+      "scalar": 0,
+      "payload_bytes": 114,
+      "payload_sha256": "3372dfc55175a59e37921bfb1becfb1231bd027cea90dec90b2d3a6d6bc19ec4"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_9",
+      "element": "Site",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 146,
+      "payload_sha256": "4eaa6d57c0ed4e011eaedaa74427471f4fc59e97b4e4f5981afff290b9ba4952"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_10",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 187,
+      "payload_sha256": "81d6a4ecdb26830d856c7edd06ca35f88362b60c86e9563dbeb044ef625f1317"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_11",
+      "element": "Site",
+      "rows": 7,
+      "scalar": 0,
+      "payload_bytes": 255,
+      "payload_sha256": "bc151190cf2d580ce250461a7a58c2fd3ee9dd858282d061cf6c2bd643aa7c8d"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_12",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 180,
+      "payload_sha256": "6f57d7b6fbee428e2929b5b96c09eb36ec4a2baa58573cdab53ce011a3d7cc58"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_13",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 180,
+      "payload_sha256": "4b2082694289937d87d37ca168f2541c2507d3dd0603d9654c13582f39611643"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_14",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 178,
+      "payload_sha256": "ac4a4663edd2e1c41f9c9ec99f72b701bea8d1c77fa7f515396cba4fe33920d6"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_15",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 186,
+      "payload_sha256": "51b92e33e37c4e4ffc869bbdb1d24d0e7831e26ef4c667480231573a41935439"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_16",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 185,
+      "payload_sha256": "2a8723416066eaa38524bc983cad091600559d14a1c017ddb902b755caa24246"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_17",
+      "element": "Site",
+      "rows": 6,
+      "scalar": 0,
+      "payload_bytes": 225,
+      "payload_sha256": "24056753f26e3cb358ee09cacc57b2b5598f527b5e492c254e49ba11671d30be"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_18",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 185,
+      "payload_sha256": "4bc98489eb9c7f1b46169f8a1665327ee47bd0e5ac7f713c1e04bd723e43ffa3"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_19",
+      "element": "Site",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 151,
+      "payload_sha256": "b742f6a56adf11349ecb9896f5f806824a44e44734f599ae055e91a6fedcb145"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_20",
+      "element": "Site",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 149,
+      "payload_sha256": "24b14ab644d22757bd0d0574c2442d562f7af8efcf5a32a11309bcf4f9482282"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_21",
+      "element": "Site",
+      "rows": 7,
+      "scalar": 0,
+      "payload_bytes": 267,
+      "payload_sha256": "c32082b074b38d5f165e8ffea8eabb4157e41879f16b2f259d9463316c8f572c"
+    },
+    {
+      "id": "stormglass/road_survey/painted_road_22",
+      "element": "Site",
+      "rows": 7,
+      "scalar": 0,
+      "payload_bytes": 263,
+      "payload_sha256": "a8ab12f585369f4b581823919c9dc16553d8b25726b696a1a7682d22c5e5e7d3"
+    }
+  ],
+  "native_expressions_retained": [
+    "painted_roads: nonliteral initializer token 'painted_road_0'"
+  ],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Editable painted-road centerlines; source edition and uncertainty in reference_layout.json."
+    }
+  ]
+}

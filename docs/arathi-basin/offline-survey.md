@@ -1,0 +1,54 @@
+# TBC Anniversary offline survey
+
+The locally installed `wow_anniversary` build `2.5.6.69546` contains legacy Arathi Basin map 529, `PVPZone04`. Its assets were read from disk without launching a match. The active build manifest lacks the Retail remaster's WDT FileDataID 2205417. The remaster coverage uses the separately approved WMO archive, Blizzard's publication, and public footage.
+
+## Build and file provenance
+
+The map's WDT is FileDataID 790377. All 16 terrain ADTs and both object files for each tile were read, with payloads checked against CASC content keys. The 4,096 terrain chunks contain 593,920 height samples, including shared chunk-edge vertices. The authored terrain ranges from Z −132.51 to 221.80, including background and water beds. Numeric placements come from the `obj0` ADT records, deduplicated by placement ID. The examined `obj1` files carry no full MDDF or MODF placement tables. All 188 distinct placed assets resolve to published file names. [File hashes and counts](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/survey-receipt.json>), [CascLib at the build pin](https://github.com/ladislav-zezula/CascLib/tree/1623348517352ff0d6364d47533c0d7f118b46e1), [TSFM root format implementation](https://github.com/wowdev/TACTSharp/blob/ac0a6a3877affd632f73900bedaa6655a935d1a2/TACTSharp/RootInstance.cs), [ADT format implementation](https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/loaders/ADTLoader.js), [community filename release](https://github.com/wowdev/wow-listfile/releases/tag/202611141741)
+
+| Evidence | Contents |
+| --- | --- |
+| [Placed objects](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/object-placements.csv>) | 25 WMO placements and 3,346 M2 placements. FileDataID, asset path, placement ID, raw rotation, scale, world origin, terrain area at origin, source tiles, and WMO bounds and selected sets. Includes walls, bridges, flags, trees, rocks, fences, and small scenery. |
+| [Legacy structure models](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/legacy-structures.json>) and [views](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546>) | All 13 distinct placed WMO assets with groups, mesh bounds, visibility portals, attachment transforms, doodad sets, spatial-tree references, and nine-angle or cutaway sheets. Each raw model and group has a size and checksum receipt. |
+| [Legacy fixture models](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/legacy-fixtures.json>) | Six static model sheets, dimensions and placement IDs for the Farm windmill and silo, a gate, a rail-fence section, a mine cart and a neutral flag post. |
+| [Terrain relief and boundaries](boundaries.md) | Terrain extent, exact named-area transitions by chunk, liquid and terrain-hole masks, selected reference terrain heights, and separate coordinates for 21 collision helper placements. |
+| [Client reference tables](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/client-reference-tables.json>) | Selected client game-table rows for UI-map transforms, legacy area and WMO area names, Battlemaster entry, type names for water, and SoundKit, ambience and music relationships. |
+| [Extracted audio files](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/audio-files.json>) | 28 isolated original clips, with source FileDataID, SoundKit, local file, SHA-256, duration, codec, sample rate and channels. |
+
+The WMO attachment lists include alternate sets and the set selected by each placement. To resolve active prop candidates, use the placement's doodad set and each group's `doodad_indexes` in the original WMO record. For example, both rear tunnel instances select `set_ArathiBasin`, and the two town halls select the default global set. Geometry, doodad recipes, and runtime objects are separate sources. [WMO loader implementation](https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/loaders/WMOLoader.js)
+
+## Legacy site placements and rooms
+
+World origins are given as X north, Y west, Z up. The local dimensions are the model's three axis spans and can include upper geometry, the terrain opening shell or auxiliary faces. The flag heights are terrain samples at the historical coordinates in [layout.json](layout.json). All five agree with the independent prop positions to within 0.46 units vertically. They establish the map orientation and relative elevation. [19 sampled anchors](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/reference-anchors.csv>)
+
+| Structure | WMO FileDataID and world origin | Geometry and placements |
+| --- | --- | --- |
+| Trollbane Hall | 107973 at (1289.53, 1286.09, −10.01) | Five groups in a 56.19 × 56.85 × 60.87 envelope. Four successive visibility links connect exterior, `entry01`, `entry02`, `tower`, and `hall`. Separate fence 116294 surrounds the staging shelf. [Sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/107973.png>) |
+| Stables | 106779 at (1182.70, 1187.49, −56.14) | Single 23.63 × 21.71 × 11.96 `stable01` group with two torch attachments. The stable shell and bays are visible in the exterior and section views. Flag terrain Z −56.36. [Sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/106779.png>) |
+| Gold Mine | 110761 at (1204.25, 802.37, −102.74) | A 106.10 × 65.01 × 27.55 WMO with one exterior plus four indoor groups. The flag sits downhill from the hill and mine doorway. Flag terrain Z −110.52. [Sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/110761.png>) |
+| Blacksmith | 106732 at (990.93, 1008.04, −44.41) | Paired exterior and interior groups with two visibility portals about 4.47 × 3.95 wide by high. The WMO attachment set contains barrels, crates, nets and a smoke prop. Flag terrain Z −44.66. [Sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/106732.png>) |
+| Lumber Mill | 106759 at (809.76, 1186.03, 11.64) | One group includes the open work floor, roof, platform and hoist structure. There are 41 global attachments including timber piles, crates and barrels. The cliffside flag terrain is Z 11.53. [Sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/106759.png>) |
+| Farm | 337761 at (817.54, 843.40, −60.65) | Gabled house, cellar or below-origin geometry, and one 2.86 × 3.42 visibility opening between two groups. The placements table also locates a separate Westfall windmill M2. Flag terrain Z −55.54. [Sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/337761.png>) |
+| Defiler's Den | 106787 at (705.40, 709.37, −13.91) | Five groups in a 56.19 × 55.36 × 60.87 envelope. The portal chain reaches from exterior into an entry pair, a tower and a hall. The separate curved Horde fence is 116296. [Sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/106787.png>) |
+| Perimeter tunnels | 110594 behind both faction starts | Reused 233.25 × 79.21 × 27.98 model. Three groups are authored as `enterance`, `hallway01`, and `hallway02`, with two portals. Alliance-side origin (1389.12, 1298.34, −10.02). Horde-side origin (633.08, 704.49, −13.98). Staged availability has no live traverse in the archive. [Sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/110594.png>) |
+
+The Farm windmill is M2 190519, placement 599408, with a 10.54 × 11.22 × 23.37 static mesh. The grain silo is M2 190508, placement 599411, with a 13.91 × 19.50 × 28.77 static mesh. The windmill profile uses its unanimated pose. The silhouette and prop boundary in a rendered frame can vary with opacity and animation. [Windmill sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/190519.png>), [silo sheet](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/190508.png>)
+
+### Gold Mine interior
+
+Starting at the gabled exterior group, the portal chain is `exterior03` → `interior02` → `new04` → `left10` → `mini_end`. The near opening has a 9.03-unit span on local Y and 8.13 units on Z. Past it, the geometry curves around a bend into the larger end chamber. The terminal group spans 36.50 × 39.92 × 12.61 local units. The model data includes 34 placed attachments, including carts, a wheelbarrow, pulleys, a winch or mine-machine prop, rope, crates and barrels. The model's portal data yields one exterior aperture into this sequence. The number of traversable entrances, the rear-room reachability and camera clearance under live collision remain unverified. [Gold Mine plan and cutaway](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/110761.png>), [legacy model groups and attachment data](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/legacy-structures.json>)
+
+### Stone crossing dimensions
+
+| Crossing | Type and placement | World origin | Terrain Z below origin |
+| --- | --- | --- | ---: |
+| West, on the Stables side | Bridge 02, 599003 | (1119.25, 1225.75, −53.15) | −62.49 |
+| East, on the Farm side | Bridge 02, 599007 | (881.85, 777.41, −53.07) | −56.18 |
+| North, to Blacksmith | Bridge 03, 604140 | (1124.74, 1000.01, −64.36) | −73.80 |
+| South, to Blacksmith | Bridge 03, 604139 | (880.50, 991.04, −65.12) | −71.78 |
+
+Bridge 02 is 17.59 × 39.77 × 8.86 local units and bridge 03 is 17.59 × 39.25 × 6.92. World bounds and ground profiles are available for each occurrence. Deck heights under movement and mounted run times remain unmeasured. [Bridge 02](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/114547.png>), [bridge 03](<D:/Battleground Research/Arathi Basin/models/views/tbc-anniversary-69546/114549.png>), [180 terrain samples](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/bridge-terrain-transects.csv>)
+
+## Numeric files
+
+`terrain-height-array.f32.gz` stores 593,920 little-endian float32 absolute terrain heights, in 64 chunk rows and 64 chunk columns across the authored tile grid. Order inside each chunk alternates nine outer vertices and eight cell-center vertices for eight rows, followed by the final nine outer vertices. The height grid spacing is 4⅙ world units between outer points. The CSV carries the associated area, game coordinates, and separate terrain-hole mask. `boundaries.json` gives endpoints as `[x_north, y_west]` pairs. The scientific plot colors use the raw heights and masked water, with visibility and collision qualified in [Boundaries](boundaries.md). [Height data](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/terrain-height-array.f32.gz>), [terrain chunks](<D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/terrain-chunks.csv>)

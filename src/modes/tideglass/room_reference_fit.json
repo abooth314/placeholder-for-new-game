@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "id": "reference.gilnean-rooms-20261122",
+  "archive": "D:\\Battleground Research\\Battle for Gilneas",
+  "runtime_dependency": false,
+  "build": "12.1.5.70783",
+  "map": 761,
+  "fit_metres_per_source_unit": 0.72,
+  "sources": [
+    {
+      "path": "docs/interiors.md",
+      "sha256": "1987b785cd4d7679ea54e0eac2908efd249199d04fef3b4bac90afdcd9c56d6e"
+    },
+    {
+      "path": "docs/detail2-20261118.md",
+      "sha256": "82776e5cb51a6e33b253fa4c532f90e30643d1834b20382574e644ff44e6e22d"
+    },
+    {
+      "path": "data/models.json",
+      "sha256": "70909ac9c7e8cf79a414c30e335869a39a6736bd5cc1cb94b421ea417e52d0bf"
+    },
+    {
+      "path": "data/fidelity-20261118.json",
+      "sha256": "6e9984709b11baa72638bb7a581a2b4bffe0ebd6de14a78e1357e988712d848a"
+    },
+    {
+      "path": "data/detail2-20261118.json",
+      "sha256": "dbd4cd700d7970836b9755c526ff986e9fff3c822a1eb3dda904fc12117796dd"
+    },
+    {
+      "path": "evidence/models/12.1.5.70783/1575944.npz",
+      "sha256": "c7bf139a3d8bb7fc253979e8d5b8937d74df3fc0a5012b73cc524e70771dff27"
+    },
+    {
+      "path": "evidence/models/12.1.5.70783/308349.npz",
+      "sha256": "0c14abbe9dd47bb543ee21f087ba03f6a9e5f7e5e809ae2371977e5cb2174668"
+    },
+    {
+      "path": "evidence/models/12.1.5.70783/255414.npz",
+      "sha256": "360aa8ac490f46e920341b6aa08c3e16d993d41443b25b9b1459136217124ab2"
+    },
+    {
+      "path": "evidence/models/12.1.5.70783/457550.npz",
+      "sha256": "7f5c5a7e1427260906a5eaa9c8edc7e666cb077d355af485906a54acc6c0a62c"
+    },
+    {
+      "path": "evidence/models/12.1.5.70783/313786.npz",
+      "sha256": "6c441ec2a8588d5adbcc099d964a5f0a1ffcfc3a3464c65752d652265cfb2471"
+    },
+    {
+      "path": "evidence/video/explore-troydan-cottage-interior.mp4",
+      "sha256": "24fe47683e0e73ebad5f6dc921016896dd792365b9712486c9594555dcfeb216"
+    }
+  ],
+  "appearance_reference": {
+    "id": "media.video.explore-troydan",
+    "url": "https://www.youtube.com/watch?v=x78pg2sQ6cA",
+    "date": "2014",
+    "original_seconds": [
+      3,
+      73
+    ],
+    "observed": [
+      "Cream plaster with heavy dark posts, knee braces and exposed rafters",
+      "Pointed doorway and orange pointed-lead window tracery",
+      "Irregular dark stone floor, deep timber skirting and a stone hearth",
+      "Small crowded room with shelves, counter, food, bottles, furniture and a scarecrow"
+    ],
+    "qualification": "Dated in-game Lighthouse cottage footage; current selected furnishings need matching current footage. The recipe recreates broad construction and room character, not every visible ornament."
+  },
+  "geometry_references": [
+    {
+      "model": 1575944,
+      "recipe": "cottage",
+      "interior_groups": [
+        1
+      ],
+      "interpretation": "Separate the low occupied room from the tall swept mansard tiers. Ignore material-255 helper walls when fitting visible height."
+    },
+    {
+      "model": 308349,
+      "recipe": "house_e",
+      "interior_groups": [
+        1
+      ],
+      "interpretation": "Shorter, broader steep hipped house; large chimney; one low room."
+    },
+    {
+      "model": 255414,
+      "recipe": "house_c",
+      "interior_groups": [
+        1
+      ],
+      "interpretation": "Hollow steep gable, projecting supported rear bay and measured upper-floor level. Roof and body share one transported placement."
+    },
+    {
+      "model": 457550,
+      "recipe": "stronghold_hall",
+      "interior_groups": [
+        3,
+        4
+      ],
+      "interpretation": "Main hall and separate House E occurrence; steep roofs and attached turret remain in their surveyed locations."
+    },
+    {
+      "model": 313786,
+      "recipe": "mine",
+      "interior_groups": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "interpretation": "House to ext to Hallway, with LargeRoom/SmallRoom loop. Broad irregular rock caverns and timber work supports; not warehouse rooms."
+    }
+  ],
+  "native_adaptations": [
+    "House C gallery and rear-wing stairs remain the existing explicit circulation adaptation.",
+    "Mine floor datum and tiled chamber footprints remain simplified; source vertical pit relief is not reproduced.",
+    "Mine roof rock and work-tool arrangements are independent procedural interpretation, not exact source attachment placement.",
+    "Roof fascia and soffits close the visible shells; native supports and solids are preserved or matched to the explicitly adapted entry and room construction.",
+    "The upper rear service leaves are closed; ordinary source upper rear access is not established.",
+    "A flared rock vestibule joins the broad source House aperture to the narrower adapted lower gallery, with matched native floors and side solids.",
+    "The front stair has a 0.80 m native foot landing to meet the surveyed terrain; its upper 4.68 m source-fit floor is retained."
+  ],
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "imported_runtime_models_or_pixels": false,
+  "mine_house_numeric_fit": {
+    "model_group": 3,
+    "visible_source_bounds_xyz": [
+      [
+        -23.28398,
+        18.96143
+      ],
+      [
+        -14.82855,
+        29.69923
+      ],
+      [
+        -3.67231,
+        31.84616
+      ]
+    ],
+    "dominant_horizontal_source_z": [
+      6.5,
+      4.9
+    ],
+    "native_upper_floor_m": 4.68,
+    "native_eaves_m": 9.72,
+    "native_top_m": 22.6,
+    "basis": "local X = .72 * source local Y; local Z = .72 * source local X; source placement bearing is physically fitted after pi rotation",
+    "shape_observed": "Raised half-timber work house, front stair, open undercroft, large gable with outward/upward curled ridge ends",
+    "qualification": "Independently authored sections, brackets, glazing and room dressing. The lowered native access and clipped chamber height are adaptations; exact source mesh and collision are not imported."
+  }
+}

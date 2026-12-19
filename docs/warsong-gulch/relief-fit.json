@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "build": "12.1.5.70783",
+  "source_evidence_id": "evidence.client-retail-70783-heights",
+  "source_sha256": "0d9f34c5b0d0f51c100484441e4a8f35b4df9ee4335c4d9e18da8bfa4ce94c1a",
+  "axes": {
+    "source_axes": [
+      "X north",
+      "Y west",
+      "Z up"
+    ],
+    "native_axes": [
+      "W west",
+      "N flag axis",
+      "normal height"
+    ],
+    "source_flag_anchors": [
+      [
+        1540.423,
+        1481.325
+      ],
+      [
+        916.0226,
+        1434.405
+      ]
+    ],
+    "source_origin": [
+      1228.2228,
+      1457.865
+    ],
+    "matrix_source_xy_to_wn": [
+      [
+        -0.06851857874856726,
+        0.9118292407936238
+      ],
+      [
+        0.9018257805285229,
+        0.0677668778277502
+      ]
+    ],
+    "source_unit_to_metres": 0.9144,
+    "north_chart_scale": 0.904368336551209,
+    "height_datum_source_units": 300.0,
+    "geographic_north_from_flag_axis_deg": -4.344849581429605,
+    "qualification": "Fermi coordinates are authoring parameters; distances, routes and collisions use native hyperboloid points."
+  },
+  "west_origin_m": -228,
+  "north_origin_m": -354,
+  "step_m": 12,
+  "columns": 39,
+  "rows": 60,
+  "samples": 2340,
+  "minimum_m": 4.5289,
+  "maximum_m": 299.3575,
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "qualification": "Compact sampled terrain controls. Native walking grades, structure floors, excavation apertures and buried supports retain their independent contracts."
+}

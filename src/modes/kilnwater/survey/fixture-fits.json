@@ -1,0 +1,435 @@
+[
+  {
+    "id": "fit.bed",
+    "reference_model_id": 190887,
+    "reference_ids": [
+      "model.m2-190887"
+    ],
+    "recipe": "kilnwater:bed",
+    "target_native_local_extent": [
+      3.0373397310611634,
+      2.1,
+      2.896741037887267
+    ],
+    "source_bounds": [
+      [
+        -2.960052251815796,
+        -3.1037240028381348,
+        -3.5254319641353504e-07
+      ],
+      [
+        2.960052728652954,
+        3.103724241256714,
+        4.291795253753662
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.bed_plain",
+    "reference_model_id": 190886,
+    "reference_ids": [
+      "model.m2-190886"
+    ],
+    "recipe": "kilnwater:bed_plain",
+    "target_native_local_extent": [
+      2.410719847709012,
+      0.95,
+      3.413842567524818
+    ],
+    "source_bounds": [
+      [
+        -2.3444058895111084,
+        -1.6877745389938354,
+        0.0
+      ],
+      [
+        2.4357402324676514,
+        1.6877745389938354,
+        1.3302133083343506
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.bookcase",
+    "reference_model_id": 198053,
+    "reference_ids": [
+      "model.m2-198053"
+    ],
+    "recipe": "kilnwater:bookcase",
+    "target_native_local_extent": [
+      4.089694482002884,
+      2.6,
+      1.2867829501624326
+    ],
+    "source_bounds": [
+      [
+        -0.31685981154441833,
+        -1.4113746881484985,
+        -0.0029788371175527573
+      ],
+      [
+        0.5661490559577942,
+        1.3950321674346924,
+        1.78117835521698
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.broken_barrel",
+    "reference_model_id": 199567,
+    "reference_ids": [
+      "model.m2-199567"
+    ],
+    "recipe": "kilnwater:broken_barrel",
+    "target_native_local_extent": [
+      1.05965296361448,
+      0.8,
+      1.263032424125476
+    ],
+    "source_bounds": [
+      [
+        -1.234735131263733,
+        -0.5800235867500305,
+        -0.035214751958847046
+      ],
+      [
+        0.42883315682411194,
+        0.815669059753418,
+        1.0184831619262695
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.candelabra",
+    "reference_model_id": 198076,
+    "reference_ids": [
+      "model.m2-198076"
+    ],
+    "recipe": "kilnwater:candelabra",
+    "target_native_local_extent": [
+      1.1670641061307931,
+      2.4,
+      0.7238092650708726
+    ],
+    "source_bounds": [
+      [
+        -0.21288956701755524,
+        -0.33656930923461914,
+        0.0037020577583462
+      ],
+      [
+        0.2053384780883789,
+        0.33777815103530884,
+        1.3904587030410767
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.candelabra_tipped",
+    "reference_model_id": 198074,
+    "reference_ids": [
+      "model.m2-198074",
+      "pose.attachment.10268972-96"
+    ],
+    "recipe": "kilnwater:candelabra_tipped",
+    "target_native_local_extent": [
+      0.7559655233909874,
+      0.8,
+      2.3866576119568856
+    ],
+    "source_bounds": [
+      [
+        -0.550726592540741,
+        -0.5537053346633911,
+        -0.004007580224424601
+      ],
+      [
+        0.5524417757987976,
+        0.5494630336761475,
+        3.462824583053589
+      ]
+    ],
+    "posed_reference": "pose.attachment.10268972-96",
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.cargo_bundle",
+    "reference_model_id": 198086,
+    "reference_ids": [
+      "model.m2-198086"
+    ],
+    "recipe": "kilnwater:cargo_bundle",
+    "target_native_local_extent": [
+      5.554906633168607,
+      2.4,
+      5.166844960649543
+    ],
+    "source_bounds": [
+      [
+        -1.821891188621521,
+        -1.9938308000564575,
+        -0.2567335367202759
+      ],
+      [
+        1.9194978475570679,
+        2.028559446334839,
+        1.4811420440673828
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.chandelier",
+    "reference_model_id": 190890,
+    "reference_ids": [
+      "model.m2-190890"
+    ],
+    "recipe": "kilnwater:chandelier",
+    "target_native_local_extent": [
+      2.1777652321707315,
+      1.8,
+      2.2898379581927024
+    ],
+    "source_bounds": [
+      [
+        -1.5208451747894287,
+        -1.4834578037261963,
+        -2.452866315841675
+      ],
+      [
+        1.599524736404419,
+        1.4841902256011963,
+        -2.429157177630259e-07
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.church_pew",
+    "reference_model_id": 198390,
+    "reference_ids": [
+      "model.m2-198390"
+    ],
+    "recipe": "kilnwater:church_pew",
+    "target_native_local_extent": [
+      3.215505870721698,
+      1.1,
+      0.7265277264256559
+    ],
+    "source_bounds": [
+      [
+        -1.0708602666854858,
+        -2.7894551753997803,
+        -0.11619358509778976
+      ],
+      [
+        0.1890748292207718,
+        2.7868340015411377,
+        1.791412353515625
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.cloth_roll",
+    "reference_model_id": 198142,
+    "reference_ids": [
+      "model.m2-198142"
+    ],
+    "recipe": "kilnwater:cloth_roll",
+    "target_native_local_extent": [
+      1.299999948932177,
+      1.3,
+      1.2999999080779185
+    ],
+    "source_bounds": [
+      [
+        -0.11854032427072525,
+        -0.12291780114173889,
+        -0.006899820640683174
+      ],
+      [
+        0.11854032427072525,
+        0.1141628548502922,
+        0.23018084466457367
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.keg",
+    "reference_model_id": 198004,
+    "reference_ids": [
+      "model.m2-198004"
+    ],
+    "recipe": "kilnwater:keg",
+    "target_native_local_extent": [
+      1.477391290717826,
+      1.3,
+      1.3555795560094321
+    ],
+    "source_bounds": [
+      [
+        -0.8255481719970703,
+        -0.7373068928718567,
+        -1.059638137235197e-07
+      ],
+      [
+        0.528356671333313,
+        0.7382591962814331,
+        1.2983938455581665
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.painting",
+    "reference_model_id": 197939,
+    "reference_ids": [
+      "model.m2-197939"
+    ],
+    "recipe": "kilnwater:painting",
+    "target_native_local_extent": [
+      2.7083994907120883,
+      1.4,
+      0.12252796326432502
+    ],
+    "source_bounds": [
+      [
+        -0.12020696699619293,
+        -2.364570140838623,
+        -1.2699462175369263
+      ],
+      [
+        0.09373901784420013,
+        2.3645641803741455,
+        1.1745927333831787
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.rug",
+    "reference_model_id": 198436,
+    "reference_ids": [
+      "model.m2-198436"
+    ],
+    "recipe": "kilnwater:rug",
+    "target_native_local_extent": [
+      5.271886818588955,
+      0.04,
+      9.057723879117775
+    ],
+    "source_bounds": [
+      [
+        -1.4718332290649414,
+        -0.8917858600616455,
+        0.00020805995154660195
+      ],
+      [
+        1.6261321306228638,
+        0.9113296866416931,
+        0.013889048248529434
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.rug_rack",
+    "reference_model_id": 190626,
+    "reference_ids": [
+      "model.m2-190626"
+    ],
+    "recipe": "kilnwater:rug_rack",
+    "target_native_local_extent": [
+      3.7085290447014385,
+      2.6,
+      0.6791729662647015
+    ],
+    "source_bounds": [
+      [
+        -0.1975732296705246,
+        -1.2478004693984985,
+        0.00036282010842114687
+      ],
+      [
+        0.26676568388938904,
+        1.2876572608947754,
+        1.7779382467269897
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.wardrobe",
+    "reference_model_id": 198634,
+    "reference_ids": [
+      "model.m2-198634"
+    ],
+    "recipe": "kilnwater:wardrobe",
+    "target_native_local_extent": [
+      1.8398962518044155,
+      2.6,
+      1.3139579111960333
+    ],
+    "source_bounds": [
+      [
+        -0.31981009244918823,
+        -0.9863998889923096,
+        0.004529506899416447
+      ],
+      [
+        1.0944186449050903,
+        0.9939026236534119,
+        2.802940845489502
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  },
+  {
+    "id": "fit.weapon_rack",
+    "reference_model_id": 198636,
+    "reference_ids": [
+      "model.m2-198636"
+    ],
+    "recipe": "kilnwater:weapon_rack",
+    "target_native_local_extent": [
+      0.945141551085397,
+      2.6,
+      1.1555461868353845
+    ],
+    "source_bounds": [
+      [
+        -0.5983708500862122,
+        -0.3484728932380676,
+        -0.12303347140550613
+      ],
+      [
+        0.694301187992096,
+        0.7088263034820557,
+        2.7855021953582764
+      ]
+    ],
+    "posed_reference": null,
+    "note": "Procedural fixture footprint normalized to a measured representative. Tipped candelabras align the stem with the measured projected source-up axis. Other family members and remaining non-yaw silhouette remain approximations."
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/survey.inc",
+  "source_bytes": 1305194,
+  "source_sha256": "0018b717076645b6cca94b6ed3bc184cbca8a2bbb9787c451ed39c7dbcd8640a",
+  "attachment_bytes": 780864,
+  "attachment_sha256": "aea985aeb54018fccbc142247547c7a4862523378989109f677d2d84f0189a7f",
+  "tables": [
+    {
+      "id": "cinderlock/survey/floor_z",
+      "element": "float",
+      "rows": 36783,
+      "scalar": 5,
+      "payload_bytes": 147132,
+      "payload_sha256": "3a866f611f5a6d9e0fb76dc9437a7d1b42937c641c6eac1071df19177770f313"
+    },
+    {
+      "id": "cinderlock/survey/floor_mask",
+      "element": "unsigned char",
+      "rows": 36783,
+      "scalar": 0,
+      "payload_bytes": 73567,
+      "payload_sha256": "a5db63bb9d5d58066d337df38f6b19f5c65eed7b5b674b8f19d2580fc7d4906e"
+    },
+    {
+      "id": "cinderlock/survey/ceiling_z",
+      "element": "float",
+      "rows": 36783,
+      "scalar": 5,
+      "payload_bytes": 147132,
+      "payload_sha256": "ebf84446326b62fe165312cc86c726609039f53076c79448bc5b92389fb6c827"
+    },
+    {
+      "id": "cinderlock/survey/north_stem",
+      "element": "Point",
+      "rows": 14,
+      "scalar": 0,
+      "payload_bytes": 421,
+      "payload_sha256": "4c06c9187e265b3a6cd1c81367ae427b20a7a803e23e614dd20ab941b9ed1ce5"
+    },
+    {
+      "id": "cinderlock/survey/north_west",
+      "element": "Point",
+      "rows": 24,
+      "scalar": 0,
+      "payload_bytes": 766,
+      "payload_sha256": "b049027570adbf2b0deac0637e062c95c2db85d4b01cb7f279a80dcd86d44805"
+    },
+    {
+      "id": "cinderlock/survey/north_east",
+      "element": "Point",
+      "rows": 40,
+      "scalar": 0,
+      "payload_bytes": 1264,
+      "payload_sha256": "199fa5d6a10a382e20f3d271e2826f2c5c2288b19388b0f25de19cf98ac32227"
+    },
+    {
+      "id": "cinderlock/survey/east_stem",
+      "element": "Point",
+      "rows": 10,
+      "scalar": 0,
+      "payload_bytes": 279,
+      "payload_sha256": "e1bc441aee46fa3ac329fdb62560776602c6a984a400d96227829c712232d065"
+    },
+    {
+      "id": "cinderlock/survey/east_south",
+      "element": "Point",
+      "rows": 15,
+      "scalar": 0,
+      "payload_bytes": 446,
+      "payload_sha256": "4e41e8f6bddbb15a6e22c0ffc48214cad7e660ea3d87500003ef3109ed535abf"
+    },
+    {
+      "id": "cinderlock/survey/east_north",
+      "element": "Point",
+      "rows": 33,
+      "scalar": 0,
+      "payload_bytes": 1010,
+      "payload_sha256": "359676a01e083a02b83e848dc19f6fb336f660543517929d0868fc761dad8af9"
+    },
+    {
+      "id": "cinderlock/survey/south",
+      "element": "Point",
+      "rows": 26,
+      "scalar": 0,
+      "payload_bytes": 766,
+      "payload_sha256": "f946cc4e0b856ed39dd316817e2d2e4963da9816e719a98f02f6e8d0bda5498a"
+    },
+    {
+      "id": "cinderlock/survey/overhead_0",
+      "element": "Point",
+      "rows": 56,
+      "scalar": 0,
+      "payload_bytes": 1736,
+      "payload_sha256": "ed772db55fc91b5923688ec5f975a40c06fa2b79e146c5d1212e4156284a2e9a"
+    },
+    {
+      "id": "cinderlock/survey/overhead_1",
+      "element": "Point",
+      "rows": 39,
+      "scalar": 0,
+      "payload_bytes": 1212,
+      "payload_sha256": "e34766126099caaf50de0a92c64bc788b58e3bde5b091cd359fc1ee03adc8f65"
+    },
+    {
+      "id": "cinderlock/survey/overhead_2",
+      "element": "Point",
+      "rows": 31,
+      "scalar": 0,
+      "payload_bytes": 960,
+      "payload_sha256": "12caa6314c2e5d2be37320c572b2526a90868421832ba87106cd6de572421f9d"
+    },
+    {
+      "id": "cinderlock/survey/underfloor",
+      "element": "std::array<Point,16>",
+      "rows": 13,
+      "scalar": 0,
+      "payload_bytes": 6488,
+      "payload_sha256": "b01b8f7dcb587d5d629749c58f351d53021ad4629a1f87a754e5528c43ecf44a"
+    },
+    {
+      "id": "cinderlock/survey/walls",
+      "element": "Wall",
+      "rows": 330,
+      "scalar": 0,
+      "payload_bytes": 21155,
+      "payload_sha256": "8c9408d9f4a6583dbdc1f5bd65f4455767ca40e243c058587d1a9525068a6b3d"
+    },
+    {
+      "id": "cinderlock/survey/liquids",
+      "element": "Liquid",
+      "rows": 9653,
+      "scalar": 0,
+      "payload_bytes": 375900,
+      "payload_sha256": "9275d43e282bbd64e8dee5bf90580f1486751a396251aba2717e4912dd0d2309"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated numeric authoring controls by author_survey.py. No source mesh topology."
+    },
+    {
+      "line": 16455,
+      "note": "namespace survey"
+    }
+  ]
+}

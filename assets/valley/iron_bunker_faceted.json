@@ -1,0 +1,9541 @@
+{
+  "schema": 1,
+  "visuals": [
+    {
+      "id": "valley:iron_bunker_faceted",
+      "interiors": [
+        {
+          "center": [
+            0,
+            5,
+            -11
+          ],
+          "size": [
+            38,
+            12,
+            40
+          ]
+        },
+        {
+          "center": [
+            0,
+            16,
+            -11
+          ],
+          "size": [
+            30,
+            7,
+            32
+          ]
+        }
+      ],
+      "route_points": [
+        [
+          0,
+          -1.355,
+          17
+        ],
+        [
+          0,
+          -1.355,
+          11.594
+        ],
+        [
+          0,
+          -1.355,
+          -6
+        ],
+        [
+          0,
+          2.084,
+          -12.67
+        ],
+        [
+          0,
+          5.523,
+          -19.34
+        ],
+        [
+          0,
+          5.523,
+          -20
+        ],
+        [
+          -5.031,
+          9.0845,
+          -20
+        ],
+        [
+          -10.062,
+          12.646,
+          -20
+        ],
+        [
+          -11.5,
+          12.646,
+          -20
+        ],
+        [
+          -14,
+          12.646,
+          -12
+        ]
+      ],
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -1.855,
+            -22
+          ],
+          "size": [
+            47,
+            1,
+            20
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -1.855,
+            -2
+          ],
+          "size": [
+            47,
+            1,
+            20
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -1.855,
+            10
+          ],
+          "size": [
+            6.2,
+            1,
+            4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -24.5,
+            1.0,
+            -12.0
+          ],
+          "size": [
+            1.4,
+            4.71,
+            30.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            24.5,
+            1.0,
+            -12.0
+          ],
+          "size": [
+            1.4,
+            4.71,
+            30.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            1.0,
+            -34.0
+          ],
+          "size": [
+            35.0,
+            4.71,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.3,
+            1.0,
+            10.0
+          ],
+          "size": [
+            14.4,
+            4.71,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.3,
+            1.0,
+            10.0
+          ],
+          "size": [
+            14.4,
+            4.71,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -24.5,
+            -1.355,
+            -27.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -17.5,
+            -1.355,
+            -34.0
+          ],
+          "tip": [
+            -17.5,
+            3.355,
+            -34.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -24.5,
+            -1.355,
+            -27.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -17.5,
+            3.355,
+            -34.0
+          ],
+          "tip": [
+            -24.5,
+            3.355,
+            -27.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -24.15,
+            1.0,
+            -27.35
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.45,
+            1.0,
+            -28.05
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -22.75,
+            1.0,
+            -28.75
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -22.05,
+            1.0,
+            -29.45
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -21.35,
+            1.0,
+            -30.15
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.65,
+            1.0,
+            -30.85
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.95,
+            1.0,
+            -31.55
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.25,
+            1.0,
+            -32.25
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.55,
+            1.0,
+            -32.95
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.85,
+            1.0,
+            -33.65
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -24.5,
+            -1.355,
+            3.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -17.5,
+            -1.355,
+            10.0
+          ],
+          "tip": [
+            -17.5,
+            3.355,
+            10.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -24.5,
+            -1.355,
+            3.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -17.5,
+            3.355,
+            10.0
+          ],
+          "tip": [
+            -24.5,
+            3.355,
+            3.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -24.15,
+            1.0,
+            3.35
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.45,
+            1.0,
+            4.05
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -22.75,
+            1.0,
+            4.75
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -22.05,
+            1.0,
+            5.45
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -21.35,
+            1.0,
+            6.15
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.65,
+            1.0,
+            6.85
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.95,
+            1.0,
+            7.55
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.25,
+            1.0,
+            8.25
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.55,
+            1.0,
+            8.95
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.85,
+            1.0,
+            9.65
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            24.5,
+            -1.355,
+            -27.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            17.5,
+            -1.355,
+            -34.0
+          ],
+          "tip": [
+            17.5,
+            3.355,
+            -34.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            24.5,
+            -1.355,
+            -27.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            17.5,
+            3.355,
+            -34.0
+          ],
+          "tip": [
+            24.5,
+            3.355,
+            -27.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            24.15,
+            1.0,
+            -27.35
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.45,
+            1.0,
+            -28.05
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            22.75,
+            1.0,
+            -28.75
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            22.05,
+            1.0,
+            -29.45
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.35,
+            1.0,
+            -30.15
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.65,
+            1.0,
+            -30.85
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.95,
+            1.0,
+            -31.55
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.25,
+            1.0,
+            -32.25
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.55,
+            1.0,
+            -32.95
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.85,
+            1.0,
+            -33.65
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            24.5,
+            -1.355,
+            3.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            17.5,
+            -1.355,
+            10.0
+          ],
+          "tip": [
+            17.5,
+            3.355,
+            10.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            24.5,
+            -1.355,
+            3.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            17.5,
+            3.355,
+            10.0
+          ],
+          "tip": [
+            24.5,
+            3.355,
+            3.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            24.15,
+            1.0,
+            3.35
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.45,
+            1.0,
+            4.05
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            22.75,
+            1.0,
+            4.75
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            22.05,
+            1.0,
+            5.45
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.35,
+            1.0,
+            6.15
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.65,
+            1.0,
+            6.85
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.95,
+            1.0,
+            7.55
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.25,
+            1.0,
+            8.25
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.55,
+            1.0,
+            8.95
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.85,
+            1.0,
+            9.65
+          ],
+          "size": [
+            1.9,
+            4.71,
+            1.9
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -22.0,
+            5.0,
+            -11.5
+          ],
+          "size": [
+            1.4,
+            3.29,
+            28.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            22.0,
+            5.0,
+            -11.5
+          ],
+          "size": [
+            1.4,
+            3.29,
+            28.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            5.0,
+            -32.0
+          ],
+          "size": [
+            31.0,
+            3.29,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -9.3,
+            5.0,
+            9.0
+          ],
+          "size": [
+            12.4,
+            3.29,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9.3,
+            5.0,
+            9.0
+          ],
+          "size": [
+            12.4,
+            3.29,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -22.0,
+            3.355,
+            -25.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -15.5,
+            3.355,
+            -32.0
+          ],
+          "tip": [
+            -15.5,
+            6.645,
+            -32.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -22.0,
+            3.355,
+            -25.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -15.5,
+            6.645,
+            -32.0
+          ],
+          "tip": [
+            -22.0,
+            6.645,
+            -25.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -21.675,
+            5.0,
+            -25.825
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -21.025,
+            5.0,
+            -26.475
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.375,
+            5.0,
+            -27.125
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.725,
+            5.0,
+            -27.775
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.075,
+            5.0,
+            -28.425
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.425,
+            5.0,
+            -29.075
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.775,
+            5.0,
+            -29.725
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.125,
+            5.0,
+            -30.375
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.475,
+            5.0,
+            -31.025
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.825,
+            5.0,
+            -31.675
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -22.0,
+            3.355,
+            2.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -15.5,
+            3.355,
+            9.0
+          ],
+          "tip": [
+            -15.5,
+            6.645,
+            9.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -22.0,
+            3.355,
+            2.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -15.5,
+            6.645,
+            9.0
+          ],
+          "tip": [
+            -22.0,
+            6.645,
+            2.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -21.675,
+            5.0,
+            2.825
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -21.025,
+            5.0,
+            3.475
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.375,
+            5.0,
+            4.125
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.725,
+            5.0,
+            4.775
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.075,
+            5.0,
+            5.425
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.425,
+            5.0,
+            6.075
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.775,
+            5.0,
+            6.725
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.125,
+            5.0,
+            7.375
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.475,
+            5.0,
+            8.025
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.825,
+            5.0,
+            8.675
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            22.0,
+            3.355,
+            -25.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            15.5,
+            3.355,
+            -32.0
+          ],
+          "tip": [
+            15.5,
+            6.645,
+            -32.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            22.0,
+            3.355,
+            -25.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            15.5,
+            6.645,
+            -32.0
+          ],
+          "tip": [
+            22.0,
+            6.645,
+            -25.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.675,
+            5.0,
+            -25.825
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.025,
+            5.0,
+            -26.475
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.375,
+            5.0,
+            -27.125
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.725,
+            5.0,
+            -27.775
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.075,
+            5.0,
+            -28.425
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.425,
+            5.0,
+            -29.075
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.775,
+            5.0,
+            -29.725
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.125,
+            5.0,
+            -30.375
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.475,
+            5.0,
+            -31.025
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.825,
+            5.0,
+            -31.675
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            22.0,
+            3.355,
+            2.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            15.5,
+            3.355,
+            9.0
+          ],
+          "tip": [
+            15.5,
+            6.645,
+            9.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            22.0,
+            3.355,
+            2.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            15.5,
+            6.645,
+            9.0
+          ],
+          "tip": [
+            22.0,
+            6.645,
+            2.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.675,
+            5.0,
+            2.825
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.025,
+            5.0,
+            3.475
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.375,
+            5.0,
+            4.125
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.725,
+            5.0,
+            4.775
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.075,
+            5.0,
+            5.425
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.425,
+            5.0,
+            6.075
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.775,
+            5.0,
+            6.725
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.125,
+            5.0,
+            7.375
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.475,
+            5.0,
+            8.025
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.825,
+            5.0,
+            8.675
+          ],
+          "size": [
+            1.85,
+            3.29,
+            1.85
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.5,
+            8.4,
+            -11.0
+          ],
+          "size": [
+            1.4,
+            3.51,
+            26.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.5,
+            8.4,
+            -11.0
+          ],
+          "size": [
+            1.4,
+            3.51,
+            26.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            8.4,
+            -30.0
+          ],
+          "size": [
+            27.0,
+            3.51,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.3,
+            8.4,
+            8.0
+          ],
+          "size": [
+            10.4,
+            3.51,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.3,
+            8.4,
+            8.0
+          ],
+          "size": [
+            10.4,
+            3.51,
+            1.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -19.5,
+            6.645,
+            -24.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -13.5,
+            6.645,
+            -30.0
+          ],
+          "tip": [
+            -13.5,
+            10.155,
+            -30.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -19.5,
+            6.645,
+            -24.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -13.5,
+            10.155,
+            -30.0
+          ],
+          "tip": [
+            -19.5,
+            10.155,
+            -24.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.2,
+            8.4,
+            -24.3
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.6,
+            8.4,
+            -24.9
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.0,
+            8.4,
+            -25.5
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.4,
+            8.4,
+            -26.1
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.8,
+            8.4,
+            -26.7
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.2,
+            8.4,
+            -27.3
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.6,
+            8.4,
+            -27.9
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.0,
+            8.4,
+            -28.5
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -14.4,
+            8.4,
+            -29.1
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -13.8,
+            8.4,
+            -29.7
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -19.5,
+            6.645,
+            2.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -13.5,
+            6.645,
+            8.0
+          ],
+          "tip": [
+            -13.5,
+            10.155,
+            8.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -19.5,
+            6.645,
+            2.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            -13.5,
+            10.155,
+            8.0
+          ],
+          "tip": [
+            -19.5,
+            10.155,
+            2.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.2,
+            8.4,
+            2.3
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.6,
+            8.4,
+            2.9
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.0,
+            8.4,
+            3.5
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.4,
+            8.4,
+            4.1
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.8,
+            8.4,
+            4.7
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.2,
+            8.4,
+            5.3
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.6,
+            8.4,
+            5.9
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.0,
+            8.4,
+            6.5
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -14.4,
+            8.4,
+            7.1
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -13.8,
+            8.4,
+            7.7
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            19.5,
+            6.645,
+            -24.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            13.5,
+            6.645,
+            -30.0
+          ],
+          "tip": [
+            13.5,
+            10.155,
+            -30.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            19.5,
+            6.645,
+            -24.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            13.5,
+            10.155,
+            -30.0
+          ],
+          "tip": [
+            19.5,
+            10.155,
+            -24.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.2,
+            8.4,
+            -24.3
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.6,
+            8.4,
+            -24.9
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.0,
+            8.4,
+            -25.5
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.4,
+            8.4,
+            -26.1
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.8,
+            8.4,
+            -26.7
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.2,
+            8.4,
+            -27.3
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.6,
+            8.4,
+            -27.9
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.0,
+            8.4,
+            -28.5
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            14.4,
+            8.4,
+            -29.1
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13.8,
+            8.4,
+            -29.7
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            19.5,
+            6.645,
+            2.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            13.5,
+            6.645,
+            8.0
+          ],
+          "tip": [
+            13.5,
+            10.155,
+            8.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            19.5,
+            6.645,
+            2.0
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "end": [
+            13.5,
+            10.155,
+            8.0
+          ],
+          "tip": [
+            19.5,
+            10.155,
+            2.0
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.2,
+            8.4,
+            2.3
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.6,
+            8.4,
+            2.9
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.0,
+            8.4,
+            3.5
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.4,
+            8.4,
+            4.1
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.8,
+            8.4,
+            4.7
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.2,
+            8.4,
+            5.3
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.6,
+            8.4,
+            5.9
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.0,
+            8.4,
+            6.5
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            14.4,
+            8.4,
+            7.1
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13.8,
+            8.4,
+            7.7
+          ],
+          "size": [
+            1.8,
+            3.51,
+            1.8
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            4.0,
+            11.0
+          ],
+          "size": [
+            8,
+            1,
+            2
+          ],
+          "color": [
+            0.46,
+            0.49,
+            0.5
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -1.855,
+            14
+          ],
+          "size": [
+            9,
+            1,
+            8
+          ],
+          "color": [
+            0.43,
+            0.45,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -9.85,
+            5.323,
+            -22
+          ],
+          "size": [
+            15.3,
+            0.4,
+            18
+          ],
+          "color": [
+            0.42,
+            0.44,
+            0.44
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9.85,
+            5.323,
+            -22
+          ],
+          "size": [
+            15.3,
+            0.4,
+            18
+          ],
+          "color": [
+            0.42,
+            0.44,
+            0.44
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            5.323,
+            -25.5
+          ],
+          "size": [
+            4.4,
+            0.4,
+            11
+          ],
+          "color": [
+            0.42,
+            0.44,
+            0.44
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -13.25,
+            12.446,
+            -11
+          ],
+          "size": [
+            5.5,
+            0.4,
+            34
+          ],
+          "color": [
+            0.42,
+            0.44,
+            0.44
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.5,
+            12.446,
+            -11
+          ],
+          "size": [
+            15,
+            0.4,
+            34
+          ],
+          "color": [
+            0.42,
+            0.44,
+            0.44
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.5,
+            12.446,
+            -25
+          ],
+          "size": [
+            12,
+            0.4,
+            6
+          ],
+          "color": [
+            0.42,
+            0.44,
+            0.44
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.5,
+            12.446,
+            -6
+          ],
+          "size": [
+            12,
+            0.4,
+            24
+          ],
+          "color": [
+            0.42,
+            0.44,
+            0.44
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "stone"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -1.0560999999999998,
+            -6.3335
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -0.7122,
+            -7.0005
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -0.3683000000000001,
+            -7.6675
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -0.024400000000000047,
+            -8.3345
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.31950000000000006,
+            -9.0015
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.6633999999999997,
+            -9.6685
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            1.0072999999999999,
+            -10.3355
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            1.3512,
+            -11.002500000000001
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            1.6951,
+            -11.6695
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            2.039,
+            -12.336500000000001
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            2.3829,
+            -13.003499999999999
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            2.7267999999999994,
+            -13.6705
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            3.0707,
+            -14.337500000000002
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            3.4145999999999996,
+            -15.0045
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            3.7585,
+            -15.671500000000002
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            4.102399999999999,
+            -16.3385
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            4.446299999999999,
+            -17.0055
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            4.7902000000000005,
+            -17.6725
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            5.1341,
+            -18.3395
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            5.478,
+            -19.0065
+          ],
+          "size": [
+            4,
+            0.09,
+            0.66
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -0.2795,
+            5.873722222222222,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -0.8385,
+            6.269444444444444,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.3975000000000002,
+            6.665166666666666,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.9565000000000001,
+            7.060888888888889,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -2.5155000000000003,
+            7.456611111111111,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.0745000000000005,
+            7.852333333333333,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.6335,
+            8.248055555555556,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.1925,
+            8.643777777777778,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.7515,
+            9.0395,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.3105,
+            9.435222222222222,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.8695,
+            9.830944444444444,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.4285000000000005,
+            10.226666666666667,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.9875,
+            10.622388888888889,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.5465,
+            11.018111111111113,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.105500000000001,
+            11.413833333333335,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.664500000000002,
+            11.809555555555557,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -9.223500000000001,
+            12.205277777777779,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -9.7825,
+            12.601,
+            -20
+          ],
+          "size": [
+            0.552,
+            0.09,
+            4
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.56
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.3,
+            16.5,
+            -26
+          ],
+          "size": [
+            1.4,
+            7.7,
+            2.2
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.3,
+            16.5,
+            -16
+          ],
+          "size": [
+            1.4,
+            7.7,
+            2.2
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.3,
+            16.5,
+            -6
+          ],
+          "size": [
+            1.4,
+            7.7,
+            2.2
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.3,
+            16.5,
+            3
+          ],
+          "size": [
+            1.4,
+            7.7,
+            2.2
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.3,
+            13.45,
+            -11
+          ],
+          "size": [
+            1.4,
+            1.6,
+            34
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.3,
+            16.5,
+            -26
+          ],
+          "size": [
+            1.4,
+            7.7,
+            2.2
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.3,
+            16.5,
+            -16
+          ],
+          "size": [
+            1.4,
+            7.7,
+            2.2
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.3,
+            16.5,
+            -6
+          ],
+          "size": [
+            1.4,
+            7.7,
+            2.2
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.3,
+            16.5,
+            3
+          ],
+          "size": [
+            1.4,
+            7.7,
+            2.2
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.3,
+            13.45,
+            -11
+          ],
+          "size": [
+            1.4,
+            1.6,
+            34
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -12,
+            16.5,
+            -28
+          ],
+          "size": [
+            2.1,
+            7.7,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4,
+            16.5,
+            -28
+          ],
+          "size": [
+            2.1,
+            7.7,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4,
+            16.5,
+            -28
+          ],
+          "size": [
+            2.1,
+            7.7,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            12,
+            16.5,
+            -28
+          ],
+          "size": [
+            2.1,
+            7.7,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            13.45,
+            -28
+          ],
+          "size": [
+            32,
+            1.6,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -12,
+            16.5,
+            6
+          ],
+          "size": [
+            2.1,
+            7.7,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4,
+            16.5,
+            6
+          ],
+          "size": [
+            2.1,
+            7.7,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4,
+            16.5,
+            6
+          ],
+          "size": [
+            2.1,
+            7.7,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            12,
+            16.5,
+            6
+          ],
+          "size": [
+            2.1,
+            7.7,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            13.45,
+            6
+          ],
+          "size": [
+            32,
+            1.6,
+            1.4
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.47
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            20.7,
+            -11
+          ],
+          "size": [
+            37,
+            1,
+            38
+          ],
+          "color": [
+            0.31,
+            0.35,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            21.5,
+            -11
+          ],
+          "size": [
+            33,
+            0.6,
+            34
+          ],
+          "color": [
+            0.41,
+            0.44,
+            0.45
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            22.2,
+            -11
+          ],
+          "size": [
+            27,
+            0.8,
+            28
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.46
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            22.64,
+            -11
+          ],
+          "size": [
+            25,
+            0.08,
+            26
+          ],
+          "color": [
+            0.78,
+            0.84,
+            0.87
+          ],
+          "finish": "plain"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -24.5,
+            3.2,
+            -27
+          ],
+          "end": [
+            -17.5,
+            3.2,
+            -34
+          ],
+          "tip": [
+            -15.5,
+            3.51,
+            -32
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -24.5,
+            3.2,
+            -27
+          ],
+          "end": [
+            -15.5,
+            3.51,
+            -32
+          ],
+          "tip": [
+            -22,
+            3.51,
+            -25.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -22.575,
+            3.355,
+            -26.925
+          ],
+          "size": [
+            4.1,
+            0.31,
+            3.2
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -21.225,
+            3.355,
+            -28.275
+          ],
+          "size": [
+            4.0,
+            0.31,
+            3.3
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.875,
+            3.355,
+            -29.625
+          ],
+          "size": [
+            3.9,
+            0.31,
+            3.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.525,
+            3.355,
+            -30.975
+          ],
+          "size": [
+            3.8,
+            0.31,
+            3.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.175,
+            3.355,
+            -32.325
+          ],
+          "size": [
+            3.7,
+            0.31,
+            3.6
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -17.5,
+            3.2,
+            -34
+          ],
+          "end": [
+            17.5,
+            3.2,
+            -34
+          ],
+          "tip": [
+            15.5,
+            3.51,
+            -32
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -17.5,
+            3.2,
+            -34
+          ],
+          "end": [
+            15.5,
+            3.51,
+            -32
+          ],
+          "tip": [
+            -15.5,
+            3.51,
+            -32
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.5833,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            4.0833,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -13.75,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            3.8611,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -11.9167,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            3.6389,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.0833,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            3.4167,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.25,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            3.1944,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.4167,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            2.9722,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.5833,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -2.75,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            2.5278,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -0.9167,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            2.3056,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.9167,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            2.3056,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.75,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            2.5278,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.5833,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            6.4167,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            2.9722,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.25,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            3.1944,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.0833,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            3.4167,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            11.9167,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            3.6389,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13.75,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            3.8611,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.5833,
+            3.355,
+            -33.0
+          ],
+          "size": [
+            4.0833,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            17.5,
+            3.2,
+            -34
+          ],
+          "end": [
+            24.5,
+            3.2,
+            -27
+          ],
+          "tip": [
+            22,
+            3.51,
+            -25.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            17.5,
+            3.2,
+            -34
+          ],
+          "end": [
+            22,
+            3.51,
+            -25.5
+          ],
+          "tip": [
+            15.5,
+            3.51,
+            -32
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.175,
+            3.355,
+            -32.325
+          ],
+          "size": [
+            3.7,
+            0.31,
+            3.6
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.525,
+            3.355,
+            -30.975
+          ],
+          "size": [
+            3.8,
+            0.31,
+            3.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.875,
+            3.355,
+            -29.625
+          ],
+          "size": [
+            3.9,
+            0.31,
+            3.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.225,
+            3.355,
+            -28.275
+          ],
+          "size": [
+            4.0,
+            0.31,
+            3.3
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            22.575,
+            3.355,
+            -26.925
+          ],
+          "size": [
+            4.1,
+            0.31,
+            3.2
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            24.5,
+            3.2,
+            -27
+          ],
+          "end": [
+            24.5,
+            3.2,
+            3
+          ],
+          "tip": [
+            22,
+            3.51,
+            2.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            24.5,
+            3.2,
+            -27
+          ],
+          "end": [
+            22,
+            3.51,
+            2.5
+          ],
+          "tip": [
+            22,
+            3.51,
+            -25.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -25.2833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.6833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -23.35
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.55
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -21.4167
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.4167
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -19.4833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.2833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -17.55
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.15
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -15.6167
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.0167
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -13.6833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.8833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -11.75
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.75
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -9.8167
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.6167
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -7.8833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.4833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -5.95
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.35
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -4.0167
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.2833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -2.0833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.4167
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            -0.15
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.55
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.25,
+            3.355,
+            1.7833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.6833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            24.5,
+            3.2,
+            3
+          ],
+          "end": [
+            17.5,
+            3.2,
+            10
+          ],
+          "tip": [
+            15.5,
+            3.51,
+            9
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            24.5,
+            3.2,
+            3
+          ],
+          "end": [
+            15.5,
+            3.51,
+            9
+          ],
+          "tip": [
+            22,
+            3.51,
+            2.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            22.575,
+            3.355,
+            3.425
+          ],
+          "size": [
+            4.1,
+            0.31,
+            2.2
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.225,
+            3.355,
+            4.775
+          ],
+          "size": [
+            4.0,
+            0.31,
+            2.3
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.875,
+            3.355,
+            6.125
+          ],
+          "size": [
+            3.9,
+            0.31,
+            2.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.525,
+            3.355,
+            7.475
+          ],
+          "size": [
+            3.8,
+            0.31,
+            2.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.175,
+            3.355,
+            8.825
+          ],
+          "size": [
+            3.7,
+            0.31,
+            2.6
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            17.5,
+            3.2,
+            10
+          ],
+          "end": [
+            3.1,
+            3.2,
+            10
+          ],
+          "tip": [
+            3.1,
+            3.51,
+            9
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            17.5,
+            3.2,
+            10
+          ],
+          "end": [
+            3.1,
+            3.51,
+            9
+          ],
+          "tip": [
+            15.5,
+            3.51,
+            9
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.6625,
+            3.355,
+            9.5
+          ],
+          "size": [
+            3.925,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13.9875,
+            3.355,
+            9.5
+          ],
+          "size": [
+            3.675,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            12.3125,
+            3.355,
+            9.5
+          ],
+          "size": [
+            3.425,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.6375,
+            3.355,
+            9.5
+          ],
+          "size": [
+            3.175,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.9625,
+            3.355,
+            9.5
+          ],
+          "size": [
+            2.925,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            7.2875,
+            3.355,
+            9.5
+          ],
+          "size": [
+            2.675,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.6125,
+            3.355,
+            9.5
+          ],
+          "size": [
+            2.425,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            3.9375,
+            3.355,
+            9.5
+          ],
+          "size": [
+            2.175,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -3.1,
+            3.2,
+            10
+          ],
+          "end": [
+            -17.5,
+            3.2,
+            10
+          ],
+          "tip": [
+            -15.5,
+            3.51,
+            9
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -3.1,
+            3.2,
+            10
+          ],
+          "end": [
+            -15.5,
+            3.51,
+            9
+          ],
+          "tip": [
+            -3.1,
+            3.51,
+            9
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.9375,
+            3.355,
+            9.5
+          ],
+          "size": [
+            2.175,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.6125,
+            3.355,
+            9.5
+          ],
+          "size": [
+            2.425,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.2875,
+            3.355,
+            9.5
+          ],
+          "size": [
+            2.675,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.9625,
+            3.355,
+            9.5
+          ],
+          "size": [
+            2.925,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.6375,
+            3.355,
+            9.5
+          ],
+          "size": [
+            3.175,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -12.3125,
+            3.355,
+            9.5
+          ],
+          "size": [
+            3.425,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -13.9875,
+            3.355,
+            9.5
+          ],
+          "size": [
+            3.675,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.6625,
+            3.355,
+            9.5
+          ],
+          "size": [
+            3.925,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -17.5,
+            3.2,
+            10
+          ],
+          "end": [
+            -24.5,
+            3.2,
+            3
+          ],
+          "tip": [
+            -22,
+            3.51,
+            2.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -17.5,
+            3.2,
+            10
+          ],
+          "end": [
+            -22,
+            3.51,
+            2.5
+          ],
+          "tip": [
+            -15.5,
+            3.51,
+            9
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.175,
+            3.355,
+            8.825
+          ],
+          "size": [
+            3.7,
+            0.31,
+            2.6
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.525,
+            3.355,
+            7.475
+          ],
+          "size": [
+            3.8,
+            0.31,
+            2.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -19.875,
+            3.355,
+            6.125
+          ],
+          "size": [
+            3.9,
+            0.31,
+            2.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -21.225,
+            3.355,
+            4.775
+          ],
+          "size": [
+            4.0,
+            0.31,
+            2.3
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -22.575,
+            3.355,
+            3.425
+          ],
+          "size": [
+            4.1,
+            0.31,
+            2.2
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -24.5,
+            3.2,
+            3
+          ],
+          "end": [
+            -24.5,
+            3.2,
+            -27
+          ],
+          "tip": [
+            -22,
+            3.51,
+            -25.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -24.5,
+            3.2,
+            3
+          ],
+          "end": [
+            -22,
+            3.51,
+            -25.5
+          ],
+          "tip": [
+            -22,
+            3.51,
+            2.5
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            1.7833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.6833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -0.15
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.55
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -2.0833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.4167
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -4.0167
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.2833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -5.95
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.35
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -7.8833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.4833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -9.8167
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.6167
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -11.75
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.75
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -13.6833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.8833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -15.6167
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.0167
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -17.55
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.15
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -19.4833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.2833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -21.4167
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.4167
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -23.35
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.55
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -23.25,
+            3.355,
+            -25.2833
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.6833
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -22,
+            6.49,
+            -25.5
+          ],
+          "end": [
+            -15.5,
+            6.49,
+            -32
+          ],
+          "tip": [
+            -13.5,
+            6.8,
+            -30
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -22,
+            6.49,
+            -25.5
+          ],
+          "end": [
+            -13.5,
+            6.8,
+            -30
+          ],
+          "tip": [
+            -19.5,
+            6.8,
+            -24
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.125,
+            6.645,
+            -25.375
+          ],
+          "size": [
+            4.0,
+            0.31,
+            3.1
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.875,
+            6.645,
+            -26.625
+          ],
+          "size": [
+            3.9,
+            0.31,
+            3.2
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.625,
+            6.645,
+            -27.875
+          ],
+          "size": [
+            3.8,
+            0.31,
+            3.3
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.375,
+            6.645,
+            -29.125
+          ],
+          "size": [
+            3.7,
+            0.31,
+            3.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.125,
+            6.645,
+            -30.375
+          ],
+          "size": [
+            3.6,
+            0.31,
+            3.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -15.5,
+            6.49,
+            -32
+          ],
+          "end": [
+            15.5,
+            6.49,
+            -32
+          ],
+          "tip": [
+            13.5,
+            6.8,
+            -30
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -15.5,
+            6.49,
+            -32
+          ],
+          "end": [
+            13.5,
+            6.8,
+            -30
+          ],
+          "tip": [
+            -13.5,
+            6.8,
+            -30
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -13.5938,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            4.0625,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -11.7812,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            3.8125,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -9.9688,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            3.5625,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.1562,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            3.3125,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.3438,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            3.0625,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.5312,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            2.8125,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -2.7188,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            2.5625,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -0.9062,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            2.3125,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.9062,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            2.3125,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.7188,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            2.5625,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.5312,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            2.8125,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            6.3438,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            3.0625,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.1562,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            3.3125,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9.9688,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            3.5625,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            11.7812,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            3.8125,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13.5938,
+            6.645,
+            -31.0
+          ],
+          "size": [
+            4.0625,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            15.5,
+            6.49,
+            -32
+          ],
+          "end": [
+            22,
+            6.49,
+            -25.5
+          ],
+          "tip": [
+            19.5,
+            6.8,
+            -24
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            15.5,
+            6.49,
+            -32
+          ],
+          "end": [
+            19.5,
+            6.8,
+            -24
+          ],
+          "tip": [
+            13.5,
+            6.8,
+            -30
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.125,
+            6.645,
+            -30.375
+          ],
+          "size": [
+            3.6,
+            0.31,
+            3.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.375,
+            6.645,
+            -29.125
+          ],
+          "size": [
+            3.7,
+            0.31,
+            3.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.625,
+            6.645,
+            -27.875
+          ],
+          "size": [
+            3.8,
+            0.31,
+            3.3
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.875,
+            6.645,
+            -26.625
+          ],
+          "size": [
+            3.9,
+            0.31,
+            3.2
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.125,
+            6.645,
+            -25.375
+          ],
+          "size": [
+            4.0,
+            0.31,
+            3.1
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            22,
+            6.49,
+            -25.5
+          ],
+          "end": [
+            22,
+            6.49,
+            2.5
+          ],
+          "tip": [
+            19.5,
+            6.8,
+            2
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            22,
+            6.49,
+            -25.5
+          ],
+          "end": [
+            19.5,
+            6.8,
+            2
+          ],
+          "tip": [
+            19.5,
+            6.8,
+            -24
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -23.7857
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.6786
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -21.8571
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.5357
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -19.9286
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.3929
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -18.0
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -16.0714
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.1071
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -14.1429
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.9643
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -12.2143
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.8214
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -10.2857
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.6786
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -8.3571
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.5357
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -6.4286
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.3929
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -4.5
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -2.5714
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.3929
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            -0.6429
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.5357
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.75,
+            6.645,
+            1.2857
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.6786
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            22,
+            6.49,
+            2.5
+          ],
+          "end": [
+            15.5,
+            6.49,
+            9
+          ],
+          "tip": [
+            13.5,
+            6.8,
+            8
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            22,
+            6.49,
+            2.5
+          ],
+          "end": [
+            13.5,
+            6.8,
+            8
+          ],
+          "tip": [
+            19.5,
+            6.8,
+            2
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            20.125,
+            6.645,
+            2.875
+          ],
+          "size": [
+            4.0,
+            0.31,
+            2.1
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            18.875,
+            6.645,
+            4.125
+          ],
+          "size": [
+            3.9,
+            0.31,
+            2.2
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17.625,
+            6.645,
+            5.375
+          ],
+          "size": [
+            3.8,
+            0.31,
+            2.3
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            16.375,
+            6.645,
+            6.625
+          ],
+          "size": [
+            3.7,
+            0.31,
+            2.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            15.125,
+            6.645,
+            7.875
+          ],
+          "size": [
+            3.6,
+            0.31,
+            2.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            15.5,
+            6.49,
+            9
+          ],
+          "end": [
+            3.1,
+            6.49,
+            9
+          ],
+          "tip": [
+            3.1,
+            6.8,
+            8
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            15.5,
+            6.49,
+            9
+          ],
+          "end": [
+            3.1,
+            6.8,
+            8
+          ],
+          "tip": [
+            13.5,
+            6.8,
+            8
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13.6857,
+            6.645,
+            8.5
+          ],
+          "size": [
+            3.8786,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            12.0571,
+            6.645,
+            8.5
+          ],
+          "size": [
+            3.5929,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.4286,
+            6.645,
+            8.5
+          ],
+          "size": [
+            3.3071,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.8,
+            6.645,
+            8.5
+          ],
+          "size": [
+            3.0214,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            7.1714,
+            6.645,
+            8.5
+          ],
+          "size": [
+            2.7357,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.5429,
+            6.645,
+            8.5
+          ],
+          "size": [
+            2.45,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            3.9143,
+            6.645,
+            8.5
+          ],
+          "size": [
+            2.1643,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -3.1,
+            6.49,
+            9
+          ],
+          "end": [
+            -15.5,
+            6.49,
+            9
+          ],
+          "tip": [
+            -13.5,
+            6.8,
+            8
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -3.1,
+            6.49,
+            9
+          ],
+          "end": [
+            -13.5,
+            6.8,
+            8
+          ],
+          "tip": [
+            -3.1,
+            6.8,
+            8
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.9143,
+            6.645,
+            8.5
+          ],
+          "size": [
+            2.1643,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.5429,
+            6.645,
+            8.5
+          ],
+          "size": [
+            2.45,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.1714,
+            6.645,
+            8.5
+          ],
+          "size": [
+            2.7357,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.8,
+            6.645,
+            8.5
+          ],
+          "size": [
+            3.0214,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.4286,
+            6.645,
+            8.5
+          ],
+          "size": [
+            3.3071,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -12.0571,
+            6.645,
+            8.5
+          ],
+          "size": [
+            3.5929,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -13.6857,
+            6.645,
+            8.5
+          ],
+          "size": [
+            3.8786,
+            0.31,
+            1.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -15.5,
+            6.49,
+            9
+          ],
+          "end": [
+            -22,
+            6.49,
+            2.5
+          ],
+          "tip": [
+            -19.5,
+            6.8,
+            2
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -15.5,
+            6.49,
+            9
+          ],
+          "end": [
+            -19.5,
+            6.8,
+            2
+          ],
+          "tip": [
+            -13.5,
+            6.8,
+            8
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -15.125,
+            6.645,
+            7.875
+          ],
+          "size": [
+            3.6,
+            0.31,
+            2.5
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -16.375,
+            6.645,
+            6.625
+          ],
+          "size": [
+            3.7,
+            0.31,
+            2.4
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -17.625,
+            6.645,
+            5.375
+          ],
+          "size": [
+            3.8,
+            0.31,
+            2.3
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18.875,
+            6.645,
+            4.125
+          ],
+          "size": [
+            3.9,
+            0.31,
+            2.2
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.125,
+            6.645,
+            2.875
+          ],
+          "size": [
+            4.0,
+            0.31,
+            2.1
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -22,
+            6.49,
+            2.5
+          ],
+          "end": [
+            -22,
+            6.49,
+            -25.5
+          ],
+          "tip": [
+            -19.5,
+            6.8,
+            -24
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -22,
+            6.49,
+            2.5
+          ],
+          "end": [
+            -19.5,
+            6.8,
+            -24
+          ],
+          "tip": [
+            -19.5,
+            6.8,
+            2
+          ],
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            1.2857
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.6786
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -0.6429
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.5357
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -2.5714
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.3929
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -4.5
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -6.4286
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.3929
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -8.3571
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.5357
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -10.2857
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.6786
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -12.2143
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.8214
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -14.1429
+          ],
+          "size": [
+            2.75,
+            0.31,
+            2.9643
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -16.0714
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.1071
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -18.0
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.25
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -19.9286
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.3929
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -21.8571
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.5357
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -20.75,
+            6.645,
+            -23.7857
+          ],
+          "size": [
+            2.75,
+            0.31,
+            3.6786
+          ],
+          "color": [
+            0.36,
+            0.4,
+            0.42
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "collision_only": true
+        }
+      ],
+      "surfaces": [
+        {
+          "center": [
+            0,
+            2.084,
+            -12.67
+          ],
+          "size": [
+            4,
+            0.04,
+            13.34
+          ],
+          "rise_z": -0.5156,
+          "material": "stairs"
+        },
+        {
+          "center": [
+            -5.031,
+            9.0845,
+            -20
+          ],
+          "size": [
+            10.062,
+            0.04,
+            4
+          ],
+          "rise_x": -0.70791,
+          "material": "stairs"
+        }
+      ]
+    }
+  ]
+}

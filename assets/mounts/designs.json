@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "units": "metres",
+  "axis": {"up": "+y", "forward": "+z", "mount_side": "-x"},
+  "mounts": [
+    {
+      "id": "ironbound-destrier", "name": "Ironbound Destrier", "family": "horse", "affinity": "Swordsman",
+      "description": "A broad-shouldered warhorse in blue-black steel, with a riveted chamfron and a split battle cloth.",
+      "body": [0.53, 0.55, 1.00], "body_y": 1.32, "leg_width": 0.26, "head": [0.98, 1.99], "seat_y": 1.89,
+      "colors": {"coat":"#493831", "light":"#755b48", "dark":"#251f20", "mane":"#242224", "cloth":"#254254", "metal":"#819097", "trim":"#c4a66c", "leather":"#503629", "eye":"#d9ad68"},
+      "details": ["barding", "crest"], "gait": {"stride":0.46,"lift":0.25,"cycle":1.28,"weight":1.0}, "sounds": {"step":"iron-hoof", "voice":"destrier-breath", "tack":"steel-tack"}
+    },
+    {
+      "id": "mossrunner-hart", "name": "Mossrunner Hart", "family": "stag", "affinity": "Archer",
+      "description": "A long-legged woodland hart with branching antlers, pale dappled flanks, a leaf-green saddle roll, and field gear.",
+      "body": [0.43, 0.46, 0.91], "body_y": 1.34, "leg_width": 0.20, "head": [1.00, 2.05], "seat_y": 1.80,
+      "colors": {"coat":"#875c3f", "light":"#d0aa76", "dark":"#533c30", "mane":"#654732", "cloth":"#3e654e", "metal":"#a3a67d", "trim":"#d6c488", "leather":"#61482f", "eye":"#d4b16c"},
+      "details": ["antlers", "dapples", "bedroll"], "gait": {"stride":0.53,"lift":0.27,"cycle":1.13,"weight":0.72}, "sounds": {"step":"light-hoof", "voice":"hart-call", "tack":"leather-tack"}
+    },
+    {
+      "id": "dawnbell-ram", "name": "Dawnbell Ram", "family": "ram", "affinity": "Cleric",
+      "description": "A sure-footed ram with sweeping spiral horns, ivory fleece, bronze bells, and a ceremonial woven saddle.",
+      "body": [0.56, 0.54, 0.88], "body_y": 1.20, "leg_width": 0.27, "head": [0.97, 1.72], "seat_y": 1.76,
+      "colors": {"coat":"#bfb19a", "light":"#e6dbc1", "dark":"#514b45", "mane":"#d8cbb1", "cloth":"#e4d7ad", "metal":"#b39357", "trim":"#f3d890", "leather":"#775943", "eye":"#dda966"},
+      "details": ["spiral-horns", "fleece", "bells"], "gait": {"stride":0.37,"lift":0.23,"cycle":1.30,"weight":1.02}, "sounds": {"step":"cloven-hoof", "voice":"ram-call", "tack":"bell-tack"}
+    },
+    {
+      "id": "starveil-lynx", "name": "Starveil Lynx", "family": "lynx", "affinity": "Arcanist",
+      "description": "A large dusk-blue lynx with tufted ears, crystal brow horns, silver constellation pins, and a deep violet saddle.",
+      "body": [0.49, 0.46, 0.99], "body_y": 1.14, "leg_width": 0.25, "head": [1.03, 1.57], "seat_y": 1.63,
+      "colors": {"coat":"#4a566e", "light":"#94a7b8", "dark":"#303545", "mane":"#738199", "cloth":"#534b78", "metal":"#a9b9c9", "trim":"#94d4da", "leather":"#393747", "eye":"#a3e4df"},
+      "details": ["crystals", "ear-tufts", "stars"], "gait": {"stride":0.52,"lift":0.27,"cycle":1.17,"weight":0.83}, "sounds": {"step":"soft-paw", "voice":"lynx-chirr", "tack":"crystal-tack"}
+    },
+    {
+      "id": "sunvow-courser", "name": "Sunvow Courser", "family": "horse", "affinity": "Oathkeeper",
+      "description": "A pale ceremonial courser with a sunburst crest, warm brass plate, a protective breast collar, and long red-gold cloth.",
+      "body": [0.52, 0.54, 1.01], "body_y": 1.33, "leg_width": 0.25, "head": [1.00, 2.02], "seat_y": 1.89,
+      "colors": {"coat":"#c8bea5", "light":"#f1e6ca", "dark":"#827565", "mane":"#e5d9b6", "cloth":"#8a3d30", "metal":"#b28b4f", "trim":"#f4d68b", "leather":"#69422f", "eye":"#866b42"},
+      "details": ["barding", "sunburst", "long-cloth"], "gait": {"stride":0.46,"lift":0.25,"cycle":1.25,"weight":0.96}, "sounds": {"step":"iron-hoof", "voice":"courser-breath", "tack":"bell-tack"}
+    },
+    {
+      "id": "gloamfang", "name": "Gloamfang", "family": "panther", "affinity": "Infiltrator",
+      "description": "A low, powerful shadow cat with split ear tips, charcoal rosettes, discreet leather, and a long balancing tail.",
+      "body": [0.50, 0.45, 1.04], "body_y": 1.10, "leg_width": 0.26, "head": [1.05, 1.53], "seat_y": 1.60,
+      "colors": {"coat":"#333840", "light":"#626a70", "dark":"#20232a", "mane":"#414852", "cloth":"#403b48", "metal":"#7b8587", "trim":"#a5b5a4", "leather":"#292b31", "eye":"#b3d094"},
+      "details": ["rosettes", "fangs", "long-tail"], "gait": {"stride":0.55,"lift":0.26,"cycle":1.20,"weight":0.86}, "sounds": {"step":"soft-paw", "voice":"panther-chuff", "tack":"leather-tack"}
+    },
+    {
+      "id": "flinttusk-boar", "name": "Flinttusk Boar", "family": "boar", "affinity": "Any class",
+      "description": "A rugged pack boar with an arched bristle ridge, upward tusks, heavy cloven feet, and battered field plate.",
+      "body": [0.59, 0.57, 0.95], "body_y": 1.17, "leg_width": 0.29, "head": [1.05, 1.58], "seat_y": 1.76,
+      "colors": {"coat":"#655448", "light":"#947965", "dark":"#332f2d", "mane":"#51423a", "cloth":"#626145", "metal":"#8c8b7c", "trim":"#c4ae77", "leather":"#514132", "eye":"#d6ad73"},
+      "details": ["tusks", "bristles", "field-plate"], "gait": {"stride":0.37,"lift":0.20,"cycle":1.26,"weight":1.18}, "sounds": {"step":"heavy-hoof", "voice":"boar-grunt", "tack":"steel-tack"}
+    },
+    {
+      "id": "cinderwing-drake", "name": "Cinderwing Drake", "family": "drake", "affinity": "Any class",
+      "description": "A grounded riding drake with folded copper wings, layered scales, swept horns, and a barbed tail. Its preview covers ground movement.",
+      "body": [0.55, 0.51, 1.06], "body_y": 1.18, "leg_width": 0.29, "head": [1.07, 1.66], "seat_y": 1.72,
+      "colors": {"coat":"#765249", "light":"#b58266", "dark":"#493532", "mane":"#594039", "cloth":"#5b4740", "metal":"#a58a71", "trim":"#dfa76d", "leather":"#483531", "eye":"#f0bc76"},
+      "details": ["folded-wings", "scales", "horns"], "gait": {"stride":0.40,"lift":0.22,"cycle":1.34,"weight":1.13}, "sounds": {"step":"clawed-step", "voice":"drake-rumble", "tack":"steel-tack"}
+    }
+  ]
+}

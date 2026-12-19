@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "definitions": [
+    "audio/routing.json"
+  ],
+  "scores": [
+    "audio/field-score.json"
+  ],
+  "banks": [
+    {
+      "patches": "audio/field-patches.json",
+      "cues": "audio/field-cues.json"
+    }
+  ]
+}

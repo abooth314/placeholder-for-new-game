@@ -1,0 +1,453 @@
+{
+  "schema": 1,
+  "build": "12.1.5.70783",
+  "fitted_count": 18,
+  "records": [
+    {
+      "id": "attachment.70783-6034101-0",
+      "family": "torch",
+      "source_local_native": [
+        -5.857639200000031,
+        6.7032072000000005,
+        -19.816682400000037
+      ],
+      "decision": "omitted: outside fitted ship support or access envelope"
+    },
+    {
+      "id": "attachment.70783-6034101-1",
+      "family": "torch",
+      "source_local_native": [
+        -2.7534816000000317,
+        6.7032072000000005,
+        -19.43625600000004
+      ],
+      "decision": "omitted: outside fitted ship support or access envelope"
+    },
+    {
+      "id": "attachment.70783-6034101-100",
+      "family": "torch",
+      "source_local_native": [
+        2.530296000000035,
+        1.8607320000000005,
+        5.130446399999937
+      ],
+      "decision": "omitted: native ship hatch/cabin stair aisle"
+    },
+    {
+      "id": "attachment.70783-6034101-108",
+      "family": "barrel",
+      "source_local_native": [
+        24.673132800000076,
+        -0.0749159999999991,
+        -8.49787200000007
+      ],
+      "decision": "omitted: outside fitted ship support or access envelope"
+    },
+    {
+      "id": "attachment.70783-6034101-118",
+      "family": "torch",
+      "source_local_native": [
+        -7.110741599999928,
+        1.9166760000000007,
+        -5.228812800000014
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -7.110741599999928,
+        1.9166760000000007,
+        -5.228812800000014
+      ],
+      "local_yaw": -1.5577242290181024,
+      "scale": 0.46119816
+    },
+    {
+      "id": "attachment.70783-6034101-119",
+      "family": "torch",
+      "source_local_native": [
+        7.734441599999954,
+        1.9166760000000007,
+        -5.682124800000001
+      ],
+      "decision": "omitted: outside fitted ship support or access envelope"
+    },
+    {
+      "id": "attachment.70783-6034101-120",
+      "family": "crate",
+      "source_local_native": [
+        4.575708000000068,
+        0.09030239999999967,
+        -4.61107440000008
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        4.575708000000068,
+        0.025,
+        -4.61107440000008
+      ],
+      "local_yaw": 0.13524638831156946,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-121",
+      "family": "crate",
+      "source_local_native": [
+        5.437836000000079,
+        0.09030239999999967,
+        -4.714560000000001
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        5.437836000000079,
+        0.025,
+        -4.714560000000001
+      ],
+      "local_yaw": 0.13524638831156946,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-122",
+      "family": "crate",
+      "source_local_native": [
+        5.001451200000083,
+        0.7740288000000008,
+        -4.711888800000033
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        5.001451200000083,
+        0.7740288000000008,
+        -4.711888800000033
+      ],
+      "local_yaw": 0.13524638831156946,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-123",
+      "family": "crate",
+      "source_local_native": [
+        2.9482632000000377,
+        0.08808480000000074,
+        4.688114399999977
+      ],
+      "decision": "omitted: native ship hatch/cabin stair aisle"
+    },
+    {
+      "id": "attachment.70783-6034101-124",
+      "family": "crate",
+      "source_local_native": [
+        2.0800007999999615,
+        0.08808480000000074,
+        4.678185599999997
+      ],
+      "decision": "omitted: native ship hatch/cabin stair aisle"
+    },
+    {
+      "id": "attachment.70783-6034101-125",
+      "family": "crate",
+      "source_local_native": [
+        2.5152624000000103,
+        0.7718112000000001,
+        4.6338119999999705
+      ],
+      "decision": "omitted: native ship hatch/cabin stair aisle"
+    },
+    {
+      "id": "attachment.70783-6034101-29",
+      "family": "barrel",
+      "source_local_native": [
+        -8.613878399999976,
+        0.08515440000000041,
+        -5.984114400000026
+      ],
+      "decision": "omitted: outside fitted ship support or access envelope"
+    },
+    {
+      "id": "attachment.70783-6034101-30",
+      "family": "barrel",
+      "source_local_native": [
+        -8.250732000000061,
+        0.08515440000000041,
+        -5.925326400000049
+      ],
+      "decision": "omitted: outside fitted ship support or access envelope"
+    },
+    {
+      "id": "attachment.70783-6034101-31",
+      "family": "barrel",
+      "source_local_native": [
+        -8.544528000000064,
+        0.08515440000000041,
+        -6.378732000000046
+      ],
+      "decision": "omitted: outside fitted ship support or access envelope"
+    },
+    {
+      "id": "attachment.70783-6034101-33",
+      "family": "crate",
+      "source_local_native": [
+        -7.606857600000057,
+        0.08496000000000059,
+        -10.362463200000047
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -7.606857600000057,
+        0.025,
+        -10.362463200000047
+      ],
+      "local_yaw": 0.02179973666798781,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-34",
+      "family": "crate",
+      "source_local_native": [
+        -7.56380160000006,
+        0.08496000000000059,
+        -11.20209840000004
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -7.56380160000006,
+        0.025,
+        -11.20209840000004
+      ],
+      "local_yaw": -0.03928759978470019,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-35",
+      "family": "crate",
+      "source_local_native": [
+        1.2258431999999628,
+        0.08496000000000059,
+        -19.260489600000074
+      ],
+      "decision": "omitted: native ship hatch/cabin stair aisle"
+    },
+    {
+      "id": "attachment.70783-6034101-5",
+      "family": "crate",
+      "source_local_native": [
+        5.2970256000000155,
+        -5.202151199999999,
+        4.289003999999922
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        5.2970256000000155,
+        -4.725,
+        4.289003999999922
+      ],
+      "local_yaw": -0.26618072196072884,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-53",
+      "family": "cannon",
+      "source_local_native": [
+        4.594255200000061,
+        -5.208912,
+        -17.593437600000016
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        4.594255200000061,
+        -4.725,
+        -17.593437600000016
+      ],
+      "local_yaw": -1.3207886738303165,
+      "scale": 0.72911808
+    },
+    {
+      "id": "attachment.70783-6034101-54",
+      "family": "cannon",
+      "source_local_native": [
+        6.335784000000022,
+        -5.208912,
+        -11.218543200000022
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        6.335784000000022,
+        -4.725,
+        -11.218543200000022
+      ],
+      "local_yaw": -1.5409213623928366,
+      "scale": 0.7291188
+    },
+    {
+      "id": "attachment.70783-6034101-55",
+      "family": "cannon",
+      "source_local_native": [
+        5.744030400000047,
+        -5.208904799999999,
+        -4.441284000000005
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        5.744030400000047,
+        -4.725,
+        -4.441284000000005
+      ],
+      "local_yaw": -1.5409213623928366,
+      "scale": 0.7291188
+    },
+    {
+      "id": "attachment.70783-6034101-56",
+      "family": "cannon",
+      "source_local_native": [
+        -5.86351439999993,
+        -5.208904799999999,
+        -17.819690400000045
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -5.86351439999993,
+        -4.725,
+        -17.819690400000045
+      ],
+      "local_yaw": 1.600671322914697,
+      "scale": 0.7291188
+    },
+    {
+      "id": "attachment.70783-6034101-57",
+      "family": "cannon",
+      "source_local_native": [
+        -5.415184799999969,
+        -5.208912,
+        -11.074190400000061
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -5.415184799999969,
+        -4.725,
+        -11.074190400000061
+      ],
+      "local_yaw": 1.600671322914697,
+      "scale": 0.7291188
+    },
+    {
+      "id": "attachment.70783-6034101-58",
+      "family": "cannon",
+      "source_local_native": [
+        -5.602975199999946,
+        -5.208912,
+        -4.542422400000041
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -5.602975199999946,
+        -4.725,
+        -4.542422400000041
+      ],
+      "local_yaw": 1.7642960670137953,
+      "scale": 0.7291188
+    },
+    {
+      "id": "attachment.70783-6034101-6",
+      "family": "crate",
+      "source_local_native": [
+        5.502671999999929,
+        -5.202151199999999,
+        3.3478775999999653
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        5.502671999999929,
+        -4.725,
+        3.3478775999999653
+      ],
+      "local_yaw": -1.810795988087693,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-75",
+      "family": "crate",
+      "source_local_native": [
+        -5.403715199999951,
+        -5.201784,
+        0.6770591999999578
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -5.403715199999951,
+        -4.725,
+        0.6770591999999578
+      ],
+      "local_yaw": 0.2486927291874716,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-79",
+      "family": "barrel",
+      "source_local_native": [
+        -5.066863199999952,
+        0.08515440000000041,
+        -30.022459200000075
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -5.066863199999952,
+        0.025,
+        -30.022459200000075
+      ],
+      "local_yaw": 0.030527224548840843,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-81",
+      "family": "barrel",
+      "source_local_native": [
+        -5.17049279999992,
+        0.08515440000000041,
+        -29.645964000000056
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -5.17049279999992,
+        0.025,
+        -29.645964000000056
+      ],
+      "local_yaw": -1.1388439025121413,
+      "scale": 0.72
+    },
+    {
+      "id": "attachment.70783-6034101-88",
+      "family": "torch",
+      "source_local_native": [
+        -3.268994399999974,
+        1.6575120000000005,
+        -26.89997040000003
+      ],
+      "decision": "authored: selected ship attachment; source XY in rigid hull frame, native floor settlement, approximate family",
+      "native_local_xyz": [
+        -3.268994399999974,
+        1.6575120000000005,
+        -26.89997040000003
+      ],
+      "local_yaw": 1.6100488950928793,
+      "scale": 0.3346776
+    },
+    {
+      "id": "attachment.70783-6034101-94",
+      "family": "torch",
+      "source_local_native": [
+        -0.22748399999994945,
+        1.6575120000000005,
+        -26.99284320000006
+      ],
+      "decision": "omitted: native ship hatch/cabin stair aisle"
+    },
+    {
+      "id": "attachment.70783-6034101-99",
+      "family": "torch",
+      "source_local_native": [
+        -2.7814968000000224,
+        1.8607320000000005,
+        5.292647999999935
+      ],
+      "decision": "omitted: native ship hatch/cabin stair aisle"
+    }
+  ]
+}

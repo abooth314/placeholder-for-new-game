@@ -1,0 +1,4237 @@
+{
+  "schema": 1,
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "source_reference": "data/detail-models.json",
+  "source_sha256": "545ac82046d4afd9b875217b2f06f1cbcb5b2dce0ffa9f4d7d48db66e6372422",
+  "note": "Numeric envelope/panel references for editable roof/fixture recipes. No original source mesh vertices, textures or sound samples.",
+  "records": [
+    {
+      "id": "detail-control.106695",
+      "reference_ids": [
+        "measurement.detail-profile-106695"
+      ],
+      "model_id": 106695,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -10.6314,
+          -11.7949,
+          7.4773
+        ],
+        [
+          25.4602,
+          11.7949,
+          33.2048
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -7.9146,
+              -5.9153,
+              3.9669
+            ],
+            [
+              -7.8724,
+              -4.043,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            -7.8935,
+            -4.9791,
+            5.7277
+          ],
+          "triangle_area": 5.2297,
+          "triangles": 11,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -7.9146,
+              4.043,
+              3.9669
+            ],
+            [
+              -7.8724,
+              5.9153,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            -7.8935,
+            4.9791,
+            5.7277
+          ],
+          "triangle_area": 5.2297,
+          "triangles": 11,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -7.7245,
+              -1.6308,
+              3.8171
+            ],
+            [
+              -7.5688,
+              1.6308,
+              10.7461
+            ]
+          ],
+          "center_local_xyz": [
+            -7.6466,
+            0.0,
+            7.2816
+          ],
+          "triangle_area": 18.3909,
+          "triangles": 19,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -3.487,
+              -8.7363,
+              3.9669
+            ],
+            [
+              -1.6147,
+              -8.5569,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            -2.5509,
+            -8.6466,
+            5.7277
+          ],
+          "triangle_area": 5.2361,
+          "triangles": 10,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -3.487,
+              8.5569,
+              3.9669
+            ],
+            [
+              -1.6147,
+              8.7364,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            -2.5509,
+            8.6466,
+            5.7277
+          ],
+          "triangle_area": 5.2361,
+          "triangles": 10,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              3.6954,
+              -8.7363,
+              3.9669
+            ],
+            [
+              5.5677,
+              -8.5569,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            4.6316,
+            -8.6466,
+            5.7277
+          ],
+          "triangle_area": 5.2244,
+          "triangles": 9,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              3.6954,
+              8.5569,
+              3.9669
+            ],
+            [
+              5.5677,
+              8.7364,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            4.6316,
+            8.6466,
+            5.7277
+          ],
+          "triangle_area": 5.23,
+          "triangles": 9,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.8779,
+              -8.7364,
+              3.9669
+            ],
+            [
+              12.7502,
+              -8.5569,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            11.8141,
+            -8.6466,
+            5.7277
+          ],
+          "triangle_area": 5.2361,
+          "triangles": 10,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.8779,
+              8.5569,
+              3.9669
+            ],
+            [
+              12.7502,
+              8.7364,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            11.8141,
+            8.6466,
+            5.7277
+          ],
+          "triangle_area": 5.2361,
+          "triangles": 10,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              16.4081,
+              -6.426,
+              3.9669
+            ],
+            [
+              16.4503,
+              -4.5537,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            16.4292,
+            -5.4899,
+            5.7277
+          ],
+          "triangle_area": 5.2297,
+          "triangles": 10,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              16.4081,
+              4.5537,
+              3.9669
+            ],
+            [
+              16.4503,
+              6.426,
+              7.4884
+            ]
+          ],
+          "center_local_xyz": [
+            16.4292,
+            5.4899,
+            5.7277
+          ],
+          "triangle_area": 5.2297,
+          "triangles": 10,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -8.7968,
+              -1.6308,
+              4.2933
+            ],
+            [
+              -8.4122,
+              1.6308,
+              11.2224
+            ]
+          ],
+          "center_local_xyz": [
+            -8.6045,
+            0.0,
+            7.7579
+          ],
+          "triangle_area": 18.4221,
+          "triangles": 14,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -8.3781,
+              -5.9153,
+              4.4432
+            ],
+            [
+              -8.1459,
+              -4.043,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            -8.262,
+            -4.9791,
+            6.2039
+          ],
+          "triangle_area": 5.2407,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -8.3781,
+              4.043,
+              4.4432
+            ],
+            [
+              -8.1459,
+              5.9153,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            -8.262,
+            4.9791,
+            6.2039
+          ],
+          "triangle_area": 5.2407,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -3.4912,
+              -9.0464,
+              4.4432
+            ],
+            [
+              -1.6189,
+              -8.8142,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            -2.5551,
+            -8.9303,
+            6.2039
+          ],
+          "triangle_area": 5.2407,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -3.4912,
+              8.8142,
+              4.4432
+            ],
+            [
+              -1.6189,
+              9.0464,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            -2.5551,
+            8.9303,
+            6.2039
+          ],
+          "triangle_area": 5.2407,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              3.6913,
+              -9.0464,
+              4.4432
+            ],
+            [
+              5.5635,
+              -8.8142,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            4.6274,
+            -8.9303,
+            6.2039
+          ],
+          "triangle_area": 5.2346,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              3.6913,
+              8.8142,
+              4.4432
+            ],
+            [
+              5.5635,
+              9.0464,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            4.6274,
+            8.9303,
+            6.2039
+          ],
+          "triangle_area": 5.2346,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.8737,
+              -9.0464,
+              4.4432
+            ],
+            [
+              12.746,
+              -8.8142,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            11.8099,
+            -8.9303,
+            6.2039
+          ],
+          "triangle_area": 5.2407,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.8737,
+              8.8142,
+              4.4432
+            ],
+            [
+              12.746,
+              9.0464,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            11.8099,
+            8.9303,
+            6.2039
+          ],
+          "triangle_area": 5.2407,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              16.5965,
+              -6.7805,
+              4.4432
+            ],
+            [
+              16.8287,
+              -4.9083,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            16.7126,
+            -5.8444,
+            6.2039
+          ],
+          "triangle_area": 5.2407,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              16.5965,
+              4.9083,
+              4.4432
+            ],
+            [
+              16.8287,
+              6.7805,
+              7.9647
+            ]
+          ],
+          "center_local_xyz": [
+            16.7126,
+            5.8444,
+            6.2039
+          ],
+          "triangle_area": 5.2407,
+          "triangles": 5,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 6,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.106701",
+      "reference_ids": [
+        "measurement.detail-profile-106701"
+      ],
+      "model_id": 106701,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -12.2036,
+          -16.8089,
+          7.0916
+        ],
+        [
+          12.2036,
+          16.8707,
+          21.4546
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -5.5118,
+              12.1754,
+              4.8065
+            ],
+            [
+              -3.438,
+              12.3259,
+              6.3835
+            ]
+          ],
+          "center_local_xyz": [
+            -4.4749,
+            12.2507,
+            5.595
+          ],
+          "triangle_area": 3.0258,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_duskwood_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.4359,
+              -14.0764,
+              13.9478
+            ],
+            [
+              1.4359,
+              -13.9259,
+              16.2817
+            ]
+          ],
+          "center_local_xyz": [
+            -0.0,
+            -14.0011,
+            15.1148
+          ],
+          "triangle_area": 6.2294,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_duskwood_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              3.4379,
+              12.1754,
+              4.8065
+            ],
+            [
+              5.5117,
+              12.3259,
+              6.3834
+            ]
+          ],
+          "center_local_xyz": [
+            4.4748,
+            12.2507,
+            5.595
+          ],
+          "triangle_area": 3.0258,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_duskwood_wnd_ext__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.106779",
+      "reference_ids": [
+        "measurement.detail-profile-106779"
+      ],
+      "model_id": 106779,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -12.7731,
+          -10.5948,
+          4.5031
+        ],
+        [
+          3.7997,
+          10.5948,
+          10.8929
+        ]
+      ],
+      "window_material_panels": [],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.106797",
+      "reference_ids": [
+        "measurement.detail-profile-106797"
+      ],
+      "model_id": 106797,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -13.6066,
+          -10.8045,
+          7.5088
+        ],
+        [
+          14.5808,
+          10.8045,
+          13.8455
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -7.2701,
+              3.1765,
+              2.4025
+            ],
+            [
+              -6.1106,
+              5.0507,
+              2.8199
+            ]
+          ],
+          "center_local_xyz": [
+            -6.6903,
+            4.1136,
+            2.6112
+          ],
+          "triangle_area": 0.9174,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.4616,
+              -6.3956,
+              2.986
+            ],
+            [
+              1.5529,
+              -6.3041,
+              3.8308
+            ]
+          ],
+          "center_local_xyz": [
+            0.0457,
+            -6.3498,
+            3.4084
+          ],
+          "triangle_area": 2.5412,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.4616,
+              6.3041,
+              2.986
+            ],
+            [
+              1.5529,
+              6.3956,
+              3.8308
+            ]
+          ],
+          "center_local_xyz": [
+            0.0457,
+            6.3498,
+            3.4084
+          ],
+          "triangle_area": 2.5412,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.6411,
+              -6.0843,
+              3.0364
+            ],
+            [
+              10.6411,
+              -4.2879,
+              3.8077
+            ]
+          ],
+          "center_local_xyz": [
+            10.6411,
+            -5.1861,
+            3.422
+          ],
+          "triangle_area": 1.3856,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.6411,
+              4.2648,
+              3.0364
+            ],
+            [
+              10.6411,
+              6.0802,
+              3.8077
+            ]
+          ],
+          "center_local_xyz": [
+            10.6411,
+            5.1725,
+            3.422
+          ],
+          "triangle_area": 1.4003,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -25.3557,
+              4.1528,
+              4.0514
+            ],
+            [
+              -22.162,
+              9.4454,
+              6.2236
+            ]
+          ],
+          "center_local_xyz": [
+            -23.7588,
+            6.7991,
+            5.1375
+          ],
+          "triangle_area": 13.4193,
+          "triangles": 8,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -18.727,
+              15.3811,
+              24.0857
+            ],
+            [
+              -14.2432,
+              18.6158,
+              25.1931
+            ]
+          ],
+          "center_local_xyz": [
+            -16.4851,
+            16.9985,
+            24.6394
+          ],
+          "triangle_area": 11.4704,
+          "triangles": 12,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -13.9343,
+              17.9648,
+              4.0514
+            ],
+            [
+              -8.7714,
+              21.2332,
+              6.2235
+            ]
+          ],
+          "center_local_xyz": [
+            -11.3529,
+            19.599,
+            5.1375
+          ],
+          "triangle_area": 13.2673,
+          "triangles": 8,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.6064,
+              -10.2012,
+              2.9688
+            ],
+            [
+              1.6064,
+              -10.1785,
+              3.9514
+            ]
+          ],
+          "center_local_xyz": [
+            0.0,
+            -10.1899,
+            3.4601
+          ],
+          "triangle_area": 3.1232,
+          "triangles": 4,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -2.2419,
+              -2.5978,
+              16.3423
+            ],
+            [
+              2.2419,
+              2.5978,
+              16.5473
+            ]
+          ],
+          "center_local_xyz": [
+            0.0,
+            -0.0,
+            16.4448
+          ],
+          "triangle_area": 22.9355,
+          "triangles": 8,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.6064,
+              10.1785,
+              2.9688
+            ],
+            [
+              1.6064,
+              10.2012,
+              3.9514
+            ]
+          ],
+          "center_local_xyz": [
+            0.0,
+            10.1899,
+            3.4601
+          ],
+          "triangle_area": 3.1232,
+          "triangles": 4,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.7537,
+              3.4744,
+              3.4887
+            ],
+            [
+              10.852,
+              6.1372,
+              4.6777
+            ]
+          ],
+          "center_local_xyz": [
+            10.8028,
+            4.8058,
+            4.0832
+          ],
+          "triangle_area": 2.859,
+          "triangles": 2,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.8038,
+              -5.9574,
+              3.4422
+            ],
+            [
+              10.852,
+              -3.6047,
+              4.7454
+            ]
+          ],
+          "center_local_xyz": [
+            10.8279,
+            -4.7811,
+            4.0938
+          ],
+          "triangle_area": 2.8179,
+          "triangles": 2,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 9,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.106800",
+      "reference_ids": [
+        "measurement.detail-profile-106800"
+      ],
+      "model_id": 106800,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -8.9603,
+          -8.5327,
+          8.2499
+        ],
+        [
+          9.3122,
+          8.1346,
+          14.8356
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -6.1757,
+              -1.8539,
+              5.5344
+            ],
+            [
+              -5.893,
+              1.4466,
+              7.4794
+            ]
+          ],
+          "center_local_xyz": [
+            -6.0344,
+            -0.2037,
+            6.5069
+          ],
+          "triangle_area": 6.3924,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -0.9165,
+              -5.0349,
+              11.6817
+            ],
+            [
+              1.2684,
+              -4.5599,
+              12.9561
+            ]
+          ],
+          "center_local_xyz": [
+            0.176,
+            -4.7974,
+            12.3189
+          ],
+          "triangle_area": 2.9716,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              6.4828,
+              -1.8999,
+              5.5344
+            ],
+            [
+              6.6187,
+              1.4005,
+              7.4794
+            ]
+          ],
+          "center_local_xyz": [
+            6.5507,
+            -0.2497,
+            6.5069
+          ],
+          "triangle_area": 6.3374,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -5.901,
+              -1.8539,
+              5.5352
+            ],
+            [
+              -5.5589,
+              1.437,
+              7.4928
+            ]
+          ],
+          "center_local_xyz": [
+            -5.73,
+            -0.2085,
+            6.514
+          ],
+          "triangle_area": 6.4233,
+          "triangles": 8,
+          "group_index": 1,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              5.9589,
+              -1.8999,
+              5.5352
+            ],
+            [
+              6.2159,
+              1.4005,
+              7.4928
+            ]
+          ],
+          "center_local_xyz": [
+            6.0874,
+            -0.2497,
+            6.514
+          ],
+          "triangle_area": 6.4216,
+          "triangles": 8,
+          "group_index": 1,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.106834",
+      "reference_ids": [
+        "measurement.detail-profile-106834"
+      ],
+      "model_id": 106834,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -28.6083,
+          -19.8289,
+          7.1736
+        ],
+        [
+          15.1916,
+          19.8805,
+          30.0024
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -7.5844,
+              14.0479,
+              3.3967
+            ],
+            [
+              -5.1394,
+              14.326,
+              5.2559
+            ]
+          ],
+          "center_local_xyz": [
+            -6.3619,
+            14.1869,
+            4.3263
+          ],
+          "triangle_area": 4.2338,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -7.5844,
+              15.7499,
+              3.5253
+            ],
+            [
+              -5.1394,
+              15.9274,
+              5.7909
+            ]
+          ],
+          "center_local_xyz": [
+            -6.3619,
+            15.8386,
+            4.6581
+          ],
+          "triangle_area": 5.1179,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -2.5213,
+              -16.6296,
+              13.0939
+            ],
+            [
+              0.8646,
+              -16.4521,
+              15.8456
+            ]
+          ],
+          "center_local_xyz": [
+            -0.8283,
+            -16.5409,
+            14.4697
+          ],
+          "triangle_area": 8.6596,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -2.5213,
+              -15.5484,
+              12.7866
+            ],
+            [
+              0.8646,
+              -15.5484,
+              15.5383
+            ]
+          ],
+          "center_local_xyz": [
+            -0.8283,
+            -15.5484,
+            14.1625
+          ],
+          "triangle_area": 8.6417,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              3.2251,
+              14.0479,
+              3.3967
+            ],
+            [
+              5.6702,
+              14.326,
+              5.2559
+            ]
+          ],
+          "center_local_xyz": [
+            4.4477,
+            14.1869,
+            4.3263
+          ],
+          "triangle_area": 4.2338,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              3.2251,
+              15.7499,
+              3.5253
+            ],
+            [
+              5.6702,
+              15.9274,
+              5.7909
+            ]
+          ],
+          "center_local_xyz": [
+            4.4477,
+            15.8386,
+            4.6581
+          ],
+          "triangle_area": 5.1179,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.4141,
+              -3.5935,
+              13.4739
+            ],
+            [
+              10.4141,
+              3.5693,
+              19.5681
+            ]
+          ],
+          "center_local_xyz": [
+            10.4141,
+            -0.0121,
+            16.521
+          ],
+          "triangle_area": 35.8111,
+          "triangles": 7,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              11.7463,
+              -3.7205,
+              13.1702
+            ],
+            [
+              11.7463,
+              3.6959,
+              19.8745
+            ]
+          ],
+          "center_local_xyz": [
+            11.7463,
+            -0.0123,
+            16.5223
+          ],
+          "triangle_area": 41.2324,
+          "triangles": 6,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.106848",
+      "reference_ids": [
+        "measurement.detail-profile-106848"
+      ],
+      "model_id": 106848,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -13.6066,
+          -10.8045,
+          7.5088
+        ],
+        [
+          14.5808,
+          10.8045,
+          13.8455
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -7.2701,
+              3.1765,
+              2.4025
+            ],
+            [
+              -6.1106,
+              5.0507,
+              2.8199
+            ]
+          ],
+          "center_local_xyz": [
+            -6.6903,
+            4.1136,
+            2.6112
+          ],
+          "triangle_area": 0.9174,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.4616,
+              -6.3956,
+              2.986
+            ],
+            [
+              1.5529,
+              -6.3041,
+              3.8308
+            ]
+          ],
+          "center_local_xyz": [
+            0.0457,
+            -6.3498,
+            3.4084
+          ],
+          "triangle_area": 2.5412,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.4616,
+              6.3041,
+              2.986
+            ],
+            [
+              1.5529,
+              6.3956,
+              3.8308
+            ]
+          ],
+          "center_local_xyz": [
+            0.0457,
+            6.3498,
+            3.4084
+          ],
+          "triangle_area": 2.5412,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.6411,
+              -6.0843,
+              3.0364
+            ],
+            [
+              10.6411,
+              -4.2879,
+              3.8077
+            ]
+          ],
+          "center_local_xyz": [
+            10.6411,
+            -5.1861,
+            3.422
+          ],
+          "triangle_area": 1.3856,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 13,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.6411,
+              4.2648,
+              3.0364
+            ],
+            [
+              10.6411,
+              6.0802,
+              3.8077
+            ]
+          ],
+          "center_local_xyz": [
+            10.6411,
+            5.1725,
+            3.422
+          ],
+          "triangle_area": 1.4003,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 13,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.7537,
+              3.4744,
+              3.4887
+            ],
+            [
+              10.852,
+              6.1372,
+              4.6777
+            ]
+          ],
+          "center_local_xyz": [
+            10.8028,
+            4.8058,
+            4.0832
+          ],
+          "triangle_area": 2.859,
+          "triangles": 2,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.8038,
+              -5.9574,
+              3.4422
+            ],
+            [
+              10.852,
+              -3.6047,
+              4.7454
+            ]
+          ],
+          "center_local_xyz": [
+            10.8279,
+            -4.7811,
+            4.0938
+          ],
+          "triangle_area": 2.8179,
+          "triangles": 2,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -25.3557,
+              4.1528,
+              4.0514
+            ],
+            [
+              -22.162,
+              9.4454,
+              6.2236
+            ]
+          ],
+          "center_local_xyz": [
+            -23.7588,
+            6.7991,
+            5.1375
+          ],
+          "triangle_area": 13.4193,
+          "triangles": 8,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -18.727,
+              15.3811,
+              24.0857
+            ],
+            [
+              -14.2432,
+              18.6158,
+              25.1931
+            ]
+          ],
+          "center_local_xyz": [
+            -16.4851,
+            16.9985,
+            24.6394
+          ],
+          "triangle_area": 11.4704,
+          "triangles": 12,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -13.9343,
+              17.9648,
+              4.0514
+            ],
+            [
+              -8.7714,
+              21.2332,
+              6.2235
+            ]
+          ],
+          "center_local_xyz": [
+            -11.3529,
+            19.599,
+            5.1375
+          ],
+          "triangle_area": 13.2673,
+          "triangles": 8,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.6064,
+              -10.2012,
+              2.9688
+            ],
+            [
+              1.6064,
+              -10.1785,
+              3.9514
+            ]
+          ],
+          "center_local_xyz": [
+            0.0,
+            -10.1899,
+            3.4601
+          ],
+          "triangle_area": 3.1232,
+          "triangles": 4,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -2.2419,
+              -2.5978,
+              16.3423
+            ],
+            [
+              2.2419,
+              2.5978,
+              16.5473
+            ]
+          ],
+          "center_local_xyz": [
+            0.0,
+            -0.0,
+            16.4448
+          ],
+          "triangle_area": 22.9355,
+          "triangles": 8,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.6064,
+              10.1785,
+              2.9688
+            ],
+            [
+              1.6064,
+              10.2012,
+              3.9514
+            ]
+          ],
+          "center_local_xyz": [
+            -0.0,
+            10.1899,
+            3.4601
+          ],
+          "triangle_area": 3.1232,
+          "triangles": 4,
+          "group_index": 1,
+          "indoor_group": false,
+          "material_index": 12,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_elwynn_wnd_ext__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.106869",
+      "reference_ids": [
+        "measurement.detail-profile-106869"
+      ],
+      "model_id": 106869,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -2.1775,
+          3.6737,
+          34.3097
+        ],
+        [
+          1.4235,
+          5.127,
+          34.8648
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -3.1485,
+              4.3468,
+              34.3097
+            ],
+            [
+              -2.1775,
+              4.5181,
+              34.8648
+            ]
+          ],
+          "center_local_xyz": [
+            -2.663,
+            4.4325,
+            34.5872
+          ],
+          "triangle_area": 0.5473,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_strmwnd_windows_01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              0.3047,
+              4.9557,
+              34.3097
+            ],
+            [
+              1.2758,
+              5.127,
+              34.8648
+            ]
+          ],
+          "center_local_xyz": [
+            0.7903,
+            5.0414,
+            34.5872
+          ],
+          "triangle_area": 0.5473,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_strmwnd_windows_01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": [
+        {
+          "height": 0.05,
+          "used_vertex_occurrences": 322
+        },
+        {
+          "height": 5.46,
+          "used_vertex_occurrences": 316
+        },
+        {
+          "height": -5.99,
+          "used_vertex_occurrences": 108
+        },
+        {
+          "height": -0.12,
+          "used_vertex_occurrences": 70
+        },
+        {
+          "height": 6.64,
+          "used_vertex_occurrences": 61
+        },
+        {
+          "height": 0.13,
+          "used_vertex_occurrences": 60
+        },
+        {
+          "height": 6.74,
+          "used_vertex_occurrences": 60
+        },
+        {
+          "height": 7.29,
+          "used_vertex_occurrences": 40
+        },
+        {
+          "height": 0.83,
+          "used_vertex_occurrences": 27
+        },
+        {
+          "height": 5.45,
+          "used_vertex_occurrences": 24
+        }
+      ]
+    },
+    {
+      "id": "detail-control.107099",
+      "reference_ids": [
+        "measurement.detail-profile-107099"
+      ],
+      "model_id": 107099,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -20.2179,
+          -18.5503,
+          9.4341
+        ],
+        [
+          20.6881,
+          17.5772,
+          27.1338
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -14.2004,
+              -2.4249,
+              14.7128
+            ],
+            [
+              -14.2004,
+              0.3172,
+              17.8334
+            ]
+          ],
+          "center_local_xyz": [
+            -14.2004,
+            -1.0538,
+            16.2731
+          ],
+          "triangle_area": 8.1832,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -14.2004,
+              7.0183,
+              14.5391
+            ],
+            [
+              -14.2004,
+              9.7177,
+              17.8148
+            ]
+          ],
+          "center_local_xyz": [
+            -14.2004,
+            8.368,
+            16.177
+          ],
+          "triangle_area": 8.478,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -9.223,
+              -5.21,
+              15.1449
+            ],
+            [
+              -5.8482,
+              -4.9935,
+              18.0444
+            ]
+          ],
+          "center_local_xyz": [
+            -7.5356,
+            -5.1017,
+            16.5947
+          ],
+          "triangle_area": 9.4404,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -3.8235,
+              -5.2574,
+              15.0305
+            ],
+            [
+              -0.039,
+              -5.2574,
+              18.0998
+            ]
+          ],
+          "center_local_xyz": [
+            -1.9312,
+            -5.2574,
+            16.5652
+          ],
+          "triangle_area": 11.5617,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -3.7876,
+              14.9978,
+              14.7389
+            ],
+            [
+              0.113,
+              15.0079,
+              17.6368
+            ]
+          ],
+          "center_local_xyz": [
+            -1.8373,
+            15.0029,
+            16.1879
+          ],
+          "triangle_area": 10.9348,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              2.3046,
+              -5.2574,
+              15.1034
+            ],
+            [
+              6.4834,
+              -5.2574,
+              17.9894
+            ]
+          ],
+          "center_local_xyz": [
+            4.394,
+            -5.2574,
+            16.5464
+          ],
+          "triangle_area": 11.9998,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              2.5019,
+              14.9984,
+              14.8232
+            ],
+            [
+              6.4715,
+              15.0089,
+              17.7685
+            ]
+          ],
+          "center_local_xyz": [
+            4.4867,
+            15.0037,
+            16.2959
+          ],
+          "triangle_area": 11.3119,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              8.2927,
+              -5.2574,
+              15.0319
+            ],
+            [
+              11.3071,
+              -5.2574,
+              18.0444
+            ]
+          ],
+          "center_local_xyz": [
+            9.7999,
+            -5.2574,
+            16.5382
+          ],
+          "triangle_area": 8.9937,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              14.6189,
+              -3.0541,
+              15.0935
+            ],
+            [
+              14.6189,
+              -0.0803,
+              17.9764
+            ]
+          ],
+          "center_local_xyz": [
+            14.6189,
+            -1.5672,
+            16.5349
+          ],
+          "triangle_area": 8.3316,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              14.6128,
+              6.837,
+              15.0302
+            ],
+            [
+              14.6715,
+              9.5913,
+              17.7514
+            ]
+          ],
+          "center_local_xyz": [
+            14.6422,
+            8.2141,
+            16.3908
+          ],
+          "triangle_area": 7.4618,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": true,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -19.0037,
+              -8.7879,
+              4.0308
+            ],
+            [
+              -18.77,
+              -6.9839,
+              6.8464
+            ]
+          ],
+          "center_local_xyz": [
+            -18.8868,
+            -7.8859,
+            5.4386
+          ],
+          "triangle_area": 10.034,
+          "triangles": 4,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -14.6053,
+              -2.7909,
+              15.494
+            ],
+            [
+              -14.547,
+              -0.1048,
+              18.162
+            ]
+          ],
+          "center_local_xyz": [
+            -14.5762,
+            -1.4478,
+            16.828
+          ],
+          "triangle_area": 7.1548,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -14.4733,
+              7.3445,
+              15.5031
+            ],
+            [
+              -14.4733,
+              9.7977,
+              17.9144
+            ]
+          ],
+          "center_local_xyz": [
+            -14.4733,
+            8.5711,
+            16.7088
+          ],
+          "triangle_area": 5.8183,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -8.2763,
+              -5.9464,
+              15.825
+            ],
+            [
+              -5.0468,
+              -5.9302,
+              19.3146
+            ]
+          ],
+          "center_local_xyz": [
+            -6.6615,
+            -5.9383,
+            17.5698
+          ],
+          "triangle_area": 10.5995,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -4.8551,
+              15.3421,
+              14.8397
+            ],
+            [
+              -0.6928,
+              15.3423,
+              17.3404
+            ]
+          ],
+          "center_local_xyz": [
+            -2.774,
+            15.3422,
+            16.0901
+          ],
+          "triangle_area": 9.818,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -2.611,
+              -6.0377,
+              16.0732
+            ],
+            [
+              0.3035,
+              -5.9607,
+              19.3502
+            ]
+          ],
+          "center_local_xyz": [
+            -1.1537,
+            -5.9992,
+            17.7117
+          ],
+          "triangle_area": 9.0462,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -0.4754,
+              -17.3637,
+              3.8108
+            ],
+            [
+              1.5313,
+              -17.2718,
+              6.4058
+            ]
+          ],
+          "center_local_xyz": [
+            0.528,
+            -17.3177,
+            5.1083
+          ],
+          "triangle_area": 10.1536,
+          "triangles": 4,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              0.8725,
+              15.3724,
+              14.8845
+            ],
+            [
+              5.8366,
+              15.3726,
+              17.5829
+            ]
+          ],
+          "center_local_xyz": [
+            3.3545,
+            15.3725,
+            16.2337
+          ],
+          "triangle_area": 13.0305,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              2.5708,
+              -6.1407,
+              16.0864
+            ],
+            [
+              5.5462,
+              -6.0579,
+              19.2872
+            ]
+          ],
+          "center_local_xyz": [
+            4.0585,
+            -6.0993,
+            17.6868
+          ],
+          "triangle_area": 9.1549,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              8.0509,
+              -6.2,
+              15.8806
+            ],
+            [
+              10.3698,
+              -6.1565,
+              18.9812
+            ]
+          ],
+          "center_local_xyz": [
+            9.2104,
+            -6.1782,
+            17.4309
+          ],
+          "triangle_area": 7.0721,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              14.8938,
+              7.3445,
+              14.7249
+            ],
+            [
+              14.8938,
+              9.7977,
+              17.1361
+            ]
+          ],
+          "center_local_xyz": [
+            14.8938,
+            8.5711,
+            15.9305
+          ],
+          "triangle_area": 5.8183,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              14.9674,
+              -2.7909,
+              14.7157
+            ],
+            [
+              15.0257,
+              -0.1048,
+              17.3837
+            ]
+          ],
+          "center_local_xyz": [
+            14.9966,
+            -1.4478,
+            16.0497
+          ],
+          "triangle_area": 7.1548,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              18.8441,
+              -9.4497,
+              4.1838
+            ],
+            [
+              18.9215,
+              -7.7258,
+              6.5702
+            ]
+          ],
+          "center_local_xyz": [
+            18.8828,
+            -8.5878,
+            5.377
+          ],
+          "triangle_area": 8.1155,
+          "triangles": 4,
+          "group_index": 2,
+          "indoor_group": false,
+          "material_index": 4,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.107111",
+      "reference_ids": [
+        "measurement.detail-profile-107111"
+      ],
+      "model_id": 107111,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -20.7986,
+          -10.5376,
+          9.4488
+        ],
+        [
+          20.1073,
+          10.7318,
+          14.5847
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -19.5844,
+              -0.7752,
+              4.1844
+            ],
+            [
+              -19.3507,
+              1.0289,
+              6.9999
+            ]
+          ],
+          "center_local_xyz": [
+            -19.4675,
+            0.1268,
+            5.5921
+          ],
+          "triangle_area": 10.034,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -1.0561,
+              -9.3509,
+              3.9644
+            ],
+            [
+              0.9506,
+              -9.259,
+              6.5593
+            ]
+          ],
+          "center_local_xyz": [
+            -0.0528,
+            -9.305,
+            5.2618
+          ],
+          "triangle_area": 10.1536,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -0.6948,
+              8.5924,
+              3.8514
+            ],
+            [
+              1.2376,
+              8.8158,
+              6.7458
+            ]
+          ],
+          "center_local_xyz": [
+            0.2714,
+            8.7041,
+            5.2986
+          ],
+          "triangle_area": 11.0351,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              18.2634,
+              -1.437,
+              4.3373
+            ],
+            [
+              18.3408,
+              0.2869,
+              6.7237
+            ]
+          ],
+          "center_local_xyz": [
+            18.3021,
+            -0.575,
+            5.5305
+          ],
+          "triangle_area": 8.1155,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_aduskwood_wnd_int__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.108024",
+      "reference_ids": [
+        "measurement.detail-profile-108024"
+      ],
+      "model_id": 108024,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -8.5598,
+          -13.4892,
+          3.3798
+        ],
+        [
+          23.6891,
+          21.6271,
+          12.7568
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -5.717,
+              -2.9565,
+              0.9225
+            ],
+            [
+              -5.717,
+              0.3439,
+              2.8676
+            ]
+          ],
+          "center_local_xyz": [
+            -5.717,
+            -1.3063,
+            1.8951
+          ],
+          "triangle_area": 6.3259,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              6.561,
+              -9.5683,
+              5.6285
+            ],
+            [
+              9.2796,
+              -9.5683,
+              7.5735
+            ]
+          ],
+          "center_local_xyz": [
+            7.9203,
+            -9.5683,
+            6.601
+          ],
+          "triangle_area": 5.2411,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.3362,
+              17.0089,
+              5.9566
+            ],
+            [
+              13.6367,
+              17.0089,
+              7.9075
+            ]
+          ],
+          "center_local_xyz": [
+            11.9864,
+            17.0089,
+            6.9321
+          ],
+          "triangle_area": 6.3673,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              12.9516,
+              -9.5683,
+              5.6285
+            ],
+            [
+              16.2521,
+              -9.5683,
+              7.5735
+            ]
+          ],
+          "center_local_xyz": [
+            14.6019,
+            -9.5683,
+            6.601
+          ],
+          "triangle_area": 6.3259,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              17.8374,
+              7.632,
+              0.9228
+            ],
+            [
+              17.8374,
+              10.9325,
+              2.8804
+            ]
+          ],
+          "center_local_xyz": [
+            17.8374,
+            9.2823,
+            1.9016
+          ],
+          "triangle_area": 6.367,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              17.8503,
+              -3.0032,
+              0.9228
+            ],
+            [
+              17.8503,
+              0.2972,
+              2.8678
+            ]
+          ],
+          "center_local_xyz": [
+            17.8503,
+            -1.353,
+            1.8953
+          ],
+          "triangle_area": 6.3259,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              20.1645,
+              -3.564,
+              5.678
+            ],
+            [
+              20.4471,
+              -0.2636,
+              7.623
+            ]
+          ],
+          "center_local_xyz": [
+            20.3058,
+            -1.9138,
+            6.6505
+          ],
+          "triangle_area": 6.3924,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              20.4657,
+              8.1692,
+              5.6871
+            ],
+            [
+              20.4657,
+              11.4697,
+              7.6791
+            ]
+          ],
+          "center_local_xyz": [
+            20.4657,
+            9.8194,
+            6.6831
+          ],
+          "triangle_area": 6.3684,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 5,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -5.4144,
+              -2.9565,
+              0.9225
+            ],
+            [
+              -5.4144,
+              0.3439,
+              2.8676
+            ]
+          ],
+          "center_local_xyz": [
+            -5.4144,
+            -1.3063,
+            1.8951
+          ],
+          "triangle_area": 6.3259,
+          "triangles": 2,
+          "group_index": 1,
+          "indoor_group": true,
+          "material_index": 14,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              17.4498,
+              -3.0032,
+              0.9228
+            ],
+            [
+              17.4498,
+              0.2972,
+              2.8678
+            ]
+          ],
+          "center_local_xyz": [
+            17.4498,
+            -1.353,
+            1.8953
+          ],
+          "triangle_area": 6.3259,
+          "triangles": 2,
+          "group_index": 2,
+          "indoor_group": true,
+          "material_index": 14,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              6.561,
+              -9.1285,
+              5.6285
+            ],
+            [
+              9.2796,
+              -9.1285,
+              7.5735
+            ]
+          ],
+          "center_local_xyz": [
+            7.9203,
+            -9.1285,
+            6.601
+          ],
+          "triangle_area": 5.2411,
+          "triangles": 2,
+          "group_index": 3,
+          "indoor_group": true,
+          "material_index": 14,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              12.9516,
+              -9.1285,
+              5.6285
+            ],
+            [
+              16.2521,
+              -9.1285,
+              7.5735
+            ]
+          ],
+          "center_local_xyz": [
+            14.6019,
+            -9.1285,
+            6.601
+          ],
+          "triangle_area": 6.3259,
+          "triangles": 2,
+          "group_index": 3,
+          "indoor_group": true,
+          "material_index": 14,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              20.0552,
+              -3.5982,
+              5.694
+            ],
+            [
+              20.2043,
+              -0.2977,
+              8.0509
+            ]
+          ],
+          "center_local_xyz": [
+            20.1298,
+            -1.9479,
+            6.8725
+          ],
+          "triangle_area": 7.675,
+          "triangles": 2,
+          "group_index": 3,
+          "indoor_group": true,
+          "material_index": 14,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              10.3362,
+              17.0089,
+              5.9566
+            ],
+            [
+              13.6367,
+              17.0089,
+              7.9075
+            ]
+          ],
+          "center_local_xyz": [
+            11.9864,
+            17.0089,
+            6.9321
+          ],
+          "triangle_area": 6.3673,
+          "triangles": 2,
+          "group_index": 4,
+          "indoor_group": true,
+          "material_index": 14,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              20.1112,
+              8.1692,
+              5.6871
+            ],
+            [
+              20.1112,
+              11.4697,
+              7.6791
+            ]
+          ],
+          "center_local_xyz": [
+            20.1112,
+            9.8194,
+            6.6831
+          ],
+          "triangle_area": 6.3684,
+          "triangles": 2,
+          "group_index": 4,
+          "indoor_group": true,
+          "material_index": 14,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              17.61,
+              7.632,
+              0.9228
+            ],
+            [
+              17.61,
+              10.9325,
+              2.8804
+            ]
+          ],
+          "center_local_xyz": [
+            17.61,
+            9.2823,
+            1.9016
+          ],
+          "triangle_area": 6.367,
+          "triangles": 2,
+          "group_index": 5,
+          "indoor_group": true,
+          "material_index": 14,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.108031",
+      "reference_ids": [
+        "measurement.detail-profile-108031"
+      ],
+      "model_id": 108031,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": [
+        [
+          -36.7353,
+          -13.4976,
+          4.8869
+        ],
+        [
+          21.237,
+          18.2269,
+          19.6793
+        ]
+      ],
+      "window_material_panels": [
+        {
+          "bounds_local_xyz": [
+            [
+              -33.4458,
+              -5.1718,
+              12.8014
+            ],
+            [
+              -33.2647,
+              -2.9015,
+              14.2773
+            ]
+          ],
+          "center_local_xyz": [
+            -33.3552,
+            -4.0366,
+            13.5394
+          ],
+          "triangle_area": 3.2484,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -33.3628,
+              -6.7675,
+              7.8014
+            ],
+            [
+              -32.685,
+              -1.3676,
+              12.0563
+            ]
+          ],
+          "center_local_xyz": [
+            -33.0239,
+            -4.0675,
+            9.9289
+          ],
+          "triangle_area": 18.9173,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -16.0866,
+              8.1909,
+              12.8014
+            ],
+            [
+              -15.9055,
+              10.4612,
+              14.2773
+            ]
+          ],
+          "center_local_xyz": [
+            -15.996,
+            9.3261,
+            13.5394
+          ],
+          "triangle_area": 3.2484,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -15.7555,
+              6.5952,
+              7.8014
+            ],
+            [
+              -15.0777,
+              11.9951,
+              12.0563
+            ]
+          ],
+          "center_local_xyz": [
+            -15.4166,
+            9.2952,
+            9.9289
+          ],
+          "triangle_area": 18.9173,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -12.4959,
+              15.0513,
+              13.5301
+            ],
+            [
+              -8.534,
+              15.0513,
+              17.5573
+            ]
+          ],
+          "center_local_xyz": [
+            -10.515,
+            15.0513,
+            15.5437
+          ],
+          "triangle_area": 12.2965,
+          "triangles": 5,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -11.417,
+              -8.8596,
+              1.5222
+            ],
+            [
+              -5.9404,
+              -8.8596,
+              4.1434
+            ]
+          ],
+          "center_local_xyz": [
+            -8.6787,
+            -8.8596,
+            2.8328
+          ],
+          "triangle_area": 14.2148,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -10.9942,
+              -9.8833,
+              7.8014
+            ],
+            [
+              -5.7671,
+              -9.4896,
+              12.2581
+            ]
+          ],
+          "center_local_xyz": [
+            -8.3806,
+            -9.6864,
+            10.0298
+          ],
+          "triangle_area": 19.8466,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -9.6671,
+              15.2769,
+              7.8014
+            ],
+            [
+              -6.5602,
+              15.94,
+              10.68
+            ]
+          ],
+          "center_local_xyz": [
+            -8.1137,
+            15.6085,
+            9.2407
+          ],
+          "triangle_area": 7.3763,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -2.5132,
+              15.0513,
+              13.5301
+            ],
+            [
+              1.418,
+              15.0513,
+              17.5573
+            ]
+          ],
+          "center_local_xyz": [
+            -0.5476,
+            15.0513,
+            15.5437
+          ],
+          "triangle_area": 12.2282,
+          "triangles": 5,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -4.9294,
+              15.0003,
+              1.9595
+            ],
+            [
+              4.2575,
+              15.0003,
+              3.9699
+            ]
+          ],
+          "center_local_xyz": [
+            -0.336,
+            15.0003,
+            2.9647
+          ],
+          "triangle_area": 17.3617,
+          "triangles": 8,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              5.8964,
+              15.2769,
+              7.8014
+            ],
+            [
+              9.2011,
+              15.94,
+              10.68
+            ]
+          ],
+          "center_local_xyz": [
+            7.5488,
+            15.6085,
+            9.2407
+          ],
+          "triangle_area": 8.1926,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              5.4868,
+              -9.8833,
+              7.8014
+            ],
+            [
+              10.7139,
+              -9.4896,
+              12.2581
+            ]
+          ],
+          "center_local_xyz": [
+            8.1004,
+            -9.6864,
+            10.0298
+          ],
+          "triangle_area": 19.6806,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              5.7051,
+              -9.1134,
+              1.5222
+            ],
+            [
+              11.1817,
+              -9.1134,
+              4.1434
+            ]
+          ],
+          "center_local_xyz": [
+            8.4434,
+            -9.1134,
+            2.8328
+          ],
+          "triangle_area": 14.2148,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              7.408,
+              15.0513,
+              13.5301
+            ],
+            [
+              11.4314,
+              15.0513,
+              17.5573
+            ]
+          ],
+          "center_local_xyz": [
+            9.4197,
+            15.0513,
+            15.5437
+          ],
+          "triangle_area": 12.4331,
+          "triangles": 5,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              14.5745,
+              6.1358,
+              1.5222
+            ],
+            [
+              14.5746,
+              12.0015,
+              4.1434
+            ]
+          ],
+          "center_local_xyz": [
+            14.5746,
+            9.0686,
+            2.8328
+          ],
+          "triangle_area": 15.2205,
+          "triangles": 4,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              14.8238,
+              6.5952,
+              7.8014
+            ],
+            [
+              15.5016,
+              11.9951,
+              12.0563
+            ]
+          ],
+          "center_local_xyz": [
+            15.1627,
+            9.2952,
+            9.9289
+          ],
+          "triangle_area": 18.9173,
+          "triangles": 3,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              15.6525,
+              8.1909,
+              12.8014
+            ],
+            [
+              15.8336,
+              10.4612,
+              14.2773
+            ]
+          ],
+          "center_local_xyz": [
+            15.7431,
+            9.3261,
+            13.5394
+          ],
+          "triangle_area": 3.2484,
+          "triangles": 2,
+          "group_index": 0,
+          "indoor_group": false,
+          "material_index": 3,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_ext__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -33.4458,
+              -5.1718,
+              12.8014
+            ],
+            [
+              -33.2647,
+              -2.9015,
+              14.2773
+            ]
+          ],
+          "center_local_xyz": [
+            -33.3552,
+            -4.0366,
+            13.5394
+          ],
+          "triangle_area": 3.2484,
+          "triangles": 2,
+          "group_index": 4,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -33.0822,
+              -6.23,
+              7.8014
+            ],
+            [
+              -32.4972,
+              -1.9504,
+              11.6173
+            ]
+          ],
+          "center_local_xyz": [
+            -32.7897,
+            -4.0902,
+            9.7094
+          ],
+          "triangle_area": 14.7349,
+          "triangles": 7,
+          "group_index": 4,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -10.5215,
+              -9.6853,
+              7.8014
+            ],
+            [
+              -6.242,
+              -9.3378,
+              12.0594
+            ]
+          ],
+          "center_local_xyz": [
+            -8.3818,
+            -9.5115,
+            9.9304
+          ],
+          "triangle_area": 15.9865,
+          "triangles": 7,
+          "group_index": 5,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              5.9617,
+              -9.6853,
+              7.8014
+            ],
+            [
+              10.2413,
+              -9.3378,
+              11.8965
+            ]
+          ],
+          "center_local_xyz": [
+            8.1015,
+            -9.5115,
+            9.849
+          ],
+          "triangle_area": 15.5007,
+          "triangles": 7,
+          "group_index": 7,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              6.2529,
+              15.3065,
+              8.2538
+            ],
+            [
+              8.8446,
+              15.5809,
+              10.3391
+            ]
+          ],
+          "center_local_xyz": [
+            7.5488,
+            15.4437,
+            9.2965
+          ],
+          "triangle_area": 4.7479,
+          "triangles": 7,
+          "group_index": 8,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              7.3773,
+              12.231,
+              13.2621
+            ],
+            [
+              11.4621,
+              14.3811,
+              16.2937
+            ]
+          ],
+          "center_local_xyz": [
+            9.4197,
+            13.306,
+            14.7779
+          ],
+          "triangle_area": 11.5949,
+          "triangles": 5,
+          "group_index": 8,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              14.7369,
+              7.8207,
+              7.8014
+            ],
+            [
+              15.3219,
+              12.1002,
+              11.6695
+            ]
+          ],
+          "center_local_xyz": [
+            15.0294,
+            9.9605,
+            9.7355
+          ],
+          "triangle_area": 14.7907,
+          "triangles": 7,
+          "group_index": 8,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              15.5045,
+              8.1909,
+              12.8014
+            ],
+            [
+              15.6856,
+              10.4612,
+              14.2773
+            ]
+          ],
+          "center_local_xyz": [
+            15.5951,
+            9.3261,
+            13.5394
+          ],
+          "triangle_area": 3.2484,
+          "triangles": 2,
+          "group_index": 8,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -2.5593,
+              12.231,
+              13.2621
+            ],
+            [
+              1.4026,
+              14.3811,
+              16.2937
+            ]
+          ],
+          "center_local_xyz": [
+            -0.5783,
+            13.306,
+            14.7779
+          ],
+          "triangle_area": 11.343,
+          "triangles": 5,
+          "group_index": 9,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -15.8385,
+              8.1909,
+              12.8014
+            ],
+            [
+              -15.6574,
+              10.4612,
+              14.2773
+            ]
+          ],
+          "center_local_xyz": [
+            -15.7479,
+            9.3261,
+            13.5394
+          ],
+          "triangle_area": 3.2484,
+          "triangles": 2,
+          "group_index": 10,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -15.3593,
+              7.1565,
+              7.8014
+            ],
+            [
+              -14.7742,
+              11.4361,
+              11.6695
+            ]
+          ],
+          "center_local_xyz": [
+            -15.0667,
+            9.2963,
+            9.7355
+          ],
+          "triangle_area": 14.7907,
+          "triangles": 7,
+          "group_index": 10,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -12.4959,
+              12.231,
+              13.2621
+            ],
+            [
+              -8.534,
+              14.3811,
+              16.2937
+            ]
+          ],
+          "center_local_xyz": [
+            -10.515,
+            13.306,
+            14.7779
+          ],
+          "triangle_area": 11.343,
+          "triangles": 5,
+          "group_index": 10,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -11.3756,
+              -8.8107,
+              1.5222
+            ],
+            [
+              -5.899,
+              -8.8107,
+              4.1434
+            ]
+          ],
+          "center_local_xyz": [
+            -8.6373,
+            -8.8107,
+            2.8328
+          ],
+          "triangle_area": 14.2148,
+          "triangles": 4,
+          "group_index": 10,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -9.4095,
+              15.1822,
+              8.2538
+            ],
+            [
+              -6.8178,
+              15.5126,
+              10.3391
+            ]
+          ],
+          "center_local_xyz": [
+            -8.1137,
+            15.3474,
+            9.2965
+          ],
+          "triangle_area": 4.7662,
+          "triangles": 7,
+          "group_index": 10,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              -4.9288,
+              14.6385,
+              1.928
+            ],
+            [
+              4.2547,
+              14.6385,
+              3.9384
+            ]
+          ],
+          "center_local_xyz": [
+            -0.337,
+            14.6385,
+            2.9332
+          ],
+          "triangle_area": 17.453,
+          "triangles": 9,
+          "group_index": 10,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              5.7465,
+              -8.8107,
+              1.5222
+            ],
+            [
+              11.1789,
+              -8.7993,
+              4.1434
+            ]
+          ],
+          "center_local_xyz": [
+            8.4627,
+            -8.805,
+            2.8328
+          ],
+          "triangle_area": 14.099,
+          "triangles": 4,
+          "group_index": 10,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        },
+        {
+          "bounds_local_xyz": [
+            [
+              14.3582,
+              6.1251,
+              1.5222
+            ],
+            [
+              14.3582,
+              12.0015,
+              4.1434
+            ]
+          ],
+          "center_local_xyz": [
+            14.3582,
+            9.0633,
+            2.8328
+          ],
+          "triangle_area": 15.2346,
+          "triangles": 4,
+          "group_index": 10,
+          "indoor_group": true,
+          "material_index": 20,
+          "texture_paths": [
+            "dungeons/textures/windows/mm_westfall_wnd_int__01.blp"
+          ]
+        }
+      ],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.108191",
+      "reference_ids": [
+        "measurement.detail-profile-108191"
+      ],
+      "model_id": 108191,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": null,
+      "window_material_panels": [],
+      "outer_terrace_vertex_height_modes": []
+    },
+    {
+      "id": "detail-control.114127",
+      "reference_ids": [
+        "measurement.detail-profile-114127"
+      ],
+      "model_id": 114127,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "roof_bounds_local_xyz": null,
+      "window_material_panels": [],
+      "outer_terrace_vertex_height_modes": []
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "local-detail.dense-bank-and-render-baseline",
+    "title": "Dense source versus native water, banks and displayed ground",
+    "summary": "35,196 original-source probes distinguish exact wet analytic beds from 9–13 m playable dry-bank discrepancies and 120 wet-shore render occlusions. No rendered-face coverage gaps were found.",
+    "source_ids": [
+      "tbc-anniversary-client-69546"
+    ],
+    "media_ids": [
+      "local-data.dense-source-probes",
+      "local-data.dense-source-derivation",
+      "local-data.before-summary",
+      "local-data.before-priorities"
+    ],
+    "read": "local-detail-20261118.md#dense-baseline",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "measured static-source and native baseline; live source collision unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "local-detail.source-bank-fans",
+    "title": "Separate original ADT dry-bank collar derivation",
+    "summary": "5,275 dry fan cells, full source banks through two dry rings and shared-corner fade over two more rings. Accepted wet arrays are unchanged; native road/pad/foundation precedence is retained.",
+    "source_ids": [
+      "tbc-anniversary-client-69546"
+    ],
+    "media_ids": [
+      "local-data.bank-source",
+      "local-data.final-summary",
+      "local-data.bank-stage-attribution"
+    ],
+    "read": "local-detail-20261118.md#bank-and-contour-derivation",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "native measured; 8,460 bank-stage points within 0.496 mm; final route/pad adaptations explicitly traced",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "local-detail.source-contour-refinement",
+    "title": "Nonlinear placed source shoreline edge error",
+    "summary": "All 172 baseline edge-depth failures are zero-depth source contour segments. Source-coordinate subdivision preserves the original mask and levels while improving their native chord approximation.",
+    "source_ids": [
+      "tbc-anniversary-client-69546"
+    ],
+    "media_ids": [
+      "local-data.shoreline-diagnostics",
+      "local-data.final-summary"
+    ],
+    "read": "local-detail-20261118.md#bank-and-contour-derivation",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "native measured; 26,139 liquid faces, zero dry centroids or edge-depth failures above 2 mm",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "local-detail.observer-seam-policy",
+    "title": "Measured source-fan seam-selective ground refinement",
+    "summary": "Seven passes, 0.20 m steep span, 1.2 m bank span and 0.12 m at source-fan seams within 0.04 cell. 2,700,085 ground faces; 13 hidden shore probes including three inside play. Production output exactly matches the selected trial.",
+    "source_ids": [
+      "tbc-anniversary-client-69546"
+    ],
+    "media_ids": [
+      "local-data.observer-profiles",
+      "local-data.observer-production",
+      "local-data.final-summary"
+    ],
+    "read": "local-detail-20261118.md#measured-observer-policy",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "35,196 native observations unchanged across render profiles; full CSV byte-identical to selected trial",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "local-detail.placed-building-frame",
+    "title": "Visible placed building envelopes, tilt and portal directions",
+    "summary": "Five original WMO visible envelopes use full MODF rotation, including Mine tilt, then the accepted nonlinear fit and current native physical frames. Transformed complete bounds agree with independent MODF bounds within 0.041 source units.",
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "local-format.noggit-wmo-placement",
+      "local-format.client-internals-placement"
+    ],
+    "media_ids": [
+      "local-data.placed-building-envelopes",
+      "local-data.placement-format-sources",
+      "local-format.noggit-WMOInstance",
+      "local-format.noggit-matrix_4x4",
+      "local-format.client-internals-models"
+    ],
+    "read": "local-detail-20261118.md#building-feasibility",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "matching-build static vertices and independent placement bounds; external format references are edition-qualified; live collision and source roof access unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "local-detail.compact-roof-details",
+    "title": "Source-supported compact Hall and Mill detail correction",
+    "summary": "Projecting shaped Hall eaves, articulated entry and side windows, rounded Mill dormer, open shaped ridge vent and low bay canopy retain the validated compact floors. Two new Mill edge posts require native route validation; no upper walkable room is invented.",
+    "source_ids": [
+      "tbc-anniversary-client-69546"
+    ],
+    "media_ids": [
+      "local-data.building-detail-fit",
+      "local-data.placed-building-envelopes",
+      "local-data.native-building-comparison"
+    ],
+    "read": "local-detail-20261118.md#compact-roof-details",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "eight focused native groups pass; independently reviewed final close/exterior/entry frames accepted; compact envelope residuals explicit",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "local-detail.mine-fixture-handedness",
+    "title": "Mine attachment-side correction from full placed source axes",
+    "summary": "Original positive model V projects to positive native room X. Correct the 34 mirrored Mine fixtures; preserve all 63 active non-particle identities and all 29 Forge placement records. Verify asymmetric passage circulation and grounding in the native runtime.",
+    "source_ids": [
+      "tbc-anniversary-client-69546"
+    ],
+    "media_ids": [
+      "local-data.fixture-fit",
+      "local-data.fixture-identities",
+      "local-data.placed-building-envelopes"
+    ],
+    "read": "local-detail-20261118.md#active-fixtures",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "independent source-axis and active identity proof; asymmetric native side regression, two-way routes and actual entry/rear views pass",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "local-detail.inferred-fall-limit",
+    "title": "Retained segmented waterfall curtains and dry ledges",
+    "summary": "Matched before/final fall views show dry bands at falls 5, 6 and 7 already present. Source-faithful dry-bank correction changes adjacent ledge exposure; original waterfall recipes and placements are byte-identical and no wet component was lost.",
+    "source_ids": [
+      "tbc-anniversary-client-69546"
+    ],
+    "media_ids": [
+      "local-data.falls-before-after"
+    ],
+    "read": "local-detail-20261118.md#remaining-presentation-limits",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "direct before/final native review plus unchanged recipe/placement hashes; continuous source flow and live collision remain unproved",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  }
+]

@@ -1,0 +1,1656 @@
+[
+  {
+    "id": "model.blacksmith01",
+    "title": "Blacksmith forge and interior",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_blacksmith01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 26,
+    "attachments_reported": 145,
+    "size_xyz_local": [
+      41.104,
+      38.699,
+      50.8537
+    ],
+    "bounds_min": [
+      -24.8322,
+      -14.2222,
+      -2.8129
+    ],
+    "bounds_max": [
+      16.2718,
+      24.4768,
+      48.0408
+    ],
+    "portal_count": 2,
+    "portals": [
+      {
+        "index": 0,
+        "vertex_count": 4,
+        "points_local": [
+          [
+            10.8273,
+            2.7506,
+            1.5113
+          ],
+          [
+            10.8572,
+            2.7506,
+            6.7287
+          ],
+          [
+            10.8842,
+            -2.6836,
+            6.7287
+          ],
+          [
+            10.8543,
+            -2.6836,
+            1.5113
+          ]
+        ],
+        "group_indices": [
+          0,
+          1
+        ],
+        "bounds_local": [
+          [
+            10.8273,
+            10.8842
+          ],
+          [
+            -2.6836,
+            2.7506
+          ],
+          [
+            1.5113,
+            6.7287
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "vertex_count": 4,
+        "points_local": [
+          [
+            -11.1398,
+            -0.8172,
+            1.7208
+          ],
+          [
+            -11.0997,
+            -0.8172,
+            6.7175
+          ],
+          [
+            -11.0635,
+            -5.6774,
+            6.7175
+          ],
+          [
+            -11.1036,
+            -5.6774,
+            1.7208
+          ]
+        ],
+        "group_indices": [
+          0,
+          1
+        ],
+        "bounds_local": [
+          [
+            -11.1398,
+            -11.0635
+          ],
+          [
+            -5.6774,
+            -0.8172
+          ],
+          [
+            1.7208,
+            6.7175
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_blacksmith01_000.wmo",
+        "index": 0,
+        "name": "Blacksmith_Interior",
+        "description": "",
+        "flags_hex": "0x03002805",
+        "indoor": true,
+        "vertices": 5151,
+        "triangles": 5963,
+        "portal_refs": 2,
+        "bounds_local": [
+          [
+            -11.8906,
+            10.9319
+          ],
+          [
+            -7.5033,
+            7.5413
+          ],
+          [
+            1.6314,
+            18.886
+          ]
+        ],
+        "bytes": 330914,
+        "sha256": "bbfa13798f50efbc9159d8aaa88508c93524eb3ad5a2f72ff0a8289b77c65ecd"
+      },
+      {
+        "filename": "8hu_pvp_arathibasinbg_blacksmith01_001.wmo",
+        "index": 1,
+        "name": "Blacksmith_Exterior",
+        "description": "",
+        "flags_hex": "0x0320080d",
+        "indoor": false,
+        "vertices": 19131,
+        "triangles": 23529,
+        "portal_refs": 2,
+        "bounds_local": [
+          [
+            -24.8322,
+            16.2718
+          ],
+          [
+            -14.2222,
+            24.4768
+          ],
+          [
+            -2.8129,
+            48.0408
+          ]
+        ],
+        "bytes": 1200034,
+        "sha256": "736c1df2381d8d0aad743add160e2b09e583baebc9ed75cfab839579f36a93be"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.blacksmith01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_blacksmith01.wmo",
+    "aliases": [
+      "blacksmith01",
+      "BS",
+      "smithy",
+      "forge",
+      "portal",
+      "door"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 14044,
+    "sha256": "ac4459b1a21f70d9322adccf10833f2a97fc31649c33e848d1e53c430ac73e31"
+  },
+  {
+    "id": "model.bridge01",
+    "title": "Smaller arched bridge model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_bridge01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 17,
+    "attachments_reported": 34,
+    "size_xyz_local": [
+      18.3151,
+      41.2138,
+      17.4188
+    ],
+    "bounds_min": [
+      -8.954,
+      -20.8072,
+      -9.6488
+    ],
+    "bounds_max": [
+      9.3612,
+      20.4066,
+      7.77
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_bridge01_000.wmo",
+        "index": 0,
+        "name": "Bridge",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 4959,
+        "triangles": 5292,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -8.954,
+            9.3612
+          ],
+          [
+            -20.8072,
+            20.4066
+          ],
+          [
+            -9.6488,
+            7.77
+          ]
+        ],
+        "bytes": 293662,
+        "sha256": "3d27dde52fbe8a149177c155dc8635e3795fb4f8c3cf6b8a8afdb312341d6cfb"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.bridge01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_bridge01.wmo",
+    "aliases": [
+      "bridge01",
+      "bridge",
+      "crossing",
+      "rail"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 4516,
+    "sha256": "a985393dc239419d75d4e1de056ebaae36d32452b1096061523a106fb45b0829"
+  },
+  {
+    "id": "model.bridge02",
+    "title": "Larger arched bridge model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_bridge02.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 22,
+    "attachments_reported": 37,
+    "size_xyz_local": [
+      23.0262,
+      51.4851,
+      19.7895
+    ],
+    "bounds_min": [
+      -11.5252,
+      -25.3806,
+      -9.6488
+    ],
+    "bounds_max": [
+      11.5011,
+      26.1044,
+      10.1408
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_bridge02_000.wmo",
+        "index": 0,
+        "name": "Bridge",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 11331,
+        "triangles": 11458,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -11.5252,
+            11.5011
+          ],
+          [
+            -25.3806,
+            26.1044
+          ],
+          [
+            -9.6488,
+            10.1408
+          ]
+        ],
+        "bytes": 655182,
+        "sha256": "1a42989067b3af75950efe40fce41aa636b8ecda1dbfb364386f83870981d09d"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.bridge02",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_bridge02.wmo",
+    "aliases": [
+      "bridge02",
+      "bridge",
+      "crossing",
+      "rail"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 5301,
+    "sha256": "74004cccecc64d800399104652d67ed45448ed524b0db27d8665ece28d9d15be"
+  },
+  {
+    "id": "model.collision",
+    "title": "Basin boundary collision model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_collision.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 1,
+    "attachments_reported": 3,
+    "size_xyz_local": [
+      802.3064,
+      881.7623,
+      282.9692
+    ],
+    "bounds_min": [
+      -395.1913,
+      -459.3779,
+      -36.5972
+    ],
+    "bounds_max": [
+      407.1151,
+      422.3844,
+      246.3719
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_collision_000.wmo",
+        "index": 0,
+        "name": "ab_col",
+        "description": "",
+        "flags_hex": "0x00000809",
+        "indoor": false,
+        "vertices": 1504,
+        "triangles": 824,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -395.1913,
+            407.1151
+          ],
+          [
+            -459.3779,
+            422.3844
+          ],
+          [
+            -36.5972,
+            246.3719
+          ]
+        ],
+        "bytes": 58554,
+        "sha256": "72644187fac248d3776eeeb73f83e5d020f2161056965ef83b97a2e28208bbd9"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.collision",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_collision.wmo",
+    "aliases": [
+      "collision",
+      "technical",
+      "collision",
+      "perimeter"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 754,
+    "sha256": "31647fbdd8d7dbb51d0a081c2bbac37852b6db205206d44ecb45b7f62c881c10"
+  },
+  {
+    "id": "model.farm01",
+    "title": "Farmhouse shell and indoor group",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_farm01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 31,
+    "attachments_reported": 87,
+    "size_xyz_local": [
+      19.5883,
+      19.2345,
+      47.3191
+    ],
+    "bounds_min": [
+      -9.525,
+      -10.7872,
+      1.8617
+    ],
+    "bounds_max": [
+      10.0633,
+      8.4473,
+      49.1808
+    ],
+    "portal_count": 1,
+    "portals": [
+      {
+        "index": 0,
+        "vertex_count": 4,
+        "points_local": [
+          [
+            -1.2643,
+            -6.8253,
+            8.4818
+          ],
+          [
+            -3.9048,
+            -6.8254,
+            8.4818
+          ],
+          [
+            -3.9048,
+            -6.8254,
+            4.3358
+          ],
+          [
+            -1.2643,
+            -6.8253,
+            4.3358
+          ]
+        ],
+        "group_indices": [
+          0,
+          1
+        ],
+        "bounds_local": [
+          [
+            -3.9048,
+            -1.2643
+          ],
+          [
+            -6.8254,
+            -6.8253
+          ],
+          [
+            4.3358,
+            8.4818
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_farm01_000.wmo",
+        "index": 0,
+        "name": "ex",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 9714,
+        "triangles": 10199,
+        "portal_refs": 1,
+        "bounds_local": [
+          [
+            -9.525,
+            10.0633
+          ],
+          [
+            -10.7872,
+            8.4473
+          ],
+          [
+            1.8617,
+            49.1808
+          ]
+        ],
+        "bytes": 561250,
+        "sha256": "7f3d7f38f2ef993b41d64e761063fc50c996e0be6db16d235f57e9d76e259e93"
+      },
+      {
+        "filename": "8hu_pvp_arathibasinbg_farm01_001.wmo",
+        "index": 1,
+        "name": "in",
+        "description": "",
+        "flags_hex": "0x03002805",
+        "indoor": true,
+        "vertices": 4239,
+        "triangles": 4604,
+        "portal_refs": 1,
+        "bounds_local": [
+          [
+            -6.7188,
+            7.2886
+          ],
+          [
+            -7.2456,
+            7.0081
+          ],
+          [
+            4.1797,
+            14.4468
+          ]
+        ],
+        "bytes": 269172,
+        "sha256": "6955125a2c05b44a1791612d2618deaa7fbc20a6cc1c514dc2e2a4d753f89760"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.farm01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_farm01.wmo",
+    "aliases": [
+      "farm01",
+      "farm",
+      "interior",
+      "house"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 10742,
+    "sha256": "d157c74b2122a33d61186aa5e52ce923b89d91c704e5e3e00b24a29d38991dae"
+  },
+  {
+    "id": "model.lumbermill01",
+    "title": "Lumber Mill open work bay model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_lumbermill01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 30,
+    "attachments_reported": 73,
+    "size_xyz_local": [
+      50.32,
+      41.3046,
+      114.9186
+    ],
+    "bounds_min": [
+      -35.2746,
+      -22.7542,
+      -0.5961
+    ],
+    "bounds_max": [
+      15.0454,
+      18.5504,
+      114.3225
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_lumbermill01_000.wmo",
+        "index": 0,
+        "name": "Lumbermill_Exterior",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 16713,
+        "triangles": 14824,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -35.2746,
+            15.0454
+          ],
+          [
+            -22.7542,
+            18.5504
+          ],
+          [
+            -0.5961,
+            114.3225
+          ]
+        ],
+        "bytes": 934298,
+        "sha256": "abad760ab589b2c931abef41e66d892121c42808d9d85d69432db4dc271df0c2"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.lumbermill01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_lumbermill01.wmo",
+    "aliases": [
+      "lumbermill01",
+      "LM",
+      "saw",
+      "mill",
+      "workshop",
+      "interior"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 9715,
+    "sha256": "1d903a8daea1eb89fa93c327b555371e063d1be4be88525458e498fd224ef9b3"
+  },
+  {
+    "id": "model.mine01",
+    "title": "Gold Mine headworks and rock interior",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_mine01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 18,
+    "attachments_reported": 34,
+    "size_xyz_local": [
+      27.4226,
+      31.5556,
+      23.8231
+    ],
+    "bounds_min": [
+      6.6212,
+      -10.922,
+      -3.9241
+    ],
+    "bounds_max": [
+      34.0438,
+      20.6336,
+      19.899
+    ],
+    "portal_count": 1,
+    "portals": [
+      {
+        "index": 0,
+        "vertex_count": 4,
+        "points_local": [
+          [
+            22.5169,
+            13.5763,
+            -2.3125
+          ],
+          [
+            22.5169,
+            13.5763,
+            9.518
+          ],
+          [
+            22.5169,
+            -4.004,
+            9.518
+          ],
+          [
+            22.5169,
+            -4.004,
+            -2.3125
+          ]
+        ],
+        "group_indices": [
+          0,
+          1
+        ],
+        "bounds_local": [
+          [
+            22.5169,
+            22.5169
+          ],
+          [
+            -4.004,
+            13.5763
+          ],
+          [
+            -2.3125,
+            9.518
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_mine01_000.wmo",
+        "index": 0,
+        "name": "ex",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 8711,
+        "triangles": 9662,
+        "portal_refs": 1,
+        "bounds_local": [
+          [
+            7.6325,
+            34.0438
+          ],
+          [
+            -10.922,
+            20.6336
+          ],
+          [
+            -3.8593,
+            19.899
+          ]
+        ],
+        "bytes": 521920,
+        "sha256": "8f241f0f1f88b8a3ac688c1fa6dffdd1ce9339eb5926ab8ecede2afa0f6b6d87"
+      },
+      {
+        "filename": "8hu_pvp_arathibasinbg_mine01_001.wmo",
+        "index": 1,
+        "name": "in",
+        "description": "",
+        "flags_hex": "0x03202805",
+        "indoor": true,
+        "vertices": 5188,
+        "triangles": 5886,
+        "portal_refs": 1,
+        "bounds_local": [
+          [
+            6.6212,
+            22.6551
+          ],
+          [
+            -9.1658,
+            18.9611
+          ],
+          [
+            -3.9241,
+            14.6099
+          ]
+        ],
+        "bytes": 341166,
+        "sha256": "614fc88b2883e0a43dbab138028f073b2ce51b30c0d64a6b215ab4ac16425d54"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.mine01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_mine01.wmo",
+    "aliases": [
+      "mine01",
+      "GM",
+      "mine",
+      "interior",
+      "cave",
+      "tunnel",
+      "portal"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 5569,
+    "sha256": "741dd73d361b9483e4561465b80abcb321b739b0f5bc5d2788dec37829198c6e"
+  },
+  {
+    "id": "model.shed01",
+    "title": "Farm-area utility shed model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_shed01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 10,
+    "attachments_reported": 5,
+    "size_xyz_local": [
+      7.039,
+      11.6925,
+      7.3809
+    ],
+    "bounds_min": [
+      -3.9685,
+      -5.7441,
+      -0.0466
+    ],
+    "bounds_max": [
+      3.0705,
+      5.9484,
+      7.3342
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_shed01_000.wmo",
+        "index": 0,
+        "name": "shed",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 1246,
+        "triangles": 1242,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -3.9685,
+            3.0705
+          ],
+          [
+            -5.7441,
+            5.9484
+          ],
+          [
+            -0.0466,
+            7.3342
+          ]
+        ],
+        "bytes": 74556,
+        "sha256": "fca75468651ad4863e6420cc5086c3192037c2d91a0e62385a062868cb6196af"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.shed01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_shed01.wmo",
+    "aliases": [
+      "shed01",
+      "shed",
+      "outbuilding",
+      "farm"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 2083,
+    "sha256": "a1ad132299a6dac364bd7c99afc06e5e432779b53003abd5c709aed21a9b123e"
+  },
+  {
+    "id": "model.silo01",
+    "title": "Farm silo model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_silo01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 16,
+    "attachments_reported": 29,
+    "size_xyz_local": [
+      12.3019,
+      17.7536,
+      41.1799
+    ],
+    "bounds_min": [
+      -6.2127,
+      -6.1279,
+      -2.8733
+    ],
+    "bounds_max": [
+      6.0893,
+      11.6257,
+      38.3067
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_silo01_000.wmo",
+        "index": 0,
+        "name": "silo",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 8066,
+        "triangles": 7687,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -6.2127,
+            6.0893
+          ],
+          [
+            -6.1279,
+            11.6257
+          ],
+          [
+            -2.8733,
+            38.3067
+          ]
+        ],
+        "bytes": 460060,
+        "sha256": "6fe2eb8f734981f2e7655adb1171191715b7e870fd496b6a1a290e2ffca96d61"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.silo01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_silo01.wmo",
+    "aliases": [
+      "silo01",
+      "silo",
+      "farm",
+      "tower"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 4681,
+    "sha256": "d82cceea095e5413105470254392df5fbac5d617ecef88fd5fb486896a522c2f"
+  },
+  {
+    "id": "model.stables01",
+    "title": "Stables shell and room mesh",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_stables01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 22,
+    "attachments_reported": 72,
+    "size_xyz_local": [
+      26.1498,
+      23.1959,
+      52.3862
+    ],
+    "bounds_min": [
+      -13.5646,
+      -11.0135,
+      -0.5073
+    ],
+    "bounds_max": [
+      12.5852,
+      12.1824,
+      51.8789
+    ],
+    "portal_count": 2,
+    "portals": [
+      {
+        "index": 0,
+        "vertex_count": 4,
+        "points_local": [
+          [
+            1.7416,
+            2.7048,
+            -0.4735
+          ],
+          [
+            1.7416,
+            2.7048,
+            4.7096
+          ],
+          [
+            1.7416,
+            -2.0826,
+            4.7096
+          ],
+          [
+            1.7416,
+            -2.0826,
+            -0.4735
+          ]
+        ],
+        "group_indices": [
+          0,
+          1
+        ],
+        "bounds_local": [
+          [
+            1.7416,
+            1.7416
+          ],
+          [
+            -2.0826,
+            2.7048
+          ],
+          [
+            -0.4735,
+            4.7096
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "vertex_count": 4,
+        "points_local": [
+          [
+            -0.5567,
+            8.7923,
+            6.0181
+          ],
+          [
+            -8.1345,
+            8.7923,
+            6.0181
+          ],
+          [
+            -8.1345,
+            8.7923,
+            -0.3962
+          ],
+          [
+            -0.5567,
+            8.7923,
+            -0.3962
+          ]
+        ],
+        "group_indices": [
+          0,
+          1
+        ],
+        "bounds_local": [
+          [
+            -8.1345,
+            -0.5567
+          ],
+          [
+            8.7923,
+            8.7923
+          ],
+          [
+            -0.3962,
+            6.0181
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_stables01_000.wmo",
+        "index": 0,
+        "name": "Stables_Exterior",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 5394,
+        "triangles": 5308,
+        "portal_refs": 2,
+        "bounds_local": [
+          [
+            -13.5646,
+            12.5852
+          ],
+          [
+            -11.0135,
+            12.1824
+          ],
+          [
+            -0.4633,
+            51.8789
+          ]
+        ],
+        "bytes": 318236,
+        "sha256": "2fb5558f64d01c8a00d51a177148688016400853740330a44488b599d0765526"
+      },
+      {
+        "filename": "8hu_pvp_arathibasinbg_stables01_001.wmo",
+        "index": 1,
+        "name": "Stables_Interior",
+        "description": "",
+        "flags_hex": "0x03002805",
+        "indoor": true,
+        "vertices": 4621,
+        "triangles": 4454,
+        "portal_refs": 2,
+        "bounds_local": [
+          [
+            -10.7302,
+            1.8114
+          ],
+          [
+            -8.3098,
+            8.9201
+          ],
+          [
+            -0.5073,
+            12.1443
+          ]
+        ],
+        "bytes": 293224,
+        "sha256": "c5c305d6391ea0fe95cb47b2a1888f83e1b98201f446a622cfae38c94fbc5055"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.stables01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_stables01.wmo",
+    "aliases": [
+      "stables01",
+      "ST",
+      "stable",
+      "interior",
+      "paddock"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 8865,
+    "sha256": "c33d36d9f39951ffe039f1434dc509b431cc21254635359c88ee74f1a13c2bf2"
+  },
+  {
+    "id": "model.townhall01",
+    "title": "Trollbane Hall model variant 01",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_townhall01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 38,
+    "attachments_reported": 130,
+    "size_xyz_local": [
+      74.5181,
+      72.6723,
+      121.0794
+    ],
+    "bounds_min": [
+      -62.2924,
+      -47.6064,
+      -8.2221
+    ],
+    "bounds_max": [
+      12.2258,
+      25.0659,
+      112.8574
+    ],
+    "portal_count": 1,
+    "portals": [
+      {
+        "index": 0,
+        "vertex_count": 4,
+        "points_local": [
+          [
+            -22.611,
+            -1.2799,
+            7.5595
+          ],
+          [
+            -22.6111,
+            -1.2799,
+            2.0566
+          ],
+          [
+            -22.6113,
+            -5.2165,
+            2.0566
+          ],
+          [
+            -22.6112,
+            -5.2165,
+            7.5595
+          ]
+        ],
+        "group_indices": [
+          0,
+          1
+        ],
+        "bounds_local": [
+          [
+            -22.6113,
+            -22.611
+          ],
+          [
+            -5.2165,
+            -1.2799
+          ],
+          [
+            2.0566,
+            7.5595
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_townhall01_000.wmo",
+        "index": 0,
+        "name": "TrollbaneHall_Exterior",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 44264,
+        "triangles": 46153,
+        "portal_refs": 1,
+        "bounds_local": [
+          [
+            -62.2924,
+            12.2258
+          ],
+          [
+            -47.6064,
+            25.0659
+          ],
+          [
+            -8.2221,
+            112.8574
+          ]
+        ],
+        "bytes": 2488342,
+        "sha256": "b34a565cd7e4c204311778a1211e0377d5ce80629b22b440d08905c89bab528e"
+      },
+      {
+        "filename": "8hu_pvp_arathibasinbg_townhall01_001.wmo",
+        "index": 1,
+        "name": "TrollbaneHall_Interior",
+        "description": "",
+        "flags_hex": "0x03002805",
+        "indoor": true,
+        "vertices": 2293,
+        "triangles": 2420,
+        "portal_refs": 1,
+        "bounds_local": [
+          [
+            -35.9496,
+            -22.611
+          ],
+          [
+            -7.7618,
+            1.268
+          ],
+          [
+            2.1866,
+            10.9645
+          ]
+        ],
+        "bytes": 145126,
+        "sha256": "1f41fa4d6404878cab64ab5ab6538dc37a406dc8bf9f13aa37877befd5137d70"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.townhall01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_townhall01.wmo",
+    "aliases": [
+      "townhall01",
+      "Alliance",
+      "hall interior",
+      "tower",
+      "connector"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 12750,
+    "sha256": "5fab34d46506d4319bcb55db3eff52e4913d788d5963a1ce90dac6b365986292"
+  },
+  {
+    "id": "model.townhall02",
+    "title": "Trollbane Hall model variant 02",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_townhall02.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 59,
+    "attachments_reported": 147,
+    "size_xyz_local": [
+      74.5135,
+      75.464,
+      121.0794
+    ],
+    "bounds_min": [
+      -62.2924,
+      -47.5599,
+      -8.2221
+    ],
+    "bounds_max": [
+      12.2211,
+      27.9041,
+      112.8574
+    ],
+    "portal_count": 1,
+    "portals": [
+      {
+        "index": 0,
+        "vertex_count": 4,
+        "points_local": [
+          [
+            -22.6524,
+            -6.0996,
+            8.5306
+          ],
+          [
+            -22.6524,
+            -0.443,
+            8.5306
+          ],
+          [
+            -22.6524,
+            -0.443,
+            2.2542
+          ],
+          [
+            -22.6524,
+            -6.0996,
+            2.2542
+          ]
+        ],
+        "group_indices": [
+          0,
+          1
+        ],
+        "bounds_local": [
+          [
+            -22.6524,
+            -22.6524
+          ],
+          [
+            -6.0996,
+            -0.443
+          ],
+          [
+            2.2542,
+            8.5306
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_townhall02_000.wmo",
+        "index": 0,
+        "name": "TrollbaneHall_Exterior",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 45561,
+        "triangles": 48071,
+        "portal_refs": 1,
+        "bounds_local": [
+          [
+            -62.2924,
+            12.2211
+          ],
+          [
+            -47.5599,
+            25.0659
+          ],
+          [
+            -8.2221,
+            112.8574
+          ]
+        ],
+        "bytes": 2566372,
+        "sha256": "d5de79cf6bd498db48285cd2d5039953a7c161186c8ed2b943e567531fefbdde"
+      },
+      {
+        "filename": "8hu_pvp_arathibasinbg_townhall02_001.wmo",
+        "index": 1,
+        "name": "TrollbaneHall_Interior",
+        "description": "",
+        "flags_hex": "0x03002805",
+        "indoor": true,
+        "vertices": 2285,
+        "triangles": 2420,
+        "portal_refs": 1,
+        "bounds_local": [
+          [
+            -35.9496,
+            -22.6111
+          ],
+          [
+            -7.7618,
+            1.268
+          ],
+          [
+            2.1866,
+            10.9645
+          ]
+        ],
+        "bytes": 144716,
+        "sha256": "4c501f2a38f764498083c3d1fc42d22669086ec36d7a75fb821121696294637f"
+      },
+      {
+        "filename": "8hu_pvp_arathibasinbg_townhall02_002.wmo",
+        "index": 2,
+        "name": "wallV0",
+        "description": "",
+        "flags_hex": "0x0320004d",
+        "indoor": false,
+        "vertices": 4091,
+        "triangles": 5808,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -47.7784,
+            -34.2294
+          ],
+          [
+            17.3662,
+            27.9041
+          ],
+          [
+            -5.1073,
+            8.0094
+          ]
+        ],
+        "bytes": 274560,
+        "sha256": "ca7c1532e3d2aabc848256a6cd8bba1daa386bee8fe95540933ede7c4e6f287a"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.townhall02",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_townhall02.wmo",
+    "aliases": [
+      "townhall02",
+      "Alliance",
+      "hall interior",
+      "tower",
+      "connector",
+      "wallV0"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 16255,
+    "sha256": "60ae5fc276506e879339ed75b0110c90483901c9be662dd80ea8a5af250e771e"
+  },
+  {
+    "id": "model.windmillbase01",
+    "title": "Farm windmill base model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibasinbg_windmillbase01.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 11,
+    "attachments_reported": 16,
+    "size_xyz_local": [
+      14.773,
+      14.7731,
+      35.4975
+    ],
+    "bounds_min": [
+      -6.9892,
+      -7.8757,
+      -0.6714
+    ],
+    "bounds_max": [
+      7.7838,
+      6.8974,
+      34.8261
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibasinbg_windmillbase01_000.wmo",
+        "index": 0,
+        "name": "windmill",
+        "description": "",
+        "flags_hex": "0x03000809",
+        "indoor": false,
+        "vertices": 7605,
+        "triangles": 7440,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -6.9892,
+            7.7838
+          ],
+          [
+            -7.8757,
+            6.8974
+          ],
+          [
+            -0.6714,
+            34.8261
+          ]
+        ],
+        "bytes": 439216,
+        "sha256": "75bb65d1f80b116db30517701ab251b06b06c1893d607688cdee01a0a4d63d2e"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.windmillbase01",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibasinbg_windmillbase01.wmo",
+    "aliases": [
+      "windmillbase01",
+      "farm",
+      "windmill",
+      "tower"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 3250,
+    "sha256": "5eee6d171d8dac45e74816fc782dde21d9017500875c74dde2ecc4eb31b95ec0"
+  },
+  {
+    "id": "model.alliancefence",
+    "title": "Alliance start fence model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8hu_pvp_arathibg_alliancefence.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 1,
+    "attachments_reported": 0,
+    "size_xyz_local": [
+      140.4174,
+      122.7555,
+      80.8152
+    ],
+    "bounds_min": [
+      -129.5182,
+      -99.759,
+      -7.0022
+    ],
+    "bounds_max": [
+      10.8992,
+      22.9965,
+      73.813
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8hu_pvp_arathibg_alliancefence_000.wmo",
+        "index": 0,
+        "name": "AllianceFence",
+        "description": "",
+        "flags_hex": "0x00000009",
+        "indoor": false,
+        "vertices": 33513,
+        "triangles": 26914,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -129.5182,
+            10.8992
+          ],
+          [
+            -99.759,
+            22.9965
+          ],
+          [
+            -7.0022,
+            73.813
+          ]
+        ],
+        "bytes": 1365906,
+        "sha256": "24ec49147a6dfe18568a72ef9f8e217d6a048b70cb6b66f8b5cc163a0d446639"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.alliancefence",
+    "file": "models/remaster-wmo/world/wmo/kultiras/human/8hu_pvp_arathibg_alliancefence.wmo",
+    "aliases": [
+      "alliancefence",
+      "Trollbane Hall",
+      "start gate",
+      "fence"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 502,
+    "sha256": "81fc63b580ae5f285abbdb611720a6d3e7c4d1e8c3984d7bcf89563ed0b397b0"
+  },
+  {
+    "id": "model.hordefence",
+    "title": "Horde start fence model",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "model_file": "8fk_pvp_arathibg_hordefence.wmo",
+    "scope": "8.1.5-style map object from a community WotLK conversion. Local geometry without map placement.",
+    "materials": 1,
+    "attachments_reported": 0,
+    "size_xyz_local": [
+      96.1175,
+      124.7163,
+      46.4579
+    ],
+    "bounds_min": [
+      -20.5165,
+      -17.2987,
+      -0.6275
+    ],
+    "bounds_max": [
+      75.6011,
+      107.4176,
+      45.8304
+    ],
+    "portal_count": 0,
+    "portals": [],
+    "groups": [
+      {
+        "filename": "8fk_pvp_arathibg_hordefence_000.wmo",
+        "index": 0,
+        "name": "HordeFence",
+        "description": "",
+        "flags_hex": "0x00000009",
+        "indoor": false,
+        "vertices": 28569,
+        "triangles": 22828,
+        "portal_refs": 0,
+        "bounds_local": [
+          [
+            -20.5165,
+            75.6011
+          ],
+          [
+            -17.2987,
+            107.4176
+          ],
+          [
+            -0.6275,
+            45.8304
+          ]
+        ],
+        "bytes": 1176070,
+        "sha256": "e0ecde9c76b5cde5e08103d6a4c2161f40c7aff8de9b25805bedfc8c3f948fd8"
+      }
+    ],
+    "source_ids": [
+      "wmo-archive",
+      "wmo-format"
+    ],
+    "media_id": "model-view.hordefence",
+    "file": "models/remaster-wmo/world/wmo/lorderon/buildings/tirisfalglade/brill/8fk_pvp_arathibg_hordefence.wmo",
+    "aliases": [
+      "hordefence",
+      "Defiler's Den",
+      "start gate",
+      "palisade",
+      "fence"
+    ],
+    "read": "coverage.md#what-the-selected-geometry-shows",
+    "bytes": 523,
+    "sha256": "d9a94dbf01d4890c9c578344c19b6b5d86e3f4dba513cfd13e5cc204476b4b64"
+  }
+]

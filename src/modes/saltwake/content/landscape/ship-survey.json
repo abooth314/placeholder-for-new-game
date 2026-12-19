@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/ship-survey.hpp",
+  "source_bytes": 1236,
+  "source_sha256": "c5fe281256c838b1fa95d313a0433f03a9f454ebde31be34ebf7cd7c3cea8a4a",
+  "attachment_bytes": 755,
+  "attachment_sha256": "da473687314e328436d9892fc7ab90ee8d56f5ded5ee7a0d5f977d48e184c105",
+  "tables": [
+    {
+      "id": "saltwake/ship-survey/alliance_route",
+      "element": "std::array<double,3>",
+      "rows": 14,
+      "scalar": 6,
+      "payload_bytes": 336,
+      "payload_sha256": "59ed653c430089a5258040034352d6c347aa3d2924163eabd55fd04aafeed830"
+    },
+    {
+      "id": "saltwake/ship-survey/horde_route",
+      "element": "std::array<double,3>",
+      "rows": 13,
+      "scalar": 6,
+      "payload_bytes": 312,
+      "payload_sha256": "d45b0b5560ae664e2e073116d756aa9743b385ca59320068ed35a8a9cf7247a7"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": []
+}

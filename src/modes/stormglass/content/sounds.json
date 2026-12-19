@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "sounds": [
+    {"id":"stormglass:countdown","duration":0.22,"frequency":354,"end_frequency":312,"noise":0.06,"tone":0.88,"gain":0.53,"priority":6},
+    {"id":"stormglass:start","duration":1.18,"frequency":143,"end_frequency":292,"noise":0.18,"tone":0.8,"gain":0.56,"priority":8,"damping":8},
+    {"id":"stormglass:shift","duration":0.45,"frequency":422,"end_frequency":278,"noise":0.1,"tone":0.77,"gain":0.5,"priority":5},
+    {"id":"stormglass:take","duration":0.51,"frequency":313,"end_frequency":625,"noise":0.08,"tone":0.91,"gain":0.48,"priority":6},
+    {"id":"stormglass:lift","duration":0.60,"frequency":471,"end_frequency":668,"noise":0.16,"tone":0.68,"gain":0.58,"priority":7},
+    {"id":"stormglass:drop","duration":0.40,"frequency":256,"end_frequency":92,"noise":0.39,"tone":0.61,"gain":0.54,"priority":7},
+    {"id":"stormglass:return","duration":0.49,"frequency":303,"end_frequency":388,"noise":0.15,"tone":0.84,"gain":0.50,"priority":7},
+    {"id":"stormglass:deliver","duration":0.95,"frequency":219,"end_frequency":652,"noise":0.13,"tone":0.88,"gain":0.63,"priority":9,"damping":9},
+    {"id":"stormglass:cache","duration":0.36,"frequency":639,"end_frequency":936,"noise":0.09,"tone":0.93,"gain":0.45,"priority":5},
+    {"id":"stormglass:victory","duration":1.48,"frequency":205,"end_frequency":419,"noise":0.12,"tone":0.9,"gain":0.62,"priority":9,"damping":7},
+    {"id":"stormglass:defeat","duration":1.29,"frequency":276,"end_frequency":94,"noise":0.17,"tone":0.72,"gain":0.54,"priority":9,"damping":8}
+  ]
+}

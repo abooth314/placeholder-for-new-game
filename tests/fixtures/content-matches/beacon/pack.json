@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "relay",
+  "dependencies": ["core"],
+  "replace": false,
+  "files": ["definitions.json"],
+  "sessions": [
+    {
+      "id": "relay:beacon",
+      "name": "Beacon Relay",
+      "description": "Secure the beacon and hold its signal. An independent pack match with an authored result program.",
+      "map": "relay:field",
+      "scenario": "relay:duel",
+      "rules": "relay:beacon",
+      "order": 1
+    }
+  ]
+}

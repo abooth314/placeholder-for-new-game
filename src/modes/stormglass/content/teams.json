@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "factions": [
+    {"id":"stormglass:aurora","name":"Aurora Ward","short":"Aurora","color":[0.25,0.50,0.94]},
+    {"id":"stormglass:cinder","name":"Cinder Accord","short":"Cinder","color":[0.88,0.22,0.23]}
+  ],
+  "scenarios": [
+    {"id":"stormglass:reach","factions":["stormglass:aurora","stormglass:cinder"],"starting_per_faction":0,
+     "relations":[[1,-1],[-1,1]]}
+  ]
+}

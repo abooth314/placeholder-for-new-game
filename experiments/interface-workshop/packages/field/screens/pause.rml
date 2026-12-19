@@ -1,0 +1,9 @@
+<div class="menu-stack">
+  <button id="resume" class="primary" data-action="resume">Resume</button>
+  <button data-action="navigate" data-value="deployment">Character and team</button>
+  <button data-action="navigate" data-value="teams">Team settings</button>
+  <button data-action="navigate" data-value="settings">Settings</button>
+  <button data-action="navigate" data-value="tactical">Tactical overview</button>
+  <button data-action="navigate" data-value="console">Developer console</button>
+  <button class="danger" data-action="leave">Return to title</button>
+</div>

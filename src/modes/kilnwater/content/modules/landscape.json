@@ -1,0 +1,19 @@
+{
+  "attachments": [
+    "landscape/furnishing_placements.lnd",
+    "landscape/prop_placements.lnd",
+    "landscape/structure_placements.lnd",
+    "landscape/survey_landcover.lnd",
+    "landscape/survey_terrain.lnd",
+    "landscape/controls-landform-cpp.lnd",
+    "landscape/controls-battlefield-hpp.lnd",
+    "landscape/generated-controls.lnd"
+  ],
+  "required_tables": [
+    "kilnwater/authored/battlefield/grave_facings",
+    "kilnwater/authored/battlefield/graves_source",
+    "kilnwater/authored/battlefield/start_facings",
+    "kilnwater/authored/battlefield/starts_source"
+  ],
+  "schema": 1
+}

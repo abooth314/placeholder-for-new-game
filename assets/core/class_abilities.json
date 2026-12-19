@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "abilities": [
+    {"id":"core:shield_bash","name":"Shield Bash","description":"Interrupt a nearby hostile's active wind-up.","kind":"shield-bash","cost":20,"cooldown":8,"range":2.7,"duration":0.55,"amount":8},
+    {"id":"core:intervene","name":"Intervene","description":"Move to clear footing beside an aimed ally and raise your shield.","kind":"intervene","cooldown":14,"range":7,"duration":1.05},
+    {"id":"core:rallying_cry","name":"Rallying Cry","description":"Restore stamina to nearby allies.","kind":"rallying-cry","cost":30,"cooldown":16,"radius":7,"amount":25},
+
+    {"id":"core:concussive_shot","name":"Concussive Shot","description":"Prime an arrow that slows its target on a body hit.","kind":"concussive-shot","cost":20,"cooldown":8,"range":24,"duration":2.5,"amount":8,"factor":0.55},
+    {"id":"core:disengage","name":"Disengage","description":"Leap backward to create distance.","kind":"disengage","cost":30,"cooldown":12,"range":4.5},
+    {"id":"core:camouflage","name":"Camouflage","description":"Conceal yourself after a quiet period. Attacking, sprinting, jumping or taking damage reveals you.","kind":"camouflage","cooldown":30,"duration":20},
+
+    {"id":"core:wound_poison","name":"Wound Poison","description":"Prime a blade hit that absorbs some of the target's healing.","kind":"wound-poison","cost":25,"cooldown":8,"range":2.4,"duration":4,"amount":14},
+    {"id":"core:shadowstep","name":"Shadowstep","description":"Move along a clear path to a nearby hostile's flank.","kind":"shadowstep","cost":40,"cooldown":12,"range":5.5},
+    {"id":"core:sap","name":"Sap","description":"Daze an unaware enemy until damage or expiry. Requires Sneak.","kind":"sap","cost":25,"cooldown":14,"range":2.2,"duration":2},
+
+    {"id":"core:consecration","name":"Consecration","description":"Damage nearby hostiles in pulses on the cast surface.","kind":"consecration","cost":20,"cooldown":13,"duration":4,"radius":3.7,"amount":6},
+    {"id":"core:blessing_of_sacrifice","name":"Blessing of Sacrifice","description":"Transfer a bounded share of an ally's damage.","kind":"blessing-of-sacrifice","cost":18,"cooldown":16,"range":8,"duration":5,"amount":26,"factor":0.30},
+    {"id":"core:word_of_glory","name":"Word of Glory","description":"Heal using a charge earned by striking your Judged target.","kind":"word-of-glory","cost":10,"cooldown":6,"range":3,"duration":5,"amount":16},
+
+    {"id":"core:renew","name":"Renew","description":"Heal an ally in pulses over time.","kind":"renew","cost":12,"cooldown":7,"range":15,"duration":5,"amount":4},
+    {"id":"core:prayer_of_mending","name":"Prayer of Mending","description":"Heal on health damage and pass remaining charges to a nearby ally.","kind":"prayer-of-mending","cost":22,"cooldown":12,"range":15,"duration":9,"radius":6,"amount":12,"charges":3},
+    {"id":"core:purify","name":"Purify","description":"Remove one harmful effect.","kind":"purify","cost":10,"cooldown":7,"range":15},
+
+    {"id":"core:frost_nova","name":"Frost Nova","description":"Stop nearby targets from moving or jumping.","kind":"frost-nova","cost":24,"cooldown":12,"duration":1.4,"radius":3.7},
+    {"id":"core:blink","name":"Blink","description":"Relocate along your aim to clear, supported footing.","kind":"blink","cost":21,"cooldown":12,"range":5.5},
+    {"id":"core:detonate_rune","name":"Detonate Rune","description":"Trigger the burst of an aimed, armed rune.","kind":"detonate-rune","cost":10,"cooldown":6,"range":16}
+  ]
+}

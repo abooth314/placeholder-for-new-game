@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "tuning": {
+    "ward.duration": 6,
+    "ward.recovery": 4,
+    "ward.recast": 8,
+    "ward.minimum_cost": 6,
+    "ward.cost_factor": 1.25,
+    "ward.health_factor": 1.25,
+    "ward.minimum_health": 1,
+    "ward.maximum_health": 60,
+    "aegis.health": 52,
+    "aegis.duration": 4,
+    "aegis.recovery": 2.6,
+    "aegis.reach": 3.5,
+    "aegis.mana": 24,
+    "judgment.range": 10,
+    "judgment.mana": 18,
+    "judgment.cooldown": 7,
+    "judgment.damage": 16,
+    "judgment.slow": 0.65,
+    "judgment.slow_duration": 3,
+    "rune.mana": 24,
+    "rune.range": 16,
+    "rune.arm_time": 0.7,
+    "rune.lifetime": 75,
+    "rune.trigger_radius": 3,
+    "rune.blast_radius": 4,
+    "rune.recovery": 3.4,
+    "rune.damage_factor": 1.55,
+    "rune.combat_hold": 3,
+    "stealth.speed": 0.75,
+    "stealth.opening_multiplier": 3,
+    "stealth.vision_range": 13.5,
+    "stealth.search_time": 3.2,
+    "stealth.call_range": 7,
+    "stealth.sight_multiplier": 0.3333333333333333,
+    "stealth.lost_sight_delay": 0.22,
+    "stealth.front_range": 5.5,
+    "stealth.contact_range": 1.35,
+    "stealth.warning_margin": 1.5,
+    "stealth.front_cosine": 0.26,
+    "stealth.finish_time": 3,
+    "stealth.cover_time": 1,
+    "stealth.reentry_time": 1.1,
+    "stealth.quiet_time": 3,
+    "pulse.minimum_cost": 8,
+    "pulse.cost_factor": 1.2,
+    "pulse.recovery": 3.4,
+    "pulse.stagger": 0.47
+  },
+  "armor_factors": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1.1,
+      1,
+      1.25,
+      0.85,
+      0.55
+    ],
+    [
+      1.25,
+      1.35,
+      0.8,
+      0.75,
+      0.55
+    ],
+    [
+      1,
+      0.85,
+      0.9,
+      1.15,
+      1.75
+    ],
+    [
+      1,
+      1,
+      0.9,
+      1.3,
+      0.6
+    ]
+  ],
+  "armor_sounds": [
+    "core:hit_flesh",
+    "core:hit_leather",
+    "core:hit_mail",
+    "core:hit_plate",
+    "core:hit_fortified"
+  ]
+}

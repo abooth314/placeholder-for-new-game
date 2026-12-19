@@ -1,0 +1,245 @@
+diff --git a/src/sim/world.hpp b/src/sim/world.hpp
+index db7b233..e2109b1 100644
+--- a/src/sim/world.hpp
++++ b/src/sim/world.hpp
+@@ -1,4 +1,5 @@
+ #pragma once
++#include "actor_controls.hpp"
+ #include "core/spawn_roster.hpp"
+ #include "modes/arena/match.hpp"
+ #include "ai/combat_sight.hpp"
+@@ -329,6 +330,12 @@ class World {
+     std::uint32_t epoch() const { return entities_.epoch(); }
+     std::uint64_t geometry_revision() const { return geometry_revision_; }
+     void step();
++    void set_actor_control_source(std::shared_ptr<ActorControlSource> source);
++    bool externally_controlled(Handle handle) const;
++    const ActorControls *actor_controls(Handle handle) const;
++    std::vector<ControllerObject> controller_objects(Handle handle) const;
++    bool use_controller_object(Handle handle, std::uint64_t id);
++    bool controller_ability_available(Handle handle, unsigned slot) const;
+     void set_fast_forward(bool enabled);
+     bool fast_forward() const { return fast_forward_; }
+     void start_combat_drill(CombatDrillOptions options);
+@@ -1249,5 +1256,9 @@ class World {
+     double respawn_at_ = 0;
+     std::optional<std::array<std::uint64_t, 2>> match_respawn_wave_;
+     bool match_respawn_enabled_ = true;
++    void prepare_actor_controls(Actor &actor);
++    void apply_actor_controls(Actor &actor);
++    std::shared_ptr<ActorControlSource> control_source_;
++    std::unordered_map<RefId, ActorControls> control_inputs_;
+ };
+ } // namespace curved
+diff --git a/src/sim/world.cpp b/src/sim/world.cpp
+index 58f074f..0454a40 100644
+--- a/src/sim/world.cpp
++++ b/src/sim/world.cpp
+@@ -855,6 +855,7 @@ void World::step() {
+         combat_drill_->step(*this);
+     events_.clear();
+     ++stats_.ticks;
++    control_inputs_.clear();
+     if (stats_.ticks % 60 == 0 && !combat_rewards_.empty())
+         std::erase_if(combat_rewards_, [&](const auto &entry) {
+             const auto &record = entry.second;
+@@ -978,6 +979,8 @@ void World::step() {
+                 a->manual_intent = false;
+                 a->move_goal = h.offset(a->position, 0, 0, .9, a->weapon.yaw);
+             }
++        } else if (externally_controlled(handle)) {
++            prepare_actor_controls(*a);
+         } else if (!ai || !a->ai) {
+             a->moving = false;
+             a->values.velocity = 0;
+@@ -1028,10 +1031,11 @@ void World::step() {
+         if (player_sprint && a->moving && a->sneaking)
+             reveal_sneak(*a, {});
+         const bool ai_sprint = a->controller == Controller::SquadAI && ai && a->ai &&
+-                               !combat_policy_owns(*a) &&
++                               !combat_policy_owns(*a) && !externally_controlled(handle) &&
+                                a->state == ActorState::Retreating && !a->blocked_at &&
+                                unit.radius < 1 && a->guard_raise < .10;
+-        const bool wants_sprint = (player_sprint || ai_sprint || policy_sprint) && !a->manual_intent && !a->sneaking &&
++        const bool scripted_sprint = actor_controls(handle) && actor_controls(handle)->sprint;
++        const bool wants_sprint = (player_sprint || ai_sprint || policy_sprint || scripted_sprint) && !a->manual_intent && !a->sneaking &&
+                                   a->weapon.phase == WeaponPhase::Idle && !a->action_disabled(time()) &&
+                                   !a->mount.traveling();
+         a->sprinting = wants_sprint && a->moving && !a->airborne && !a->water.swimming() &&
+@@ -1106,6 +1110,7 @@ void World::step() {
+             if (!a || a->role == ActorRole::Animal || a->vehicle)
+                 continue;
+             if (a->mount.traveling()) {
++                if (externally_controlled(handle)) apply_actor_controls(*a);
+                 if (combat && !a->action_disabled(time()) && combat_policy_owns(*a))
+                     apply_combat_action(*a);
+                 continue;
+@@ -1141,6 +1146,8 @@ void World::step() {
+                 if (!input_.cancelled && (input_.primary || input_.ability || buffered) &&
+                     attack(*a, input_.target, true))
+                     attack_buffer_until_ = 0;
++            } else if (externally_controlled(handle)) {
++                apply_actor_controls(*a);
+             } else if (policy_owned) {
+                 apply_combat_action(*a);
+             } else if (ai && a->ai) {
+diff --git a/src/sim/tactics.cpp b/src/sim/tactics.cpp
+index bc743ff..5611d17 100644
+--- a/src/sim/tactics.cpp
++++ b/src/sim/tactics.cpp
+@@ -28,6 +28,9 @@ bool World::sees_actor(h3::Vec observer, h3::Vec target) const {
+     return line_of_sight(space.offset(observer, 0, 1.55, 0), space.offset(target, 0, 1.23, 0));
+ }
+ void World::plan_squad(Squad &s) {
++    if (control_source_ && std::all_of(s.members.begin(), s.members.end(), [&](Handle h) {
++            return !inspect(h) || externally_controlled(h);
++        })) return;
+     const auto &h = terrain_.space();
+     h3::Vec sum{};
+     double hp = 0, max_hp = 0;
+@@ -195,6 +198,7 @@ void World::plan_squad(Squad &s) {
+         s.patrol_deadline = stats_.ticks + 450; // Resume the interrupted patrol after contact.
+ }
+ Handle World::nearest_target(const Actor &actor, bool support, double range, double minimum, bool adaptive_sight) {
++    if (externally_controlled(actor.handle)) return {};
+     const auto &h = terrain_.space();
+     const auto &unit = catalog_.units.at(actor.base);
+     const auto &attack = catalog_.attacks.at(unit.attack);
+@@ -377,7 +381,7 @@ void World::route(Actor &a, h3::Vec goal, bool defer_search, Handle pursuit) {
+         return best;
+     };
+     std::optional<h3::Vec> admitted;
+-    const bool exact_goal = a.manual_intent || autonomous_policy(a.handle);
++    const bool exact_goal = a.manual_intent || autonomous_policy(a.handle) || externally_controlled(a.handle);
+     if (exact_goal && supported(goal, radius) && static_clear(goal, radius))
+         admitted = goal;
+     else if (!exact_goal)
+@@ -595,6 +599,7 @@ bool World::apply_tactical_order(Handle handle, const TacticalOrder &order) {
+     return true;
+ }
+ void World::plan_actor(Actor &a) {
++    if (externally_controlled(a.handle)) return;
+     ScopedNativeTiming timer(stats_.cpu.planning);
+     if (autonomous_policy(a.handle)) {
+         // The learned slow goal and fast controls own autonomous movement.
+@@ -967,19 +972,20 @@ void World::plan_actor(Actor &a) {
+     }
+ }
+ void World::orient_actor(Actor &a) {
++    if (externally_controlled(a.handle) && !a.facing_requested) return;
+     const bool player = a.controller == Controller::Player;
+     if (!player && (!ai || !a.ai))
+         return;
+     const auto &h = terrain_.space();
+     const auto *target = inspect(a.target);
+-    const bool policy_aims = combat_policy_owns(a);
++    const bool policy_aims = combat_policy_owns(a) || externally_controlled(a.handle);
+     double desired = a.yaw;
+     std::optional<h3::Vec> toward;
+     if (!player && autonomous_policy(a.handle) && !a.combat_look)
+         desired = a.yaw;
+     else if (!player && a.combat_look)
+         desired = a.combat_look->yaw;
+-    else if (player && a.facing_requested)
++    else if ((player || externally_controlled(a.handle)) && a.facing_requested)
+         desired = a.facing_yaw;
+     else if (a.weapon.phase != WeaponPhase::Idle)
+         desired = a.weapon.yaw;
+diff --git a/src/sim/chat_tactics.cpp b/src/sim/chat_tactics.cpp
+index 3f21bd1..7940d17 100644
+--- a/src/sim/chat_tactics.cpp
++++ b/src/sim/chat_tactics.cpp
+@@ -108,7 +108,7 @@ void World::plan_team_chat(std::span<const Handle> actors) {
+     for (const auto body : actors) {
+         const auto *actor = inspect(body);
+         auto entry = chat_agents_.find(body.ref);
+-        if (!actor || entry == chat_agents_.end())
++        if (!actor || externally_controlled(body) || entry == chat_agents_.end())
+             continue;
+         auto &agent = entry->second;
+         const auto resume = [&] {
+diff --git a/src/sim/weapon_action.cpp b/src/sim/weapon_action.cpp
+index 4bd9666..1d2181e 100644
+--- a/src/sim/weapon_action.cpp
++++ b/src/sim/weapon_action.cpp
+@@ -483,7 +483,9 @@ bool World::advance_weapon(Actor &a) {
+         const bool quick = new_choice && phase == WeaponPhase::Draw && (choice->intent == combat_ai::Intent::Quick ||
+             (choice->autonomous && (choice->autonomous->pressed(combat_ai::AutoQuick) ||
+              choice->autonomous->weapon == static_cast<unsigned>(combat_ai::Intent::Quick))));
+-        const bool policy_release = new_choice && (quick || autonomous_release || choice->intent == combat_ai::Intent::Release);
++        const auto *scripted = actor_controls(a.handle);
++        const bool policy_release = (scripted && scripted->release) ||
++            (new_choice && (quick || autonomous_release || choice->intent == combat_ai::Intent::Release));
+         if (w.policy_aimed && (!a.facing_requested || (policy_holding && !policy_release && time() >= w.ready_at))) {
+             w = {};
+             return true;
+@@ -654,6 +656,10 @@ void World::update_guard(Actor &a) {
+     bool wants = false;
+     if (a.controller == Controller::Player)
+         wants = input_.secondary && !input_.cancelled;
++    else if (externally_controlled(a.handle)) {
++        const auto *input = actor_controls(a.handle);
++        wants = input && input->guard;
++    }
+     else if (combat_policy_owns(a)) {
+         const auto *choice = combat_choice(a);
+         wants = choice && (choice->autonomous ? choice->autonomous->pressed(combat_ai::AutoGuardButton)
+diff --git a/src/sim/weapon.hpp b/src/sim/weapon.hpp
+index fc0aa26..fd2752d 100644
+--- a/src/sim/weapon.hpp
++++ b/src/sim/weapon.hpp
+@@ -5,6 +5,8 @@
+ #include <numeric>
+ 
+ namespace curved {
++// Shared physical trajectory metadata, independent of controller policy.
++double ballistic_gravity(const AttackDef &attack);
+ enum class WeaponStyle { Blade, Bow, Siege, Staff, Focus };
+ inline WeaponStyle weapon_style(const UnitDef &unit, const AttackDef &attack) {
+     if (attack.mode == AttackMode::Melee || attack.mode == AttackMode::None)
+diff --git a/src/sim/combat.cpp b/src/sim/combat.cpp
+index e569f3b..f6b8e15 100644
+--- a/src/sim/combat.cpp
++++ b/src/sim/combat.cpp
+@@ -7,6 +7,11 @@
+ #include <cmath>
+ 
+ namespace curved {
++double ballistic_gravity(const AttackDef &attack) {
++    // Convert the authored bow arc at its reference reach into acceleration.
++    const double reference_time = attack.range / attack.flight_speed;
++    return 8 * std::max(.04, attack.range * attack.arc) / (reference_time * reference_time);
++}
+ double World::damage_absorb(Handle handle) const {
+     const auto *actor = inspect(handle);
+     return actor && actor->ward_active(time()) && relation(actor->ward_faction, actor->faction) == 1
+@@ -316,18 +321,14 @@ Projectile make_projectile(const h3::Space &h, const Actor &source, const Attack
+             attack.trajectory == Trajectory::Geodesic ? h.log(from, to) : h.log(base, h.ground(to))};
+ }
+ 
+-double arrow_gravity(const AttackDef &attack) {
+-    // Convert the authored bow arc at its reference reach into acceleration.
+-    const double reference_time = attack.range / attack.flight_speed;
+-    return 8 * std::max(.04, attack.range * attack.arc) / (reference_time * reference_time);
+-}
++
+ 
+ Projectile make_arrow(const h3::Space &h, const Actor &source, const AttackDef &attack,
+                       h3::Vec from, h3::Vec velocity, double power) {
+     const auto base = h.ground(from), up = h.up(from);
+     const double height = h.height(from), rise = h.dot(velocity, up);
+     const auto ground_velocity = h.transport(from, base, velocity - up * rise) * (1 / h.normal_scale(from));
+-    const double gravity = arrow_gravity(attack);
++    const double gravity = ballistic_gravity(attack);
+     // Leave headroom inside H3's finite coordinates. At either spherical
+     // normal pole the ground projection of an arc becomes undefined.
+     const double limit = std::max(std::abs(height), (h.spherical() ? 1.54 : 5.) * h.radius());
+@@ -1004,7 +1005,7 @@ bool World::fire_attack(Actor &a, Handle requested, bool aimed, bool planned_ai,
+     } else if (!siege && !atk.magical) {
+         const auto ground = h.ground(from);
+         const auto horizontal = h.transport(ground, from, h.log(ground, h.ground(to))) * h.normal_scale(from);
+-        const double height = h.height(to) - h.height(from), gravity = arrow_gravity(atk);
++        const double height = h.height(to) - h.height(from), gravity = ballistic_gravity(atk);
+         const double distance_squared = h.dot(horizontal, horizontal) + height * height;
+         const double b = speed * speed - gravity * height;
+         const double discriminant = b * b - gravity * gravity * distance_squared;

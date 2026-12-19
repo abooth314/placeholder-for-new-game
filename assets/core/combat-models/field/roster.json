@@ -1,0 +1,45 @@
+{
+  "format": 26,
+  "parameters_per_role": 87935,
+  "banks": [
+    {
+      "role": 0,
+      "seed": 386031,
+      "digest": "9180719991359160349"
+    },
+    {
+      "role": 1,
+      "seed": 387040,
+      "digest": "16813485558076766327"
+    },
+    {
+      "role": 2,
+      "seed": 388049,
+      "digest": "11205648053025538690"
+    },
+    {
+      "role": 3,
+      "seed": 389058,
+      "digest": "9645281048846128309"
+    },
+    {
+      "role": 5,
+      "seed": 391076,
+      "digest": "16629556206664421934"
+    },
+    {
+      "role": 6,
+      "seed": 392085,
+      "digest": "12521777964886304751"
+    }
+  ],
+  "sha256": {
+    "role-0.field": "20169b40b19b5ac3c07d37ac546f1564f16dbd9e886c8694cfb37513bafc8157",
+    "role-1.field": "f6eb21d61c0185ce672ed9d128a3817a79182b7a2b840de004ddef62b73043e5",
+    "role-2.field": "40b4b6edd4c11dd9f052989198bac44f3987e9d538423cc3f3413b94f96dbd56",
+    "role-3.field": "ae8ea9ef8590cc2c090e104208051e0f54050a98ad1622732ae9fb8858f0b764",
+    "role-5.field": "7eb95a1a7c11bcf428fc71fd919f95b1c811fc1fc599f3cf74e8f25c3428b617",
+    "role-6.field": "895c104e8968f09cdf9f5f0981a105def66144f113950cf99a6fb05ca0b39a27"
+  },
+  "roster": "2593199779800337271"
+}

@@ -1,0 +1,7 @@
+{
+  "schema":1,
+  "playlists":{"qualification:playlist":["qualification:crossing"]},
+  "tracks":[{"id":"qualification:crossing","title":"Crossing Steps","bpm":100,"steps_per_beat":4,"loop_steps":32,"gain":0.5,
+    "instruments":{"bell":{"wave":"bell","attack":0.01,"release":0.3,"decay":0.5}},
+    "notes":[[0,"bell",60,3,0.2,-0.3],[4,"bell",64,3,0.2,0.3],[8,"bell",67,3,0.2,-0.2],[12,"bell",72,4,0.2,0.2],[20,"bell",67,4,0.15,0],[26,"bell",64,4,0.15,0]]}]
+}

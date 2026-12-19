@@ -4,6 +4,9 @@
     {"name":"sdl","version":"3.4.18","archive":"SDL3-3.4.18.tar.gz","url":"https://github.com/libsdl-org/SDL/releases/download/release-3.4.18/SDL3-3.4.18.tar.gz","sha256":"9c75cf16330322c217dedd2e0609f1124f1b54b8633e763467b4684d0f4334a3","license":"Zlib"},
     {"name":"json","version":"3.12.0","archive":"json-3.12.0.tar.xz","url":"https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz","sha256":"42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa","license":"MIT"},
     {"name":"lua","version":"5.4.9","archive":"lua-5.4.9.tar.gz","url":"https://www.lua.org/ftp/lua-5.4.9.tar.gz","sha256":"2335b6c582a52654f94612bf10d2f4672805d05329aa6568b1d8cd9e5c6fb8e6","license":"MIT"},
-    {"name":"imgui","version":"1.92.5","archive":"imgui-1.92.5.tar.gz","url":"https://codeload.github.com/ocornut/imgui/tar.gz/refs/tags/v1.92.5","sha256":"0eb50fe9aeba1a51f96b5843c7f630a32ed2e9362d693c61b87e4fa870cf826d","license":"MIT"}
+    {"name":"imgui","version":"1.92.5","archive":"imgui-1.92.5.tar.gz","url":"https://codeload.github.com/ocornut/imgui/tar.gz/refs/tags/v1.92.5","sha256":"0eb50fe9aeba1a51f96b5843c7f630a32ed2e9362d693c61b87e4fa870cf826d","license":"MIT"},
+    {"name":"freetype","version":"2.14.1","archive":"freetype-2.14.1.tar.gz","url":"https://codeload.github.com/freetype/freetype/tar.gz/refs/tags/VER-2-14-1","sha256":"44bd69d1f0750603410cfd4f26f1c5523c5a3a087a2dfa8639b757dc7c6677be","license":"FTL"},
+    {"name":"rmlui","version":"6.3","archive":"rmlui-6.3.tar.gz","url":"https://codeload.github.com/mikke89/RmlUi/tar.gz/refs/tags/6.3","sha256":"d977298bb6147610e5984d5db85ddf284020d655a8713913f6982074f1dbdede","license":"MIT"},
+    {"name":"nanosvg","version":"239e102","archive":"nanosvg-239e102.tar.gz","url":"https://codeload.github.com/memononen/nanosvg/tar.gz/239e102ec2c691f2902e20ace2ed36ee4a35cfe6","sha256":"2bc68bdb518d7800252042e5cad50a0ab321596f0cbf49ef2a752926329063d2","license":"Zlib"}
   ]
 }

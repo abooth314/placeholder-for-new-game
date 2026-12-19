@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "policies": [
+    {
+      "id": "stormglass:scripted",
+      "label": "Stormglass tactics",
+      "source": "bots/tactical.lua",
+      "parameters": {
+        "retreat_health": 0.28,
+        "resume_health": 0.65,
+        "retreat_strength_ratio": 0.58,
+        "finish_bonus": 0.8,
+        "target_memory_bonus": 0.2,
+        "preferred_range_fraction": 0.72,
+        "patient_threshold": 0.96,
+        "mount_distance": 24,
+        "mount_health": 0.5,
+        "secondary_range": 10,
+        "patrol_radius": 12,
+        "travel_decision_ticks": 4
+      }
+    }
+  ],
+  "bindings": {
+    "factions": {
+      "stormglass:aurora": "stormglass:scripted",
+      "stormglass:cinder": "stormglass:scripted"
+    }
+  }
+}

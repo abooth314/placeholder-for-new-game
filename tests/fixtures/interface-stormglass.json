@@ -1,0 +1,124 @@
+{
+  "capabilities": [],
+  "phase": 2,
+  "map": false,
+  "menu": false,
+  "teams": [
+    {
+      "name": "West",
+      "label": "West",
+      "color": [
+        0.2,
+        0.6,
+        0.4
+      ],
+      "score": 60,
+      "bases": 2,
+      "start": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "name": "East",
+      "label": "East",
+      "color": [
+        0.8,
+        0.3,
+        0.2
+      ],
+      "score": 40,
+      "bases": 1,
+      "start": [
+        0.8,
+        0.8
+      ]
+    }
+  ],
+  "courts": [
+    {
+      "name": "Court",
+      "owner": 0,
+      "contested": false,
+      "population": [
+        2,
+        1
+      ],
+      "control": 0.4,
+      "pos": [
+        0.2,
+        0.4
+      ]
+    },
+    {
+      "name": "Ruins",
+      "owner": 1,
+      "contested": true,
+      "population": [
+        2,
+        1
+      ],
+      "control": 0.4,
+      "pos": [
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "name": "Archive",
+      "owner": 0,
+      "contested": false,
+      "population": [
+        2,
+        1
+      ],
+      "control": 0.4,
+      "pos": [
+        0.6000000000000001,
+        0.4
+      ]
+    },
+    {
+      "name": "Tower",
+      "owner": 1,
+      "contested": false,
+      "population": [
+        2,
+        1
+      ],
+      "control": 0.4,
+      "pos": [
+        0.8,
+        0.4
+      ]
+    }
+  ],
+  "supplies": [
+    {
+      "pos": [
+        0.5,
+        0.4
+      ],
+      "name": "Renewal"
+    }
+  ],
+  "aspect": 0.72,
+  "target": 1500,
+  "winner": -1,
+  "flag": {
+    "state": 1,
+    "team": 0,
+    "pos": [
+      0.5,
+      0.5
+    ]
+  },
+  "nearby": 0,
+  "channel": 0.6,
+  "action": 2,
+  "waiting": false,
+  "countdown": 0,
+  "respawn": 0,
+  "activate": "E",
+  "notice": "West controls the Court"
+}

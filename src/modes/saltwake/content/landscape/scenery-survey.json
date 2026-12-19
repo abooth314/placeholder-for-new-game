@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/scenery-survey.hpp",
+  "source_bytes": 98198,
+  "source_sha256": "f1b59951fcf4e9b71017b23f214e7e298df3be3914ede3704ac38faa8101ca83",
+  "attachment_bytes": 93553,
+  "attachment_sha256": "43913f86b56e68513a64a012f8525068fbee9ecff19f215333dd4ebde6291cf5",
+  "tables": [
+    {
+      "id": "saltwake/scenery-survey/scenery",
+      "element": "Scenery",
+      "rows": 1135,
+      "scalar": 0,
+      "payload_bytes": 93502,
+      "payload_sha256": "9e1127343d03feb8ac176e046e959cf87b91ae30f679b0a5e5efa7aa5982ac18"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Source-derived numeric anchors; procedural families are project-authored."
+    }
+  ]
+}

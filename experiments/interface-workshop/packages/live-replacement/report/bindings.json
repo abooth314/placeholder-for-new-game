@@ -1,0 +1,96 @@
+{
+  "controls": {
+    "feedbackCard": "replacement-feedbackCard",
+    "feedbackCloseButton": "replacement-feedbackCloseButton",
+    "feedbackHeading": "replacement-feedbackHeading",
+    "feedbackContextLine": "replacement-feedbackContextLine",
+    "feedbackWorkspace": "replacement-feedbackWorkspace",
+    "feedbackKindBug": "replacement-feedbackKindBug",
+    "feedbackKindSuggestion": "replacement-feedbackKindSuggestion",
+    "feedbackTitleCounter": "replacement-feedbackTitleCounter",
+    "feedbackTitle": "replacement-feedbackTitle",
+    "feedbackTitleStatus": "replacement-feedbackTitleStatus",
+    "feedbackDescriptionCounter": "replacement-feedbackDescriptionCounter",
+    "feedbackDescription": "replacement-feedbackDescription",
+    "feedbackDescriptionStatus": "replacement-feedbackDescriptionStatus",
+    "feedbackRecentSignal": "replacement-feedbackRecentSignal",
+    "feedbackRecentSignalText": "replacement-feedbackRecentSignalText",
+    "feedbackScreenshotOption": "replacement-feedbackScreenshotOption",
+    "feedbackIncludeScreenshot": "replacement-feedbackIncludeScreenshot",
+    "feedbackScreenshotNote": "replacement-feedbackScreenshotNote",
+    "feedbackDiagnosticsOption": "replacement-feedbackDiagnosticsOption",
+    "feedbackIncludeDiagnostics": "replacement-feedbackIncludeDiagnostics",
+    "feedbackDiagnosticsNote": "replacement-feedbackDiagnosticsNote",
+    "feedbackValidation": "replacement-feedbackValidation",
+    "feedbackScreenshotMeta": "replacement-feedbackScreenshotMeta",
+    "feedbackPreviewFrame": "replacement-feedbackPreviewFrame",
+    "feedbackScreenshotPreview": "replacement-feedbackScreenshotPreview",
+    "feedbackScreenshotPlaceholder": "replacement-feedbackScreenshotPlaceholder",
+    "feedbackPlaceholderTitle": "replacement-feedbackPlaceholderTitle",
+    "feedbackPlaceholderNote": "replacement-feedbackPlaceholderNote",
+    "feedbackInboxState": "replacement-feedbackInboxState",
+    "feedbackHint": "replacement-feedbackHint",
+    "feedbackCancel": "replacement-feedbackCancel",
+    "feedbackSubmit": "replacement-feedbackSubmit",
+    "feedbackSubmitLabel": "replacement-feedbackSubmitLabel",
+    "feedbackKeyboard": "replacement-feedbackKeyboard",
+    "feedbackKeyboardTitle": "replacement-feedbackKeyboardTitle",
+    "feedbackKeyboardPreview": "replacement-feedbackKeyboardPreview",
+    "feedbackKeyboardKeys": "replacement-feedbackKeyboardKeys",
+    "feedback-key-shift": "replacement-feedback-key-shift",
+    "feedback-key-left": "replacement-feedback-key-left",
+    "feedback-key-right": "replacement-feedback-key-right",
+    "feedback-key-space": "replacement-feedback-key-space",
+    "feedback-key-delete": "replacement-feedback-key-delete",
+    "feedback-key-newline": "replacement-feedback-key-newline",
+    "feedback-key-done": "replacement-feedback-key-done",
+    "feedbackKeyboardHint": "replacement-feedbackKeyboardHint",
+    "feedbackSavedNotice": "replacement-feedbackSavedNotice",
+    "feedbackSavedHeading": "replacement-feedbackSavedHeading",
+    "feedbackSavedThanks": "replacement-feedbackSavedThanks"
+  },
+  "navigation": [
+    "feedbackKindBug",
+    "feedbackKindSuggestion",
+    "feedbackTitle",
+    "feedbackDescription",
+    "feedbackIncludeScreenshot",
+    "feedbackIncludeDiagnostics",
+    "feedbackCancel",
+    "feedbackSubmit",
+    "feedbackCloseButton"
+  ],
+  "keyboard_actions": [
+    "feedback-key-shift",
+    "feedback-key-left",
+    "feedback-key-right",
+    "feedback-key-space",
+    "feedback-key-delete",
+    "feedback-key-newline",
+    "feedback-key-done"
+  ],
+  "keyboard_letters": "abcdefghijklmnopqrstuvwxyz0123456789.,?!",
+  "actions": {
+    "feedbackCancel": {
+      "type": "dismiss"
+    },
+    "feedbackCloseButton": {
+      "type": "dismiss"
+    },
+    "feedbackSubmit": {
+      "type": "save"
+    },
+    "feedbackKindBug": {
+      "type": "kind",
+      "value": 0
+    },
+    "feedbackKindSuggestion": {
+      "type": "kind",
+      "value": 1
+    }
+  },
+  "attachments": {
+    "feedbackIncludeScreenshot": "screenshot",
+    "feedbackIncludeDiagnostics": "diagnostics"
+  }
+}

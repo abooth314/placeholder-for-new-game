@@ -1,0 +1,9 @@
+<rml><head><title>Field interface preview</title><style>{{style}}</style></head>
+<body>
+  <div id="preview-strip"><span>ISOLATED INTERFACE PREVIEW</span><span class="strip-right">F5 Reload files</span></div>
+  <div id="frame">
+    <div id="masthead"><div class="overline">ASTERHALLOW GAMES</div><h1 id="page-title">Battle sandbox</h1><div id="page-caption" class="muted">Procedural battlefields · native curved worlds</div></div>
+    <div id="content"></div>
+    <div id="footer"><button id="back" data-action="back">Back</button><div id="status" role="status"></div><div id="input-hint" class="muted">Tab / arrows · Enter select · Escape back</div></div>
+  </div>
+</body></rml>

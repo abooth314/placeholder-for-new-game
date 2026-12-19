@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "definitions": [
+    {
+      "id": "stormglass:reach",
+      "name": "Stormglass Reach",
+      "capabilities": [
+        "control",
+        "flags",
+        "respawn"
+      ],
+      "numbers": {
+        "target": 1500,
+        "resource_period": 60,
+        "preparation": 450,
+        "resurrection_wave": 750,
+        "pickup": 90,
+        "retry": 18,
+        "auto_return": 450,
+        "delivery_reset": 240,
+        "capture_radius": 12.5,
+        "capture_height": 3.1,
+        "seconds_to_capture": 11,
+        "population_cap": 4,
+        "abandoned_decay_seconds": 28,
+        "interact_radius": 3,
+        "delivery_radius": 3.9,
+        "channel_drift": 0.42,
+        "supply_radius": 1.45,
+        "runner_slots": 3,
+        "raider_slot": 10,
+        "wing_period_ticks": 1800,
+        "raid_depth": -20,
+        "goal_spread": 3.8,
+        "signal_spread": 1.65,
+        "carrying_contact": 0.5,
+        "central_contact": 7
+      },
+      "labels": {
+        "score": "Resources",
+        "signal": "Central signal",
+        "result": "wins Stormglass Reach!",
+        "site_0": "Lumen Archive",
+        "site_1": "Shattercourt",
+        "site_2": "Copperwake",
+        "site_3": "Saffron Spire"
+      },
+      "tables": {
+        "resources": [
+          0,
+          2,
+          3,
+          4,
+          10
+        ],
+        "delivery": [
+          0,
+          75,
+          85,
+          100,
+          500
+        ],
+        "starting_roles": [
+          5,
+          3,
+          0,
+          2,
+          1,
+          4,
+          0,
+          1,
+          2,
+          5,
+          3,
+          4,
+          0,
+          2,
+          1
+        ],
+        "pickup_cooldowns": [
+          1350,
+          1050,
+          1650
+        ]
+      },
+      "pickups": [
+        {
+          "id": "swiftness",
+          "duration_ticks": 270,
+          "modifiers": [
+            {
+              "source": "stormglass:swiftness",
+              "value": "movement.max_speed",
+              "multiplier": 1.5
+            }
+          ]
+        },
+        {
+          "id": "renewal",
+          "restore_fraction": [
+            0.4,
+            0.35,
+            0.55
+          ]
+        },
+        {
+          "id": "fury",
+          "duration_ticks": 660,
+          "modifiers": [
+            {
+              "source": "stormglass:fury",
+              "value": "combat.damage_multiplier",
+              "multiplier": 1.24
+            }
+          ]
+        }
+      ],
+      "script": "matches/rules.lua"
+    }
+  ]
+}

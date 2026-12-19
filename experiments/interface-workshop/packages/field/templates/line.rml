@@ -1,0 +1,1 @@
+<div class="line"><span class="sender">{{sender}} </span>{{text}}</div>

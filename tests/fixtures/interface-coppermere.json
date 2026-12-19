@@ -1,0 +1,19 @@
+{
+  "capabilities": [], "phase": 2, "scores": false, "map": false, "paused": false, "controller": false,
+  "player_team": 0, "cap": 2000, "winner": -1, "countdown": 0, "channel_fraction": 0.6, "channel": 1, "nearby": null,
+  "respawn": 0, "waiting": false, "buffs": [12, 0, 20], "actor": true, "area": "Blacksmith",
+  "bindings": {"atlas": "Tab", "activate": "E"}, "reading": null,
+  "tally": {"assaults": 2, "defenses": 1, "deaths": 3, "pickups": 4},
+  "teams": [
+    {"name": "The Iron Watch", "color": [0.18,0.48,0.86], "resources": 1350, "bases": 2, "most_bases": 3, "kills": 17, "honor": 4, "reputation": 100, "marks": 0},
+    {"name": "The Ashen Company", "color": [0.85,0.2,0.14], "resources": 900, "bases": 2, "most_bases": 3, "kills": 15, "honor": 3, "reputation": 80, "marks": 0}
+  ],
+  "sites": [
+    {"id": 0, "name": "Stables", "owner": 0, "attacker": -1, "seconds": 0, "map": [0.25,0.2]},
+    {"id": 1, "name": "Blacksmith", "owner": 1, "attacker": 0, "seconds": 25, "map": [0.5,0.5], "pickup": {"name": "Swiftness", "pos": [0.55,0.51]}},
+    {"id": 2, "name": "Farm", "owner": 1, "attacker": -1, "seconds": 0, "map": [0.75,0.8]},
+    {"id": 3, "name": "Lumber Mill", "owner": 0, "attacker": -1, "seconds": 0, "map": [0.2,0.65]},
+    {"id": 4, "name": "Gold Mine", "owner": 1, "attacker": -1, "seconds": 0, "map": [0.8,0.25]}
+  ],
+  "notices": [{"message": "The Iron Watch is assaulting Blacksmith", "team": 0}], "labels": []
+}

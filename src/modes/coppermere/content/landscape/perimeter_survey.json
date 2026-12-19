@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "source": "src/modes/coppermere/perimeter_survey.inc",
+  "source_bytes": 334596,
+  "source_sha256": "23f4b12fe0e962897d511153682c11e1be6ea477dab62993396b4041ab2668b8",
+  "attachment_bytes": 124707,
+  "attachment_sha256": "e10d200693509256e5bf986e5bd7fa59faf16071293b6ca1a66677ec51cc6931",
+  "tables": [
+    {
+      "id": "coppermere/perimeter_survey/outer_heights",
+      "element": "std::array<std::int16_t,outer_columns>",
+      "rows": 203,
+      "scalar": 3,
+      "payload_bytes": 124642,
+      "payload_sha256": "b5ad1f5b5ea6281436d00b173dba08bc8448d9bc2a778b83f8efa3c7d92e7098"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Original 2.5.6.69546 ADT fans, resampled in the existing L=256 Fermi authoring chart."
+    },
+    {
+      "line": 2,
+      "note": "Only the outer terrain band consumes this table. Decimetre normal heights."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "maps": [
+    {
+      "id": "arena:combat",
+      "name": "Combat Arena",
+      "description": "Five kingdoms meet on a compact field. A cottage, forge and stone barricades break up the open ground.",
+      "radius": 40,
+      "relief": 1.8,
+      "rolling_hills": true,
+      "generate_scenery": false,
+      "grass": [0.37, 0.51, 0.24],
+      "water": [0.15, 0.43, 0.59],
+      "buildings": [
+        {"visual":"core:house","name":"Cottage","site":[-11,-10],"yaw":0.82,"pad_radius":8},
+        {"visual":"core:river_forge","name":"Forge","site":[21,5],"yaw":-1.8,"pad_radius":9},
+        {"visual":"arena:stone_barricade","name":"Stone barricade","site":[4,-9],"yaw":0.12,"pad_radius":8}
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "arena:stone_barricade",
+      "material": "paving",
+      "parts": [
+        {"primitive":"box","center":[-2.65,0.94,-1.35],"size":[4.1,2.1,0.86],"color":[0.52,0.50,0.43],"finish":"masonry","solid":true,"walkable":true},
+        {"primitive":"box","center":[-2.65,2.05,-1.35],"size":[4.22,0.13,1.02],"color":[0.59,0.57,0.48],"finish":"masonry"},
+        {"primitive":"box","center":[2.38,0.59,1.12],"size":[3.7,1.4,0.91],"color":[0.48,0.47,0.40],"finish":"masonry","solid":true,"walkable":true},
+        {"primitive":"box","center":[2.38,1.35,1.12],"size":[3.81,0.13,1.08],"color":[0.56,0.54,0.46],"finish":"masonry"}
+      ]
+    }
+  ]
+}

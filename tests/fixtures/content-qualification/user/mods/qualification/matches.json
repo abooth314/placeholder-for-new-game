@@ -1,0 +1,12 @@
+{
+  "schema":1,
+  "definitions":[
+    {"id":"qualification:rules","name":"Crossing Control","capabilities":["control","respawn"],
+     "control":{"teams":2,"sites":1,"cap":12,"channel_ticks":6,"claim_ticks":30,"income_period_ticks":30,"award_order":"capture_then_income","income_clock":"periodic","income":[0,4],"limit_ticks":300},
+     "preparation_ticks":0,"wave_ticks":60,"order_ticks":15,
+     "labels":{"score":"Crossing progress","objective":"The Crossing"},
+     "numbers":{"population":2},
+     "objectives":[{"id":"crossing","label":"The Crossing","kind":"control","point":[0,4],"radius":4}],
+     "script":"match.lua"}
+  ]
+}

@@ -1,0 +1,8 @@
+target_sources(curved_domain PRIVATE src/content/visuals_content.cpp src/content/visual_scalar.cpp src/content/visual_icon.cpp)
+if(TARGET curved_presentation)
+  target_sources(curved_presentation PRIVATE src/view/spell_art.cpp)
+  add_executable(curved_visual_content_tests tests/visual_content_tests.cpp)
+  target_link_libraries(curved_visual_content_tests PRIVATE curved_presentation)
+  add_test(NAME visual_content COMMAND curved_visual_content_tests "${CMAKE_SOURCE_DIR}")
+  set_tests_properties(visual_content PROPERTIES TIMEOUT 45)
+endif()

@@ -1,0 +1,8 @@
+<div class="menu-stack">
+  <button id="title-battlefields" class="primary" data-action="navigate" data-value="battlefields">Battlefields</button>
+  <button id="title-training" data-action="navigate" data-value="training">Autonomous training</button>
+  <button id="title-lobby" data-action="navigate" data-value="lobby">LAN Lobby</button>
+  <button id="title-settings" data-action="navigate" data-value="settings">Settings</button>
+  <button id="title-guide" data-action="navigate" data-value="help">Field guide</button>
+  <button id="title-feedback" data-action="navigate" data-value="feedback">Send feedback</button>
+</div>

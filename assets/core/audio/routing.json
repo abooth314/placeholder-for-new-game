@@ -1,0 +1,1097 @@
+{
+  "schema": 1,
+  "abilities": [
+    {
+      "id": "core:shield_bash",
+      "cast": "ability-shield-bash-cast",
+      "impact": "ability-shield-bash-impact"
+    },
+    {
+      "id": "core:intervene",
+      "cast": "ability-intervene-cast",
+      "impact": "ability-intervene-impact"
+    },
+    {
+      "id": "core:rallying_cry",
+      "cast": "ability-rallying-cry-cast",
+      "impact": "ability-rallying-cry-impact"
+    },
+    {
+      "id": "core:concussive_shot",
+      "cast": "ability-concussive-shot-cast",
+      "impact": "ability-concussive-shot-impact"
+    },
+    {
+      "id": "core:disengage",
+      "cast": "ability-disengage-cast",
+      "impact": "ability-disengage-impact"
+    },
+    {
+      "id": "core:camouflage",
+      "cast": "ability-camouflage-cast",
+      "impact": "ability-camouflage-impact"
+    },
+    {
+      "id": "core:wound_poison",
+      "cast": "ability-wound-poison-cast",
+      "impact": "ability-wound-poison-impact"
+    },
+    {
+      "id": "core:shadowstep",
+      "cast": "ability-shadowstep-cast",
+      "impact": "ability-shadowstep-impact"
+    },
+    {
+      "id": "core:sap",
+      "cast": "ability-sap-cast",
+      "impact": "ability-sap-impact"
+    },
+    {
+      "id": "core:consecration",
+      "cast": "ability-consecration-cast",
+      "impact": "ability-consecration-impact"
+    },
+    {
+      "id": "core:blessing_of_sacrifice",
+      "cast": "ability-blessing-of-sacrifice-cast",
+      "impact": "ability-blessing-of-sacrifice-impact"
+    },
+    {
+      "id": "core:word_of_glory",
+      "cast": "ability-word-of-glory-cast",
+      "impact": "ability-word-of-glory-impact"
+    },
+    {
+      "id": "core:renew",
+      "cast": "ability-renew-cast",
+      "impact": "ability-renew-impact"
+    },
+    {
+      "id": "core:prayer_of_mending",
+      "cast": "ability-prayer-of-mending-cast",
+      "impact": "ability-prayer-of-mending-impact"
+    },
+    {
+      "id": "core:purify",
+      "cast": "ability-purify-cast",
+      "impact": "ability-purify-impact"
+    },
+    {
+      "id": "core:frost_nova",
+      "cast": "ability-frost-nova-cast",
+      "impact": "ability-frost-nova-impact"
+    },
+    {
+      "id": "core:blink",
+      "cast": "ability-blink-cast",
+      "impact": "ability-blink-impact"
+    },
+    {
+      "id": "core:detonate_rune",
+      "cast": "ability-detonate-rune-cast",
+      "impact": "ability-detonate-rune-impact"
+    }
+  ],
+  "policies": [
+    {
+      "id": "core:policy-siege-stone",
+      "cue": "siege-stone-",
+      "prefix": true,
+      "range": 145,
+      "priority": 9
+    },
+    {
+      "id": "core:policy-siege-distant-report",
+      "cue": "siege-distant-report",
+      "prefix": false,
+      "range": 145,
+      "priority": 9,
+      "minimum_distance": 28
+    },
+    {
+      "id": "core:policy-keep-collapse-debris",
+      "cue": "keep-collapse-debris",
+      "prefix": false,
+      "range": 145,
+      "priority": 9
+    },
+    {
+      "id": "core:policy-step",
+      "cue": "step-",
+      "prefix": true,
+      "range": 24,
+      "priority": 4
+    },
+    {
+      "id": "core:policy-gear",
+      "cue": "gear-",
+      "prefix": true,
+      "range": 24,
+      "priority": 4
+    },
+    {
+      "id": "core:policy-breathing",
+      "cue": "breathing-",
+      "prefix": true,
+      "range": 24,
+      "priority": 4
+    },
+    {
+      "id": "core:policy-company",
+      "cue": "company-",
+      "prefix": true,
+      "range": 62,
+      "priority": 4
+    },
+    {
+      "id": "core:policy-archer-volley",
+      "cue": "archer-volley",
+      "prefix": false,
+      "range": 62,
+      "priority": 4
+    },
+    {
+      "id": "core:policy-heal-arrival",
+      "cue": "heal-arrival",
+      "delay": 0.55
+    }
+  ],
+  "materials": {
+    "grass": "step-grass",
+    "road": "step-road",
+    "mud": "step-wet-soil",
+    "water": "step-wet-soil",
+    "bridge": "step-bridge",
+    "rubble": "step-rubble",
+    "leaves": "step-forest",
+    "stone": "step-courtyard",
+    "paving": "step-courtyard",
+    "stairs": "step-stairs",
+    "wood": "step-wood-floor",
+    "furniture": "step-wood-floor",
+    "barrel": "step-wood-floor",
+    "rail": "step-wood-floor",
+    "grave": "step-grass",
+    "crypt": "step-crypt"
+  },
+  "armor_gear": {
+    "unarmored": "gear-cloth",
+    "light": "gear-leather",
+    "medium": "gear-mail",
+    "heavy": "gear-plate",
+    "fortified": "gear-plate"
+  },
+  "bindings": [
+    {
+      "id": "core:stone-fragments",
+      "cue": "siege-fragments",
+      "gain": 0.46,
+      "delay": 0.055,
+      "range": 44,
+      "priority": 5
+    },
+    {
+      "id": "core:stone-report",
+      "cue": "siege-distant-report",
+      "gain": 0.58,
+      "delay": 0.13
+    },
+    {
+      "id": "core:wind-moor",
+      "cue": "moor-dead-branches",
+      "gain": 0.43,
+      "range": 20,
+      "priority": 1.4,
+      "ambience": true,
+      "audience": "listener"
+    },
+    {
+      "id": "core:wind-grove",
+      "cue": "wind-grove",
+      "gain": 0.43,
+      "range": 20,
+      "priority": 1.4,
+      "ambience": true,
+      "audience": "listener"
+    },
+    {
+      "id": "core:wind-ridge",
+      "cue": "wind-ridge",
+      "gain": 0.43,
+      "range": 20,
+      "priority": 1.4,
+      "ambience": true,
+      "audience": "listener"
+    },
+    {
+      "id": "core:insects",
+      "cue": "insects-verge",
+      "gain": 0.41,
+      "range": 9,
+      "priority": 1.5,
+      "ambience": true
+    },
+    {
+      "id": "core:river-current",
+      "cue": "river-current",
+      "gain": 0.78,
+      "range": 28,
+      "priority": 2.8,
+      "ambience": true
+    },
+    {
+      "id": "core:river-bridge",
+      "cue": "river-under-bridge",
+      "gain": 0.78,
+      "range": 28,
+      "priority": 2.8,
+      "ambience": true
+    },
+    {
+      "id": "core:river-bank",
+      "cue": "river-bank-lap",
+      "gain": 0.64,
+      "range": 12,
+      "priority": 2.7,
+      "ambience": true
+    },
+    {
+      "id": "core:river-eddy",
+      "cue": "river-eddy",
+      "gain": 0.68,
+      "range": 12,
+      "priority": 2.8,
+      "ambience": true
+    },
+    {
+      "id": "core:wisp",
+      "cue": "wisp-passes",
+      "gain": 0.63,
+      "range": 10,
+      "priority": 4,
+      "ambience": true
+    },
+    {
+      "id": "core:lodge-balcony",
+      "cue": "lodge-balcony-creak",
+      "gain": 0.51
+    },
+    {
+      "id": "core:fly-flap",
+      "cue": "bat-wingbeats",
+      "gain": 0.79,
+      "range": 12,
+      "priority": 3.4,
+      "period_ticks": 103,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "core:fly-call",
+      "cue": "bat-chirps",
+      "gain": 0.65,
+      "range": 15,
+      "priority": 3,
+      "period_ticks": 173,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "core:crawl-motion",
+      "cue": "spider-skitter",
+      "gain": 0.57,
+      "range": 3.5,
+      "priority": 3,
+      "period_ticks": 101,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "core:graze-breath",
+      "cue": "horse-snorts",
+      "gain": 0.86,
+      "range": 17,
+      "priority": 3,
+      "period_ticks": 269,
+      "position": [
+        0,
+        1.72,
+        1.5
+      ]
+    },
+    {
+      "id": "core:graze-call",
+      "cue": "horse-calls",
+      "gain": 0.78,
+      "range": 32,
+      "priority": 3,
+      "period_ticks": 673,
+      "position": [
+        0,
+        1.72,
+        1.5
+      ]
+    },
+    {
+      "id": "core:graze-shift",
+      "cue": "horse-hoof-shift",
+      "gain": 0.8,
+      "range": 15,
+      "priority": 3,
+      "period_ticks": 337,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "core:chassis-stop",
+      "cue": "siege-frame-settles",
+      "gain": 0.7
+    },
+    {
+      "id": "core:unit-footstep",
+      "cue": "",
+      "gain": 0.65,
+      "range": 26,
+      "priority": 4
+    },
+    {
+      "id": "core:step-quiet",
+      "cue": "",
+      "gain": 1,
+      "range": 10,
+      "priority": 5
+    },
+    {
+      "id": "core:step-self",
+      "cue": "",
+      "gain": 1,
+      "range": 31,
+      "priority": 5
+    },
+    {
+      "id": "core:step-world",
+      "cue": "",
+      "gain": 1,
+      "range": 24,
+      "priority": 5
+    },
+    {
+      "id": "core:armor-motion",
+      "cue": "",
+      "gain": 0.25,
+      "duration": 0.15,
+      "range": 14,
+      "priority": 3,
+      "position": [
+        0,
+        1.1,
+        0
+      ]
+    },
+    {
+      "id": "core:quiver-motion",
+      "cue": "gear-quiver",
+      "gain": 0.22,
+      "duration": 0.16,
+      "range": 11,
+      "priority": 2,
+      "position": [
+        0,
+        1.35,
+        -0.26
+      ]
+    },
+    {
+      "id": "core:shield-motion",
+      "cue": "gear-shield-carry",
+      "gain": 0.21,
+      "duration": 0.15,
+      "range": 11,
+      "priority": 2
+    },
+    {
+      "id": "core:staff-motion",
+      "cue": "gear-staff-grip",
+      "gain": 0.19,
+      "duration": 0.15,
+      "range": 10,
+      "priority": 2,
+      "position": [
+        -0.33,
+        1.15,
+        0.35
+      ]
+    },
+    {
+      "id": "core:focus-motion",
+      "cue": "gear-focus",
+      "gain": 0.19,
+      "duration": 0.15,
+      "range": 10,
+      "priority": 2,
+      "position": [
+        -0.33,
+        1.15,
+        0.35
+      ]
+    },
+    {
+      "id": "core:brush-contact",
+      "cue": "brush-branches",
+      "gain": 0.31,
+      "duration": 0.32,
+      "range": 10,
+      "priority": 2,
+      "position": [
+        0,
+        0.7,
+        0
+      ]
+    },
+    {
+      "id": "core:foot-pivot",
+      "cue": "foot-pivot",
+      "gain": 0.55,
+      "range": 16,
+      "priority": 3
+    },
+    {
+      "id": "core:bridge-load",
+      "cue": "bridge-load",
+      "gain": 0.7,
+      "cooldown": 2.5
+    },
+    {
+      "id": "core:chamber-response",
+      "cue": "crypt-chamber-ring",
+      "gain": 0.33,
+      "delay": 0.1,
+      "offset": 0.13,
+      "duration": 1.65,
+      "range": 20,
+      "priority": 3,
+      "cooldown": 1.7
+    },
+    {
+      "id": "core:floor-response",
+      "cue": "battle-other-floor",
+      "gain": 0.33,
+      "duration": 0.65,
+      "range": 16,
+      "priority": 3,
+      "cooldown": 2.2
+    },
+    {
+      "id": "core:shield-observation",
+      "cue": "shield-raise",
+      "gain": 1
+    },
+    {
+      "id": "core:volley",
+      "cue": "archer-volley",
+      "gain": 0.59,
+      "cooldown": 0.7
+    },
+    {
+      "id": "core:shield-line",
+      "cue": "shield-line",
+      "gain": 0.52,
+      "cooldown": 1.3
+    },
+    {
+      "id": "core:company-order",
+      "cue": "",
+      "gain": 1,
+      "cooldown": 1.35
+    },
+    {
+      "id": "core:company-muster",
+      "cue": "company-muster",
+      "gain": 0.58,
+      "range": 64,
+      "priority": 4
+    },
+    {
+      "id": "core:company-retreat",
+      "cue": "company-retreat",
+      "gain": 0.58,
+      "range": 64,
+      "priority": 4
+    },
+    {
+      "id": "core:company-rally",
+      "cue": "company-rally",
+      "gain": 0.58,
+      "range": 64,
+      "priority": 4
+    },
+    {
+      "id": "core:company-rush",
+      "cue": "company-rush",
+      "gain": 0.58,
+      "range": 64,
+      "priority": 4
+    },
+    {
+      "id": "core:company-stages",
+      "cue": "company-stages",
+      "gain": 0.58,
+      "range": 64,
+      "priority": 4
+    },
+    {
+      "id": "core:scout-warning",
+      "cue": "scout-warning",
+      "gain": 0.66
+    },
+    {
+      "id": "core:scout-patrol",
+      "cue": "scout-patrol",
+      "gain": 0.52,
+      "range": 62,
+      "priority": 3,
+      "cooldown": 3.7
+    },
+    {
+      "id": "core:company-march",
+      "cue": "company-march",
+      "gain": 0.52,
+      "range": 62,
+      "priority": 3,
+      "cooldown": 3.7
+    },
+    {
+      "id": "core:stone-roll",
+      "cue": "siege-stone-roll",
+      "gain": 1,
+      "range": 27,
+      "priority": 6
+    },
+    {
+      "id": "core:flight-siege",
+      "cue": "siege-flight",
+      "gain": 0.96,
+      "range": 28,
+      "priority": 8
+    },
+    {
+      "id": "core:flight-magic",
+      "cue": "arcane-flight",
+      "gain": 0.63,
+      "range": 18,
+      "priority": 6
+    },
+    {
+      "id": "core:flight-arrow",
+      "cue": "arrow-flight",
+      "gain": 0.63,
+      "range": 12,
+      "priority": 6
+    },
+    {
+      "id": "core:pass-siege",
+      "cue": "siege-overhead",
+      "gain": 0.88,
+      "range": 16,
+      "priority": 9
+    },
+    {
+      "id": "core:pass-magic",
+      "cue": "arcane-ear-pass",
+      "gain": 0.88,
+      "range": 16,
+      "priority": 9
+    },
+    {
+      "id": "core:pass-arrow",
+      "cue": "arrow-ear-pass",
+      "gain": 0.88,
+      "range": 16,
+      "priority": 9
+    },
+    {
+      "id": "core:healing-link",
+      "cue": "heal-travel",
+      "gain": 0.8,
+      "range": 33,
+      "priority": 6,
+      "rate": 1.18
+    },
+    {
+      "id": "core:charge-self",
+      "cue": "arcane-charge-held",
+      "gain": 1,
+      "range": 24,
+      "priority": 8,
+      "audience": "listener"
+    },
+    {
+      "id": "core:charge-world",
+      "cue": "arcane-charge-held",
+      "gain": 1,
+      "range": 24,
+      "priority": 6,
+      "audience": "world"
+    },
+    {
+      "id": "core:wheels-bridge",
+      "cue": "siege-wheels-bridge",
+      "gain": 0.77,
+      "range": 29,
+      "priority": 5
+    },
+    {
+      "id": "core:wheels-road",
+      "cue": "siege-wheels-road",
+      "gain": 0.77,
+      "range": 29,
+      "priority": 5
+    },
+    {
+      "id": "core:wheels-soft",
+      "cue": "siege-wheels-soft",
+      "gain": 0.77,
+      "range": 29,
+      "priority": 5
+    },
+    {
+      "id": "core:sprint-self",
+      "cue": "breathing-sprint",
+      "gain": 0.87,
+      "range": 13,
+      "priority": 4
+    },
+    {
+      "id": "core:sprint-world",
+      "cue": "breathing-sprint",
+      "gain": 0.43,
+      "range": 13,
+      "priority": 4
+    },
+    {
+      "id": "core:wounded-breath",
+      "cue": "breathing-wounded",
+      "gain": 0.5,
+      "range": 10,
+      "priority": 4
+    },
+    {
+      "id": "core:wounded-heart",
+      "cue": "health-heartbeat",
+      "gain": 0.71,
+      "range": 10,
+      "priority": 7,
+      "audience": "listener"
+    },
+    {
+      "id": "core:distant-melee",
+      "cue": "battle-distant-melee",
+      "gain": 0.54,
+      "range": 104,
+      "priority": 2.6,
+      "ambience": true
+    }
+  ],
+  "feedback": [
+    {
+      "kind": "stone",
+      "bindings": [
+        "core:stone-fragments",
+        "core:stone-report"
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "core:torch-loop",
+      "cue": "torch-flicker",
+      "gain": 1.14,
+      "range": 11,
+      "priority": 5.3,
+      "anchor": "torch"
+    },
+    {
+      "id": "core:torch-ember",
+      "cue": "torch-ember",
+      "gain": 0.68,
+      "range": 7,
+      "priority": 4.3,
+      "anchor": "torch",
+      "interval": 4.7
+    },
+    {
+      "id": "core:torch-gust",
+      "cue": "torch-gust",
+      "gain": 0.69,
+      "range": 9,
+      "priority": 3,
+      "anchor": "torch",
+      "interval": 15,
+      "above_only": true
+    },
+    {
+      "id": "core:candle-loop",
+      "cue": "pumpkin-candle",
+      "gain": 0.82,
+      "range": 4.8,
+      "priority": 3.1,
+      "anchor": "candle"
+    },
+    {
+      "id": "core:lantern-loop",
+      "cue": "crypt-lantern",
+      "gain": 0.81,
+      "range": 10,
+      "priority": 3.5,
+      "anchor": "lantern"
+    },
+    {
+      "id": "core:lantern-hardware",
+      "cue": "lantern-hardware",
+      "gain": 0.56,
+      "range": 8,
+      "priority": 2.7,
+      "anchor": "lantern",
+      "offset": [
+        0,
+        0.16,
+        0
+      ],
+      "interval": 10
+    },
+    {
+      "id": "core:tree-canopy",
+      "cue": "canopy-broadleaf",
+      "gain": 0.61,
+      "range": 13,
+      "priority": 1.7,
+      "visual": "core:tree",
+      "prefix": true,
+      "height_fraction": 0.68,
+      "minimum_height": 1.3,
+      "cue_overrides": {
+        "core:tree_pine": "canopy-pine"
+      },
+      "grove_radius": 11
+    },
+    {
+      "id": "core:tree-bird",
+      "cue": "tree-bird",
+      "gain": 0.64,
+      "range": 22,
+      "priority": 2,
+      "visual": "core:tree",
+      "prefix": true,
+      "height_fraction": 0.68,
+      "minimum_height": 1.3,
+      "index_stride": 4,
+      "interval": 12,
+      "interval_variants": 7
+    },
+    {
+      "id": "core:tree-flex",
+      "cue": "branch-flex",
+      "gain": 0.51,
+      "range": 12,
+      "priority": 1.6,
+      "visual": "core:tree",
+      "prefix": true,
+      "height_fraction": 0.68,
+      "minimum_height": 1.3,
+      "index_stride": 3,
+      "interval": 9,
+      "interval_variants": 5
+    },
+    {
+      "id": "core:dead-tree",
+      "cue": "moor-dead-branches",
+      "gain": 0.69,
+      "range": 16,
+      "priority": 1.8,
+      "visual": "core:spooky_tree",
+      "offset": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "core:tower",
+      "cue": "wind-watchtower",
+      "gain": 0.66,
+      "range": 19,
+      "priority": 2.5,
+      "visual": "core:watchtower",
+      "offset": [
+        0,
+        0,
+        0.6
+      ],
+      "height_fraction": 0.64,
+      "interval": 8.4
+    },
+    {
+      "id": "core:hall",
+      "cue": "hall-timber-settle",
+      "gain": 0.76,
+      "range": 16,
+      "priority": 2.8,
+      "visual": "core:frontier_hall",
+      "offset": [
+        0,
+        5.8,
+        -1.25
+      ],
+      "interval": 11.6
+    },
+    {
+      "id": "core:fence",
+      "cue": "cemetery-fence",
+      "gain": 0.65,
+      "range": 11,
+      "priority": 2.7,
+      "visual": "core:spooky_fence",
+      "offset": [
+        0,
+        0.57,
+        0
+      ],
+      "index_stride": 3,
+      "interval": 8.5
+    },
+    {
+      "id": "core:crypt-entry",
+      "cue": "crypt-entrance-draft",
+      "gain": 0.9,
+      "range": 14,
+      "priority": 3.3,
+      "visual": "core:crypt_ramp",
+      "offset": [
+        0,
+        0.52,
+        1.5
+      ],
+      "role": "entrance"
+    },
+    {
+      "id": "core:crypt-seep",
+      "cue": "crypt-water-seep",
+      "gain": 0.8,
+      "range": 10,
+      "priority": 3.3,
+      "visual": "core:crypt_branch",
+      "offset": [
+        -0.8,
+        0.5,
+        1.9
+      ]
+    },
+    {
+      "id": "core:crypt-drip",
+      "cue": "crypt-drip-stone",
+      "gain": 0.84,
+      "range": 12,
+      "priority": 3.9,
+      "visual": "core:crypt_branch",
+      "offset": [
+        -0.62,
+        0.035,
+        3.1
+      ],
+      "interval": 4.1
+    },
+    {
+      "id": "core:barrow-drip",
+      "cue": "crypt-drip-stone",
+      "gain": 0.91,
+      "range": 13,
+      "priority": 3.9,
+      "visual": "core:barrow_crypt",
+      "offset": [
+        0.8,
+        0.03,
+        2.25
+      ],
+      "interval": 4.6
+    },
+    {
+      "id": "core:remote-seep",
+      "cue": "crypt-water-seep",
+      "gain": 0.66,
+      "range": 13,
+      "priority": 3.5,
+      "visual": "core:remote_crypt",
+      "offset": [
+        -0.66,
+        0.28,
+        -0.84
+      ]
+    },
+    {
+      "id": "core:remote-drip",
+      "cue": "crypt-drip-pool",
+      "gain": 0.83,
+      "range": 12,
+      "priority": 4,
+      "visual": "core:remote_crypt",
+      "offset": [
+        0.83,
+        0.027,
+        0.61
+      ],
+      "interval": 5.8
+    },
+    {
+      "id": "core:portal-bell",
+      "cue": "mausoleum-bell-close",
+      "gain": 1.14,
+      "range": 145,
+      "priority": 4.5,
+      "visual": "core:crypt_mausoleum_portal",
+      "offset": [
+        0,
+        5.35,
+        0
+      ],
+      "interval": 19,
+      "phase_seconds": 7.4,
+      "phase_jitter": false,
+      "window": 0.13,
+      "window_seconds": true,
+      "spot_budget": false,
+      "below_cue": "mausoleum-bell-below",
+      "below_portal_role": "entrance",
+      "propagate": true
+    },
+    {
+      "id": "core:fort-wind",
+      "cue": "wind-keep-corner",
+      "gain": 0.69,
+      "range": 19,
+      "priority": 2.2,
+      "anchor": "fortress",
+      "offset": [
+        5.4,
+        1.7,
+        3.8
+      ],
+      "interval": 8.7
+    }
+  ],
+  "areas": [
+    {
+      "id": "core:moor-air",
+      "binding": "core:wind-moor",
+      "underground": false,
+      "crypt": true
+    },
+    {
+      "id": "core:grove-air",
+      "binding": "core:wind-grove",
+      "underground": false,
+      "crypt": false,
+      "grove": true
+    },
+    {
+      "id": "core:ridge-air",
+      "binding": "core:wind-ridge",
+      "underground": false,
+      "crypt": false,
+      "grove": false
+    },
+    {
+      "id": "core:insects-area",
+      "binding": "core:insects",
+      "underground": false,
+      "crypt": false,
+      "grove": true,
+      "material": "grass",
+      "surface": true,
+      "source_offset": 1
+    }
+  ],
+  "rivers": {
+    "current": "core:river-current",
+    "bridge": "core:river-bridge",
+    "bank": "core:river-bank",
+    "eddy": "core:river-eddy"
+  },
+  "foot_reactions": [
+    {
+      "id": "core:lodge-balcony",
+      "visual": "core:caravan_lodge",
+      "material": "wood",
+      "minimum_height": 2.3,
+      "cooldown": 0.9,
+      "binding": "core:lodge-balcony"
+    }
+  ],
+  "wisp_binding": "core:wisp",
+  "animals": [
+    {
+      "id": "core:fly-flap",
+      "binding": "core:fly-flap",
+      "motion": "fly",
+      "minimum_speed": 0.1
+    },
+    {
+      "id": "core:fly-call",
+      "binding": "core:fly-call",
+      "motion": "fly"
+    },
+    {
+      "id": "core:crawl-motion",
+      "binding": "core:crawl-motion",
+      "motion": "crawl",
+      "minimum_speed": 0.1
+    },
+    {
+      "id": "core:graze-breath",
+      "binding": "core:graze-breath",
+      "motion": "graze"
+    },
+    {
+      "id": "core:graze-call",
+      "binding": "core:graze-call",
+      "motion": "graze"
+    },
+    {
+      "id": "core:graze-shift",
+      "binding": "core:graze-shift",
+      "motion": "graze",
+      "maximum_speed": 0.1
+    }
+  ],
+  "material_bindings": {
+    "wheels": {
+      "grass": "core:wheels-soft",
+      "road": "core:wheels-road",
+      "mud": "core:wheels-soft",
+      "water": "core:wheels-soft",
+      "bridge": "core:wheels-bridge",
+      "rubble": "core:wheels-soft",
+      "leaves": "core:wheels-soft",
+      "stone": "core:wheels-soft",
+      "paving": "core:wheels-road",
+      "stairs": "core:wheels-soft",
+      "wood": "core:wheels-soft",
+      "furniture": "core:wheels-soft",
+      "barrel": "core:wheels-soft",
+      "rail": "core:wheels-soft",
+      "grave": "core:wheels-soft",
+      "crypt": "core:wheels-soft"
+    }
+  }
+}

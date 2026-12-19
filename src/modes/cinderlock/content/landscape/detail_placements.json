@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/detail_placements.inc",
+  "source_bytes": 59087,
+  "source_sha256": "5c6ecf649a8b1ff2cee8ecac3c87b4d592d201f369611181fd8d53bea3e28f1c",
+  "attachment_bytes": 49710,
+  "attachment_sha256": "b35991af3c285b3086f34f6d41fe4c69758e70b591b6949ab5b78fa900ccd554",
+  "tables": [
+    {
+      "id": "cinderlock/detail_placements/detail_fixtures",
+      "element": "DetailFixture",
+      "rows": 545,
+      "scalar": 0,
+      "payload_bytes": 49646,
+      "payload_sha256": "fe5e3f7f56f61c0d924cc9d5a77fe066773a2dcf9b7b36586db8a1a30d83eddf"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numeric static placements; procedural recipe replacements, never original model bytes."
+    }
+  ]
+}

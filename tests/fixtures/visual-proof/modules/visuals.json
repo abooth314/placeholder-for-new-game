@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "files": [
+    "visuals.json"
+  ],
+  "icons": {
+    "recipes": "icons.json",
+    "frame": "frame.svg.in"
+  }
+}

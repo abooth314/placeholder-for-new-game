@@ -1,0 +1,1336 @@
+{
+  "schema": 1,
+  "maps": [
+    {
+      "id": "core:hollow_moor",
+      "name": "Hollow Moor",
+      "description": "A misty dusk moor, with old graveyards and a lantern-lit barrow passage",
+      "keep_cellar": {
+        "keep_visual": "core:castle_cellar_upper", "cellar_visual": "core:castle_cellar",
+        "ruin_visual": "core:castle_ruins",
+        "excavation": {"bounds": [-7.79, 4.84, -8.82, 5.74], "opening": [-6.68, -3.22, -3.68, 5.65], "bottom": -4.34}
+      },
+      "buildings": [
+        {"visual": "core:hearth_inn", "name": "Hearth Inn", "site": [-34, -25], "yaw": 1.09, "pad_radius": 12.65,
+         "excavation": {"bounds": [-6.96, 7.25, -7.83, 4.78], "opening": [3.65, 6.84, -3.63, 4.66], "bottom": -4.31}},
+        {"visual": "core:river_forge", "name": "River Forge", "site": [-39, 17], "yaw": 1.05, "pad_radius": 8.6},
+        {"visual": "core:road_shrine", "name": "Road Shrine", "site": [28, 27], "yaw": -2.05, "pad_radius": 7.5}
+      ],
+      "radius": 94,
+      "area_scale": 6,
+      "keep_scale": 1.45,
+      "relief": 4.8,
+      "rivers": 0,
+      "grass": [
+        0.2,
+        0.26,
+        0.21
+      ],
+      "water": [
+        0.12,
+        0.2,
+        0.24
+      ],
+      "keep_ring_fraction": 0.68,
+      "rolling_hills": true,
+      "crypt": true,
+      "fog_density": 0.023,
+      "fog_color": [
+        0.105,
+        0.124,
+        0.181
+      ],
+      "road_color": [
+        0.31,
+        0.29,
+        0.26
+      ],
+      "ambient_light": 0.72,
+      "underground_light": 0.48
+    }
+  ],
+  "units": [
+    {"id":"core:bat","name":"Bat","attack":"core:unarmed","appearance":"core:spooky_bat",
+     "health":14,"health_regen":0,"speed":2.9,"radius":0.27,"weight":0,
+     "discover":false,"menu":false,"reinforce":false,"capabilities":["move"],
+     "animal":{"motion":"fly","body_center":[0,0.02,0.035],"body_radii":[0.43,0.20,0.26],
+               "respawn_seconds":35,"death_sound":"core:bat-death"}},
+    {"id":"core:spider","name":"Spider","attack":"core:unarmed","appearance":"core:spooky_spider",
+     "health":18,"health_regen":0,"speed":1.2,"radius":0.27,"weight":0,
+     "discover":false,"menu":false,"reinforce":false,"capabilities":["move"],
+     "animal":{"motion":"crawl","body_center":[0,0.24,-0.015],"body_radii":[0.34,0.20,0.35],
+               "respawn_seconds":45,"death_sound":"core:spider-death"}}
+  ],
+  "sounds": [
+    {"id":"core:horse-death","duration":1.3,"frequency":490,"end_frequency":158,"noise":0.3,"tone":0.69,
+     "gain":0.72,"priority":7,"damping":6},
+    {"id":"core:bat-death","duration":0.52,"frequency":5900,"end_frequency":2260,"noise":0.23,"tone":0.67,
+     "gain":0.48,"priority":7,"brightness":0.5},
+    {"id":"core:spider-death","duration":0.46,"frequency":1180,"end_frequency":350,"noise":0.72,"tone":0.26,
+     "gain":0.53,"priority":7,"brightness":0.22}
+  ],
+  "visuals": [
+    {
+      "id": "core:barrow_crypt",
+      "interiors": [{"center":[0,1.15,0],"size":[2.4,2.7,12.3]}],
+      "surfaces": [
+
+      ],
+      "lights": [
+        {"center":[-0.995,1.87,-3.5],"color":[1.0,0.58,0.23],"radius":4.0,"intensity":0.48,"flicker":0.25,"emitter":"torch"},
+        {"center":[-0.995,1.87,3.5],"color":[1.0,0.58,0.23],"radius":4.0,"intensity":0.48,"flicker":0.25,"emitter":"torch"},
+        {"center":[0.995,1.87,-1.22],"color":[1.0,0.58,0.23],"radius":4.0,"intensity":0.48,"flicker":0.25,"emitter":"torch"},
+        {"center":[0.995,1.87,1.22],"color":[1.0,0.58,0.23],"radius":4.0,"intensity":0.48,"flicker":0.25,"emitter":"torch"}
+      ],
+      "parts": [
+        {"primitive":"box","center":[0,2.46,0],"size":[3.8,0.4,12.31],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[0,-0.04,0],"size":[3.3,0.08,12.2],"color":[0.372,0.375,0.35100000000000003],"finish":"masonry","solid":true,"walkable":true,"material":"crypt"},
+        {"primitive":"box","center":[-1.36,2.18,0],"size":[0.56,0.22,12.35],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[-1.36,1.1775,0.0],"size":[0.45,2.615,12.2],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.47,1.34,-6.07],"size":[0.65,2.68,0.65],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[-1.47,2.49,-6.07],"size":[0.82,0.24,0.82],"color":[0.49,0.47,0.39]},
+        {"primitive":"box","center":[-2.15,1.5,-6.07],"size":[1.35,3.0,0.7],"color":[0.29,0.3,0.29],"solid":true},
+        {"primitive":"box","center":[-1.47,1.34,6.07],"size":[0.65,2.68,0.65],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[-1.47,2.49,6.07],"size":[0.82,0.24,0.82],"color":[0.49,0.47,0.39]},
+        {"primitive":"box","center":[-2.15,1.5,6.07],"size":[1.35,3.0,0.7],"color":[0.29,0.3,0.29],"solid":true},
+        {"primitive":"box","center":[-1.123,0.34,0.0],"size":[0.018,0.035,12.2],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.6000000000000001,-5.32],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.6000000000000001,-3.87],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.6000000000000001,-2.4200000000000004],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.6000000000000001,-0.9700000000000006],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.6000000000000001,0.47999999999999954],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.6000000000000001,1.9299999999999997],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.6000000000000001,3.379999999999999],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.6000000000000001,4.83],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,0.8700000000000001,0.0],"size":[0.018,0.035,12.2],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.1300000000000001,-4.7700000000000005],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.1300000000000001,-3.3200000000000003],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.1300000000000001,-1.8700000000000003],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.1300000000000001,-0.4200000000000006],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.1300000000000001,1.0299999999999996],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.1300000000000001,2.4799999999999995],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.1300000000000001,3.929999999999999],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.1300000000000001,5.38],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.4000000000000001,0.0],"size":[0.018,0.035,12.2],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.6600000000000001,-5.32],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.6600000000000001,-3.87],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.6600000000000001,-2.4200000000000004],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.6600000000000001,-0.9700000000000006],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.6600000000000001,0.47999999999999954],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.6600000000000001,1.9299999999999997],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.6600000000000001,3.379999999999999],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.6600000000000001,4.83],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,1.9300000000000002,0.0],"size":[0.018,0.035,12.2],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,2.1900000000000004,-4.7700000000000005],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,2.1900000000000004,-3.3200000000000003],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,2.1900000000000004,-1.8700000000000003],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,2.1900000000000004,-0.4200000000000006],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,2.1900000000000004,1.0299999999999996],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,2.1900000000000004,2.4799999999999995],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,2.1900000000000004,3.929999999999999],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[-1.123,2.1900000000000004,5.38],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.36,2.18,0],"size":[0.56,0.22,12.35],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[1.36,1.1775,-5.565],"size":[0.45,2.615,1.19],"color":[0.29,0.3,0.29],"solid":true},
+        {"primitive":"box","center":[1.36,1.1775,0.0],"size":[0.45,2.615,4.46],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[1.36,1.1775,5.565],"size":[0.45,2.615,1.19],"color":[0.29,0.3,0.29],"solid":true},
+        {"primitive":"box","center":[1.47,1.34,-6.07],"size":[0.65,2.68,0.65],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[1.47,2.49,-6.07],"size":[0.82,0.24,0.82],"color":[0.49,0.47,0.39]},
+        {"primitive":"box","center":[2.15,1.5,-6.07],"size":[1.35,3.0,0.7],"color":[0.29,0.3,0.29],"solid":true},
+        {"primitive":"box","center":[1.47,1.34,6.07],"size":[0.65,2.68,0.65],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[1.47,2.49,6.07],"size":[0.82,0.24,0.82],"color":[0.49,0.47,0.39]},
+        {"primitive":"box","center":[2.15,1.5,6.07],"size":[1.35,3.0,0.7],"color":[0.29,0.3,0.29],"solid":true},
+        {"primitive":"box","center":[1.123,0.34,-5.555],"size":[0.018,0.035,1.19],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,0.34,0.0],"size":[0.018,0.035,4.45],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,0.34,5.555],"size":[0.018,0.035,1.19],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,0.6000000000000001,-5.32],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,0.6000000000000001,-0.9700000000000006],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,0.6000000000000001,0.47999999999999954],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,0.8700000000000001,-5.555],"size":[0.018,0.035,1.19],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,0.8700000000000001,0.0],"size":[0.018,0.035,4.45],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,0.8700000000000001,5.555],"size":[0.018,0.035,1.19],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.1300000000000001,-0.4200000000000006],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.1300000000000001,1.0299999999999996],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.1300000000000001,5.38],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.4000000000000001,-5.555],"size":[0.018,0.035,1.19],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.4000000000000001,0.0],"size":[0.018,0.035,4.45],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.4000000000000001,5.555],"size":[0.018,0.035,1.19],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.6600000000000001,-5.32],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.6600000000000001,-0.9700000000000006],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.6600000000000001,0.47999999999999954],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.9300000000000002,-5.555],"size":[0.018,0.035,1.19],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.9300000000000002,0.0],"size":[0.018,0.035,4.45],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,1.9300000000000002,5.555],"size":[0.018,0.035,1.19],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,2.1900000000000004,-0.4200000000000006],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,2.1900000000000004,1.0299999999999996],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[1.123,2.1900000000000004,5.38],"size":[0.018,0.5,0.035],"color":[0.17,0.18,0.17]},
+        {"primitive":"box","center":[0,2.22,-4.5],"size":[2.25,0.08,0.12],"color":[0.22,0.23,0.21]},
+        {"primitive":"box","center":[0,2.22,-1.5],"size":[2.25,0.08,0.12],"color":[0.22,0.23,0.21]},
+        {"primitive":"box","center":[0,2.22,1.5],"size":[2.25,0.08,0.12],"color":[0.22,0.23,0.21]},
+        {"primitive":"box","center":[0,2.22,4.5],"size":[2.25,0.08,0.12],"color":[0.22,0.23,0.21]},
+        {"primitive":"box","center":[0,2.45,-6.1],"size":[5.8,0.42,0.8],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[0,2.75,-6.1],"size":[5.0,0.2,0.88],"color":[0.43,0.42,0.37]},
+        {"primitive":"box","center":[0,2.98,-6.1],"size":[4.0,0.22,0.78],"color":[0.43,0.42,0.37]},
+        {"primitive":"box","center":[0,3.21,-6.1],"size":[2.8,0.22,0.68],"color":[0.43,0.42,0.37]},
+        {"primitive":"box","center":[0,3.62,-6.1],"size":[0.24,0.66,0.16],"color":[0.54,0.51,0.43]},
+        {"primitive":"box","center":[0,3.67,-6.1],"size":[0.64,0.16,0.16],"color":[0.54,0.51,0.43]},
+        {"primitive":"box","center":[0,2.45,6.1],"size":[5.8,0.42,0.8],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[0,2.75,6.1],"size":[5.0,0.2,0.88],"color":[0.43,0.42,0.37]},
+        {"primitive":"box","center":[0,2.98,6.1],"size":[4.0,0.22,0.78],"color":[0.43,0.42,0.37]},
+        {"primitive":"box","center":[0,3.21,6.1],"size":[2.8,0.22,0.68],"color":[0.43,0.42,0.37]},
+        {"primitive":"box","center":[0,3.62,6.1],"size":[0.24,0.66,0.16],"color":[0.54,0.51,0.43]},
+        {"primitive":"box","center":[0,3.67,6.1],"size":[0.64,0.16,0.16],"color":[0.54,0.51,0.43]},
+        {"primitive":"box","center":[0,2.222,-5.38],"size":[2.48,0.117,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.135,1.11,-5.38],"size":[0.155,2.22,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.135,1.11,-5.38],"size":[0.155,2.22,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.222,5.38],"size":[2.48,0.117,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.135,1.11,5.38],"size":[0.155,2.22,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.135,1.11,5.38],"size":[0.155,2.22,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.0135,0.27,-3.86],"size":[0.341,0.14,0.65],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"cone","center":[-1.018,0.342,-3.86],"size":[0.07938,0.06174,0.126],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.40374,-3.86],"size":[0.126,0.13482,0.07308],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.53604,-3.86],"size":[0.07308,0.0252,0.08442],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.560988,-3.86],"size":[0.06048,0.014,0.0567],"color":[0.21,0.244,0.249],"finish":"plain","sides":12},
+        {"primitive":"box","center":[-1.0135,0.27,-0.41],"size":[0.341,0.14,0.65],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"cone","center":[-1.018,0.342,-0.41],"size":[0.07938,0.06174,0.126],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.40374,-0.41],"size":[0.126,0.13482,0.07308],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.53604,-0.41],"size":[0.07308,0.0252,0.08442],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.560988,-0.41],"size":[0.06048,0.014,0.0567],"color":[0.21,0.244,0.249],"finish":"plain","sides":12},
+        {"primitive":"box","center":[-1.0135,0.27,3.72],"size":[0.341,0.14,0.65],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"cone","center":[-1.018,0.342,3.72],"size":[0.07938,0.06174,0.126],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.40374,3.72],"size":[0.126,0.13482,0.07308],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.53604,3.72],"size":[0.07308,0.0252,0.08442],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.560988,3.72],"size":[0.06048,0.014,0.0567],"color":[0.21,0.244,0.249],"finish":"plain","sides":12},
+        {"primitive":"box","center":[-1.096,0.64,-3.86],"size":[0.073,0.66,0.76],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.048,0.76,-3.86],"size":[0.035,0.21,0.54],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"box","center":[-1.028,0.776,-3.86],"size":[0.021,0.053,0.35],"color":[0.71,0.55,0.31],"finish":"mineral"},
+        {"primitive":"box","center":[-1.018,0.377,-4.13],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.425,-4.13],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.377,-3.59],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.425,-3.59],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[-1.096,0.64,-0.41],"size":[0.073,0.66,0.76],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.048,0.76,-0.41],"size":[0.035,0.21,0.54],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"box","center":[-1.028,0.776,-0.41],"size":[0.021,0.053,0.35],"color":[0.71,0.55,0.31],"finish":"mineral"},
+        {"primitive":"box","center":[-1.018,0.377,-0.68],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.425,-0.68],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.377,-0.14],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.425,-0.14],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[-1.096,0.64,3.72],"size":[0.073,0.66,0.76],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.048,0.76,3.72],"size":[0.035,0.21,0.54],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"box","center":[-1.028,0.776,3.72],"size":[0.021,0.053,0.35],"color":[0.71,0.55,0.31],"finish":"mineral"},
+        {"primitive":"box","center":[-1.018,0.377,3.45],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.425,3.45],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.377,3.99],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.425,3.99],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[1.337,2.27,-3.6],"size":[0.58,0.18,2.79],"color":[0.39,0.39,0.355],"finish":"masonry"},
+        {"primitive":"box","center":[1.103,1.11,-4.972],"size":[0.131,2.31,0.192],"color":[0.43,0.415,0.362],"finish":"masonry"},
+        {"primitive":"box","center":[1.103,1.11,-2.228],"size":[0.131,2.31,0.192],"color":[0.43,0.415,0.362],"finish":"masonry"},
+        {"primitive":"box","center":[1.337,2.27,3.6],"size":[0.58,0.18,2.79],"color":[0.39,0.39,0.355],"finish":"masonry"},
+        {"primitive":"box","center":[1.103,1.11,2.228],"size":[0.131,2.31,0.192],"color":[0.43,0.415,0.362],"finish":"masonry"},
+        {"primitive":"box","center":[1.103,1.11,4.972],"size":[0.131,2.31,0.192],"color":[0.43,0.415,0.362],"finish":"masonry"},
+        {"primitive":"box","center":[-1.136,1.475,-3.5],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[-1.129,1.345,-3.5],"end":[-0.997,1.655,-3.5],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.559,-3.5],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.71,-3.5],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-1.082,1.685,-3.5],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[-0.995,1.736,-3.5],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":1.1,"opacity":0.91},
+        {"primitive":"box","center":[-1.136,1.475,3.5],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[-1.129,1.345,3.5],"end":[-0.997,1.655,3.5],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.559,3.5],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.71,3.5],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-1.082,1.685,3.5],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[-0.995,1.736,3.5],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":4.5,"opacity":0.91},
+        {"primitive":"box","center":[1.136,1.475,-1.22],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[1.129,1.345,-1.22],"end":[0.997,1.655,-1.22],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.559,-1.22],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.71,-1.22],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[1.082,1.685,-1.22],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[0.995,1.736,-1.22],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":2.7,"opacity":0.91},
+        {"primitive":"box","center":[1.136,1.475,1.22],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[1.129,1.345,1.22],"end":[0.997,1.655,1.22],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.559,1.22],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.71,1.22],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[1.082,1.685,1.22],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[0.995,1.736,1.22],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":5.9,"opacity":0.91}
+      ]
+    },
+    {
+      "id": "core:crypt_ramp",
+      "surfaces": [
+        {"center":[0,1.4630769231,6.34],"size":[2.27,0.08,13.32],"rise_z":0.23076923076923078,"material":"stairs"}
+      ],
+      "lights": [
+        {"center":[-0.991,1.48,3.2],"color":[1,0.68,0.37],"radius":3.8,"intensity":0.44,"flicker":0.13},
+        {"center":[0.991,2.53,7.78],"color":[1,0.68,0.37],"radius":3.8,"intensity":0.44,"flicker":0.13}
+      ],
+      "parts": [
+        {"primitive":"box","center":[0,-0.1225,0.325],"size":[3.3,0.395,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,0.15,0.65],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,-0.0475,0.9750000000000001],"size":[3.3,0.545,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,0.3,1.3],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.0275,1.625],"size":[3.3,0.695,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,0.44999999999999996,1.9500000000000002],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.1025,2.275],"size":[3.3,0.845,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,0.6,2.6],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.1775,2.9250000000000003],"size":[3.3,0.995,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,0.75,3.25],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.2525,3.575],"size":[3.3,1.145,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,0.8999999999999999,3.9000000000000004],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.3275,4.2250000000000005],"size":[3.3,1.295,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,1.05,4.55],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.4025,4.875],"size":[3.3,1.445,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,1.2,5.2],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.4775,5.525],"size":[3.3,1.595,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,1.3499999999999999,5.8500000000000005],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.5525,6.175],"size":[3.3,1.745,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,1.5,6.5],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.6275,6.825],"size":[3.3,1.895,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,1.65,7.15],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.7025,7.4750000000000005],"size":[3.3,2.045,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,1.7999999999999998,7.800000000000001],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.7775,8.125],"size":[3.3,2.195,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,1.95,8.450000000000001],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.8525,8.775],"size":[3.3,2.345,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,2.1,9.1],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,0.9275,9.425],"size":[3.3,2.495,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,2.25,9.75],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,1.0025,10.075000000000001],"size":[3.3,2.645,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,2.4,10.4],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,1.0775,10.725],"size":[3.3,2.795,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,2.55,11.05],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,1.1525,11.375],"size":[3.3,2.945,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,2.6999999999999997,11.700000000000001],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,1.2275,12.025],"size":[3.3,3.095,0.662],"color":[0.38,0.36,0.32]},
+        {"primitive":"box","center":[0,2.85,12.35],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[0,1.3025,12.675],"size":[3.3,3.245,0.662],"color":[0.34,0.32,0.29]},
+        {"primitive":"box","center":[0,3.0,13.0],"size":[3.3,0.15,0.045],"color":[0.3,0.29,0.27]},
+        {"primitive":"box","center":[-1.36,1.4,1.625],"size":[0.45,3.32,3.292],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.36,1.4,4.875],"size":[0.45,3.32,3.292],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.36,1.4,8.125],"size":[0.45,3.32,3.292],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.36,1.4,11.375],"size":[0.45,3.32,3.292],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[1.36,1.4,1.625],"size":[0.45,3.32,3.292],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[1.36,1.4,4.875],"size":[0.45,3.32,3.292],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[1.36,1.4,8.125],"size":[0.45,3.32,3.292],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[1.36,1.4,11.375],"size":[0.45,3.32,3.292],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,0.088,0.325],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,0.088,0.325],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,0.238,0.975],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,0.238,0.975],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,0.388,1.625],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,0.388,1.625],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,0.538,2.275],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"ellipsoid","center":[-1.178,0.566,2.414],"size":[0.053,0.015,0.066],"color":[0.3,0.37,0.25],"finish":"plain","sides":8},
+        {"primitive":"box","center":[1.178,0.538,2.275],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"ellipsoid","center":[1.178,0.566,2.414],"size":[0.053,0.015,0.066],"color":[0.3,0.37,0.25],"finish":"plain","sides":8},
+        {"primitive":"box","center":[-1.178,0.688,2.925],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,0.688,2.925],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,0.838,3.575],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,0.838,3.575],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,0.988,4.225],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,0.988,4.225],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,1.138,4.875],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,1.138,4.875],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,1.288,5.525],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"ellipsoid","center":[-1.178,1.316,5.664],"size":[0.053,0.015,0.066],"color":[0.3,0.37,0.25],"finish":"plain","sides":8},
+        {"primitive":"box","center":[1.178,1.288,5.525],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"ellipsoid","center":[1.178,1.316,5.664],"size":[0.053,0.015,0.066],"color":[0.3,0.37,0.25],"finish":"plain","sides":8},
+        {"primitive":"box","center":[-1.178,1.438,6.175],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,1.438,6.175],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,1.588,6.825],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,1.588,6.825],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,1.738,7.475],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,1.738,7.475],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,1.888,8.125],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,1.888,8.125],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,2.038,8.775],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"ellipsoid","center":[-1.178,2.066,8.914],"size":[0.053,0.015,0.066],"color":[0.3,0.37,0.25],"finish":"plain","sides":8},
+        {"primitive":"box","center":[1.178,2.038,8.775],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"ellipsoid","center":[1.178,2.066,8.914],"size":[0.053,0.015,0.066],"color":[0.3,0.37,0.25],"finish":"plain","sides":8},
+        {"primitive":"box","center":[-1.178,2.188,9.425],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,2.188,9.425],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,2.338,10.075],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,2.338,10.075],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,2.488,10.725],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,2.488,10.725],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,2.638,11.375],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,2.638,11.375],"size":[0.154,0.047,0.643],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[-1.178,2.788,12.025],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"ellipsoid","center":[-1.178,2.816,12.164],"size":[0.053,0.015,0.066],"color":[0.3,0.37,0.25],"finish":"plain","sides":8},
+        {"primitive":"box","center":[1.178,2.788,12.025],"size":[0.154,0.047,0.643],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"ellipsoid","center":[1.178,2.816,12.164],"size":[0.053,0.015,0.066],"color":[0.3,0.37,0.25],"finish":"plain","sides":8},
+        {"primitive":"box","center":[-1.178,2.938,12.675],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"box","center":[1.178,2.938,12.675],"size":[0.154,0.047,0.643],"color":[0.49,0.5,0.43],"finish":"masonry"},
+        {"primitive":"box","center":[-1.115,1.48,3.2],"size":[0.07,0.343,0.235],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"beam","center":[-1.106,1.318,3.2],"end":[-0.994,1.356,3.2],"size":[0.037,0.037,0.037],"color":[0.21,0.244,0.249],"finish":"plain","sides":4},
+        {"primitive":"box","center":[-0.991,1.362,3.2],"size":[0.184,0.049,0.185],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"box","center":[-0.991,1.598,3.2],"size":[0.184,0.049,0.185],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"box","center":[-1.064,1.48,3.127],"size":[0.026,0.229,0.026],"color":[0.21,0.244,0.249],"finish":"plain"},
+        {"primitive":"box","center":[-1.064,1.48,3.273],"size":[0.026,0.229,0.026],"color":[0.21,0.244,0.249],"finish":"plain"},
+        {"primitive":"box","center":[-0.918,1.48,3.127],"size":[0.026,0.229,0.026],"color":[0.21,0.244,0.249],"finish":"plain"},
+        {"primitive":"box","center":[-0.918,1.48,3.273],"size":[0.026,0.229,0.026],"color":[0.21,0.244,0.249],"finish":"plain"},
+        {"primitive":"ellipsoid","center":[-0.991,1.48,3.2],"size":[0.077,0.106,0.078],"color":[1,0.7,0.3],"finish":"plain","sides":8,"motion":6},
+        {"primitive":"box","center":[1.115,2.53,7.78],"size":[0.07,0.343,0.235],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"beam","center":[1.106,2.368,7.78],"end":[0.994,2.406,7.78],"size":[0.037,0.037,0.037],"color":[0.21,0.244,0.249],"finish":"plain","sides":4},
+        {"primitive":"box","center":[0.991,2.412,7.78],"size":[0.184,0.049,0.185],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"box","center":[0.991,2.648,7.78],"size":[0.184,0.049,0.185],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"box","center":[0.918,2.53,7.707],"size":[0.026,0.229,0.026],"color":[0.21,0.244,0.249],"finish":"plain"},
+        {"primitive":"box","center":[0.918,2.53,7.853],"size":[0.026,0.229,0.026],"color":[0.21,0.244,0.249],"finish":"plain"},
+        {"primitive":"box","center":[1.064,2.53,7.707],"size":[0.026,0.229,0.026],"color":[0.21,0.244,0.249],"finish":"plain"},
+        {"primitive":"box","center":[1.064,2.53,7.853],"size":[0.026,0.229,0.026],"color":[0.21,0.244,0.249],"finish":"plain"},
+        {"primitive":"ellipsoid","center":[0.991,2.53,7.78],"size":[0.077,0.106,0.078],"color":[1,0.7,0.3],"finish":"plain","sides":8,"motion":6},
+        {"primitive":"box","center":[0,-0.13,-0.13],"size":[3.3,0.25,0.32],"color":[0.365,0.35,0.309],"finish":"masonry"}
+      ]
+    },
+    {
+      "id": "core:crypt_branch",
+      "interiors": [{"center":[0,1.15,0],"size":[2.4,2.7,31.4]}],
+      "lights": [
+        {"center":[-0.995,1.87,-10],"color":[1,0.58,0.23],"radius":4.5,"intensity":0.55,"flicker":0.23,"emitter":"torch"},
+        {"center":[-0.995,1.87,0],"color":[1,0.58,0.23],"radius":4.5,"intensity":0.55,"flicker":0.23,"emitter":"torch"},
+        {"center":[-0.995,1.87,10],"color":[1,0.58,0.23],"radius":4.5,"intensity":0.55,"flicker":0.23,"emitter":"torch"},
+        {"center":[0.995,1.87,12.15],"color":[0.19,0.6,1],"radius":4.5,"intensity":0.63,"flicker":0.16,"emitter":"lantern"}
+      ],
+      "parts": [
+        {"primitive":"box","center":[0,-0.105,-7.84],"size":[3.34,0.21,15.68],"color":[0.36,0.355,0.324],"solid":true,"walkable":true,"material":"crypt","finish":"masonry"},
+        {"primitive":"box","center":[0,-0.105,7.84],"size":[3.34,0.21,15.68],"color":[0.36,0.355,0.324],"solid":true,"walkable":true,"material":"crypt","finish":"masonry"},
+        {"primitive":"box","center":[0,2.485,-7.84],"size":[3.8,0.45,15.68],"color":[0.354,0.377,0.365],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[0,2.485,7.84],"size":[3.8,0.45,15.68],"color":[0.354,0.377,0.365],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.36,1.18,0],"size":[0.45,2.61,27.2],"color":[0.354,0.373,0.359],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.121,0.19,0],"size":[0.1,0.15,27.25],"color":[0.432,0.42,0.367],"finish":"masonry"},
+        {"primitive":"box","center":[-1.121,2.12,0],"size":[0.105,0.14,27.25],"color":[0.43,0.414,0.357],"finish":"masonry"},
+        {"primitive":"box","center":[1.36,1.18,0],"size":[0.45,2.61,27.2],"color":[0.354,0.373,0.359],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[1.121,0.19,0],"size":[0.1,0.15,27.25],"color":[0.432,0.42,0.367],"finish":"masonry"},
+        {"primitive":"box","center":[1.121,2.12,0],"size":[0.105,0.14,27.25],"color":[0.43,0.414,0.357],"finish":"masonry"},
+        {"primitive":"box","center":[-1.136,1.475,-10],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[-1.129,1.345,-10],"end":[-0.997,1.655,-10],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.559,-10],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.71,-10],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-1.082,1.685,-10],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[-0.995,1.736,-10],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":1.4,"opacity":0.91},
+        {"primitive":"box","center":[0,2.255,-3.15],"size":[2.44,0.15,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.113,1.13,-3.15],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.113,1.13,-3.15],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.255,3.14],"size":[2.44,0.15,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.113,1.13,3.14],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.113,1.13,3.14],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.108,1.24,-1.59],"size":[0.069,0.79,0.51],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"box","center":[1.065,1.26,-1.59],"size":[0.046,0.61,0.36],"color":[0.45,0.46,0.39],"finish":"mineral"},
+        {"primitive":"box","center":[1.108,1.24,1.85],"size":[0.069,0.79,0.51],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"box","center":[1.065,1.26,1.85],"size":[0.046,0.61,0.36],"color":[0.45,0.46,0.39],"finish":"mineral"},
+        {"primitive":"box","center":[1.032,0.985,-1.59],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.032,1.535,-1.59],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.032,0.985,1.85],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.032,1.535,1.85],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.136,1.475,0],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[-1.129,1.345,0],"end":[-0.997,1.655,0],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.559,0],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.71,0],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-1.082,1.685,0],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[-0.995,1.736,0],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":2.9,"opacity":0.91},
+        {"primitive":"box","center":[1.107,1.55,11.9],"size":[0.035,0.82,0.56],"color":[0.16,0.2,0.24]},
+        {"primitive":"box","center":[0,2.255,6.85],"size":[2.44,0.15,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.113,1.13,6.85],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.113,1.13,6.85],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.255,13.14],"size":[2.44,0.15,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.113,1.13,13.14],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.113,1.13,13.14],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.108,1.24,8.41],"size":[0.069,0.79,0.51],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"box","center":[1.065,1.26,8.41],"size":[0.046,0.61,0.36],"color":[0.45,0.46,0.39],"finish":"mineral"},
+        {"primitive":"box","center":[1.108,1.24,11.85],"size":[0.069,0.79,0.51],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"box","center":[1.065,1.26,11.85],"size":[0.046,0.61,0.36],"color":[0.45,0.46,0.39],"finish":"mineral"},
+        {"primitive":"box","center":[1.032,0.985,8.41],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.032,1.535,8.41],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.136,1.475,10],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[-1.129,1.345,10],"end":[-0.997,1.655,10],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.559,10],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.71,10],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-1.082,1.685,10],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[-0.995,1.736,10],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":4.4,"opacity":0.91},
+        {"primitive":"box","center":[1.136,1.475,12.15],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[1.129,1.345,12.15],"end":[0.997,1.655,12.15],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.559,12.15],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.71,12.15],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[1.082,1.685,12.15],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[0.995,1.736,12.15],"size":[0.175,0.315,0.175],"color":[0.23,0.68,1],"motion":4.3,"opacity":0.91},
+        {"primitive":"box","center":[-1.134,1.09,-13.8],"size":[0.24,2.3,1.4],"color":[0.375,0.382,0.352],"finish":"masonry"},
+        {"primitive":"box","center":[1.134,1.09,-13.8],"size":[0.24,2.3,1.4],"color":[0.375,0.382,0.352],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.265,-13.8],"size":[2.53,0.17,1.4],"color":[0.409,0.392,0.341],"finish":"masonry"},
+        {"primitive":"box","center":[-1.134,1.09,13.8],"size":[0.24,2.3,1.4],"color":[0.375,0.382,0.352],"finish":"masonry"},
+        {"primitive":"box","center":[1.134,1.09,13.8],"size":[0.24,2.3,1.4],"color":[0.375,0.382,0.352],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.265,13.8],"size":[2.53,0.17,1.4],"color":[0.409,0.392,0.341],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.255,-13.15],"size":[2.44,0.15,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.113,1.13,-13.15],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.113,1.13,-13.15],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.255,-6.86],"size":[2.44,0.15,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.113,1.13,-6.86],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.113,1.13,-6.86],"size":[0.116,2.26,0.29],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.108,1.24,-11.59],"size":[0.069,0.79,0.51],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"box","center":[1.065,1.26,-11.59],"size":[0.046,0.61,0.36],"color":[0.45,0.46,0.39],"finish":"mineral"},
+        {"primitive":"box","center":[1.108,1.24,-8.15],"size":[0.069,0.79,0.51],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"box","center":[1.065,1.26,-8.15],"size":[0.046,0.61,0.36],"color":[0.45,0.46,0.39],"finish":"mineral"},
+        {"primitive":"box","center":[1.032,0.985,-11.59],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.032,1.535,-11.59],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.032,0.985,-8.15],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.032,1.535,-8.15],"size":[0.034,0.037,0.31],"color":[0.57,0.55,0.47],"finish":"masonry"}
+      ]
+    },
+    {
+      "id": "core:remote_crypt",
+      "interiors": [{"center":[0,1.15,0],"size":[2.4,2.7,10.5]}],
+      "surfaces": [
+
+      ],
+      "lights": [
+        {"center":[0.995,1.87,-1.9],"color":[1.0,0.58,0.23],"radius":4.0,"intensity":0.48,"flicker":0.25,"emitter":"torch"},
+        {"center":[0.995,1.87,1.9],"color":[1.0,0.58,0.23],"radius":4.0,"intensity":0.48,"flicker":0.25,"emitter":"torch"},
+        {"center":[-0.995,1.87,0],"color":[0.19,0.6,1.0],"radius":4.5,"intensity":0.62,"flicker":0.16,"emitter":"lantern"}
+      ],
+      "parts": [
+        {"primitive":"box","center":[0,-0.04,0],"size":[3.3,0.08,10.5],"color":[0.372,0.375,0.35100000000000003],"finish":"masonry","solid":true,"walkable":true,"material":"crypt"},
+        {"primitive":"box","center":[0,2.46,0],"size":[3.8,0.4,10.4],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.36,1.175,-5.14],"size":[0.45,2.61,0.34],"color":[0.29,0.3,0.29],"solid":true},
+        {"primitive":"box","center":[-1.36,1.175,0.0],"size":[0.45,2.61,4.46],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.36,1.175,5.14],"size":[0.45,2.61,0.34],"color":[0.29,0.3,0.29],"solid":true},
+        {"primitive":"box","center":[1.36,1.175,-3.2],"size":[0.45,2.61,4.0],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[1.36,1.175,3.2],"size":[0.45,2.61,4.0],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[0.0,1.175,-5.1],"size":[3.26,2.61,0.4],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[0.0,1.175,5.1],"size":[3.26,2.61,0.4],"color":[0.348,0.375,0.377],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.12,1.14,0],"size":[0.035,1.85,1.26],"color":[0.13,0.16,0.19]},
+        {"primitive":"box","center":[-1.1,1.08,0],"size":[0.025,1.46,0.91],"color":[0.3,0.33,0.33]},
+        {"primitive":"ellipsoid","center":[-1.075,1.55,0],"size":[0.035,0.18,0.16],"color":[0.53,0.55,0.51],"sides":8},
+        {"primitive":"ellipsoid","center":[-1.075,1.06,0],"size":[0.035,0.39,0.24],"color":[0.43,0.46,0.44],"sides":8},
+        {"primitive":"box","center":[-1.045,1.03,0],"size":[0.018,0.46,0.055],"color":[0.24,0.27,0.27]},
+        {"primitive":"box","center":[-1.035,1.08,0],"size":[0.018,0.055,0.3],"color":[0.24,0.27,0.27]},
+        {"primitive":"beam","center":[-1.08,0.18,-0.61],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[-1.08,1.95,-0.61],"sides":5},
+        {"primitive":"beam","center":[-1.08,0.18,0.61],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[-1.08,1.95,0.61],"sides":5},
+        {"primitive":"beam","center":[-1.08,1.95,-0.61],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[-1.08,2.19,0],"sides":5},
+        {"primitive":"beam","center":[-1.08,1.95,0.61],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[-1.08,2.19,0],"sides":5},
+        {"primitive":"box","center":[1.12,1.14,-3.25],"size":[0.035,1.85,1.26],"color":[0.13,0.16,0.19]},
+        {"primitive":"box","center":[1.1,1.08,-3.25],"size":[0.025,1.46,0.91],"color":[0.3,0.33,0.33]},
+        {"primitive":"ellipsoid","center":[1.075,1.55,-3.25],"size":[0.035,0.18,0.16],"color":[0.53,0.55,0.51],"sides":8},
+        {"primitive":"ellipsoid","center":[1.075,1.06,-3.25],"size":[0.035,0.39,0.24],"color":[0.43,0.46,0.44],"sides":8},
+        {"primitive":"box","center":[1.045,1.03,-3.25],"size":[0.018,0.46,0.055],"color":[0.24,0.27,0.27]},
+        {"primitive":"box","center":[1.035,1.08,-3.25],"size":[0.018,0.055,0.3],"color":[0.24,0.27,0.27]},
+        {"primitive":"beam","center":[1.08,0.18,-3.86],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[1.08,1.95,-3.86],"sides":5},
+        {"primitive":"beam","center":[1.08,0.18,-2.64],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[1.08,1.95,-2.64],"sides":5},
+        {"primitive":"beam","center":[1.08,1.95,-3.86],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[1.08,2.19,-3.25],"sides":5},
+        {"primitive":"beam","center":[1.08,1.95,-2.64],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[1.08,2.19,-3.25],"sides":5},
+        {"primitive":"box","center":[1.12,1.14,3.25],"size":[0.035,1.85,1.26],"color":[0.13,0.16,0.19]},
+        {"primitive":"box","center":[1.1,1.08,3.25],"size":[0.025,1.46,0.91],"color":[0.3,0.33,0.33]},
+        {"primitive":"ellipsoid","center":[1.075,1.55,3.25],"size":[0.035,0.18,0.16],"color":[0.53,0.55,0.51],"sides":8},
+        {"primitive":"ellipsoid","center":[1.075,1.06,3.25],"size":[0.035,0.39,0.24],"color":[0.43,0.46,0.44],"sides":8},
+        {"primitive":"box","center":[1.045,1.03,3.25],"size":[0.018,0.46,0.055],"color":[0.24,0.27,0.27]},
+        {"primitive":"box","center":[1.035,1.08,3.25],"size":[0.018,0.055,0.3],"color":[0.24,0.27,0.27]},
+        {"primitive":"beam","center":[1.08,0.18,2.64],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[1.08,1.95,2.64],"sides":5},
+        {"primitive":"beam","center":[1.08,0.18,3.86],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[1.08,1.95,3.86],"sides":5},
+        {"primitive":"beam","center":[1.08,1.95,2.64],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[1.08,2.19,3.25],"sides":5},
+        {"primitive":"beam","center":[1.08,1.95,3.86],"size":[0.032,0.032,0.032],"color":[0.46,0.47,0.43],"end":[1.08,2.19,3.25],"sides":5},
+        {"primitive":"box","center":[1.6,2.78,0],"size":[0.85,0.25,4.8],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[1.6,3.02,0],"size":[0.75,0.23,3.8],"color":[0.43,0.42,0.37]},
+        {"primitive":"box","center":[1.6,3.26,0],"size":[0.65,0.23,2.6],"color":[0.43,0.42,0.37]},
+        {"primitive":"box","center":[1.6,3.65,0],"size":[0.16,0.66,0.24],"color":[0.54,0.51,0.43]},
+        {"primitive":"box","center":[1.6,3.7,0],"size":[0.16,0.16,0.64],"color":[0.54,0.51,0.43]},
+        {"primitive":"box","center":[0,2.222,-4.74],"size":[2.48,0.117,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.135,1.11,-4.74],"size":[0.155,2.22,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.135,1.11,-4.74],"size":[0.155,2.22,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.222,4.74],"size":[2.48,0.117,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[-1.135,1.11,4.74],"size":[0.155,2.22,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.135,1.11,4.74],"size":[0.155,2.22,0.26],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[0.988,0.27,-4.285],"size":[0.29,0.14,0.65],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"cone","center":[1.018,0.342,-4.285],"size":[0.07938,0.06174,0.126],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[1.018,0.40374,-4.285],"size":[0.126,0.13482,0.07308],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[1.018,0.53604,-4.285],"size":[0.07308,0.0252,0.08442],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[1.018,0.560988,-4.285],"size":[0.06048,0.014,0.0567],"color":[0.21,0.244,0.249],"finish":"plain","sides":12},
+        {"primitive":"box","center":[-0.988,0.27,-1.48],"size":[0.29,0.14,0.65],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"cone","center":[-1.018,0.342,-1.48],"size":[0.07938,0.06174,0.126],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.40374,-1.48],"size":[0.126,0.13482,0.07308],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.53604,-1.48],"size":[0.07308,0.0252,0.08442],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[-1.018,0.560988,-1.48],"size":[0.06048,0.014,0.0567],"color":[0.21,0.244,0.249],"finish":"plain","sides":12},
+        {"primitive":"box","center":[0.988,0.27,4.285],"size":[0.29,0.14,0.65],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"cone","center":[1.018,0.342,4.285],"size":[0.07938,0.06174,0.126],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[1.018,0.40374,4.285],"size":[0.126,0.13482,0.07308],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[1.018,0.53604,4.285],"size":[0.07308,0.0252,0.08442],"color":[0.51,0.46,0.34],"finish":"mineral","sides":12},
+        {"primitive":"cone","center":[1.018,0.560988,4.285],"size":[0.06048,0.014,0.0567],"color":[0.21,0.244,0.249],"finish":"plain","sides":12},
+        {"primitive":"beam","center":[1.105,1.25,-1.9],"end":[0.99,1.63,-1.9],"size":[0.034,0.034,0.034],"color":[0.21,0.244,0.249],"finish":"plain","sides":4},
+        {"primitive":"box","center":[-1.018,0.377,-1.21],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[-1.018,0.425,-1.21],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[1.096,0.64,4.285],"size":[0.073,0.66,0.66],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[1.048,0.76,4.285],"size":[0.035,0.21,0.54],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"box","center":[1.028,0.776,4.285],"size":[0.021,0.053,0.35],"color":[0.71,0.55,0.31],"finish":"mineral"},
+        {"primitive":"box","center":[1.018,0.377,4.015],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[1.018,0.425,4.015],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[1.018,0.377,4.555],"size":[0.069,0.077,0.077],"color":[0.8,0.71,0.53],"finish":"plain"},
+        {"primitive":"box","center":[1.018,0.425,4.555],"size":[0.016,0.027,0.016],"color":[0.238,0.171,0.127],"finish":"plain"},
+        {"primitive":"box","center":[1.338,2.28,0],"size":[0.58,0.18,2.45],"color":[0.4,0.39,0.353],"finish":"masonry"},
+        {"primitive":"box","center":[1.136,1.475,-1.9],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[1.129,1.345,-1.9],"end":[0.997,1.655,-1.9],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.559,-1.9],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.71,-1.9],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[1.082,1.685,-1.9],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[0.995,1.736,-1.9],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":2.4,"opacity":0.91},
+        {"primitive":"box","center":[1.136,1.475,1.9],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[1.129,1.345,1.9],"end":[0.997,1.655,1.9],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.559,1.9],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[0.995,1.71,1.9],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[1.082,1.685,1.9],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[0.995,1.736,1.9],"size":[0.175,0.315,0.175],"color":[1,0.52,0.16],"motion":5.2,"opacity":0.91},
+        {"primitive":"box","center":[-1.136,1.475,0],"size":[0.1,0.37,0.22],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"beam","center":[-1.129,1.345,0],"end":[-0.997,1.655,0],"size":[0.042,0.042,0.042],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.559,0],"size":[0.075,0.31,0.079],"color":[0.37,0.235,0.13],"finish":"mineral"},
+        {"primitive":"box","center":[-0.995,1.71,0],"size":[0.177,0.078,0.165],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"box","center":[-1.082,1.685,0],"size":[0.198,0.052,0.088],"color":[0.24,0.22,0.18],"finish":"mineral"},
+        {"primitive":"flame","center":[-0.995,1.736,0],"size":[0.175,0.315,0.175],"color":[0.23,0.68,1],"motion":2.2,"opacity":0.91}
+      ]
+    },
+    {
+      "id": "core:crypt_mausoleum_portal",
+      "parts": [
+        {"primitive":"box","center":[-1.57,1.0,0],"size":[0.58,3.2,0.72],"color":[0.57,0.55,0.47],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[-1.57,2.55,0],"size":[0.78,0.18,0.85],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[-1.57,0.12,0],"size":[0.78,0.24,0.85],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[1.57,1.0,0],"size":[0.58,3.2,0.72],"color":[0.57,0.55,0.47],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[1.57,2.55,0],"size":[0.78,0.18,0.85],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[1.57,0.12,0],"size":[0.78,0.24,0.85],"color":[0.42,0.42,0.38]},
+        {"primitive":"box","center":[0,2.72,0],"size":[3.95,0.3,0.84],"color":[0.7,0.66,0.55],"solid":true,"finish":"masonry"},
+        {"primitive":"box","center":[0,2.96,0],"size":[4.35,0.18,0.92],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"roof","center":[0,3.035,0],"size":[4.47,1.6,0.98],"color":[0.3,0.37,0.39],"finish":"shingles","solid":true,"walkable":true,"material":"wood","gable_color":[0.57,0.55,0.47],"gable_finish":"masonry","lining_color":[0.35,0.244,0.158]},
+        {"primitive":"box","center":[0,3.73,-0.49],"size":[0.18,0.55,0.08],"color":[0.54,0.51,0.43]},
+        {"primitive":"box","center":[0,3.78,-0.5],"size":[0.6,0.14,0.08],"color":[0.54,0.51,0.43]},
+        {"primitive":"beam","center":[-1.96,0.25,0],"size":[0.15,0.15,0.15],"color":[0.2,0.2,0.19],"end":[-2.3,4.05,0.02],"sides":5},
+        {"primitive":"cone","center":[-2.3,4.0,0.02],"size":[0.25,1.1,0.012],"color":[0.22,0.22,0.2],"sides":4},
+        {"primitive":"beam","center":[1.96,0.25,0],"size":[0.15,0.15,0.15],"color":[0.2,0.2,0.19],"end":[2.16,4.05,0.02],"sides":5},
+        {"primitive":"cone","center":[2.16,4.0,0.02],"size":[0.25,1.1,0.012],"color":[0.22,0.22,0.2],"sides":4},
+        {"primitive":"beam","center":[-0.8,4.1,0],"size":[0.075,0.075,0.075],"color":[0.16,0.17,0.18],"end":[-0.8,6.15,0],"sides":6},
+        {"primitive":"beam","center":[0.8,4.1,0],"size":[0.075,0.075,0.075],"color":[0.16,0.17,0.18],"end":[0.8,6.15,0],"sides":6},
+        {"primitive":"beam","center":[-0.96,6.08,0],"size":[0.09,0.09,0.09],"color":[0.18,0.19,0.2],"end":[0.96,6.08,0],"sides":6},
+        {"primitive":"beam","center":[0,6.04,0],"size":[0.075,0.075,0.075],"color":[0.23,0.2,0.16],"end":[0,5.77,0],"sides":6},
+        {"primitive":"cone","center":[0,4.92,0],"size":[0.56,0.84,0.25],"color":[0.61,0.37,0.13],"sides":12},
+        {"primitive":"cone","center":[0,4.87,0],"size":[0.6,0.12,0.6],"color":[0.78,0.52,0.2],"sides":12},
+        {"primitive":"cone","center":[0,5.76,0],"size":[0.27,0.1,0.2],"color":[0.75,0.48,0.18],"sides":12},
+        {"primitive":"ellipsoid","center":[0,4.8,0],"size":[0.13,0.18,0.13],"color":[0.48,0.29,0.12],"sides":8},
+        {"primitive":"box","center":[-1.57,0.25,0],"size":[0.85,0.3,0.94],"color":[0.46,0.46,0.41],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[-1.57,2.45,0],"size":[0.79,0.21,0.94],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[-1.57,0.68,0.37],"size":[0.66,0.12,0.12],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[-1.57,1.45,0.37],"size":[0.66,0.12,0.12],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[-1.57,2.21,0.37],"size":[0.66,0.12,0.12],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[1.57,0.25,0],"size":[0.85,0.3,0.94],"color":[0.46,0.46,0.41],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[1.57,2.45,0],"size":[0.79,0.21,0.94],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[1.57,0.68,0.37],"size":[0.66,0.12,0.12],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[1.57,1.45,0.37],"size":[0.66,0.12,0.12],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[1.57,2.21,0.37],"size":[0.66,0.12,0.12],"color":[0.7,0.66,0.55],"finish":"masonry"},
+        {"primitive":"box","center":[0,2.77,0.465],"size":[0.82,0.47,0.17],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"box","center":[0,3.55,0.521],"size":[0.66,0.84,0.13],"color":[0.46,0.46,0.41],"finish":"masonry"},
+        {"primitive":"box","center":[0,3.58,0.598],"size":[0.13,0.57,0.078],"color":[0.71,0.55,0.31],"finish":"mineral"},
+        {"primitive":"box","center":[0,3.64,0.607],"size":[0.4,0.12,0.068],"color":[0.71,0.55,0.31],"finish":"mineral"},
+        {"primitive":"box","center":[-1.57,1.1,0.374],"size":[0.315,0.454,0.071],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"beam","center":[-1.667,1.1,0.425],"end":[-1.57,0.9545,0.425],"size":[0.022,0.022,0.022],"color":[0.71,0.55,0.31],"finish":"plain","sides":4},
+        {"primitive":"beam","center":[-1.57,0.9545,0.425],"end":[-1.473,1.1,0.425],"size":[0.022,0.022,0.022],"color":[0.71,0.55,0.31],"finish":"plain","sides":4},
+        {"primitive":"beam","center":[-1.473,1.1,0.425],"end":[-1.57,1.2455,0.425],"size":[0.022,0.022,0.022],"color":[0.71,0.55,0.31],"finish":"plain","sides":4},
+        {"primitive":"beam","center":[-1.57,1.2455,0.425],"end":[-1.667,1.1,0.425],"size":[0.022,0.022,0.022],"color":[0.71,0.55,0.31],"finish":"plain","sides":4},
+        {"primitive":"ellipsoid","center":[-1.57,1.1,0.428],"size":[0.056,0.063,0.019],"color":[0.21,0.244,0.249],"finish":"mineral","sides":8},
+        {"primitive":"box","center":[1.57,1.1,0.374],"size":[0.315,0.454,0.071],"color":[0.57,0.55,0.47],"finish":"masonry"},
+        {"primitive":"beam","center":[1.473,1.1,0.425],"end":[1.57,0.9545,0.425],"size":[0.022,0.022,0.022],"color":[0.71,0.55,0.31],"finish":"plain","sides":4},
+        {"primitive":"beam","center":[1.57,0.9545,0.425],"end":[1.667,1.1,0.425],"size":[0.022,0.022,0.022],"color":[0.71,0.55,0.31],"finish":"plain","sides":4},
+        {"primitive":"beam","center":[1.667,1.1,0.425],"end":[1.57,1.2455,0.425],"size":[0.022,0.022,0.022],"color":[0.71,0.55,0.31],"finish":"plain","sides":4},
+        {"primitive":"beam","center":[1.57,1.2455,0.425],"end":[1.473,1.1,0.425],"size":[0.022,0.022,0.022],"color":[0.71,0.55,0.31],"finish":"plain","sides":4},
+        {"primitive":"ellipsoid","center":[1.57,1.1,0.428],"size":[0.056,0.063,0.019],"color":[0.21,0.244,0.249],"finish":"mineral","sides":8},
+        {"primitive":"box","center":[-0.8,5.92,0],"size":[0.204,0.126,0.218],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"ellipsoid","center":[-0.8,5.92,0.121],"size":[0.05,0.044,0.029],"color":[0.71,0.55,0.31],"finish":"mineral","sides":8},
+        {"primitive":"beam","center":[-0.8,5.67,0.005],"end":[-0.51,6.032,0.005],"size":[0.051,0.051,0.051],"color":[0.21,0.244,0.249],"finish":"plain","sides":4},
+        {"primitive":"box","center":[0.8,5.92,0],"size":[0.204,0.126,0.218],"color":[0.21,0.244,0.249],"finish":"mineral"},
+        {"primitive":"ellipsoid","center":[0.8,5.92,0.121],"size":[0.05,0.044,0.029],"color":[0.71,0.55,0.31],"finish":"mineral","sides":8},
+        {"primitive":"beam","center":[0.8,5.67,0.005],"end":[0.51,6.032,0.005],"size":[0.051,0.051,0.051],"color":[0.21,0.244,0.249],"finish":"plain","sides":4}
+      ]
+    },
+    {
+      "id": "core:spooky_pumpkin",
+      "parts": [
+        {"primitive":"gourd","center":[0,0.326,0],"size":[0.433,0.321,0.402],"color":[0.67,0.304,0.102],"sides":7},
+        {"primitive":"ellipsoid","center":[0,0.63,0],"size":[0.09,0.038,0.08],"color":[0.31,0.235,0.124],"sides":9,"latitude_bands":5},
+        {"primitive":"beam","center":[0,0.618,0],"size":[0.058,0.01,0.01],"color":[0.282,0.215,0.108],"end":[0.026,0.752,0.017],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[0.026,0.749,0.017],"size":[0.042,0.01,0.01],"color":[0.32,0.25,0.115],"end":[0.018,0.816,-0.006],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[0.018,0.811,-0.006],"size":[0.03,0.01,0.01],"color":[0.363,0.275,0.13],"end":[0.049,0.888,-0.021],"sides":7,"finish":"bark"},
+        {"primitive":"ellipsoid","center":[0.049,0.888,-0.021],"size":[0.0276,0.0276,0.0276],"color":[0.4,0.286,0.138],"sides":8,"latitude_bands":4}
+      ]
+    },
+    {
+      "id": "core:spooky_jack",
+      "parts": [
+        {"primitive":"gourd","center":[0,0.349,0],"size":[0.505,0.344,0.418],"color":[0.675,0.263,0.087],"sides":7,"carvings":[[[-0.63,0.477],[-0.21,0.273],[-0.31,0.099],[-0.54,0.189]],[[0.61,0.513],[0.2,0.249],[0.3,0.111],[0.53,0.225]],[[-0.62,-0.339],[-0.47,-0.255],[-0.32,-0.363],[-0.2,-0.255],[-0.04,-0.387],[0.1,-0.267],[0.23,-0.375],[0.39,-0.279],[0.59,-0.351],[0.47,-0.603],[0.28,-0.519],[0.1,-0.639],[-0.1,-0.531],[-0.25,-0.615],[-0.41,-0.507]],[[0,0.129],[-0.09,-0.057],[0.085,-0.045]]]},
+        {"primitive":"ellipsoid","center":[0,0.6759999999999999,0],"size":[0.09,0.038,0.08],"color":[0.31,0.235,0.124],"sides":9,"latitude_bands":5},
+        {"primitive":"beam","center":[0,0.654,0],"size":[0.061,0.01,0.01],"color":[0.29,0.22,0.108],"end":[-0.027,0.756,0.013],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[-0.027,0.752,0.013],"size":[0.049,0.01,0.01],"color":[0.32,0.246,0.12],"end":[-0.079,0.822,0.009],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[-0.078,0.818,0.009],"size":[0.037,0.01,0.01],"color":[0.36,0.279,0.138],"end":[-0.132,0.854,-0.016],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[-0.13,0.852,-0.016],"size":[0.028,0.01,0.01],"color":[0.395,0.29,0.14],"end":[-0.152,0.895,-0.025],"sides":7,"finish":"bark"},
+        {"primitive":"ellipsoid","center":[-0.152,0.895,-0.025],"size":[0.02576,0.02576,0.02576],"color":[0.4,0.286,0.138],"sides":8,"latitude_bands":4}
+      ],
+      "lights": [
+        {"center":[0,0.361,0.33],"color":[1,0.61,0.26],"radius":2.8,"intensity":0.55,"flicker":0.23,"emitter":"candle"}
+      ]
+    },
+    {
+      "id": "core:spooky_jack_fangs",
+      "parts": [
+        {"primitive":"gourd","center":[0,0.413,0],"size":[0.385,0.408,0.355],"color":[0.7,0.31,0.107],"sides":5,"carvings":[[[-0.61,0.525],[-0.2,0.237],[-0.44,0.111]],[[0.62,0.489],[0.19,0.261],[0.4,0.099]],[[-0.59,-0.303],[-0.4,-0.249],[-0.31,-0.483],[-0.23,-0.279],[0.21,-0.279],[0.3,-0.483],[0.39,-0.249],[0.59,-0.327],[0.48,-0.603],[0.24,-0.651],[0.16,-0.495],[0.08,-0.627],[-0.18,-0.627],[-0.27,-0.531],[-0.34,-0.627],[-0.51,-0.543]],[[0,0.129],[-0.09,-0.057],[0.085,-0.045]]]},
+        {"primitive":"ellipsoid","center":[0,0.8039999999999999,0],"size":[0.09,0.038,0.08],"color":[0.31,0.235,0.124],"sides":9,"latitude_bands":5},
+        {"primitive":"beam","center":[0,0.792,0],"size":[0.058,0.01,0.01],"color":[0.282,0.215,0.108],"end":[0.026,0.926,0.017],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[0.026,0.923,0.017],"size":[0.042,0.01,0.01],"color":[0.32,0.25,0.115],"end":[0.018,0.99,-0.006],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[0.018,0.985,-0.006],"size":[0.03,0.01,0.01],"color":[0.363,0.275,0.13],"end":[0.049,1.062,-0.021],"sides":7,"finish":"bark"},
+        {"primitive":"ellipsoid","center":[0.049,1.062,-0.021],"size":[0.0276,0.0276,0.0276],"color":[0.4,0.286,0.138],"sides":8,"latitude_bands":4}
+      ],
+      "lights": [
+        {"center":[0,0.425,0.28],"color":[1,0.61,0.26],"radius":2.8,"intensity":0.55,"flicker":0.23,"emitter":"candle"}
+      ]
+    },
+    {
+      "id": "core:spooky_jack_scowl",
+      "parts": [
+        {"primitive":"gourd","center":[0,0.311,0],"size":[0.495,0.306,0.435],"color":[0.6,0.218,0.081],"sides":6,"carvings":[[[-0.65,0.393],[-0.22,0.201],[-0.32,0.087],[-0.54,0.177]],[[0.63,0.417],[0.2,0.225],[0.3,0.087],[0.52,0.189]],[[-0.6,-0.471],[-0.39,-0.327],[-0.28,-0.411],[-0.1,-0.273],[0.02,-0.399],[0.18,-0.303],[0.28,-0.423],[0.45,-0.351],[0.58,-0.495],[0.44,-0.603],[0.3,-0.543],[0.14,-0.603],[-0.04,-0.519],[-0.2,-0.591],[-0.4,-0.531]],[[0,0.129],[-0.09,-0.057],[0.085,-0.045]]]},
+        {"primitive":"ellipsoid","center":[0,0.6,0],"size":[0.09,0.038,0.08],"color":[0.31,0.235,0.124],"sides":9,"latitude_bands":5},
+        {"primitive":"beam","center":[0,0.591,0],"size":[0.063,0.01,0.01],"color":[0.319,0.253,0.128],"end":[0.012,0.685,-0.021],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[0.012,0.681,-0.021],"size":[0.048,0.01,0.01],"color":[0.389,0.286,0.133],"end":[0.06,0.725,-0.039],"sides":7,"finish":"bark"},
+        {"primitive":"ellipsoid","center":[0.06,0.725,-0.039],"size":[0.044160000000000005,0.044160000000000005,0.044160000000000005],"color":[0.4,0.286,0.138],"sides":8,"latitude_bands":4}
+      ],
+      "lights": [
+        {"center":[0,0.323,0.344],"color":[1,0.61,0.26],"radius":2.8,"intensity":0.55,"flicker":0.23,"emitter":"candle"}
+      ]
+    },
+    {
+      "id": "core:spooky_grave",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.07,
+            0
+          ],
+          "size": [
+            1.14,
+            0.14,
+            0.5
+          ],
+          "color": [
+            0.23,
+            0.25,
+            0.24
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.58,
+            0
+          ],
+          "size": [
+            0.76,
+            1.02,
+            0.24
+          ],
+          "color": [
+            0.39,
+            0.4,
+            0.38
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            0,
+            1.07,
+            0
+          ],
+          "size": [
+            0.38,
+            0.18,
+            0.12
+          ],
+          "color": [
+            0.39,
+            0.4,
+            0.38
+          ],
+          "sides": 8
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.73,
+            0.13
+          ],
+          "size": [
+            0.08,
+            0.4,
+            0.018
+          ],
+          "color": [
+            0.23,
+            0.24,
+            0.22
+          ]
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.74,
+            0.14
+          ],
+          "size": [
+            0.3,
+            0.07,
+            0.018
+          ],
+          "color": [
+            0.23,
+            0.24,
+            0.22
+          ]
+        }
+      ],
+      "material": "grave"
+    },
+    {
+      "id": "core:spooky_grave_cross",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.08,
+            0
+          ],
+          "size": [
+            1.02,
+            0.16,
+            0.51
+          ],
+          "color": [
+            0.25,
+            0.26,
+            0.24
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.67,
+            0
+          ],
+          "size": [
+            0.29,
+            1.2,
+            0.27
+          ],
+          "color": [
+            0.43,
+            0.41,
+            0.36
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.77,
+            0.23,
+            0.28
+          ],
+          "color": [
+            0.43,
+            0.41,
+            0.36
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.33,
+            0.15
+          ],
+          "size": [
+            0.17,
+            0.06,
+            0.018
+          ],
+          "color": [
+            0.27,
+            0.28,
+            0.25
+          ]
+        }
+      ],
+      "material": "grave"
+    },
+    {
+      "id": "core:spooky_fence",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.55,
+            0
+          ],
+          "size": [
+            3.76,
+            0.09,
+            0.09
+          ],
+          "color": [
+            0.2,
+            0.19,
+            0.17
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            3.76,
+            0.09,
+            0.09
+          ],
+          "color": [
+            0.2,
+            0.19,
+            0.17
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.75,
+            0.49,
+            0
+          ],
+          "size": [
+            0.12,
+            1.7,
+            0.12
+          ],
+          "color": [
+            0.27,
+            0.27,
+            0.24
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -0.88,
+            0.49,
+            0
+          ],
+          "size": [
+            0.12,
+            1.7,
+            0.12
+          ],
+          "color": [
+            0.27,
+            0.27,
+            0.24
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.49,
+            0
+          ],
+          "size": [
+            0.12,
+            1.7,
+            0.12
+          ],
+          "color": [
+            0.27,
+            0.27,
+            0.24
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.88,
+            0.49,
+            0
+          ],
+          "size": [
+            0.12,
+            1.7,
+            0.12
+          ],
+          "color": [
+            0.27,
+            0.27,
+            0.24
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.75,
+            0.49,
+            0
+          ],
+          "size": [
+            0.12,
+            1.7,
+            0.12
+          ],
+          "color": [
+            0.27,
+            0.27,
+            0.24
+          ],
+          "solid": true
+        }
+      ],
+      "material": "rail"
+    },
+    {
+      "id": "core:spooky_spire",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.16,
+            0
+          ],
+          "size": [
+            0.95,
+            0.32,
+            0.95
+          ],
+          "color": [
+            0.24,
+            0.25,
+            0.23
+          ],
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.36,
+            0
+          ],
+          "size": [
+            0.66,
+            0.12,
+            0.66
+          ],
+          "color": [
+            0.36,
+            0.35,
+            0.31
+          ]
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0,
+            0.4,
+            0
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.23
+          ],
+          "color": [
+            0.22,
+            0.22,
+            0.2
+          ],
+          "end": [
+            0.45,
+            4.15,
+            0.1
+          ],
+          "sides": 5
+        },
+        {
+          "primitive": "cone",
+          "center": [
+            0.45,
+            4.1,
+            0.1
+          ],
+          "size": [
+            0.35,
+            1.05,
+            0.01
+          ],
+          "color": [
+            0.24,
+            0.24,
+            0.22
+          ],
+          "sides": 4
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.23,
+            2.55,
+            0.05
+          ],
+          "size": [
+            0.08,
+            0.08,
+            0.08
+          ],
+          "color": [
+            0.24,
+            0.24,
+            0.22
+          ],
+          "end": [
+            0.84,
+            2.62,
+            0.05
+          ],
+          "sides": 5
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.85,
+            2.36,
+            0.05
+          ],
+          "size": [
+            0.25,
+            0.42,
+            0.25
+          ],
+          "color": [
+            0.17,
+            0.16,
+            0.14
+          ]
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            0.85,
+            2.36,
+            0.05
+          ],
+          "size": [
+            0.14,
+            0.22,
+            0.14
+          ],
+          "color": [
+            1,
+            0.6,
+            0.18
+          ],
+          "sides": 6,
+          "motion": 6
+        }
+      ],
+      "lights": [
+        {
+          "center": [
+            0.85,
+            2.36,
+            0.05
+          ],
+          "color": [
+            1.0,
+            0.58,
+            0.23
+          ],
+          "radius": 4.0,
+          "intensity": 0.42,
+          "flicker": 0.25,
+          "emitter": "torch"
+        }
+      ]
+    },
+    {
+      "id": "core:spooky_tree",
+      "parts": [
+        {"primitive": "cone", "center": [0, 0, 0], "size": [0.38, 5.8, 0.17], "color": [0.267, 0.228, 0.193], "sides": 7, "solid": true, "finish": "bark"},
+        {"primitive": "cone", "center": [0, -0.67, 0], "size": [0.4522, 1.02, 0.285], "color": [0.267, 0.228, 0.193], "finish": "bark", "sides": 7},
+        {"primitive": "beam", "center": [0, 2.15, 0], "size": [0.193, 0.193, 0.193], "color": [0.267, 0.228, 0.193], "end": [-0.89, 3.72, 0.35], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-0.89, 3.72, 0.35], "size": [0.132, 0.132, 0.132], "color": [0.267, 0.228, 0.193], "end": [-2.02, 4.28, 0.92], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-2.02, 4.28, 0.92], "size": [0.079, 0.079, 0.079], "color": [0.267, 0.228, 0.193], "end": [-2.59, 5.68, 1.32], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-2.59, 5.68, 1.32], "size": [0.032, 0.032, 0.032], "color": [0.31, 0.274, 0.238], "end": [-3.1, 6.06, 1.55], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-1.77, 4.15, 0.76], "size": [0.058, 0.058, 0.058], "color": [0.31, 0.274, 0.238], "end": [-2.62, 4.25, 1.71], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-2.62, 4.25, 1.71], "size": [0.031, 0.031, 0.031], "color": [0.31, 0.274, 0.238], "end": [-2.86, 5.2, 1.99], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [0, 3.07, -0.04], "size": [0.181, 0.181, 0.181], "color": [0.267, 0.228, 0.193], "end": [1.18, 4.17, -0.59], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [1.18, 4.17, -0.59], "size": [0.115, 0.115, 0.115], "color": [0.267, 0.228, 0.193], "end": [2.41, 4.88, -0.76], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [2.41, 4.88, -0.76], "size": [0.063, 0.063, 0.063], "color": [0.31, 0.274, 0.238], "end": [2.68, 5.97, -1.27], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [2.68, 5.97, -1.27], "size": [0.03, 0.03, 0.03], "color": [0.31, 0.274, 0.238], "end": [2.47, 6.53, -1.55], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [2.11, 4.68, -0.76], "size": [0.048, 0.048, 0.048], "color": [0.31, 0.274, 0.238], "end": [2.78, 5.06, -0.28], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-0.05, 4.31, 0.04], "size": [0.147, 0.147, 0.147], "color": [0.267, 0.228, 0.193], "end": [-0.28, 5.84, -0.31], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-0.28, 5.84, -0.31], "size": [0.097, 0.097, 0.097], "color": [0.267, 0.228, 0.193], "end": [0.38, 6.81, -0.65], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [0.38, 6.81, -0.65], "size": [0.052, 0.052, 0.052], "color": [0.31, 0.274, 0.238], "end": [0.74, 7.33, -0.77], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-0.24, 5.64, -0.3], "size": [0.054, 0.054, 0.054], "color": [0.31, 0.274, 0.238], "end": [-1.04, 6.23, -0.61], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-0.93, 6.14, -0.57], "size": [0.028, 0.028, 0.028], "color": [0.31, 0.274, 0.238], "end": [-1.21, 6.83, -0.77], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [0.06, 2.94, 0.02], "size": [0.075, 0.075, 0.075], "color": [0.267, 0.228, 0.193], "end": [0.77, 3.61, 1.36], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [0.77, 3.61, 1.36], "size": [0.035, 0.035, 0.035], "color": [0.31, 0.274, 0.238], "end": [0.49, 4.13, 2.03], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [-0.12, 0.23, 0], "size": [0.15, 0.15, 0.15], "color": [0.267, 0.228, 0.193], "end": [-0.65, -0.23, 0.23], "finish": "bark", "sides": 5},
+        {"primitive": "beam", "center": [0.16, 0.24, -0.02], "size": [0.13, 0.13, 0.13], "color": [0.267, 0.228, 0.193], "end": [0.54, -0.36, -0.55], "finish": "bark", "sides": 5}
+      ],
+      "material": "wood"
+    },
+    {
+      "id": "core:spooky_bat",
+      "parts": [
+        {"primitive":"ellipsoid","center":[0,0.018,-0.042],"size":[0.125,0.116,0.205],"color":[0.155,0.12,0.155],"sides":12,"latitude_bands":7},
+        {"primitive":"ellipsoid","center":[0,0.073,0.127],"size":[0.112,0.11,0.152],"color":[0.192,0.142,0.169],"sides":12,"latitude_bands":7},
+        {"primitive":"ellipsoid","center":[0,0.034,0.233],"size":[0.084,0.061,0.081],"color":[0.217,0.157,0.177],"sides":10,"latitude_bands":7},
+        {"primitive":"ellipsoid","center":[0,0.055,0.298],"size":[0.043,0.029,0.023],"color":[0.09,0.058,0.082],"sides":9,"latitude_bands":5},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.1,0.025,0.115],"tip":[-0.273,0.053,0.201],"color":[0.2,0.134,0.189],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.273,0.053,0.201],"tip":[-0.464,0.041,0.299],"color":[0.233,0.15,0.215],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.464,0.041,0.299],"tip":[-0.692,0.023,0.235],"color":[0.213,0.137,0.194],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.692,0.023,0.235],"tip":[-0.875,-0.01,0.073],"color":[0.178,0.114,0.174],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.875,-0.01,0.073],"tip":[-0.595,-0.025,-0.022],"color":[0.171,0.11,0.161],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.595,-0.025,-0.022],"tip":[-0.673,-0.046,-0.236],"color":[0.186,0.114,0.17],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.673,-0.046,-0.236],"tip":[-0.429,-0.018,-0.134],"color":[0.196,0.126,0.185],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.429,-0.018,-0.134],"tip":[-0.451,-0.047,-0.353],"color":[0.18,0.121,0.174],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.451,-0.047,-0.353],"tip":[-0.265,-0.017,-0.215],"color":[0.198,0.125,0.186],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.265,-0.017,-0.215],"tip":[-0.221,-0.038,-0.376],"color":[0.175,0.113,0.162],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.221,-0.038,-0.376],"tip":[-0.092,-0.02,-0.202],"color":[0.169,0.112,0.159],"motion":4},
+        {"primitive":"triangle","center":[-0.372,0.031,0.084],"end":[-0.092,-0.02,-0.202],"tip":[-0.1,0.025,0.115],"color":[0.186,0.125,0.184],"motion":4},
+        {"primitive":"beam","center":[-0.372,0.031,0.084],"size":[0.012,0.01,0.01],"color":[0.265,0.189,0.225],"end":[-0.464,0.041,0.299],"sides":5,"motion":4},
+        {"primitive":"beam","center":[-0.372,0.031,0.084],"size":[0.009,0.01,0.01],"color":[0.265,0.189,0.225],"end":[-0.875,-0.01,0.073],"sides":5,"motion":4},
+        {"primitive":"beam","center":[-0.372,0.031,0.084],"size":[0.009,0.01,0.01],"color":[0.265,0.189,0.225],"end":[-0.673,-0.046,-0.236],"sides":5,"motion":4},
+        {"primitive":"beam","center":[-0.372,0.031,0.084],"size":[0.009,0.01,0.01],"color":[0.265,0.189,0.225],"end":[-0.451,-0.047,-0.353],"sides":5,"motion":4},
+        {"primitive":"beam","center":[-0.372,0.031,0.084],"size":[0.009,0.01,0.01],"color":[0.265,0.189,0.225],"end":[-0.221,-0.038,-0.376],"sides":5,"motion":4},
+        {"primitive":"beam","center":[-0.1,0.025,0.115],"size":[0.028,0.01,0.01],"color":[0.18,0.134,0.167],"end":[-0.372,0.031,0.084],"sides":7,"motion":4},
+        {"primitive":"cone","center":[-0.072,0.134,0.123],"size":[0.065,0.207,0.009],"color":[0.197,0.148,0.178],"sides":7},
+        {"primitive":"cone","center":[-0.078,0.151,0.147],"size":[0.046,0.154,0.008],"color":[0.335,0.234,0.26],"sides":6},
+        {"primitive":"ellipsoid","center":[-0.063,0.097,0.243],"size":[0.018,0.018,0.016],"color":[0.71,0.406,0.2],"sides":8,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[-0.064,0.099,0.255],"size":[0.009,0.011,0.008],"color":[0.095,0.054,0.058],"sides":7,"latitude_bands":4},
+        {"primitive":"triangle","center":[0,-0.009,-0.291],"end":[-0.125,-0.021,-0.16],"tip":[0,0.019,-0.09],"color":[0.199,0.128,0.163]},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.1,0.025,0.115],"tip":[0.273,0.053,0.201],"color":[0.2,0.134,0.189],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.273,0.053,0.201],"tip":[0.464,0.041,0.299],"color":[0.233,0.15,0.215],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.464,0.041,0.299],"tip":[0.692,0.023,0.235],"color":[0.213,0.137,0.194],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.692,0.023,0.235],"tip":[0.875,-0.01,0.073],"color":[0.178,0.114,0.174],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.875,-0.01,0.073],"tip":[0.595,-0.025,-0.022],"color":[0.171,0.11,0.161],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.595,-0.025,-0.022],"tip":[0.673,-0.046,-0.236],"color":[0.186,0.114,0.17],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.673,-0.046,-0.236],"tip":[0.429,-0.018,-0.134],"color":[0.196,0.126,0.185],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.429,-0.018,-0.134],"tip":[0.451,-0.047,-0.353],"color":[0.18,0.121,0.174],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.451,-0.047,-0.353],"tip":[0.265,-0.017,-0.215],"color":[0.198,0.125,0.186],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.265,-0.017,-0.215],"tip":[0.221,-0.038,-0.376],"color":[0.175,0.113,0.162],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.221,-0.038,-0.376],"tip":[0.092,-0.02,-0.202],"color":[0.169,0.112,0.159],"motion":4},
+        {"primitive":"triangle","center":[0.372,0.031,0.084],"end":[0.092,-0.02,-0.202],"tip":[0.1,0.025,0.115],"color":[0.186,0.125,0.184],"motion":4},
+        {"primitive":"beam","center":[0.372,0.031,0.084],"size":[0.012,0.01,0.01],"color":[0.265,0.189,0.225],"end":[0.464,0.041,0.299],"sides":5,"motion":4},
+        {"primitive":"beam","center":[0.372,0.031,0.084],"size":[0.009,0.01,0.01],"color":[0.265,0.189,0.225],"end":[0.875,-0.01,0.073],"sides":5,"motion":4},
+        {"primitive":"beam","center":[0.372,0.031,0.084],"size":[0.009,0.01,0.01],"color":[0.265,0.189,0.225],"end":[0.673,-0.046,-0.236],"sides":5,"motion":4},
+        {"primitive":"beam","center":[0.372,0.031,0.084],"size":[0.009,0.01,0.01],"color":[0.265,0.189,0.225],"end":[0.451,-0.047,-0.353],"sides":5,"motion":4},
+        {"primitive":"beam","center":[0.372,0.031,0.084],"size":[0.009,0.01,0.01],"color":[0.265,0.189,0.225],"end":[0.221,-0.038,-0.376],"sides":5,"motion":4},
+        {"primitive":"beam","center":[0.1,0.025,0.115],"size":[0.028,0.01,0.01],"color":[0.18,0.134,0.167],"end":[0.372,0.031,0.084],"sides":7,"motion":4},
+        {"primitive":"cone","center":[0.072,0.134,0.123],"size":[0.065,0.207,0.009],"color":[0.197,0.148,0.178],"sides":7},
+        {"primitive":"cone","center":[0.078,0.151,0.147],"size":[0.046,0.154,0.008],"color":[0.335,0.234,0.26],"sides":6},
+        {"primitive":"ellipsoid","center":[0.063,0.097,0.243],"size":[0.018,0.018,0.016],"color":[0.71,0.406,0.2],"sides":8,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[0.064,0.099,0.255],"size":[0.009,0.011,0.008],"color":[0.095,0.054,0.058],"sides":7,"latitude_bands":4},
+        {"primitive":"triangle","center":[0,-0.009,-0.291],"end":[0.125,-0.021,-0.16],"tip":[0,0.019,-0.09],"color":[0.199,0.128,0.163]}
+      ]
+    },
+    {
+      "id": "core:spooky_spider",
+      "parts": [
+        {"primitive":"ellipsoid","center":[0,0.272,-0.158],"size":[0.258,0.205,0.301],"color":[0.176,0.119,0.131],"sides":14,"latitude_bands":9},
+        {"primitive":"ellipsoid","center":[0,0.217,0.18],"size":[0.183,0.149,0.203],"color":[0.205,0.142,0.148],"sides":14,"latitude_bands":8},
+        {"primitive":"ellipsoid","center":[0,0.251,0.047],"size":[0.14,0.119,0.124],"color":[0.292,0.205,0.201],"sides":12,"latitude_bands":7},
+        {"primitive":"ellipsoid","center":[0,0.424,-0.184],"size":[0.116,0.055,0.184],"color":[0.252,0.148,0.149],"sides":12,"latitude_bands":7},
+        {"primitive":"beam","center":[-0.112,0.244,0.237],"size":[0.047,0.01,0.01],"color":[0.224,0.152,0.154],"end":[-0.322,0.335,0.26442000000000004],"sides":7,"motion":5},
+        {"primitive":"beam","center":[-0.322,0.335,0.26442000000000004],"size":[0.036,0.01,0.01],"color":[0.261,0.171,0.166],"end":[-0.534,0.38,0.339],"sides":7,"motion":5},
+        {"primitive":"ellipsoid","center":[-0.534,0.38,0.339],"size":[0.048,0.042,0.047],"color":[0.331,0.218,0.199],"sides":8,"latitude_bands":5,"motion":5},
+        {"primitive":"beam","center":[-0.534,0.38,0.339],"size":[0.028,0.01,0.01],"color":[0.241,0.161,0.158],"end":[-0.62,0.105,0.48600000000000004],"sides":7,"motion":5},
+        {"primitive":"beam","center":[-0.62,0.105,0.48600000000000004],"size":[0.017,0.01,0.01],"color":[0.165,0.105,0.112],"end":[-0.671,0.014,0.54],"sides":6,"motion":5},
+        {"primitive":"beam","center":[-0.112,0.244,0.101],"size":[0.047,0.01,0.01],"color":[0.224,0.152,0.154],"end":[-0.322,0.335,0.11856],"sides":7,"motion":5},
+        {"primitive":"beam","center":[-0.322,0.335,0.11856],"size":[0.036,0.01,0.01],"color":[0.261,0.171,0.166],"end":[-0.486,0.38,0.152],"sides":7,"motion":5},
+        {"primitive":"ellipsoid","center":[-0.486,0.38,0.152],"size":[0.048,0.042,0.047],"color":[0.331,0.218,0.199],"sides":8,"latitude_bands":5,"motion":5},
+        {"primitive":"beam","center":[-0.486,0.38,0.152],"size":[0.028,0.01,0.01],"color":[0.241,0.161,0.158],"end":[-0.581,0.105,0.198],"sides":7,"motion":5},
+        {"primitive":"beam","center":[-0.581,0.105,0.198],"size":[0.017,0.01,0.01],"color":[0.165,0.105,0.112],"end":[-0.63,0.014,0.22],"sides":6,"motion":5},
+        {"primitive":"beam","center":[-0.112,0.244,-0.03],"size":[0.047,0.01,0.01],"color":[0.224,0.152,0.154],"end":[-0.322,0.335,-0.12558],"sides":7,"motion":5},
+        {"primitive":"beam","center":[-0.322,0.335,-0.12558],"size":[0.036,0.01,0.01],"color":[0.261,0.171,0.166],"end":[-0.534,0.38,-0.161],"sides":7,"motion":5},
+        {"primitive":"ellipsoid","center":[-0.534,0.38,-0.161],"size":[0.048,0.042,0.047],"color":[0.331,0.218,0.199],"sides":8,"latitude_bands":5,"motion":5},
+        {"primitive":"beam","center":[-0.534,0.38,-0.161],"size":[0.028,0.01,0.01],"color":[0.241,0.161,0.158],"end":[-0.62,0.105,-0.162],"sides":7,"motion":5},
+        {"primitive":"beam","center":[-0.62,0.105,-0.162],"size":[0.017,0.01,0.01],"color":[0.165,0.105,0.112],"end":[-0.671,0.014,-0.18],"sides":6,"motion":5},
+        {"primitive":"beam","center":[-0.112,0.244,-0.14],"size":[0.047,0.01,0.01],"color":[0.224,0.152,0.154],"end":[-0.322,0.37,-0.27924],"sides":7,"motion":5},
+        {"primitive":"beam","center":[-0.322,0.37,-0.27924],"size":[0.036,0.01,0.01],"color":[0.261,0.171,0.166],"end":[-0.486,0.38,-0.358],"sides":7,"motion":5},
+        {"primitive":"ellipsoid","center":[-0.486,0.38,-0.358],"size":[0.048,0.042,0.047],"color":[0.331,0.218,0.199],"sides":8,"latitude_bands":5,"motion":5},
+        {"primitive":"beam","center":[-0.486,0.38,-0.358],"size":[0.028,0.01,0.01],"color":[0.241,0.161,0.158],"end":[-0.581,0.105,-0.47700000000000004],"sides":7,"motion":5},
+        {"primitive":"beam","center":[-0.581,0.105,-0.47700000000000004],"size":[0.017,0.01,0.01],"color":[0.165,0.105,0.112],"end":[-0.63,0.014,-0.53],"sides":6,"motion":5},
+        {"primitive":"ellipsoid","center":[-0.057,0.276,0.347],"size":[0.027,0.02457,0.021330000000000002],"color":[0.405,0.22,0.171],"sides":8,"latitude_bands":5},
+        {"primitive":"ellipsoid","center":[-0.057,0.28,0.36103999999999997],"size":[0.01593,0.01701,0.01323],"color":[0.734,0.376,0.188],"sides":7,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[-0.111,0.26,0.327],"size":[0.021,0.019110000000000002,0.01659],"color":[0.405,0.22,0.171],"sides":8,"latitude_bands":5},
+        {"primitive":"ellipsoid","center":[-0.111,0.264,0.33792],"size":[0.01239,0.01323,0.01029],"color":[0.734,0.376,0.188],"sides":7,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[-0.145,0.235,0.285],"size":[0.016,0.01456,0.01264],"color":[0.405,0.22,0.171],"sides":8,"latitude_bands":5},
+        {"primitive":"ellipsoid","center":[-0.145,0.239,0.29331999999999997],"size":[0.00944,0.01008,0.00784],"color":[0.734,0.376,0.188],"sides":7,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[-0.134,0.295,0.288],"size":[0.012,0.010920000000000001,0.00948],"color":[0.405,0.22,0.171],"sides":8,"latitude_bands":5},
+        {"primitive":"ellipsoid","center":[-0.134,0.299,0.29424],"size":[0.0070799999999999995,0.00756,0.00588],"color":[0.734,0.376,0.188],"sides":7,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[-0.072,0.171,0.356],"size":[0.064,0.073,0.058],"color":[0.199,0.112,0.114],"sides":9,"latitude_bands":5},
+        {"primitive":"beam","center":[-0.086,0.183,0.402],"size":[0.021,0.01,0.01],"color":[0.569,0.401,0.274],"end":[-0.051,0.094,0.445],"sides":6},
+        {"primitive":"beam","center":[-0.139,0.189,0.299],"size":[0.025,0.01,0.01],"color":[0.261,0.176,0.157],"end":[-0.204,0.146,0.402],"sides":6},
+        {"primitive":"beam","center":[0.112,0.244,0.237],"size":[0.047,0.01,0.01],"color":[0.224,0.152,0.154],"end":[0.322,0.335,0.26442000000000004],"sides":7,"motion":5},
+        {"primitive":"beam","center":[0.322,0.335,0.26442000000000004],"size":[0.036,0.01,0.01],"color":[0.261,0.171,0.166],"end":[0.534,0.38,0.339],"sides":7,"motion":5},
+        {"primitive":"ellipsoid","center":[0.534,0.38,0.339],"size":[0.048,0.042,0.047],"color":[0.331,0.218,0.199],"sides":8,"latitude_bands":5,"motion":5},
+        {"primitive":"beam","center":[0.534,0.38,0.339],"size":[0.028,0.01,0.01],"color":[0.241,0.161,0.158],"end":[0.62,0.105,0.48600000000000004],"sides":7,"motion":5},
+        {"primitive":"beam","center":[0.62,0.105,0.48600000000000004],"size":[0.017,0.01,0.01],"color":[0.165,0.105,0.112],"end":[0.671,0.014,0.54],"sides":6,"motion":5},
+        {"primitive":"beam","center":[0.112,0.244,0.101],"size":[0.047,0.01,0.01],"color":[0.224,0.152,0.154],"end":[0.322,0.335,0.11856],"sides":7,"motion":5},
+        {"primitive":"beam","center":[0.322,0.335,0.11856],"size":[0.036,0.01,0.01],"color":[0.261,0.171,0.166],"end":[0.486,0.38,0.152],"sides":7,"motion":5},
+        {"primitive":"ellipsoid","center":[0.486,0.38,0.152],"size":[0.048,0.042,0.047],"color":[0.331,0.218,0.199],"sides":8,"latitude_bands":5,"motion":5},
+        {"primitive":"beam","center":[0.486,0.38,0.152],"size":[0.028,0.01,0.01],"color":[0.241,0.161,0.158],"end":[0.581,0.105,0.198],"sides":7,"motion":5},
+        {"primitive":"beam","center":[0.581,0.105,0.198],"size":[0.017,0.01,0.01],"color":[0.165,0.105,0.112],"end":[0.63,0.014,0.22],"sides":6,"motion":5},
+        {"primitive":"beam","center":[0.112,0.244,-0.03],"size":[0.047,0.01,0.01],"color":[0.224,0.152,0.154],"end":[0.322,0.335,-0.12558],"sides":7,"motion":5},
+        {"primitive":"beam","center":[0.322,0.335,-0.12558],"size":[0.036,0.01,0.01],"color":[0.261,0.171,0.166],"end":[0.534,0.38,-0.161],"sides":7,"motion":5},
+        {"primitive":"ellipsoid","center":[0.534,0.38,-0.161],"size":[0.048,0.042,0.047],"color":[0.331,0.218,0.199],"sides":8,"latitude_bands":5,"motion":5},
+        {"primitive":"beam","center":[0.534,0.38,-0.161],"size":[0.028,0.01,0.01],"color":[0.241,0.161,0.158],"end":[0.62,0.105,-0.162],"sides":7,"motion":5},
+        {"primitive":"beam","center":[0.62,0.105,-0.162],"size":[0.017,0.01,0.01],"color":[0.165,0.105,0.112],"end":[0.671,0.014,-0.18],"sides":6,"motion":5},
+        {"primitive":"beam","center":[0.112,0.244,-0.14],"size":[0.047,0.01,0.01],"color":[0.224,0.152,0.154],"end":[0.322,0.37,-0.27924],"sides":7,"motion":5},
+        {"primitive":"beam","center":[0.322,0.37,-0.27924],"size":[0.036,0.01,0.01],"color":[0.261,0.171,0.166],"end":[0.486,0.38,-0.358],"sides":7,"motion":5},
+        {"primitive":"ellipsoid","center":[0.486,0.38,-0.358],"size":[0.048,0.042,0.047],"color":[0.331,0.218,0.199],"sides":8,"latitude_bands":5,"motion":5},
+        {"primitive":"beam","center":[0.486,0.38,-0.358],"size":[0.028,0.01,0.01],"color":[0.241,0.161,0.158],"end":[0.581,0.105,-0.47700000000000004],"sides":7,"motion":5},
+        {"primitive":"beam","center":[0.581,0.105,-0.47700000000000004],"size":[0.017,0.01,0.01],"color":[0.165,0.105,0.112],"end":[0.63,0.014,-0.53],"sides":6,"motion":5},
+        {"primitive":"ellipsoid","center":[0.057,0.276,0.347],"size":[0.027,0.02457,0.021330000000000002],"color":[0.405,0.22,0.171],"sides":8,"latitude_bands":5},
+        {"primitive":"ellipsoid","center":[0.057,0.28,0.36103999999999997],"size":[0.01593,0.01701,0.01323],"color":[0.734,0.376,0.188],"sides":7,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[0.111,0.26,0.327],"size":[0.021,0.019110000000000002,0.01659],"color":[0.405,0.22,0.171],"sides":8,"latitude_bands":5},
+        {"primitive":"ellipsoid","center":[0.111,0.264,0.33792],"size":[0.01239,0.01323,0.01029],"color":[0.734,0.376,0.188],"sides":7,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[0.145,0.235,0.285],"size":[0.016,0.01456,0.01264],"color":[0.405,0.22,0.171],"sides":8,"latitude_bands":5},
+        {"primitive":"ellipsoid","center":[0.145,0.239,0.29331999999999997],"size":[0.00944,0.01008,0.00784],"color":[0.734,0.376,0.188],"sides":7,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[0.134,0.295,0.288],"size":[0.012,0.010920000000000001,0.00948],"color":[0.405,0.22,0.171],"sides":8,"latitude_bands":5},
+        {"primitive":"ellipsoid","center":[0.134,0.299,0.29424],"size":[0.0070799999999999995,0.00756,0.00588],"color":[0.734,0.376,0.188],"sides":7,"latitude_bands":4},
+        {"primitive":"ellipsoid","center":[0.072,0.171,0.356],"size":[0.064,0.073,0.058],"color":[0.199,0.112,0.114],"sides":9,"latitude_bands":5},
+        {"primitive":"beam","center":[0.086,0.183,0.402],"size":[0.021,0.01,0.01],"color":[0.569,0.401,0.274],"end":[0.051,0.094,0.445],"sides":6},
+        {"primitive":"beam","center":[0.139,0.189,0.299],"size":[0.025,0.01,0.01],"color":[0.261,0.176,0.157],"end":[0.204,0.146,0.402],"sides":6}
+      ]
+    }
+  ]
+}

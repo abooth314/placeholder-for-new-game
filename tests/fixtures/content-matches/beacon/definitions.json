@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "visuals": [
+    {"id": "relay:marker", "parts": [
+      {"primitive": "box", "center": [0, 0.22, 0], "size": [0.44, 0.44, 0.44], "color": [0.30, 0.85, 0.65]},
+      {"primitive": "box", "center": [0, 1.1, 0], "size": [0.08, 1.6, 0.08], "color": [0.78, 0.64, 0.34]}
+    ]}
+  ],
+  "maps": [
+    {
+      "id": "relay:field",
+      "name": "Beacon Field",
+      "description": "A small native curved field for independent objective rules.",
+      "radius": 40,
+      "relief": 1,
+      "generate_scenery": false,
+      "grass": [0.29, 0.43, 0.35],
+      "water": [0.18, 0.38, 0.52],
+      "home_sites": [[-17, 0], [18, 0]]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "relay:duel",
+      "factions": ["core:iron", "core:ashen"],
+      "relations": [[1, -1], [-1, 1]],
+      "starting_per_faction": 1,
+      "reinforce_seconds": 30
+    }
+  ]
+}

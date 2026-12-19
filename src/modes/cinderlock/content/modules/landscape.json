@@ -1,0 +1,28 @@
+{
+  "attachments": [
+    "landscape/detail_floor.lnd",
+    "landscape/detail_placements.lnd",
+    "landscape/fidelity_bridges.lnd",
+    "landscape/fidelity_ore.lnd",
+    "landscape/fidelity_placements.lnd",
+    "landscape/rock_placements.lnd",
+    "landscape/survey.lnd",
+    "landscape/terrain_grids.lnd",
+    "landscape/controls-landform-hpp.lnd",
+    "landscape/bridge_water_beds.lnd",
+    "landscape/generated-controls.lnd"
+  ],
+  "required_tables": [
+    "cinderlock/bridge_water_beds/samples",
+    "cinderlock/bridge_water_beds/lattice",
+    "cinderlock/authored/battlefield/gate_other",
+    "cinderlock/authored/battlefield/gate_source",
+    "cinderlock/authored/floor-profiles",
+    "cinderlock/authored/landform-hpp/depots",
+    "cinderlock/authored/landform-hpp/pickup_sites",
+    "cinderlock/authored/landform-hpp/rim",
+    "cinderlock/authored/landform-hpp/starts",
+    "cinderlock/authored/landform-hpp/switches"
+  ],
+  "schema": 1
+}

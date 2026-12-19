@@ -1,0 +1,96 @@
+{
+  "controls": {
+    "feedbackCard": "feedbackCard",
+    "feedbackCloseButton": "feedbackCloseButton",
+    "feedbackHeading": "feedbackHeading",
+    "feedbackContextLine": "feedbackContextLine",
+    "feedbackWorkspace": "feedbackWorkspace",
+    "feedbackKindBug": "feedbackKindBug",
+    "feedbackKindSuggestion": "feedbackKindSuggestion",
+    "feedbackTitleCounter": "feedbackTitleCounter",
+    "feedbackTitle": "feedbackTitle",
+    "feedbackTitleStatus": "feedbackTitleStatus",
+    "feedbackDescriptionCounter": "feedbackDescriptionCounter",
+    "feedbackDescription": "feedbackDescription",
+    "feedbackDescriptionStatus": "feedbackDescriptionStatus",
+    "feedbackRecentSignal": "feedbackRecentSignal",
+    "feedbackRecentSignalText": "feedbackRecentSignalText",
+    "feedbackScreenshotOption": "feedbackScreenshotOption",
+    "feedbackIncludeScreenshot": "feedbackIncludeScreenshot",
+    "feedbackScreenshotNote": "feedbackScreenshotNote",
+    "feedbackDiagnosticsOption": "feedbackDiagnosticsOption",
+    "feedbackIncludeDiagnostics": "feedbackIncludeDiagnostics",
+    "feedbackDiagnosticsNote": "feedbackDiagnosticsNote",
+    "feedbackValidation": "feedbackValidation",
+    "feedbackScreenshotMeta": "feedbackScreenshotMeta",
+    "feedbackPreviewFrame": "feedbackPreviewFrame",
+    "feedbackScreenshotPreview": "feedbackScreenshotPreview",
+    "feedbackScreenshotPlaceholder": "feedbackScreenshotPlaceholder",
+    "feedbackPlaceholderTitle": "feedbackPlaceholderTitle",
+    "feedbackPlaceholderNote": "feedbackPlaceholderNote",
+    "feedbackInboxState": "feedbackInboxState",
+    "feedbackHint": "feedbackHint",
+    "feedbackCancel": "feedbackCancel",
+    "feedbackSubmit": "feedbackSubmit",
+    "feedbackSubmitLabel": "feedbackSubmitLabel",
+    "feedbackKeyboard": "feedbackKeyboard",
+    "feedbackKeyboardTitle": "feedbackKeyboardTitle",
+    "feedbackKeyboardPreview": "feedbackKeyboardPreview",
+    "feedbackKeyboardKeys": "feedbackKeyboardKeys",
+    "feedback-key-shift": "feedback-key-shift",
+    "feedback-key-left": "feedback-key-left",
+    "feedback-key-right": "feedback-key-right",
+    "feedback-key-space": "feedback-key-space",
+    "feedback-key-delete": "feedback-key-delete",
+    "feedback-key-newline": "feedback-key-newline",
+    "feedback-key-done": "feedback-key-done",
+    "feedbackKeyboardHint": "feedbackKeyboardHint",
+    "feedbackSavedNotice": "feedbackSavedNotice",
+    "feedbackSavedHeading": "feedbackSavedHeading",
+    "feedbackSavedThanks": "feedbackSavedThanks"
+  },
+  "navigation": [
+    "feedbackKindBug",
+    "feedbackKindSuggestion",
+    "feedbackTitle",
+    "feedbackDescription",
+    "feedbackIncludeScreenshot",
+    "feedbackIncludeDiagnostics",
+    "feedbackCancel",
+    "feedbackSubmit",
+    "feedbackCloseButton"
+  ],
+  "keyboard_actions": [
+    "feedback-key-shift",
+    "feedback-key-left",
+    "feedback-key-right",
+    "feedback-key-space",
+    "feedback-key-delete",
+    "feedback-key-newline",
+    "feedback-key-done"
+  ],
+  "keyboard_letters": "abcdefghijklmnopqrstuvwxyz0123456789.,?!",
+  "actions": {
+    "feedbackCancel": {
+      "type": "dismiss"
+    },
+    "feedbackCloseButton": {
+      "type": "dismiss"
+    },
+    "feedbackSubmit": {
+      "type": "save"
+    },
+    "feedbackKindBug": {
+      "type": "kind",
+      "value": 0
+    },
+    "feedbackKindSuggestion": {
+      "type": "kind",
+      "value": 1
+    }
+  },
+  "attachments": {
+    "feedbackIncludeScreenshot": "screenshot",
+    "feedbackIncludeDiagnostics": "diagnostics"
+  }
+}

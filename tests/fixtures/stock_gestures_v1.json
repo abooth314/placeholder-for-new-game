@@ -1,0 +1,1590 @@
+{
+  "schema": 1,
+  "source": "Pre-migration actor_gesture.hpp, November 18 2026",
+  "gestures": [
+    {
+      "legacy_kind": 1,
+      "kind": "ShieldBash",
+      "preparation": {
+        "right": {
+          "offset": [
+            -0.05,
+            0.06,
+            -0.1
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.04,
+            0.09,
+            -0.1
+          ],
+          "rotation": [
+            0,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          -0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            -0.05,
+            0.02,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            0.05,
+            0.42
+          ],
+          "rotation": [
+            -0.08,
+            -0.16,
+            0
+          ]
+        },
+        "torso": [
+          0.16,
+          0.21,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 2,
+      "kind": "Intervene",
+      "preparation": {
+        "right": {
+          "offset": [
+            -0.02,
+            0.12,
+            -0.09
+          ],
+          "rotation": [
+            0.12,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.1,
+            0.08,
+            0.02
+          ],
+          "rotation": [
+            0,
+            -0.14,
+            0
+          ]
+        },
+        "torso": [
+          -0.1,
+          -0.1,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.04,
+            0.03,
+            0.24
+          ],
+          "rotation": [
+            -0.16,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.16,
+            0.04,
+            0.19
+          ],
+          "rotation": [
+            0,
+            -0.22,
+            0
+          ]
+        },
+        "torso": [
+          0.18,
+          0.16,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 3,
+      "kind": "RallyingCry",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.04,
+            0.1,
+            -0.1
+          ],
+          "rotation": [
+            0.18,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.02,
+            0.08,
+            -0.05
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          -0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.1,
+            0.4,
+            0.06
+          ],
+          "rotation": [
+            0.38,
+            -0.15,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.12,
+            0.24,
+            0.02
+          ],
+          "rotation": [
+            0.08,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.1,
+          -0.12,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 4,
+      "kind": "Camouflage",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.22,
+            0.26,
+            0.0
+          ],
+          "rotation": [
+            -0.14,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.08,
+          -0.04,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.36,
+            0.12,
+            -0.1
+          ],
+          "rotation": [
+            0.12,
+            0.1,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.09,
+          0.06,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 5,
+      "kind": "ConcussiveShot",
+      "preparation": {
+        "right": {
+          "offset": [
+            -0.12,
+            0.24,
+            -0.2
+          ],
+          "rotation": [
+            0.16,
+            -0.14,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          -0.04,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.27,
+            0.16,
+            0.16
+          ],
+          "rotation": [
+            -0.1,
+            0.16,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.1,
+          0.05,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 6,
+      "kind": "Disengage",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.05,
+            -0.08,
+            -0.13
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.04,
+            -0.08,
+            -0.13
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.04,
+          0.14,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            -0.1,
+            0.2,
+            -0.24
+          ],
+          "rotation": [
+            -0.18,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.12,
+            0.18,
+            -0.2
+          ],
+          "rotation": [
+            -0.14,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          -0.24,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 7,
+      "kind": "Sap",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.12,
+            0.07,
+            -0.18
+          ],
+          "rotation": [
+            -0.1,
+            0.18,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.08,
+            0.03,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          -0.24,
+          -0.07,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.25,
+            0.02,
+            0.32
+          ],
+          "rotation": [
+            -0.28,
+            0.22,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            0.08,
+            0.06
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.2,
+          0.2,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 8,
+      "kind": "WoundPoison",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.2,
+            0.1,
+            -0.03
+          ],
+          "rotation": [
+            -0.08,
+            0.26,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.2,
+            0.1,
+            -0.02
+          ],
+          "rotation": [
+            -0.08,
+            -0.26,
+            0
+          ]
+        },
+        "torso": [
+          0.02,
+          0.06,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.25,
+            0.19,
+            0.08
+          ],
+          "rotation": [
+            -0.18,
+            0.38,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.24,
+            0.14,
+            0.08
+          ],
+          "rotation": [
+            -0.14,
+            -0.35,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          0.08,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 9,
+      "kind": "Shadowstep",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.1,
+            -0.04,
+            -0.13
+          ],
+          "rotation": [
+            0.08,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.1,
+            -0.04,
+            -0.13
+          ],
+          "rotation": [
+            0.08,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.22,
+          0.18,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            -0.12,
+            0.06,
+            -0.24
+          ],
+          "rotation": [
+            0.2,
+            -0.12,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.12,
+            0.06,
+            -0.24
+          ],
+          "rotation": [
+            0.2,
+            0.12,
+            0
+          ]
+        },
+        "torso": [
+          0.24,
+          0.13,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 10,
+      "kind": "Consecration",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.08,
+            0.34,
+            -0.1
+          ],
+          "rotation": [
+            0.44,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.04,
+            0.1,
+            -0.05
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.14,
+          -0.18,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.14,
+            -0.2,
+            0.28
+          ],
+          "rotation": [
+            -0.55,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.09,
+            -0.04,
+            0.12
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.13,
+          0.24,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 11,
+      "kind": "BlessingOfSacrifice",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.02,
+            0.08,
+            -0.03
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.14,
+            0.2,
+            -0.04
+          ],
+          "rotation": [
+            -0.08,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.1,
+          -0.03,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.02,
+            0.05,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.02,
+            0.24,
+            0.38
+          ],
+          "rotation": [
+            -0.24,
+            -0.1,
+            0
+          ]
+        },
+        "torso": [
+          0.14,
+          0.1,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 12,
+      "kind": "WordOfGlory",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.03,
+            0.1,
+            -0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.16,
+            0.18,
+            -0.04
+          ],
+          "rotation": [
+            0.12,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          -0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.04,
+            0.1,
+            0.03
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.03,
+            0.4,
+            0.27
+          ],
+          "rotation": [
+            -0.16,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.08,
+          -0.04,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 13,
+      "kind": "Renew",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.18,
+            0.13,
+            -0.02
+          ],
+          "rotation": [
+            0.12,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          -0.06,
+          -0.03,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.03,
+            0.3,
+            0.27
+          ],
+          "rotation": [
+            -0.22,
+            0.08,
+            0
+          ]
+        },
+        "torso": [
+          0.1,
+          0.08,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 14,
+      "kind": "PrayerOfMending",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.15,
+            0.25,
+            -0.1
+          ],
+          "rotation": [
+            0.22,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          -0.1,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.06,
+            0.38,
+            0.31
+          ],
+          "rotation": [
+            -0.16,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          0.13,
+          0.02,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 15,
+      "kind": "Purify",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.2,
+            0.23,
+            -0.03
+          ],
+          "rotation": [
+            0.16,
+            -0.18,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          -0.04,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.17,
+            0.18,
+            0.25
+          ],
+          "rotation": [
+            -0.24,
+            0.28,
+            0
+          ]
+        },
+        "torso": [
+          0.16,
+          0.08,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 16,
+      "kind": "Blink",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.16,
+            0.2,
+            -0.1
+          ],
+          "rotation": [
+            0.2,
+            -0.16,
+            0
+          ]
+        },
+        "torso": [
+          -0.18,
+          -0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.07,
+            0.27,
+            0.28
+          ],
+          "rotation": [
+            -0.24,
+            0.12,
+            0
+          ]
+        },
+        "torso": [
+          0.2,
+          0.15,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 17,
+      "kind": "FrostNova",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.18,
+            0.12,
+            -0.06
+          ],
+          "rotation": [
+            0.16,
+            -0.2,
+            0
+          ]
+        },
+        "torso": [
+          -0.1,
+          0.12,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.3,
+            0.23,
+            0.15
+          ],
+          "rotation": [
+            -0.15,
+            0.38,
+            0
+          ]
+        },
+        "torso": [
+          0.12,
+          -0.12,
+          -0.08
+        ]
+      }
+    },
+    {
+      "legacy_kind": 18,
+      "kind": "DetonateRune",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            -0.14,
+            0.16
+          ],
+          "rotation": [
+            -0.32,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          0.2,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.12,
+            0.28,
+            0.2
+          ],
+          "rotation": [
+            0.3,
+            0.18,
+            0
+          ]
+        },
+        "torso": [
+          0.13,
+          -0.12,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 19,
+      "kind": "Sneak",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.08,
+            -0.06,
+            -0.06
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.08,
+            -0.06,
+            -0.06
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.06,
+          0.1,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.12,
+            -0.16,
+            -0.03
+          ],
+          "rotation": [
+            -0.16,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            -0.16,
+            -0.03
+          ],
+          "rotation": [
+            -0.16,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.05,
+          0.16,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 20,
+      "kind": "Vanish",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.22,
+            0.18,
+            -0.08
+          ],
+          "rotation": [
+            0.12,
+            0.22,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.22,
+            0.18,
+            -0.08
+          ],
+          "rotation": [
+            0.12,
+            -0.22,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.32,
+            0.26,
+            0.1
+          ],
+          "rotation": [
+            -0.12,
+            0.32,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.32,
+            0.26,
+            0.1
+          ],
+          "rotation": [
+            -0.12,
+            -0.32,
+            0
+          ]
+        },
+        "torso": [
+          0.12,
+          -0.06,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 21,
+      "kind": "Ward",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.14,
+            0.14,
+            -0.04
+          ],
+          "rotation": [
+            0.2,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          -0.07,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.06,
+            0.34,
+            0.34
+          ],
+          "rotation": [
+            -0.2,
+            -0.08,
+            0
+          ]
+        },
+        "torso": [
+          0.08,
+          0.08,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 22,
+      "kind": "Judgment",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.06,
+            0.16,
+            -0.07
+          ],
+          "rotation": [
+            0.2,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.16,
+            0.12,
+            -0.06
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.16,
+          -0.1,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.04,
+            0.13,
+            0.08
+          ],
+          "rotation": [
+            -0.12,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.02,
+            0.24,
+            0.42
+          ],
+          "rotation": [
+            -0.2,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.18,
+          0.12,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 23,
+      "kind": "RunePlace",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            0.12,
+            -0.06
+          ],
+          "rotation": [
+            0.14,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          0.05,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.04,
+            -0.16,
+            0.3
+          ],
+          "rotation": [
+            -0.38,
+            0.14,
+            0
+          ]
+        },
+        "torso": [
+          0.12,
+          0.2,
+          0
+        ]
+      }
+    },
+    {
+      "legacy_kind": 24,
+      "kind": "Radiance",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.14,
+            0.06,
+            -0.08
+          ],
+          "rotation": [
+            0.16,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.1,
+          0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.25,
+            0.34,
+            0.15
+          ],
+          "rotation": [
+            -0.15,
+            0.28,
+            0
+          ]
+        },
+        "torso": [
+          0.1,
+          -0.16,
+          -0.08
+        ]
+      }
+    }
+  ]
+}

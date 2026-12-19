@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "integration": "production runtime attached; records below retain the original isolated audit status",
+  "current_contract": "../../docs/BOT_POLICIES.md",
+  "native_mechanisms": ["geometry and physical queries", "identity and visibility", "route search and locomotion", "weapon state machines and contacts", "ability admission and costs", "mount and water simulation", "neural inference and optimization", "authoritative match outcomes"],
+  "policy_owners": [
+    {"source":"src/sim/tactics.cpp","functions":["plan_squad","nearest_target","plan_actor"],"behavior":"Strength, retreat, patrol, target and movement decisions","candidate":"packs/field/scripts/targets.lua and movement.lua","status":"isolated replacement implemented; map parity pending"},
+    {"source":"src/sim/weapon_action.cpp","functions":["update_guard","advance_weapon"],"behavior":"Automatic guard choices and bot release requests","candidate":"packs/field/scripts/combat.lua","status":"isolated command hooks implemented; combat tuning pending"},
+    {"source":"src/sim/class_actions.cpp","functions":["class_ability_context","plan_class_ability"],"behavior":"Ability opportunity and utility decisions","candidate":"packs/field/scripts/abilities.lua","status":"isolated default dispatch bypassed; all class outcomes need qualification"},
+    {"source":"src/sim/world.cpp","functions":["step"],"behavior":"Default secondary/ability/primary choice and tactical sprint","candidate":"src/actor_controls.cpp plus external policy requests","status":"isolated candidate hooks implemented"},
+    {"source":"src/sim/chat_tactics.cpp","functions":["plan_team_chat"],"behavior":"Role, urgency, travel and commitment weighting for responses","candidate":"packs/field/scripts/reports.lua over copied native reports","status":"isolated policy and native bypass implemented; map parity pending"},
+    {"source":"src/sim/outposts.cpp","functions":["plan_outpost","plan_garrison"],"behavior":"Garrison, defense and assignment priorities","candidate":"observed objective records and script-owned grouping","status":"shared standalone objective selection prepared; detailed map policies pending"},
+    {"source":"src/modes/arena/objectives.cpp","behavior":"Domination assignments and approach/mount choices","candidate":"generic objective facts and scripted assignment","status":"mode adapter and parity pending"},
+    {"source":"src/modes","behavior":"Battleground-specific bot assignments, interactions, warnings and role choices","candidate":"external mode policy modules over shared object/command primitives","status":"mode-by-mode attachment pending; authoritative rules remain native"},
+    {"source":"src/sim/combat_ai.cpp","behavior":"Legacy scripted fallback and learned-action arbitration","candidate":"explicit controller selection and optional external fallback","status":"active neural work preserved; integration reconciliation required"},
+    {"source":"src/sim/autonomous_demonstration.cpp","behavior":"Training-only teacher decisions","candidate":"externally selected training-only teacher policy","status":"native model math retained; teacher extraction not integrated"},
+    {"source":"src/sim/animals.cpp","functions":["move_small_animal","step_animals"],"behavior":"Wildlife movement and habitat decisions outside the field-soldier controller","candidate":"optional future actor-kind policy adapter over retained native locomotion","status":"not part of the qualified combat-bot replacement; preserved"},
+    {"source":"assets/core/combat_ai.lua","behavior":"Existing learned-action setup and class references","candidate":"content-selected provider/model references","status":"current learned checkpoint layout preserved; no active-game edit"},
+    {"source":"src/app/combat_session.cpp; src/app/combat_model_library.cpp; src/app/training_regimen.cpp; src/app/training_episode.cpp; src/app/skill_training_episode.cpp","behavior":"Hardcoded references to core/combat_ai.lua in learned-model setup","candidate":"external provider descriptors resolved through selected content","status":"identified for later integration; isolated runtime does not load that file"},
+    {"source":"src/content/lua_policy.cpp","behavior":"Existing high-level advance/flank/guard wrapper API","candidate":"new copied observations and individual controls","status":"isolated replacement is more expressive; old API unchanged in active game"}
+  ]
+}

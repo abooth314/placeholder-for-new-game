@@ -1,0 +1,11 @@
+# Quarry and inlet scatter stones
+
+These three presentation-only stones restore a small subset of the source placements omitted by the one-per-32-source-unit-cell scenery reduction. Source: Retail 12.1.5.70783, map 628, `D:/Battleground Research/Isle of Conquest/evidence/client/build-12.1.5.70783/placements.csv` and `scenery-models.json`. D: is an optional research reference, not a runtime input. Source axes are north X, west Y, up Z; native plan uses the established 0.22 Fermi mapping. Yaw is converted by pi minus source ADT Y angle. The procedural ellipsoids have no colliders or supports and approximate, rather than reproduce, original geometry and material.
+
+| Placement | Model | North | West | Up | ADT X / Y / Z degrees | Source scale | Model XYZ envelope, source units | Native terrain minus source origin |
+| --- | --- | ---: | ---: | ---: | --- | ---: | --- | ---: |
+| 4157206 | 307234 | 337.94206 | -1138.85872 | 19.33067 | 7.506559 / 40 / 1.378974 | 1.5898438 | 1.26675 / 1.15521 / 1.02859 | +0.266 m |
+| 4157253 | 307234 | 307.48112 | -1193.53841 | 15.80369 | 0 / 331.5 / 0 | 1.5898438 | 1.26675 / 1.15521 / 1.02859 | +0.123 m |
+| 6140366 | 306957 | 542.54753 | -603.62630 | -0.05556 | 0 / 235 / 0 | 0.5195312 | 8.7174 / 9.82705 / 5.99808 | +0.059 m |
+
+Offsets are calculated from the current bilinear fine control grid before the normal native terrain query; these sites are outside the keep and flag pad blends. The rocks are seated on the native terrain, not at the original source Z; the first source tilt is not reproduced. The recipe uses project-authored ellipsoids whose radii are half the mapped model envelope: native local X follows minus source Y, native Y follows source Z, and native Z follows source X. The lower edge is approximately embedded. The first two source positions lie about 0.55 m and 1.05 m from existing thinned rock anchors respectively; the inlet one lies about 1.17 m from its counterpart. Native frames show the small stones beside the existing generic rocks, with the inlet stone touching its larger neighbor. The quarry candidates are away from the authored gangway endpoint at native (66,-120). These additions do not claim original collision, texture or live-server behavior.

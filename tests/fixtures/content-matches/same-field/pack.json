@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "relay_rules",
+  "dependencies": ["core"],
+  "replace": false,
+  "files": [],
+  "sessions": [
+    {"id":"relay_rules:first", "name":"Coppermere Signal One", "description":"The same physical field with the first independent policy.",
+     "native_rules":"coppermere", "scenario":"coppermere:field", "rules":"relay_rules:one", "order":2},
+    {"id":"relay_rules:second", "name":"Coppermere Signal Two", "description":"The same physical field with a different owner and score target.",
+     "native_rules":"coppermere", "scenario":"coppermere:field", "rules":"relay_rules:two", "order":3}
+  ]
+}

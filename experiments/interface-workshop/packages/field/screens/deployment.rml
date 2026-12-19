@@ -1,0 +1,2 @@
+<h2 id="session-name"></h2><div class="muted">Choose a character, or watch the battle.</div>
+<div id="actors" class="actions"></div><button id="watch" class="wide" data-action="watch">Watch the battle</button>

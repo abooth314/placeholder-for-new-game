@@ -1,0 +1,1 @@
+<div class="arena-rule"><label for="rule-{{id}}">{{label}}</label><input id="rule-{{id}}" type="text" value="{{value}}" data-action="arena-rule" data-field="{{id}}" data-submit="arena-commit-rule" /></div>

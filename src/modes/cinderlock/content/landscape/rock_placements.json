@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/rock_placements.inc",
+  "source_bytes": 1154,
+  "source_sha256": "742a625d4a4ed0a136c64fddf6abc2a006df98a1d7ec60ad80f17d1d01c19cd5",
+  "attachment_bytes": 931,
+  "attachment_sha256": "39a7a2adeae6b12fc2a5519ac9978e6e4c60f46a8abdda1fbff20023a9dbabeb",
+  "tables": [
+    {
+      "id": "cinderlock/rock_placements/rock_fixtures",
+      "element": "RockFixture",
+      "rows": 12,
+      "scalar": 0,
+      "payload_bytes": 871,
+      "payload_sha256": "65e02b41b4cb7e5794a743fa3174c0634a098dcb3d94e6b6a1c7c1b9838eb40c"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Procedural loft of regular radial survey controls. No imported topology."
+    }
+  ]
+}

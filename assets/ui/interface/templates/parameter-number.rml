@@ -1,0 +1,1 @@
+<label class="setting"><span class="setting-label">{{label}}</span><input id="parameter-{{id}}" type="text" data-action="parameter-edit" data-field="{{id}}" data-submit="parameter-apply" value="{{value}}" maxlength="12" /></label>

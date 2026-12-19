@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "map": 1280,
+  "internal_name": "TrollRaid2",
+  "geometry_build": "12.1.5.70783",
+  "rules_baseline": "post-June-2017 Brawl, queue789, 40v40, 150 kills, thirty minutes",
+  "transform": {
+    "origin_source_XY": [
+      2250,
+      1000
+    ],
+    "metres_per_source_unit": 0.55,
+    "curvature_m": 256,
+    "native_axes": "Fermi X = fitted source west; Fermi Y = fitted source north; normal height = .55 Z",
+    "outer_fit": "linear to +/-350 native m, then 350+180*tanh((abs(linear)-350)/180), signed, on each horizontal axis",
+    "adaptations": [
+      "Source chart spacing is not native metric distance. Recipes use local physical tangent dimensions.",
+      "Backdrop compresses outside the central 1272.7-source-unit square; settlements remain in the linear fit.",
+      "Measured terrain is resampled to 2m native chart controls; native foundation/apron planes override small footprints.",
+      "Source model visibility partitions/apertures are evidence, not proof of server movement."
+    ]
+  },
+  "height_controls": {
+    "grid": 533,
+    "low": -532.0,
+    "step": 2.0,
+    "quantization_m": 0.01,
+    "source_interpolation": "four original MCNK center triangles"
+  },
+  "counts": {
+    "structures": 286,
+    "terrain_placed_recreated_props": 17590,
+    "major_active_furnishings": 1048,
+    "all_source_M2": 17918,
+    "omitted_nonstatic_or_helpers": 328
+  },
+  "input_sha256": {
+    "evidence/client/battleground-70783-chunks.csv": "329b1f56fb28a05406a14d88b38c33c1b68446ceef19125c81afa6182890b663",
+    "evidence/client/battleground-70783-heights.f32.gz": "a687713bc1a25f58c1660f79c6033f4ae9c8ed047417d02bac27c1f87a3b0a3d",
+    "evidence/client/battleground-70783-liquid-cells.csv": "9548f17eb1c3b7d085ca986162f8a23e316aa4f01187fe38173110f6aa8c9d65",
+    "evidence/client/battleground-70783-placements.csv": "9791f865165d8abb983f342f1f60a47fcaf096c94a5cba0fc2c705f34a7b2606",
+    "evidence/client/battleground-70783-wmo.json": "6b136c9b67f947b8633bd03e90edf0327581c498c5b12cf8c5766aa15b5932ca",
+    "evidence/client/m2-geometry.json.gz": "066b84fe7cced03cea21cbce8ba8874738b71f259b65b1c066bb899a9e262f67",
+    "evidence/client/active-wmo-props.json": "4f7d29a8e3b4f58e9c7e7016d9c51ae4343bd9cd61538e9ec87a79c904c6c960",
+    "data/anchors.json": "e1393374067cc891410f734f9d2e558c7a8e2ebea9cad9556082acfb57359f06",
+    "data/structures.json": "29dd35f32a63badf9258a7ea4360b18ad652d29ee1e37e49b636e5f2f25a6601",
+    "data/landcover-vectors.json": "cf44ef0f261e1e228a598e2f9b9c0beb61b641a10ec7545c1f4b47ea52d24b81",
+    "data/detail-models.json": "545ac82046d4afd9b875217b2f06f1cbcb5b2dce0ffa9f4d7d48db66e6372422"
+  },
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "runtime_requires_research_drive": false
+}

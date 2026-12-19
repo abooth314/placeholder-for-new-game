@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/stormglass/reference_placements.inc",
+  "source_bytes": 103854,
+  "source_sha256": "b30768a97787f5a22f88a26a27108d8ecc903fc526feeb5a3dbce9e8957049c6",
+  "attachment_bytes": 87127,
+  "attachment_sha256": "2eda2dac76a786495a5f3ffbaff576f4daaebc20ee8df38eca35547bb27ab8a2",
+  "tables": [
+    {
+      "id": "stormglass/reference_placements/references",
+      "element": "ReferencePlacement",
+      "rows": 1102,
+      "scalar": 0,
+      "payload_bytes": 87065,
+      "payload_sha256": "5a7c8f5556f119725fa0d8c1ce9c777abb6217f9d223249dfe83411301eb1c60"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Source numeric origins/scales; procedural recipe replacements."
+    }
+  ]
+}

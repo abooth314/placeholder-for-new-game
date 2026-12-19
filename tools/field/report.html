@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Field · Combat evaluation</title>
+<style>
+:root{color-scheme:dark;--bg:#0e1619;--ink:#eef4f4;--muted:#a2b6ba;--line:#2e4248;--surface:#162429;--accent:#81e8c0;--warm:#ffd299;--tone:#305249}
+*{box-sizing:border-box}
+html{scroll-padding-top:6rem}
+body{margin:0 auto 6rem;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;max-width:1460px;padding:0 clamp(1rem,4vw,4.5rem)}
+header{padding:3.5rem 0 1.1rem}
+small,.label{letter-spacing:.13em;font-size:12px;color:var(--accent);font-weight:700;text-transform:uppercase}
+h1{font-size:clamp(2rem,5vw,3.6rem);margin:.4rem 0;font-weight:600;letter-spacing:-.04em;line-height:1.15}
+h2{font-size:1.5rem;font-weight:580;letter-spacing:-.025em;margin:0 0 .35rem}
+p{margin:.2rem 0 .85rem;max-width:84ch;color:var(--muted)}
+#cards{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);grid-template-columns:repeat(auto-fit,minmax(min(100%,193px),1fr));overflow:hidden;border-radius:12px}
+article{padding:1.1rem 1rem 1.3rem;background:var(--surface)}
+article b{display:block;line-height:1.5;font-size:clamp(1.4rem,2.1vw,1.9rem);font-weight:500;letter-spacing:-.02em}
+article span{color:var(--muted);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);padding:1rem 0}
+input,select,button{font:inherit;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.5rem .8rem;max-width:100%;min-width:0}
+input{flex:1;min-width:9rem}input::placeholder{color:var(--muted)}
+select,button{cursor:pointer}
+button:hover,button:focus-visible{border-color:var(--accent);color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+section{margin:2.75rem 0}
+.scroller{overflow:auto;border:1px solid var(--line);border-radius:10px}
+table{border-spacing:0;border-collapse:separate;min-width:100%;white-space:nowrap;text-align:right;font-size:14px;line-height:1.35}
+th,td{border-bottom:1px solid var(--line);padding:.7rem 1rem}
+thead th{background:var(--surface);color:var(--muted);font-weight:600}
+thead button{display:block;padding:0;margin-left:auto;line-height:1.45;background:none;border:0;border-radius:0;color:inherit;font-size:inherit}
+thead th:first-child button{margin-left:0}
+tbody th{text-align:left;font-weight:540;background:var(--bg)}
+th:first-child{position:sticky;left:0;z-index:1}
+tbody tr:last-child>*{border:0}
+tbody tr:hover th,tbody tr:hover td{background-color:var(--surface)}
+td.good{color:var(--accent);background:linear-gradient(90deg,#18423978 var(--size),transparent var(--size))}
+td.low{color:var(--warm);background:linear-gradient(90deg,#63422788 var(--size),transparent var(--size))}
+td.hash,code{font:13px/1.65 ui-monospace,Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:1.6rem 0}
+footer p{max-width:none}
+#empty{padding:2rem 0}
+[hidden]{display:none!important}
+@media(max-width:680px){nav{position:static}header{padding-top:2rem}select{width:100%}
+article{padding:.7rem}#cards{grid-template-columns:1fr 1fr}
+th,td{padding:.6rem .7rem}th:first-child{position:static}}
+@media print{*{color:#161c1d!important;background:white!important}body{padding:0;margin:0}nav{display:none}
+section{break-inside:avoid}.scroller{overflow:visible}table{white-space:normal;font-size:9px;table-layout:auto;width:100%}
+td.hash{max-width:15rem;white-space:normal;font-size:8px}th,td{padding:.25rem}h2{font-size:14pt}html{color-scheme:light}}
+</style>
+<header><small id="badge">Field · evaluation</small>
+<h1>Combat results</h1><p id="overview"></p></header>
+<div id="cards"></div>
+<nav aria-label="Results">
+<select id="jump" aria-label="Go to section"><option value="">Go to a section</option></select>
+<input id="search" type="search" placeholder="Filter by skill, role or test" aria-label="Filter tables">
+<button id="reset">Show all</button><button id="print">Print</button>
+</nav>
+<main></main>
+<p id="empty" hidden>No matching rows. Clear the filter to see all tests.</p>
+<footer>
+<p>¹ Mean per game. Click any column to sort. Each colored bar shows the share of successes or wins among the trials in that cell. A draw contributes zero wins. Matched interventions, mirrored games and repeated cue histories count as episode records. They share starts and should not be treated as independent samples.</p>
+<p id="identity"></p>
+</footer>
+<script>
+"use strict";
+const data=/*FIELD_DATA*/null;
+const $=s=>document.querySelector(s);
+function add(parent, tag, text, css){
+  const el=document.createElement(tag);
+  if(text!==undefined)el.textContent=text;
+  if(css)el.className=css;
+  parent.appendChild(el);
+  return el;
+}
+function fraction(x){
+  if(typeof x!=="string")return null;
+  const m=x.match(/^(\d+)\s*\/\s*(\d+)(?:\s*\/\s*(\d+))?$/);
+  if(!m)return null;
+  const n=m[3]===undefined?+m[2]:+m[1]+ +m[2]+ +m[3];
+  return n?+m[1]/n:null;
+}
+function main(){
+  if(!data){$("#overview").textContent="Use report.py to generate the scorecard from a completed evaluation.";return}
+  const label={selection:"Selection run",train:"Training run",test:"Test run"}[data.partition];
+  $("#badge").textContent="Field   /   "+label;
+  $("#overview").textContent=data.episodes.toLocaleString()+" episode records across "+data.tasks+
+    " tests"+(data.seed==null?"":"   ·   Base seed "+data.seed)+"   ·   Frozen policy";
+  for(const c of data.cards){
+    const el=add($("#cards"),"article");
+    add(el,"div",c.label,"label");add(el,"b",c.value);add(el,"span",c.note);
+  }
+  if(!data.cards.length)$("#cards").hidden=true;
+  const sections=[];
+  for(const [idx,block] of data.sections.entries()){
+    const section=add($("main"),"section");
+    section.id="panel-"+idx;
+    add($("#jump"),"option",block.label).value=section.id;
+    const head=add(section,"h2",block.label);head.id=section.id+"-title";
+    add(section,"p",block.note);
+    const scroller=add(section,"div",undefined,"scroller");
+    scroller.tabIndex=0;scroller.setAttribute("role","region");scroller.setAttribute("aria-labelledby",head.id);
+    const table=add(scroller,"table"),tr=add(add(table,"thead"),"tr"),body=add(table,"tbody");
+    const rows=block.rows.map(row=>{
+      const node=add(body,"tr");
+      row.forEach((value,i)=>{
+        const cell=add(node,i===0?"th":"td",value);
+        if(i===0)cell.scope="row";
+        const n=fraction(value);
+        if(n!==null){cell.className=n>=.5?"good":"low";cell.style.setProperty("--size",(100*n).toFixed(1)+"%")}
+        if(/^[a-f0-9]{64}$/.test(value))cell.className="hash";
+      });
+      return {node,row,text:(block.label+" "+row.join(" ")).toLowerCase()};
+    });
+    sections.push({section,rows});
+    let previous=-1,ascending=true;
+    block.columns.forEach((column,index)=>{
+      const th=add(tr,"th");th.scope="col";
+      const btn=add(th,"button",column);
+      btn.onclick=()=>{
+        ascending=previous===index?!ascending:true;previous=index;
+        for(const cell of tr.children){cell.removeAttribute("aria-sort");cell.firstChild.textContent=block.columns[cell.cellIndex]}
+        th.setAttribute("aria-sort",ascending?"ascending":"descending");btn.textContent+=ascending?" ↑":" ↓";
+        const value=r=>fraction(r.row[index])??r.row[index];
+        rows.sort((a,b)=>{
+          const x=value(a),y=value(b);
+          return (ascending?1:-1)*(typeof x==="number"&&typeof y==="number"?x-y:
+              String(x).localeCompare(String(y),undefined,{numeric:true}));
+        });
+        rows.forEach(r=>body.appendChild(r.node));
+      };
+    });
+  }
+  const filter=()=>{
+    const words=$("#search").value.toLowerCase().trim().split(/\s+/);
+    for(const s of sections){
+      for(const r of s.rows)r.node.hidden=!words.every(w=>r.text.includes(w));
+      s.section.hidden=s.rows.every(r=>r.node.hidden);
+    }
+    $("#empty").hidden=sections.some(s=>!s.section.hidden);
+  };
+  $("#search").oninput=filter;
+  $("#reset").onclick=()=>{$("#search").value="";filter()};
+  $("#jump").onchange=e=>{
+    const id=e.target.value;if(!id)return;
+    $("#reset").click();document.getElementById(id).scrollIntoView();e.target.value="";
+  };
+  $("#print").onclick=()=>window.print();
+  for(const [k,v] of [["Lab",data.executable],["Summary",data.summary_sha256]]){
+    add($("#identity"),"span",k+" SHA-256   ","label");add($("#identity"),"code",v);add($("#identity"),"br");
+  }
+}
+main();
+</script>
+</html>

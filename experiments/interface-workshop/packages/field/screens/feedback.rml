@@ -1,0 +1,5 @@
+<button id="kind-bug" data-action="feedback-kind" data-value="bug">Bug Report</button><button id="kind-suggestion" data-action="feedback-kind" data-value="suggestion">Suggestion</button>
+<label for="feedback-summary">Summary (optional)</label><input id="feedback-summary" type="text" maxlength="240" data-action="feedback-summary" />
+<label for="feedback-details">Details</label><textarea id="feedback-details" maxlength="12000" data-action="feedback-details"></textarea>
+<button id="feedback-screenshot" data-action="feedback-screenshot">Screenshot</button><button id="feedback-diagnostics" data-action="feedback-diagnostics">Diagnostics</button>
+<div class="actions"><button id="feedback-save" class="primary" data-action="feedback-save">Record preview report</button><button data-action="back">Cancel</button></div>

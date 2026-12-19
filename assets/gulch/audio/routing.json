@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "bindings": [
+    {
+      "id": "gulch:notice:0",
+      "cue": "gulch:signal-gate",
+      "gain": 0.8,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "gulch:notice:1",
+      "cue": "gulch:signal-victory",
+      "gain": 0.8,
+      "audience": "listener",
+      "phase": "complete",
+      "priority": 9,
+      "alternate": "gulch:signal-victory-low"
+    },
+    {
+      "id": "gulch:take",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "gulch:signal-lift",
+      "priority": 8,
+      "alternate": "gulch:signal-lift-low"
+    },
+    {
+      "id": "gulch:return",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "gulch:signal-return",
+      "priority": 8
+    },
+    {
+      "id": "gulch:drop",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "gulch:signal-drop",
+      "priority": 8
+    },
+    {
+      "id": "gulch:capture",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "gulch:signal-capture",
+      "priority": 8,
+      "alternate": "gulch:signal-capture-low"
+    },
+    {
+      "id": "gulch:standards-ready",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "gulch:signal-ready",
+      "priority": 8
+    },
+    {
+      "id": "gulch:draw",
+      "gain": 0.8,
+      "audience": "listener",
+      "cue": "gulch:signal-draw",
+      "priority": 8
+    },
+    {
+      "id": "gulch:outdoors",
+      "cue": "gulch:dry-grass",
+      "gain": 0.8,
+      "audience": "listener",
+      "ambience": true,
+      "priority": 2.8
+    }
+  ],
+  "areas": [
+    {
+      "id": "gulch:field-air",
+      "binding": "gulch:outdoors",
+      "underground": false,
+      "source_offset": 37
+    }
+  ]
+}

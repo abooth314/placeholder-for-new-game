@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/liquids.hpp",
+  "source_bytes": 229558,
+  "source_sha256": "f19faabf5fd8da7806a9f3e7ff00dbefc45317350279889ee38433de78d6ce90",
+  "attachment_bytes": 350922,
+  "attachment_sha256": "662cd01e1e15f8afafc12252eb16cb1266b47938134d73640d05b0408461fc6b",
+  "tables": [
+    {
+      "id": "saltwake/liquids/liquids",
+      "element": "Liquid",
+      "rows": 6806,
+      "scalar": 0,
+      "payload_bytes": 350878,
+      "payload_sha256": "7f891f34e1602a8f5e3122ca02c88f92889f5a1148497ffab61b17f313a290c6"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numeric liquid control cells; no client mesh or texture."
+    }
+  ]
+}

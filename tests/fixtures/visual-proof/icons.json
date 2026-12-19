@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "view_box": [
+    0,
+    0,
+    100,
+    100
+  ],
+  "icons": [
+    {
+      "id": "visual-proof:icon",
+      "subject": "visual-proof:icon",
+      "category": "ability",
+      "palette": [
+        "#152c3e",
+        "#527caf",
+        "#fbc2e8"
+      ],
+      "layers": [
+        {
+          "type": "path",
+          "d": "M 50 14 L 82 50 L 50 86 L 18 50 Z",
+          "fill": "#63f6d6",
+          "stroke": "#132e4a",
+          "stroke_width": 4,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "cx": 50,
+          "cy": 50,
+          "r": 14,
+          "fill": "#ee5fbd",
+          "stroke": "#ffe7f7",
+          "stroke_width": 3,
+          "opacity": 1
+        }
+      ]
+    }
+  ]
+}

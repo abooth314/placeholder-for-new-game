@@ -1,0 +1,1 @@
+<button id="faction-{{key}}" class="{{selected}}" data-action="deployment-faction" data-value="{{id}}">{{label}}</button>

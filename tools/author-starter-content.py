@@ -93,10 +93,8 @@ write('assets/core/definitions.json',dict(schema=1,
 
 warder=figure('melee')+[box([0,1.4,-.32],[.8,.95,.06],[.6,.48,.83],1),beam([-.75,1.2,.3],[-.75,2.7,.3],.055,gold)]
 write('user/mods/wardens/pack.json',dict(schema=1,api=1,id='wardens',dependencies=['core'],replace=False,files=['definitions.json']))
-write('user/mods/wardens/definitions.json',dict(schema=1,behaviors=[dict(id='wardens:guardian_policy',file='guardian.lua')],visuals=[dict(id='wardens:guardian_mesh',parts=warder)],equipment=[dict(id='wardens:travelling_kit',modifiers=[dict(value='movement.max_speed',additive=.2,multiplier=1.05)])],units=[
-    dict(id='wardens:lantern_warden',name='Lantern Warden',attack='core:sword',appearance='wardens:guardian_mesh',behavior='wardens:guardian_policy',equipment='wardens:travelling_kit',health=135,speed=3.5,capabilities=['move','melee','guard'],weight=1,formation_depth=-2),
-    dict(id='wardens:road_vanguard',name='Road Vanguard',attack='core:sword',appearance='wardens:guardian_mesh',behavior='wardens:guardian_policy',health=105,speed=4.2,capabilities=['move','melee','guard'],weight=.6,formation_depth=2,ignore_injured=True)]))
-write('user/mods/wardens/guardian.lua','''-- Shared policy with an authored Vanguard exception, not a C++ identity branch.
+write('user/mods/wardens/definitions.json',dict(schema=1,behaviors=[dict(id='wardens:guardian_policy',file='guardian.lua')],visuals=[dict(id='wardens:guardian_mesh',parts=warder)],equipment=[dict(id='wardens:travelling_kit',modifiers=[dict(value='movement.max_speed',additive=.2,multiplier=1.05)])]))
+write('user/mods/wardens/guardian.lua','''-- The unit recipe's ignore_injured flag selects flanking.
 return function(self)
     if self.ignore_injured then
         native.flank()

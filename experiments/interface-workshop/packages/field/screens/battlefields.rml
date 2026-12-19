@@ -1,0 +1,9 @@
+<div class="columns">
+  <div class="column"><div id="sessions"></div></div>
+  <div class="column">
+    <div class="panel"><h2 id="session-name"></h2><p id="session-description"></p><div id="session-rules" class="muted"></div></div>
+    <label for="seed">World seed</label><input id="seed" type="text" maxlength="7" data-action="seed" />
+    <button id="launch" class="primary wide" data-action="launch">Choose character and team</button>
+    <button data-action="navigate" data-value="models">Combat model library</button>
+  </div>
+</div>

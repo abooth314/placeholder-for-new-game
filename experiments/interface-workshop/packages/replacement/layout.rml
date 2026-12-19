@@ -1,0 +1,4 @@
+<rml><head><title>Signal desk</title><style>{{style}}</style></head><body>
+<div class="ribbon">SIGNAL DESK <span>Replacement package / same executable</span></div>
+<div class="workspace"><div class="rail"><div class="seal">A / G</div><p>FIELD<br/>OPERATIONS</p><button id="desk-tab" data-action="desk">Dispatch</button><button id="telemetry-tab" data-action="telemetry">Telemetry</button><p class="small">F5 reloads files.<br/>No field-interface screens are required.</p></div><div id="content"></div></div>
+</body></rml>

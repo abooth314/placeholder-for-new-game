@@ -1,0 +1,65 @@
+<rml>
+<head>
+    <title>Send feedback</title>
+<style>{{style}}</style>
+</head>
+<body class="feedback-screen">
+    <div id="feedbackCard" class="card feedback-card" role="dialog" aria-modal="true" aria-labelledby="feedbackHeading" aria-describedby="feedbackContextLine">
+        <span class="feedback-card-accent" aria-hidden="true"></span>
+        <button id="feedbackCloseButton" class="feedback-close" aria-label="Close feedback report"><span aria-hidden="true">&#215;</span></button>
+        <div class="feedback-header">
+            <h2 id="feedbackHeading">Send feedback</h2>
+            <div id="feedbackContextLine" class="feedback-context"></div>
+        </div>
+        <div id="feedbackWorkspace" class="feedback-workspace">
+            <div class="feedback-form">
+                <div class="feedback-field-label">Report type</div>
+                <div class="feedback-kinds" role="radiogroup" aria-label="Report type">
+                    <button id="feedbackKindBug" class="feedback-kind feedback-bug selected" role="radio" aria-checked="true"><span>Bug report</span></button>
+                    <button id="feedbackKindSuggestion" class="feedback-kind feedback-suggestion" role="radio" aria-checked="false"><span>Suggestion</span></button>
+                </div>
+                <label class="feedback-text-field" for="feedbackTitle"><span>Summary <small>optional</small></span><span id="feedbackTitleCounter" class="feedback-counter"></span></label>
+                <input id="feedbackTitle" class="feedback-title" type="text" maxlength="48000" aria-describedby="feedbackTitleCounter feedbackTitleStatus" placeholder="A short name for this report" />
+                <div id="feedbackTitleStatus" class="feedback-field-status" role="status"></div>
+                <label class="feedback-text-field" for="feedbackDescription"><span>Details <small>required</small></span><span id="feedbackDescriptionCounter" class="feedback-counter"></span></label>
+                <textarea id="feedbackDescription" class="feedback-description" maxlength="48000" aria-describedby="feedbackDescriptionCounter feedbackDescriptionStatus" placeholder="What happened, what did you expect, or what would you like to see?"></textarea>
+                <div id="feedbackDescriptionStatus" class="feedback-field-status" role="status"></div>
+                <div id="feedbackRecentSignal" class="feedback-recent" style="display: none;"><span>Recent game message</span><strong id="feedbackRecentSignalText"></strong></div>
+                <div class="feedback-field-label">Attachments</div>
+                <div class="feedback-options">
+                    <label id="feedbackScreenshotOption" class="feedback-option" for="feedbackIncludeScreenshot">
+                        <span class="feedback-check"><input id="feedbackIncludeScreenshot" class="feedback-checkbox" type="checkbox" aria-label="Screenshot" aria-describedby="feedbackScreenshotNote" /><span class="feedback-checkmark" aria-hidden="true"></span></span>
+                        <span class="feedback-option-copy"><strong>Screenshot</strong><small id="feedbackScreenshotNote">The frame captured when you pressed F10.</small></span>
+                    </label>
+                    <label id="feedbackDiagnosticsOption" class="feedback-option" for="feedbackIncludeDiagnostics">
+                        <span class="feedback-check"><input id="feedbackIncludeDiagnostics" class="feedback-checkbox" type="checkbox" aria-label="Session snapshot" aria-describedby="feedbackDiagnosticsNote" /><span class="feedback-checkmark" aria-hidden="true"></span></span>
+                        <span class="feedback-option-copy"><strong>Session snapshot</strong><small id="feedbackDiagnosticsNote">Game state, settings, controls, and recent faults.</small></span>
+                    </label>
+                </div>
+                <div id="feedbackValidation" class="feedback-validation" role="alert"></div>
+            </div>
+            <div class="feedback-preview">
+                <div class="feedback-preview-header"><span>Screenshot preview</span><small id="feedbackScreenshotMeta"></small></div>
+                <div id="feedbackPreviewFrame" class="feedback-preview-frame">
+                    <img id="feedbackScreenshotPreview" class="feedback-preview-image" alt="Feedback screenshot preview" style="display: none;" />
+                    <div id="feedbackScreenshotPlaceholder" class="feedback-placeholder"><strong id="feedbackPlaceholderTitle"></strong><small id="feedbackPlaceholderNote"></small></div>
+                </div>
+            </div>
+        </div>
+        <div class="feedback-footer">
+            <div class="feedback-footer-meta"><span id="feedbackInboxState" class="feedback-inbox ready"></span><div id="feedbackHint" class="feedback-hint"></div></div>
+            <div class="feedback-actions"><button id="feedbackCancel"><span>Cancel</span></button><button id="feedbackSubmit" class="feedback-submit"><span id="feedbackSubmitLabel">Save report</span></button></div>
+        </div>
+    </div>
+    <div id="feedbackKeyboard" class="feedback-keyboard-overlay" style="display: none;">
+        <div class="card feedback-keyboard-card">
+            <h2 id="feedbackKeyboardTitle">Edit details</h2>
+            <div id="feedbackKeyboardPreview" class="feedback-keyboard-preview"></div>
+            <div id="feedbackKeyboardKeys" class="feedback-keyboard-keys"></div>
+            <div class="feedback-keyboard-actions"><button id="feedback-key-shift">SHIFT</button><button id="feedback-key-left">LEFT</button><button id="feedback-key-right">RIGHT</button><button id="feedback-key-space">SPACE</button><button id="feedback-key-delete">DELETE</button><button id="feedback-key-newline">NEW LINE</button><button id="feedback-key-done">DONE</button></div>
+            <div id="feedbackKeyboardHint" class="feedback-keyboard-hint"></div>
+        </div>
+    </div>
+    <div id="feedbackSavedNotice" class="feedback-saved-notice" style="display: none;" role="status"><strong id="feedbackSavedHeading">Feedback saved</strong><span id="feedbackSavedThanks">Thank you for the report.</span></div>
+</body>
+</rml>

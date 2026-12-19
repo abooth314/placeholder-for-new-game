@@ -1,0 +1,3283 @@
+{
+  "schema": 1,
+  "visuals": [
+    {
+      "id": "saltwake:refinery_detail",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            -5.2375,
+            -2.093,
+            2.33
+          ],
+          "size": [
+            3.275,
+            0.008,
+            7.88
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.4225,
+            -2.093,
+            -0.38
+          ],
+          "size": [
+            1.095,
+            0.008,
+            2.46
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.35,
+            -2.093,
+            2.33
+          ],
+          "size": [
+            1.7,
+            0.008,
+            7.88
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -2.9,
+            -2.093,
+            1.72
+          ],
+          "size": [
+            1.4,
+            0.008,
+            6.66
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.05,
+            -2.093,
+            -1.915
+          ],
+          "size": [
+            2.25,
+            0.008,
+            0.53
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            6.51,
+            -1.608,
+            1.8
+          ],
+          "size": [
+            6.12,
+            0.008,
+            3.44
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.85,
+            -1.608,
+            1.4025
+          ],
+          "size": [
+            1.2,
+            0.008,
+            2.645
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.925,
+            -1.608,
+            1.5625
+          ],
+          "size": [
+            0.65,
+            0.008,
+            2.325
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.365,
+            -1.608,
+            2.175
+          ],
+          "size": [
+            0.47,
+            0.008,
+            1.1
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.6725,
+            -1.608,
+            -1.5
+          ],
+          "size": [
+            0.845,
+            0.008,
+            3.05
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            7.98,
+            -1.608,
+            -1.5
+          ],
+          "size": [
+            3.09,
+            0.008,
+            3.05
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.46,
+            -1.608,
+            -4.35
+          ],
+          "size": [
+            3.82,
+            0.008,
+            2.54
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.725,
+            -1.608,
+            -4.35
+          ],
+          "size": [
+            0.95,
+            0.008,
+            2.54
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            7.46,
+            -1.608,
+            -4.35
+          ],
+          "size": [
+            2.22,
+            0.008,
+            2.54
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.775,
+            -1.608,
+            -4.675
+          ],
+          "size": [
+            3.15,
+            0.008,
+            1.89
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.35,
+            -1.608,
+            -4.735
+          ],
+          "size": [
+            1.8,
+            0.008,
+            1.77
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.5,
+            0.852,
+            1.2
+          ],
+          "size": [
+            4.74,
+            0.008,
+            2.84
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.12,
+            0.852,
+            -0.77
+          ],
+          "size": [
+            1.74,
+            0.008,
+            1.0
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.74,
+            0.852,
+            -0.725
+          ],
+          "size": [
+            3.38,
+            0.008,
+            0.91
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.61,
+            0.852,
+            1.2775
+          ],
+          "size": [
+            0.72,
+            0.008,
+            2.895
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.925,
+            0.852,
+            1.5625
+          ],
+          "size": [
+            0.65,
+            0.008,
+            2.325
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.665,
+            0.852,
+            2.7475
+          ],
+          "size": [
+            0.87,
+            0.008,
+            2.245
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.35,
+            0.852,
+            2.175
+          ],
+          "size": [
+            0.5,
+            0.008,
+            1.1
+          ],
+          "color": [
+            0.34,
+            0.27,
+            0.2
+          ],
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.2375,
+            -2.092,
+            6.14
+          ],
+          "size": [
+            3.275,
+            0.032,
+            0.25
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.2125,
+            -2.092,
+            6.14
+          ],
+          "size": [
+            1.975,
+            0.032,
+            0.25
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.86,
+            -2.092,
+            -0.3625
+          ],
+          "size": [
+            0.25,
+            0.032,
+            2.425
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            6.5125,
+            -1.607,
+            3.42
+          ],
+          "size": [
+            6.125,
+            0.032,
+            0.24
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9.48,
+            -1.607,
+            1.8
+          ],
+          "size": [
+            0.24,
+            0.032,
+            3.3
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.6,
+            -1.607,
+            -5.49
+          ],
+          "size": [
+            11.8,
+            0.032,
+            0.2
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.5,
+            0.853,
+            2.53
+          ],
+          "size": [
+            4.65,
+            0.032,
+            0.19
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -6.75,
+            -2.068,
+            6.14
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -6,
+            -2.068,
+            6.14
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -5.25,
+            -2.068,
+            6.14
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -4.5,
+            -2.068,
+            6.14
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -3.75,
+            -2.068,
+            6.14
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -1.5,
+            -2.068,
+            6.14
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -0.75,
+            -2.068,
+            6.14
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -7.86,
+            -2.068,
+            -1.25
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -7.86,
+            -2.068,
+            -0.4
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -7.86,
+            -2.068,
+            0.45
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            3.9,
+            -1.583,
+            3.42
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            4.75,
+            -1.583,
+            3.42
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            5.6,
+            -1.583,
+            3.42
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            6.45,
+            -1.583,
+            3.42
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            7.3,
+            -1.583,
+            3.42
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            8.15,
+            -1.583,
+            3.42
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            9.0,
+            -1.583,
+            3.42
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            9.48,
+            -1.583,
+            0.35
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            9.48,
+            -1.583,
+            1.05
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            9.48,
+            -1.583,
+            1.75
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            9.48,
+            -1.583,
+            2.45
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            9.48,
+            -1.583,
+            3.15
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -2.8,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -1.7,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            -0.6,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            0.5,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            1.6,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            2.7,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            3.8,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            4.9,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            6.0,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            7.1,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            8.2,
+            -1.583,
+            -5.49
+          ],
+          "size": [
+            0.052,
+            0.018,
+            0.052
+          ],
+          "color": [
+            0.43,
+            0.43,
+            0.38
+          ],
+          "sides": 8,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.2,
+            -0.74,
+            -3.73
+          ],
+          "end": [
+            3.2,
+            -0.74,
+            -0.05
+          ],
+          "size": [
+            0.085,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            6.35,
+            -0.74,
+            -3.73
+          ],
+          "end": [
+            6.35,
+            -0.74,
+            -0.05
+          ],
+          "size": [
+            0.085,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.2,
+            -0.74,
+            -3.73
+          ],
+          "end": [
+            6.35,
+            -0.74,
+            -3.73
+          ],
+          "size": [
+            0.085,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.2,
+            -0.74,
+            -0.05
+          ],
+          "end": [
+            6.35,
+            -0.74,
+            -0.05
+          ],
+          "size": [
+            0.085,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.05,
+            -1.77,
+            -2.65
+          ],
+          "end": [
+            4.05,
+            -10.1,
+            -2.65
+          ],
+          "size": [
+            0.18,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.8299999999999996,
+            -2.5,
+            -2.65
+          ],
+          "end": [
+            4.27,
+            -2.5,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.8299999999999996,
+            -5.4,
+            -2.65
+          ],
+          "end": [
+            4.27,
+            -5.4,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.8299999999999996,
+            -8.3,
+            -2.65
+          ],
+          "end": [
+            4.27,
+            -8.3,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.7,
+            -1.77,
+            -2.65
+          ],
+          "end": [
+            4.7,
+            -10.1,
+            -2.65
+          ],
+          "size": [
+            0.18,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.48,
+            -2.5,
+            -2.65
+          ],
+          "end": [
+            4.92,
+            -2.5,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.48,
+            -5.4,
+            -2.65
+          ],
+          "end": [
+            4.92,
+            -5.4,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.48,
+            -8.3,
+            -2.65
+          ],
+          "end": [
+            4.92,
+            -8.3,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.35,
+            -1.77,
+            -2.65
+          ],
+          "end": [
+            5.35,
+            -10.1,
+            -2.65
+          ],
+          "size": [
+            0.18,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.13,
+            -2.5,
+            -2.65
+          ],
+          "end": [
+            5.569999999999999,
+            -2.5,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.13,
+            -5.4,
+            -2.65
+          ],
+          "end": [
+            5.569999999999999,
+            -5.4,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.13,
+            -8.3,
+            -2.65
+          ],
+          "end": [
+            5.569999999999999,
+            -8.3,
+            -2.65
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.35,
+            -1.77,
+            -1.45
+          ],
+          "end": [
+            4.35,
+            -10.1,
+            -1.45
+          ],
+          "size": [
+            0.18,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.13,
+            -2.5,
+            -1.45
+          ],
+          "end": [
+            4.569999999999999,
+            -2.5,
+            -1.45
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.13,
+            -5.4,
+            -1.45
+          ],
+          "end": [
+            4.569999999999999,
+            -5.4,
+            -1.45
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.13,
+            -8.3,
+            -1.45
+          ],
+          "end": [
+            4.569999999999999,
+            -8.3,
+            -1.45
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.05,
+            -1.77,
+            -1.45
+          ],
+          "end": [
+            5.05,
+            -10.1,
+            -1.45
+          ],
+          "size": [
+            0.18,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.83,
+            -2.5,
+            -1.45
+          ],
+          "end": [
+            5.27,
+            -2.5,
+            -1.45
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.83,
+            -5.4,
+            -1.45
+          ],
+          "end": [
+            5.27,
+            -5.4,
+            -1.45
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.83,
+            -8.3,
+            -1.45
+          ],
+          "end": [
+            5.27,
+            -8.3,
+            -1.45
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -9.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -9.4,
+            -5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -6.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -6.4,
+            -5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -3.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -3.4,
+            -5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -9.4,
+            -5.5
+          ],
+          "end": [
+            0,
+            -6.4,
+            -5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0,
+            -6.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -9.4,
+            -5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -6.4,
+            -5.5
+          ],
+          "end": [
+            0,
+            -3.4,
+            -5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0,
+            -3.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -6.4,
+            -5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -9.4,
+            5.5
+          ],
+          "end": [
+            7.2,
+            -9.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -6.4,
+            5.5
+          ],
+          "end": [
+            7.2,
+            -6.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -3.4,
+            5.5
+          ],
+          "end": [
+            7.2,
+            -3.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -9.4,
+            5.5
+          ],
+          "end": [
+            0,
+            -6.4,
+            5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0,
+            -6.4,
+            5.5
+          ],
+          "end": [
+            7.2,
+            -9.4,
+            5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -6.4,
+            5.5
+          ],
+          "end": [
+            0,
+            -3.4,
+            5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0,
+            -3.4,
+            5.5
+          ],
+          "end": [
+            7.2,
+            -6.4,
+            5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -9.4,
+            -5.5
+          ],
+          "end": [
+            -7.2,
+            -9.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -6.4,
+            -5.5
+          ],
+          "end": [
+            -7.2,
+            -6.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -3.4,
+            -5.5
+          ],
+          "end": [
+            -7.2,
+            -3.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -9.4,
+            -5.5
+          ],
+          "end": [
+            -7.2,
+            -6.4,
+            0
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -6.4,
+            0
+          ],
+          "end": [
+            -7.2,
+            -9.4,
+            5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -6.4,
+            -5.5
+          ],
+          "end": [
+            -7.2,
+            -3.4,
+            0
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -7.2,
+            -3.4,
+            0
+          ],
+          "end": [
+            -7.2,
+            -6.4,
+            5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            7.2,
+            -9.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -9.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            7.2,
+            -6.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -6.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            7.2,
+            -3.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -3.4,
+            5.5
+          ],
+          "size": [
+            0.13,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            7.2,
+            -9.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -6.4,
+            0
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            7.2,
+            -6.4,
+            0
+          ],
+          "end": [
+            7.2,
+            -9.4,
+            5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            7.2,
+            -6.4,
+            -5.5
+          ],
+          "end": [
+            7.2,
+            -3.4,
+            0
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.27,
+            0.29,
+            0.28
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            7.2,
+            -3.4,
+            0
+          ],
+          "end": [
+            7.2,
+            -6.4,
+            5.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.42,
+            0.31,
+            0.23
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.1,
+            1.98,
+            0.99
+          ],
+          "end": [
+            3.1,
+            5.3,
+            0.99
+          ],
+          "size": [
+            0.075,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.4,
+            1.98,
+            0.99
+          ],
+          "end": [
+            5.4,
+            5.3,
+            0.99
+          ],
+          "size": [
+            0.075,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.1,
+            2.1,
+            0.99
+          ],
+          "end": [
+            5.4,
+            2.1,
+            0.99
+          ],
+          "size": [
+            0.07,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.1,
+            5.27,
+            0.99
+          ],
+          "end": [
+            5.4,
+            5.27,
+            0.99
+          ],
+          "size": [
+            0.07,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.1,
+            1.98,
+            5.05
+          ],
+          "end": [
+            3.1,
+            5.3,
+            5.05
+          ],
+          "size": [
+            0.075,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.4,
+            1.98,
+            5.05
+          ],
+          "end": [
+            5.4,
+            5.3,
+            5.05
+          ],
+          "size": [
+            0.075,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.1,
+            2.1,
+            5.05
+          ],
+          "end": [
+            5.4,
+            2.1,
+            5.05
+          ],
+          "size": [
+            0.07,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.1,
+            5.27,
+            5.05
+          ],
+          "end": [
+            5.4,
+            5.27,
+            5.05
+          ],
+          "size": [
+            0.07,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.12,
+            5.34,
+            1.35
+          ],
+          "end": [
+            5.38,
+            5.34,
+            1.35
+          ],
+          "size": [
+            0.065,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.12,
+            5.34,
+            2.2
+          ],
+          "end": [
+            5.38,
+            5.34,
+            2.2
+          ],
+          "size": [
+            0.065,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.12,
+            5.34,
+            3.05
+          ],
+          "end": [
+            5.38,
+            5.34,
+            3.05
+          ],
+          "size": [
+            0.065,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.12,
+            5.34,
+            3.9
+          ],
+          "end": [
+            5.38,
+            5.34,
+            3.9
+          ],
+          "size": [
+            0.065,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.12,
+            5.34,
+            4.75
+          ],
+          "end": [
+            5.38,
+            5.34,
+            4.75
+          ],
+          "size": [
+            0.065,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.39,
+            2.02,
+            1.14
+          ],
+          "end": [
+            5.39,
+            5.29,
+            1.14
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.39,
+            2.02,
+            2.05
+          ],
+          "end": [
+            5.39,
+            5.29,
+            2.05
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.39,
+            2.02,
+            2.96
+          ],
+          "end": [
+            5.39,
+            5.29,
+            2.96
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.39,
+            2.02,
+            3.87
+          ],
+          "end": [
+            5.39,
+            5.29,
+            3.87
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            5.39,
+            2.02,
+            4.78
+          ],
+          "end": [
+            5.39,
+            5.29,
+            4.78
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.26,
+            0.19,
+            0.13
+          ],
+          "sides": 6,
+          "finish": "boards",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            2.8,
+            4.75,
+            1.72
+          ],
+          "end": [
+            2.8,
+            4.75,
+            4.08
+          ],
+          "size": [
+            0.07,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.29,
+            0.31,
+            0.3
+          ],
+          "sides": 6,
+          "finish": "mineral",
+          "solid": false,
+          "walkable": false
+        }
+      ]
+    }
+  ]
+}

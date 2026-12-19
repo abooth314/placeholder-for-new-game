@@ -1,0 +1,2 @@
+<div id="number-settings"></div><div id="choice-settings"></div>
+<div class="actions"><button id="apply-settings" class="primary" data-action="settings-apply">Apply changes</button><button id="discard-settings" data-action="settings-discard">Discard changes</button></div>

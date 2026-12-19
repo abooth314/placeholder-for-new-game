@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "bindings": [
+    {
+      "id": "coppermere:notice:0",
+      "cue": "coppermere:signal-gate",
+      "gain": 0.84,
+      "audience": "listener",
+      "priority": 8,
+      "phase": "battle"
+    },
+    {
+      "id": "coppermere:notice:1",
+      "cue": "coppermere-countdown",
+      "gain": 0.84,
+      "audience": "listener",
+      "priority": 8,
+      "phase": "preparation"
+    },
+    {
+      "id": "coppermere:notice:2",
+      "cue": "coppermere:signal-lift",
+      "gain": 0.84,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "coppermere:signal-lift-low"
+    },
+    {
+      "id": "coppermere:notice:3",
+      "cue": "coppermere:signal-defend",
+      "gain": 0.84,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "coppermere:signal-defend-low"
+    },
+    {
+      "id": "coppermere:notice:4",
+      "cue": "coppermere:signal-capture",
+      "gain": 0.84,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "coppermere:signal-capture-low"
+    },
+    {
+      "id": "coppermere:notice:5",
+      "cue": "coppermere:signal-warning",
+      "gain": 0.84,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "coppermere:notice:6",
+      "cue": "supply-pickup",
+      "gain": 0.84,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "coppermere:notice:7",
+      "cue": "coppermere:signal-victory",
+      "gain": 0.84,
+      "audience": "listener",
+      "priority": 9,
+      "phase": "complete",
+      "alternate": "coppermere:signal-victory-low"
+    },
+    {
+      "id": "coppermere:outdoors",
+      "cue": "coppermere:field-hush",
+      "gain": 0.8,
+      "audience": "listener",
+      "ambience": true,
+      "priority": 2.8
+    },
+    {
+      "id": "coppermere:draw",
+      "cue": "coppermere:signal-draw",
+      "audience": "listener",
+      "gain": 0.74,
+      "priority": 8,
+      "phase": "complete"
+    }
+  ],
+  "areas": [
+    {
+      "id": "coppermere:field-air",
+      "binding": "coppermere:outdoors",
+      "underground": false,
+      "source_offset": 37
+    }
+  ]
+}

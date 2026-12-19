@@ -1,0 +1,171 @@
+{
+  "capabilities": [],
+  "deployment": false,
+  "paused": false,
+  "objectives": false,
+  "console": false,
+  "from_title": true,
+  "region": 0,
+  "teams": [
+    {
+      "name": "West",
+      "label": "West",
+      "stock": 160,
+      "cap": 160,
+      "towers": 4,
+      "field": 35,
+      "guards": 14,
+      "general": [
+        0,
+        900,
+        0
+      ],
+      "general_name": "West General"
+    },
+    {
+      "name": "East",
+      "label": "East",
+      "stock": 160,
+      "cap": 160,
+      "towers": 4,
+      "field": 35,
+      "guards": 14,
+      "general": [
+        0,
+        -900,
+        0
+      ],
+      "general_name": "East General"
+    }
+  ],
+  "sites": [
+    {
+      "id": 0,
+      "name": "Graveyard",
+      "kind": 0,
+      "pos": [
+        0,
+        300,
+        0
+      ],
+      "owner": 0,
+      "assault": -1,
+      "channel": -1,
+      "fraction": 0.4,
+      "remaining": 0,
+      "destroyed": false,
+      "contested": false
+    },
+    {
+      "id": 1,
+      "name": "Tower",
+      "kind": 1,
+      "pos": [
+        0,
+        100,
+        0
+      ],
+      "owner": 1,
+      "assault": -1,
+      "channel": -1,
+      "fraction": 0.4,
+      "remaining": 0,
+      "destroyed": false,
+      "contested": false
+    },
+    {
+      "id": 2,
+      "name": "Mine",
+      "kind": 2,
+      "pos": [
+        0,
+        -100,
+        0
+      ],
+      "owner": 0,
+      "assault": -1,
+      "channel": -1,
+      "fraction": 0.4,
+      "remaining": 0,
+      "destroyed": false,
+      "contested": false
+    }
+  ],
+  "paths": [
+    {
+      "id": 0,
+      "name": "Back passage",
+      "pos": [
+        20,
+        100,
+        0
+      ],
+      "region": 1
+    }
+  ],
+  "notices": [
+    {
+      "text": "West controls the Mine",
+      "team": 0
+    }
+  ],
+  "general": {
+    "team": 1,
+    "name": "East General",
+    "health": 800,
+    "maximum": 1000,
+    "towers": 3
+  },
+  "markers": [],
+  "elapsed": 120,
+  "result": {
+    "reason": 0,
+    "winner": -1
+  },
+  "player_team": -1,
+  "actor": false,
+  "spectator": false,
+  "selected": null,
+  "countdown": 0,
+  "preparation": 60,
+  "respawn": 0,
+  "nearby": null,
+  "reading": null,
+  "bindings": {
+    "atlas": "M",
+    "console": "`",
+    "activate": "E"
+  },
+  "regions": [
+    {
+      "length": 1000,
+      "width": 410,
+      "center": 0
+    },
+    {
+      "length": 188,
+      "width": 167,
+      "center": 0
+    },
+    {
+      "length": 156,
+      "width": 128,
+      "center": 800
+    },
+    {
+      "length": 156,
+      "width": 128,
+      "center": -800
+    },
+    {
+      "length": 169,
+      "width": 153,
+      "center": 478
+    },
+    {
+      "length": 171,
+      "width": 169,
+      "center": -480
+    }
+  ]
+}

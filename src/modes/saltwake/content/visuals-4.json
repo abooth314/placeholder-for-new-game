@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "visuals": [
+    {
+      "id": "saltwake:quarry_scatter_rock",
+      "parts": [
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            0,
+            0.04865235,
+            0
+          ],
+          "size": [
+            0.127073,
+            0.113145,
+            0.1393425
+          ],
+          "color": [
+            0.055,
+            0.22,
+            0.57
+          ],
+          "sides": 7,
+          "finish": "mineral",
+          "solid": false
+        }
+      ]
+    },
+    {
+      "id": "saltwake:inlet_scatter_rock",
+      "parts": [
+        {
+          "primitive": "ellipsoid",
+          "center": [
+            0,
+            0.28370926999999996,
+            0
+          ],
+          "size": [
+            1.0809755,
+            0.659789,
+            0.958914
+          ],
+          "color": [
+            0.27,
+            0.3,
+            0.29
+          ],
+          "sides": 7,
+          "finish": "mineral",
+          "solid": false
+        }
+      ]
+    },
+    {
+      "id": "saltwake:alliance_courtyard_setts",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.015,
+            0
+          ],
+          "size": [
+            29.6,
+            0.03,
+            39.6
+          ],
+          "color": [
+            0.47,
+            0.46,
+            0.42
+          ],
+          "finish": "setts",
+          "solid": false,
+          "walkable": false
+        }
+      ]
+    },
+    {
+      "id": "saltwake:horde_courtyard_setts",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            0.015,
+            0
+          ],
+          "size": [
+            37.6,
+            0.03,
+            45.6
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.29
+          ],
+          "finish": "setts",
+          "solid": false,
+          "walkable": false
+        }
+      ]
+    }
+  ]
+}

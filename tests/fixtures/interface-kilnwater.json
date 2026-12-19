@@ -1,0 +1,94 @@
+{
+  "capabilities": [],
+  "phase": 2,
+  "scores": false,
+  "atlas": false,
+  "paused": false,
+  "teams": [
+    {
+      "name": "West",
+      "label": "West",
+      "color": [
+        0.2,
+        0.6,
+        0.4
+      ],
+      "score": 60,
+      "bases": 2,
+      "start": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "name": "East",
+      "label": "East",
+      "color": [
+        0.8,
+        0.3,
+        0.2
+      ],
+      "score": 40,
+      "bases": 1,
+      "start": [
+        0.8,
+        0.8
+      ]
+    }
+  ],
+  "title": "Kilnwater Narrows",
+  "target": 150,
+  "winner": -1,
+  "decision": 0,
+  "remaining": 720,
+  "opens": 0,
+  "waiting": false,
+  "wave": 12,
+  "actor": true,
+  "rank": 4,
+  "honorable": 43,
+  "max_rank": 14,
+  "kills_per_rank": 10,
+  "fighter_kills": [
+    50,
+    30
+  ],
+  "guard_kills": [
+    10,
+    10
+  ],
+  "towns": [
+    {
+      "pos": [
+        0.3,
+        0.7
+      ],
+      "label": "Southshore"
+    },
+    {
+      "pos": [
+        0.7,
+        0.3
+      ],
+      "label": "Tarren Mill"
+    }
+  ],
+  "landmarks": [
+    {
+      "pos": [
+        0.5,
+        0.5
+      ],
+      "label": "Bridge"
+    }
+  ],
+  "labels": [
+    {
+      "pos": [
+        0.5,
+        0.5
+      ],
+      "label": "River bridge"
+    }
+  ]
+}

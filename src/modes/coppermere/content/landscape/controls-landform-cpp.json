@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "source": "src/modes/coppermere/landform.cpp",
+  "source_bytes": 35723,
+  "source_sha256": "7639868468ea54ffc7c44da275a28efe161075f8e9683e5480ad120d8394a16f",
+  "attachment_bytes": 1384,
+  "attachment_sha256": "6490029e9c3122f26988c2152315033826425138f47ea4f1e564036d26f8d0ca",
+  "tables": [
+    {
+      "id": "coppermere/controls-landform-cpp/perimeter",
+      "element": "Point",
+      "rows": 43,
+      "scalar": 0,
+      "payload_bytes": 461,
+      "payload_sha256": "fde66c9b886d9e17dd48a6bcee06fae6955dadcd9478b69b4d442b85430fcce0"
+    },
+    {
+      "id": "coppermere/controls-landform-cpp/shoulders",
+      "element": "Shoulder",
+      "rows": 27,
+      "scalar": 0,
+      "payload_bytes": 807,
+      "payload_sha256": "72a02339719af4b8d8bc557fa584c3736eb958ef4c7f2c00bade97859ebcfb6c"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 166,
+      "note": "Continue the northbound grade across the hollow west of the cleft."
+    },
+    {
+      "line": 186,
+      "note": "Interior faces of the rock masses around the surveyed basin. The starting"
+    },
+    {
+      "line": 187,
+      "note": "halls and both camp graveyards sit inside the outer buttresses."
+    },
+    {
+      "line": 199,
+      "note": "This rectangle sits entirely inside the fitted perimeter."
+    },
+    {
+      "line": 217,
+      "note": "The old additive ridge was not in the pinned client. Retain the inner"
+    },
+    {
+      "line": 218,
+      "note": "fitted terrain and blend onto the original ADT fans near the outer rim."
+    },
+    {
+      "line": 219,
+      "note": "Roads, interaction pads, foundations and final water beds apply later."
+    },
+    {
+      "line": 253,
+      "note": "A continuous apron carries the whole opening onto the descending road."
+    },
+    {
+      "line": 305,
+      "note": "Intersect the ground normal with the same tilted log plane"
+    },
+    {
+      "line": 306,
+      "note": "used by the board deck. The grade sits just below the boards."
+    },
+    {
+      "line": 325,
+      "note": "Keep the sill and the stair toe just above the local grade, then"
+    },
+    {
+      "line": 326,
+      "note": "blend into the surveyed hillside and the existing parade ground."
+    },
+    {
+      "line": 366,
+      "note": "The underlying survey resolves the ridges but smooths the individual"
+    },
+    {
+      "line": 367,
+      "note": "buttresses between its stations. Keep this relief on the steep faces."
+    },
+    {
+      "line": 373,
+      "note": "Folds at two spacings break up the faces between survey stations."
+    },
+    {
+      "line": 468,
+      "note": "Compare the landing and deck in the same tangent frame as the structure."
+    },
+    {
+      "line": 480,
+      "note": "Restore the fitted dry approach after the source bed. A mask"
+    },
+    {
+      "line": 481,
+      "note": "also contains dry shore triangles; its ID cannot select this."
+    },
+    {
+      "line": 482,
+      "note": "Submerged beds and the zero-depth contour stay untouched."
+    },
+    {
+      "line": 517,
+      "note": "These small pads keep interaction and spawning stable inside the"
+    },
+    {
+      "line": 518,
+      "note": "surveyed workyards. The surrounding slopes come from the grade."
+    },
+    {
+      "line": 584,
+      "note": "Recurring clusters on meadow and verge ground, with thin edges and"
+    },
+    {
+      "line": 585,
+      "note": "breaks between them. Vary the band width and spacing by location."
+    },
+    {
+      "line": 602,
+      "note": "Source views show warm gray bedrock with turf on the benches. Keep"
+    },
+    {
+      "line": 603,
+      "note": "the existing slope classification and use a regional observer tint."
+    },
+    {
+      "line": 609,
+      "note": "The worked southeastern ground and exposed mill meadow are drier than"
+    },
+    {
+      "line": 610,
+      "note": "sheltered banks. This is a procedural interpretation of dated views,"
+    },
+    {
+      "line": 611,
+      "note": "not a sample of source texture pixels or a uniform seasonal recolor."
+    },
+    {
+      "line": 628,
+      "note": "namespace"
+    },
+    {
+      "line": 646,
+      "note": "Legacy area labels follow chunk edges. The curved-world chart bends"
+    },
+    {
+      "line": 647,
+      "note": "those edges and leaves parent-area gaps between districts."
+    },
+    {
+      "line": 671,
+      "note": "A long exp step at negative height drifts down from the normal-height"
+    },
+    {
+      "line": 672,
+      "note": "datum. Seat every lower floor at the descent landing's height."
+    },
+    {
+      "line": 749,
+      "note": "namespace curved::coppermere"
+    }
+  ]
+}

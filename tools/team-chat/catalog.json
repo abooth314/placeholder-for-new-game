@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "revision": "battlefields-1",
+  "roles": {
+    "cleric": ["cleric", "healer", "priest", "heals"],
+    "infiltrator": ["infiltrator", "rogue", "stealther", "sneak", "stealth"],
+    "catapult": ["catapult", "siege"],
+    "archer": ["archer", "ranger", "bow", "longbow"]
+  },
+  "kinds": {
+    "no_action": {"description": "Ordinary, irrelevant, historical or hypothetical chat with no current callout or request.", "fields": {}},
+    "inconclusive": {"description": "Possibly relevant, but the speaker's meaning, destination, or earlier reference cannot be resolved from this context.", "fields": {}},
+    "report.incoming": {"description": "A player or scout reports enemy movement toward an objective.", "fields": {"site": "site", "count": "count?"}},
+    "report.threat": {"description": "The speaker reports a threat seen or suspected at a location, such as an enemy waiting there.", "fields": {"site": "site", "role": "role?"}},
+    "report.clear": {"description": "The speaker reports a location clear of threats. This is an independent observation.", "fields": {"site": "site"}},
+    "request.support": {"description": "The speaker asks allies for assistance or healing at an objective.", "fields": {"site": "site", "role": "role?"}},
+    "request.cover": {"description": "The speaker asks a teammate to guard a location or approach.", "fields": {"site": "site", "actor": "actor?"}},
+    "plan.rotate": {"description": "The speaker proposes that the team go to or take an objective. An explicitly rejected destination can be provided.", "fields": {"site": "site", "instead_of": "other_site?"}},
+    "commitment.move": {"description": "The speaker announces their own movement or commitment to go somewhere, possibly inviting coordination.", "fields": {"site": "site", "from_site": "other_site?"}},
+    "request.follow": {"description": "The speaker asks allies to follow a specific teammate or the speaker, optionally to a destination.", "fields": {"actor": "actor", "site": "site?"}},
+    "report.patch": {"description": "The speaker corrects part of their earlier report. Unmentioned fields keep their previous values.", "fields": {"report": "report", "changes": "patch"}},
+    "report.retract": {"description": "The speaker withdraws a particular earlier report they made.", "fields": {"report": "report"}}
+  },
+  "maps": {
+    "coppermere": {
+      "stables": ["Stables", "st", "stable"],
+      "blacksmith": ["Blacksmith", "bs", "smith", "smithy"],
+      "farm": ["Farm", "fields"],
+      "lumber_mill": ["Lumber Mill", "lm", "mill"],
+      "gold_mine": ["Gold Mine", "gm", "mine"],
+      "stable_bridge": ["Stable bridge", "st bridge"],
+      "farm_bridge": ["Farm bridge", "south crossing"],
+      "north_island_bridge": ["North island bridge", "north bridge"],
+      "south_island_bridge": ["South island bridge", "south bridge"]
+    },
+    "rimegate": {
+      "driftstone": ["Driftstone Cemetery", "driftstone", "mid gy", "mid grave"],
+      "coppervein": ["Coppervein Mine", "coppervein", "copper mine"],
+      "emberdeep": ["Emberdeep Mine", "emberdeep", "ember mine"],
+      "pinewatch": ["Pinewatch Tower", "pinewatch", "pine tower"],
+      "whitecap": ["Whitecap Tower", "whitecap", "wc tower"],
+      "frostbrook_bridge": ["Frostbrook bridge", "frost bridge", "bridge"],
+      "icefall": ["Icefall Cemetery", "icefall", "ice gy"],
+      "ashdrift": ["Ashdrift Cemetery", "ashdrift", "ash gy"],
+      "cinderhold": ["Cinderhold", "ashen keep"],
+      "northwatch": ["Northwatch Keep", "northwatch", "iron keep"]
+    },
+    "timberline": {
+      "moonwood_flag": ["Moonwood flag room", "moonwood flag", "moon flag"],
+      "ember_flag": ["Ember flag room", "ember flag", "ember room"],
+      "moonwood_tunnel": ["Moonwood tunnel", "moon tunnel", "moon tun"],
+      "ember_tunnel": ["Ember tunnel", "ember tun"],
+      "moonwood_ramp": ["Moonwood outer ramp", "moon ramp"],
+      "ember_ramp": ["Ember outer ramp", "ember ramp"],
+      "midfield": ["Midfield", "mid", "huts"]
+    }
+  }
+}

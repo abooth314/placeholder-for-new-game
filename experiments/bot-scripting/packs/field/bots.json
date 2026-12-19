@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "modules": [
+    {"id": "field:targets", "source": "scripts/targets.lua"},
+    {"id": "field:movement", "source": "scripts/movement.lua"},
+    {"id": "field:combat", "source": "scripts/combat.lua"},
+    {"id": "field:abilities", "source": "scripts/abilities.lua"},
+    {"id": "field:objects", "source": "scripts/objects.lua"},
+    {"id": "field:reports", "source": "scripts/reports.lua"}
+  ],
+  "policies": [
+    {
+      "id": "field:tactical",
+      "label": "Field tactics (Lua)",
+      "source": "scripts/tactical.lua",
+      "parameters": {
+        "retreat_health": 0.28,
+        "resume_health": 0.65,
+        "retreat_strength_ratio": 0.58,
+        "finish_bonus": 0.8,
+        "target_memory_bonus": 0.2,
+        "preferred_range_fraction": 0.72,
+        "patient_threshold": 0.96,
+        "mount_distance": 24,
+        "mount_health": 0.5,
+        "secondary_range": 10,
+        "patrol_radius": 12
+      }
+    }
+  ],
+  "bindings": {"default": "field:tactical", "units": {}, "factions": {}}
+}

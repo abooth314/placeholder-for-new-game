@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "title": "Cinderlock machinery and water",
+      "cues": [
+        {"n":1,"id":"cinderlock:cavern","title":"Air through the seam","seconds":8.04,"peak":0.24,"placement":"area","loop":true,
+         "layers":[{"patch":"air-column"},{"patch":"stone-drip","at":1.87,"gain":0.23},{"patch":"stone-drip","at":2.04,"gain":0.065,"lowpass":960},{"patch":"stone-drip","at":5.42,"speed":0.83,"gain":0.14}]},
+        {"n":2,"id":"cinderlock:sluice","title":"Waterfall runoff","seconds":6.10,"peak":0.38,"placement":"area","loop":true,
+         "layers":[{"patch":"cascade"}]},
+        {"n":3,"id":"cinderlock:slag","title":"Lava chamber draft","seconds":5.24,"peak":0.35,"placement":"area","loop":true,
+         "layers":[{"patch":"vent"}]},
+        {"n":4,"id":"cinderlock:cart-walk","title":"Ore tram on cast rails","seconds":4.04,"peak":0.54,"placement":"moving","loop":true,
+         "layers":[{"patch":"wheel-bed"},{"patch":"iron-hit","at":0.052,"count":11,"spacing":0.366,"jitter":0.023,"gain":0.28}]},
+        {"n":5,"id":"cinderlock:cart-idle","title":"Unloading dock vibration","seconds":4.0,"peak":0.34,"placement":"point","loop":true,
+         "layers":[{"patch":"compressor"},{"patch":"latch","at":0.38,"count":4,"spacing":1.04,"jitter":0.12,"gain":0.13}]},
+        {"n":6,"id":"cinderlock:depot-open","title":"Depot lid lifts","seconds":2.57,"peak":0.63,"placement":"point",
+         "layers":[{"patch":"slider","count":4,"spacing":0.43,"jitter":0.04},{"patch":"latch","at":1.64,"gain":0.44},{"patch":"iron-hit","at":1.93,"speed":0.87,"gain":0.53}]},
+        {"n":7,"id":"cinderlock:depot-close","title":"Depot lid closes","seconds":2.11,"peak":0.57,"placement":"point",
+         "layers":[{"patch":"slider","speed":0.73,"gain":0.53},{"patch":"slider","at":0.57,"speed":1.08,"gain":0.48},{"patch":"iron-hit","at":1.14,"speed":0.80},{"patch":"latch","at":1.47,"speed":0.86,"gain":0.41}]},
+        {"n":8,"id":"cinderlock:points-idle","title":"Switch cabinet relay","seconds":3.98,"peak":0.18,"placement":"point","loop":true,
+         "layers":[{"patch":"compressor","lowpass":460},{"patch":"latch","gain":0.28,"at":0.35,"count":5,"spacing":0.64,"jitter":0.09}]},
+        {"n":9,"id":"cinderlock:points-open","title":"Trip the ratchet","seconds":0.76,"peak":0.50,"placement":"point",
+         "layers":[{"patch":"latch"},{"patch":"slider","at":0.11,"speed":1.7,"gain":0.66}]},
+        {"n":10,"id":"cinderlock:points-close","title":"Points seated","seconds":0.92,"peak":0.61,"placement":"point",
+         "layers":[{"patch":"slider","speed":1.35,"gain":0.72},{"patch":"iron-hit","at":0.19,"speed":1.45}]},
+        {"n":11,"id":"cinderlock:points-cancel","title":"Released ratchet","seconds":0.53,"peak":0.40,"placement":"point",
+         "layers":[{"patch":"latch","speed":0.81},{"patch":"latch","at":0.15,"speed":0.61,"gain":0.62}]}
+      ]
+    },
+    {
+      "title": "Cinderlock signal bells",
+      "cues": [
+        {"n":12,"id":"cinderlock:depart","title":"New car enters service","seconds":1.16,"peak":0.61,"placement":"point",
+         "layers":[{"patch":"iron-hit","speed":1.2},{"patch":"bell-high","at":0.24,"speed":1.28,"gain":0.58}]},
+        {"n":13,"id":"cinderlock:own","title":"Cart dial changes","seconds":0.81,"peak":0.53,"placement":"point",
+         "layers":[{"patch":"latch"},{"patch":"bell-high","at":0.11,"speed":1.6,"gain":0.54}]},
+        {"n":14,"id":"cinderlock:supply","title":"Capsule opens","seconds":0.97,"peak":0.54,"placement":"point",
+         "layers":[{"patch":"latch","gain":0.38},{"patch":"lamp-arc","at":0.06},{"patch":"bell-high","at":0.19,"speed":1.72,"gain":0.32}]},
+        {"n":15,"id":"cinderlock:start-verdigris","title":"Union shift bell","seconds":1.8,"peak":0.61,"placement":"listener",
+         "layers":[{"patch":"bell-low","speed":1.16},{"patch":"bell-high","at":0.26},{"patch":"bell-high","at":0.65,"speed":1.18,"gain":0.7}]},
+        {"n":16,"id":"cinderlock:start-ochre","title":"Foundry shift bell","seconds":1.95,"peak":0.61,"placement":"listener",
+         "layers":[{"patch":"bell-low","speed":0.79},{"patch":"bell-low","at":0.23,"speed":0.89},{"patch":"bell-high","at":0.58,"speed":0.87,"gain":0.69}]},
+        {"n":17,"id":"cinderlock:near-verdigris","title":"Union quota warning","seconds":1.8,"peak":0.57,"placement":"listener",
+         "layers":[{"patch":"bell-high","speed":1.31},{"patch":"bell-high","at":0.38,"speed":1.31},{"patch":"bell-high","at":0.64,"speed":1.62}]},
+        {"n":18,"id":"cinderlock:near-ochre","title":"Foundry quota warning","seconds":1.95,"peak":0.57,"placement":"listener",
+         "layers":[{"patch":"bell-low","speed":1.04},{"patch":"bell-low","at":0.29,"speed":1.04},{"patch":"bell-low","at":0.61,"speed":0.87}]},
+        {"n":19,"id":"cinderlock:win-verdigris","title":"Union quota met","seconds":2.65,"peak":0.68,"placement":"listener",
+         "layers":[{"patch":"bell-low","speed":1.16},{"patch":"bell-high","at":0.16,"speed":0.94},{"patch":"bell-high","at":0.46,"speed":1.17},{"patch":"bell-low","at":0.94,"speed":1.41},{"patch":"bell-high","at":1.1,"speed":1.42}]},
+        {"n":20,"id":"cinderlock:win-ochre","title":"Foundry quota met","seconds":2.65,"peak":0.68,"placement":"listener",
+         "layers":[{"patch":"bell-low","speed":0.83},{"patch":"bell-low","at":0.28,"speed":1.11},{"patch":"bell-low","at":0.63,"speed":0.97},{"patch":"bell-high","at":0.93,"speed":0.89},{"patch":"bell-high","at":1.23,"speed":1.12}]},
+        {"n":21,"id":"cinderlock:draw","title":"Both quotas met","seconds":1.86,"peak":0.58,"placement":"listener",
+         "layers":[{"patch":"bell-low","speed":0.87},{"patch":"bell-high","at":0.12,"speed":0.91},{"patch":"bell-low","at":0.36,"speed":0.9,"gain":0.62}]}
+      ]
+    }
+  ]
+}

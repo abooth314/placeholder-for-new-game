@@ -1,0 +1,39 @@
+{
+  "attachments": [
+    "landscape/controls-landform-cpp.lnd",
+    "landscape/controls-landform-hpp.lnd",
+    "landscape/generated-controls.lnd",
+    "landscape/source-triangles.lnd",
+    "landscape/source-anchors.lnd",
+    "landscape/source-banners.lnd"
+  ],
+  "required_tables": [
+    "valley/source-triangles/corners",
+    "valley/source-triangles/corner-state",
+    "valley/source-triangles/centers",
+    "valley/source-triangles/cell-state",
+    "valley/source-layout/anchors",
+    "valley/source-layout/banners",
+    "valley/authored/battlefield/posts",
+    "valley/authored/battlefield/towers",
+    "valley/authored/passage/camp",
+    "valley/authored/passage/grotto",
+    "valley/authored/passage/postern",
+    "valley/authored/passage/ruins",
+    "valley/authored/passage/tarn",
+    "valley/authored/passage/watergate",
+    "valley/authored/scenery-hpp/districts",
+    "valley/authored/scenery-hpp/footprints",
+    "valley/authored/scenery-hpp/groves",
+    "valley/authored/scenery-hpp/rock_bed",
+    "valley/authored/scenery-hpp/runs",
+    "valley/authored/scenery-hpp/sites",
+    "valley/authored/woodland/camp",
+    "valley/authored/woodland/forestry",
+    "valley/authored/woodland/open_cover",
+    "valley/authored/woodland/quarry",
+    "valley/authored/woodland/sheltered_cover",
+    "valley/authored/work-sites"
+  ],
+  "schema": 1
+}

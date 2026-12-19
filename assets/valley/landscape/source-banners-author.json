@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "provenance": {
+    "source": "D:\\Battleground Research\\Alterac Valley\\data\\reconstruction-positions.json",
+    "sha256": "673d1f065ff4eef2f89f8a3c89175cbcff6c9fcfa05f0f13f6d7a73246eb2188",
+    "edition": "Wrath community server reconstruction; not official server proof",
+    "coordinate_basis": "X north, Y west, Z up; heading zero +X, positive toward +Y",
+    "index_contract": [
+      {
+        "index": 0,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.0",
+        "comment": "firstaid station"
+      },
+      {
+        "index": 1,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.1",
+        "comment": "stormpike"
+      },
+      {
+        "index": 2,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.2",
+        "comment": "stone grave"
+      },
+      {
+        "index": 3,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.3",
+        "comment": "snowfall"
+      },
+      {
+        "index": 4,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.4",
+        "comment": "iceblood grave"
+      },
+      {
+        "index": 5,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.5",
+        "comment": "frostwolf grave"
+      },
+      {
+        "index": 6,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.6",
+        "comment": "frostwolf hut"
+      },
+      {
+        "index": 7,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.7",
+        "comment": "dunnbaldar south"
+      },
+      {
+        "index": 8,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.8",
+        "comment": "dunbaldar north"
+      },
+      {
+        "index": 9,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.9",
+        "comment": "icew"
+      },
+      {
+        "index": 10,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.10",
+        "comment": "stone"
+      },
+      {
+        "index": 11,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.11",
+        "comment": "ice tower"
+      },
+      {
+        "index": 12,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.12",
+        "comment": "tower point"
+      },
+      {
+        "index": 13,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.13",
+        "comment": "frostwolf etower"
+      },
+      {
+        "index": 14,
+        "reference_id": "position.trinitycore.BG_AV_ObjectPos.14",
+        "comment": "frostwolf wtower"
+      }
+    ]
+  },
+  "tables": [
+    {
+      "id": "valley/source-layout/banners",
+      "scalar": 6,
+      "shape": [
+        15,
+        4
+      ],
+      "values": [
+        638.592,
+        -32.422,
+        46.0608,
+        -1.62316,
+        669.007,
+        -294.078,
+        30.2909,
+        2.77507,
+        77.8013,
+        -404.7,
+        46.7549,
+        -0.872665,
+        -202.581,
+        -112.73,
+        78.4876,
+        -0.715585,
+        -611.962,
+        -396.17,
+        60.8351,
+        2.53682,
+        -1082.45,
+        -346.823,
+        54.9219,
+        -1.53589,
+        -1402.21,
+        -307.431,
+        89.4424,
+        0.191986,
+        553.779,
+        -78.6566,
+        51.9378,
+        -1.22173,
+        674.001,
+        -143.125,
+        63.6615,
+        0.994838,
+        203.281,
+        -360.366,
+        56.3869,
+        -0.925024,
+        -152.437,
+        -441.758,
+        40.3982,
+        -1.95477,
+        -571.88,
+        -262.777,
+        75.0087,
+        -0.802851,
+        -768.907,
+        -363.71,
+        90.8949,
+        1.07991,
+        -1302.9,
+        -316.981,
+        113.867,
+        2.00713,
+        -1297.5,
+        -266.767,
+        114.15,
+        3.31044
+      ]
+    }
+  ]
+}

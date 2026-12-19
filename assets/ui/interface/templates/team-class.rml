@@ -1,0 +1,1 @@
+<button id="team-class-{{key}}" class="{{selected}}" data-action="team-class" data-value="{{id}}">{{label}} · {{state}}</button>

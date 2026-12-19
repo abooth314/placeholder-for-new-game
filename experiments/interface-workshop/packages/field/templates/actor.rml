@@ -1,0 +1,1 @@
+<button id="actor-{{id}}" class="session" data-action="possess" data-value="{{id}}"><span class="row-title">{{label}}</span><span class="row-description">{{team}} · {{role}}</span></button>

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "modules": [],
+  "policies": [{
+    "id": "courier:circles",
+    "label": "Courier circuit (Lua)",
+    "source": "circuit.lua",
+    "parameters": {"radius": 9, "period_ticks": 210}
+  }],
+  "bindings": {"default": "courier:circles"}
+}

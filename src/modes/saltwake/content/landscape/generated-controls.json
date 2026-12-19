@@ -1,0 +1,32 @@
+{
+  "attachment_bytes": 1099,
+  "native_generated": true,
+  "schema": 1,
+  "tables": [
+    {
+      "bytes": 70,
+      "id": "saltwake/authored/battlefield-hpp/fallback_sites",
+      "rows": 2
+    },
+    {
+      "bytes": 55,
+      "id": "saltwake/authored/battlefield-hpp/keep_banners",
+      "rows": 2
+    },
+    {
+      "bytes": 80,
+      "id": "saltwake/authored/battlefield-hpp/keep_graves",
+      "rows": 2
+    },
+    {
+      "bytes": 57,
+      "id": "saltwake/authored/battlefield-hpp/keep_sites",
+      "rows": 2
+    },
+    {
+      "bytes": 543,
+      "id": "saltwake/authored/battlefield-hpp/node_plan",
+      "rows": 7
+    }
+  ]
+}

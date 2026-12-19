@@ -1,0 +1,783 @@
+{
+  "schema": 1,
+  "purpose": "Editable source reference inventory; records are not runtime placements.",
+  "source_build": "2.5.6.69546",
+  "map_id": 30,
+  "coordinate_basis": "X north, Y west, Z up; source units",
+  "rotation_convention": "raw ADT xyz degrees; local-to-world is diag(-1,-1,1) * Rz(ADT_y) * Ry(ADT_x) * Rx(ADT_z)",
+  "source_files": [
+    "D:/Battleground Research/Alterac Valley/evidence/client/build-2.5.6.69546-map30/placements.csv",
+    "D:/Battleground Research/Alterac Valley/docs/coordinates.md",
+    "D:/Battleground Research/Alterac Valley/evidence/interiors-detail-20261118/reviewed/focused-observations.json",
+    "D:/Battleground Research/Alterac Valley/evidence/interiors-detail-20261118/model-measurements.json"
+  ],
+  "placements": [
+    {
+      "placement_id": 595250,
+      "file_data_id": 116270,
+      "label": "Northern general stronghold",
+      "model_family": "dwarfstronghold",
+      "source_model_path": "world/wmo/pvp/buildings/dwarfstronghold/dwarfstronghold.wmo",
+      "pivot_xyz_north_west_up": [
+        662.68815,
+        -28.36068,
+        50.88344
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        16.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.595250",
+      "selected_floor_candidate": {
+        "source_patch": "interior.detail.room-116270 / g1-f7",
+        "centroid_local_xyz": [
+          -48.363231,
+          -0.11854,
+          -0.262166
+        ],
+        "centroid_world_xyz_north_west_up": [
+          709.026,
+          -14.511,
+          50.621
+        ],
+        "bounds_local_min": [
+          -72.04644,
+          -22.513941,
+          -0.262564
+        ],
+        "bounds_local_max": [
+          -18.111595,
+          22.276861,
+          -0.262136
+        ],
+        "role": "selected near-horizontal source-face component; not proof of a fully unobstructed or playable floor"
+      },
+      "visibility_portal_candidate": {
+        "portal_index": 0,
+        "midpoint_world_xyz_north_west_up": [
+          680.02,
+          -23.103,
+          53.501
+        ],
+        "direction_from_floor_centroid_world_north_west": [
+          -0.95882,
+          -0.28402
+        ],
+        "role": "visibility polygon suggests an outward entry direction; not proof of a physical door or collision clearance"
+      }
+    },
+    {
+      "placement_id": 492638,
+      "file_data_id": 113944,
+      "label": "Dun Baldar North bunker",
+      "model_family": "dwarven_pvpsnowtower",
+      "source_model_path": "world/wmo/khazmodan/buildings/dwarven_snowtower/dwarven_pvpsnowtower.wmo",
+      "pivot_xyz_north_west_up": [
+        669.8444,
+        -129.52083,
+        51.01985
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        326.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.492638"
+    },
+    {
+      "placement_id": 573177,
+      "file_data_id": 113944,
+      "label": "Dun Baldar South bunker",
+      "model_family": "dwarven_pvpsnowtower",
+      "source_model_path": "world/wmo/khazmodan/buildings/dwarven_snowtower/dwarven_pvpsnowtower.wmo",
+      "pivot_xyz_north_west_up": [
+        567.55339,
+        -82.26888,
+        39.29643
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        205.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.573177"
+    },
+    {
+      "placement_id": 483546,
+      "file_data_id": 108131,
+      "label": "Dun Baldar bridge",
+      "model_family": "pvp_bridge01",
+      "source_model_path": "world/wmo/azeroth/collidable doodads/pvp/bridges/pvp_bridge01.wmo",
+      "pivot_xyz_north_west_up": [
+        627.98307,
+        -211.07943,
+        37.90369
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        8.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.483546"
+    },
+    {
+      "placement_id": 483520,
+      "file_data_id": 110796,
+      "label": "Irondeep mine",
+      "model_family": "md_goldmine_variantb",
+      "source_model_path": "world/wmo/dungeon/md_goldmine/md_goldmine_variantb.wmo",
+      "pivot_xyz_north_west_up": [
+        791.52995,
+        -324.01497,
+        69.4801
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        331.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.483520"
+    },
+    {
+      "placement_id": 596231,
+      "file_data_id": 116279,
+      "label": "Southern general hall",
+      "model_family": "alteracgeneralorcfortress",
+      "source_model_path": "world/wmo/pvp/buildings/orcbarrackspvp/alteracgeneralorcfortress.wmo",
+      "pivot_xyz_north_west_up": [
+        -1367.49935,
+        -227.64779,
+        98.26144
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        108.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.596231",
+      "selected_floor_candidate": {
+        "source_patch": "interior.detail.room-116279",
+        "centroid_local_xyz": [
+          0.833875,
+          0.01684,
+          1.108117
+        ],
+        "centroid_world_xyz_north_west_up": [
+          -1367.225653,
+          -228.435648,
+          99.369557
+        ],
+        "role": "selected source-face component; geometry evidence, not verified movement"
+      },
+      "visibility_portal_candidates": {
+        "hall_entry_bottom_center_world_xyz_north_west_up": [
+          -1360.410408,
+          -249.475343,
+          99.37103
+        ],
+        "exterior_bottom_center_world_xyz_north_west_up": [
+          -1355.476913,
+          -264.807677,
+          98.95957
+        ],
+        "local_positive_x_direction_world_north_west": [
+          0.309017,
+          -0.951057
+        ],
+        "role": "visibility and geometry evidence, not verified physical movement",
+        "source_record_id": "structure.2.5.6.69546.map30.596231"
+      }
+    },
+    {
+      "placement_id": 586934,
+      "file_data_id": 116288,
+      "label": "Southern tower 586934",
+      "model_family": "pvp_darkorctower",
+      "source_model_path": "world/wmo/pvp/buildings/orctower/pvp_darkorctower.wmo",
+      "pivot_xyz_north_west_up": [
+        -572.41927,
+        -262.38216,
+        53.21128
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        133.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.586934"
+    },
+    {
+      "placement_id": 586928,
+      "file_data_id": 116288,
+      "label": "Southern tower 586928",
+      "model_family": "pvp_darkorctower",
+      "source_model_path": "world/wmo/pvp/buildings/orctower/pvp_darkorctower.wmo",
+      "pivot_xyz_north_west_up": [
+        -768.27865,
+        -363.2513,
+        69.09747
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        242.999969,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.586928"
+    },
+    {
+      "placement_id": 586925,
+      "file_data_id": 116288,
+      "label": "Southern tower 586925",
+      "model_family": "pvp_darkorctower",
+      "source_model_path": "world/wmo/pvp/buildings/orctower/pvp_darkorctower.wmo",
+      "pivot_xyz_north_west_up": [
+        -1297.74544,
+        -266.70052,
+        92.35382
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        11.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.586925"
+    },
+    {
+      "placement_id": 586927,
+      "file_data_id": 116288,
+      "label": "Southern tower 586927",
+      "model_family": "pvp_darkorctower",
+      "source_model_path": "world/wmo/pvp/buildings/orctower/pvp_darkorctower.wmo",
+      "pivot_xyz_north_west_up": [
+        -1302.72201,
+        -316.77279,
+        92.06971
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        294.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.586927"
+    },
+    {
+      "placement_id": 551374,
+      "file_data_id": 110796,
+      "label": "Coldtooth mine",
+      "model_family": "md_goldmine_variantb",
+      "source_model_path": "world/wmo/dungeon/md_goldmine/md_goldmine_variantb.wmo",
+      "pivot_xyz_north_west_up": [
+        -953.35286,
+        -201.0931,
+        83.38438
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        72.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.551374"
+    },
+    {
+      "placement_id": 600508,
+      "file_data_id": 116216,
+      "label": "Southern lower walls",
+      "model_family": "alteracvalleyhordewallslower",
+      "source_model_path": "world/wmo/pvp/alterac/walls/alteracvalleyhordewallslower.wmo",
+      "pivot_xyz_north_west_up": [
+        -1240.77865,
+        -323.3138,
+        69.30222
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.600508"
+    },
+    {
+      "placement_id": 600509,
+      "file_data_id": 116218,
+      "label": "Southern upper walls",
+      "model_family": "alteracvalleyhordewallsupper",
+      "source_model_path": "world/wmo/pvp/alterac/walls/alteracvalleyhordewallsupper.wmo",
+      "pivot_xyz_north_west_up": [
+        -1351.11458,
+        -290.64583,
+        93.55864
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        359.700012,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.600509"
+    },
+    {
+      "placement_id": 586276,
+      "file_data_id": 108125,
+      "label": "Iron footbridge",
+      "model_family": "ironfootbridge",
+      "source_model_path": "world/wmo/azeroth/collidable doodads/ironforge/footbridge/ironfootbridge.wmo",
+      "pivot_xyz_north_west_up": [
+        -1377.54232,
+        -311.13216,
+        88.37692
+      ],
+      "rotation_adt_xyz_degrees": [
+        5.499999,
+        27.0,
+        -0.5
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.586276"
+    },
+    {
+      "placement_id": 575085,
+      "file_data_id": 110598,
+      "label": "Horde starting cave",
+      "model_family": "pvp_alterac_snow01",
+      "source_model_path": "world/wmo/dungeon/md_cavetunnels/pvp_alterac_snow01.wmo",
+      "pivot_xyz_north_west_up": [
+        -1383.94661,
+        -542.31185,
+        53.10131
+      ],
+      "rotation_adt_xyz_degrees": [
+        -0.499882,
+        222.0,
+        0.010861
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.575085"
+    },
+    {
+      "placement_id": 482972,
+      "file_data_id": 111061,
+      "label": "Wildpaw cave",
+      "model_family": "md_icecave04",
+      "source_model_path": "world/wmo/dungeon/md_mountaincave/md_icecave04.wmo",
+      "pivot_xyz_north_west_up": [
+        -1436.77669,
+        -455.71029,
+        75.10892
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        171.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.482972"
+    },
+    {
+      "placement_id": 492436,
+      "file_data_id": 112998,
+      "label": "Village great hall",
+      "model_family": "blackrockorcgreathall",
+      "source_model_path": "world/wmo/kalimdor/buildings/orcgreathall/blackrockorcgreathall.wmo",
+      "pivot_xyz_north_west_up": [
+        -1240.07747,
+        -250.41341,
+        72.54015
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        175.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.492436"
+    },
+    {
+      "placement_id": 574900,
+      "file_data_id": 112921,
+      "label": "Blacksmith",
+      "model_family": "blackrockorcblacksmith",
+      "source_model_path": "world/wmo/kalimdor/buildings/orcblacksmith/blackrockorcblacksmith.wmo",
+      "pivot_xyz_north_west_up": [
+        -1250.39583,
+        -310.19076,
+        61.18502
+      ],
+      "rotation_adt_xyz_degrees": [
+        2.0,
+        116.5,
+        2.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.574900",
+      "source_box_anomaly": "Audited transformed WMO header box differs from independent placement extents by approximately 38.246 source units; retain the discrepancy, do not infer a corrected transform."
+    },
+    {
+      "placement_id": 576217,
+      "file_data_id": 116283,
+      "label": "Iceblood hall",
+      "model_family": "orcbarrackspvp",
+      "source_model_path": "world/wmo/pvp/buildings/orcbarrackspvp/orcbarrackspvp.wmo",
+      "pivot_xyz_north_west_up": [
+        -537.86068,
+        -168.00716,
+        56.84727
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        157.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored WMO model pivot, not necessarily floor, entrance, objective marker or spawn",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.576217"
+    },
+    {
+      "placement_id": 577352,
+      "file_data_id": 113942,
+      "label": "Dun Baldar snow stable",
+      "placement_kind": "WMO",
+      "model_family": "dwarven_snowstable",
+      "source_model_path": "world/wmo/khazmodan/buildings/dwarven_snowstable/dwarven_snowstable.wmo",
+      "pivot_xyz_north_west_up": [
+        599.72917,
+        -3.09505,
+        43.00579
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        108.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.577352"
+    },
+    {
+      "placement_id": 574321,
+      "file_data_id": 110594,
+      "label": "Alliance starting cave",
+      "placement_kind": "WMO",
+      "model_family": "pvp_alterac_ent01",
+      "source_model_path": "world/wmo/dungeon/md_cavetunnels/pvp_alterac_ent01.wmo",
+      "pivot_xyz_north_west_up": [
+        789.36491,
+        -496.83724,
+        97.74503
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        354.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.574321",
+      "role_uncertainty": "Cave WMO pivot is not the gate, player deployment, exit trigger or resurrection location."
+    },
+    {
+      "placement_id": 574322,
+      "file_data_id": 203231,
+      "label": "Dun Baldar intact steam tank",
+      "placement_kind": "M2",
+      "model_family": "ironforgesteamtankwolf",
+      "source_model_path": "world/khazmodan/ironforge/passivedoodads/steamtank/ironforgesteamtankwolf.m2",
+      "pivot_xyz_north_west_up": [
+        621.55339,
+        -93.59896,
+        40.26133
+      ],
+      "rotation_adt_xyz_degrees": [
+        6.0,
+        17.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw or assume WMO transform for M2",
+      "source_record_id": "placement.2.5.6.69546.map30.m2.574322"
+    },
+    {
+      "placement_id": 574324,
+      "file_data_id": 203230,
+      "label": "Dun Baldar ruined steam tank",
+      "placement_kind": "M2",
+      "model_family": "ironforgesteamtankruined01",
+      "source_model_path": "world/khazmodan/ironforge/passivedoodads/steamtank/ironforgesteamtankruined01.m2",
+      "pivot_xyz_north_west_up": [
+        630.80143,
+        -139.55794,
+        35.75743
+      ],
+      "rotation_adt_xyz_degrees": [
+        4.5,
+        86.5,
+        12.000001
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw or assume WMO transform for M2",
+      "source_record_id": "placement.2.5.6.69546.map30.m2.574324"
+    },
+    {
+      "placement_id": 576473,
+      "file_data_id": 198261,
+      "label": "Dun Baldar gryphon roost A",
+      "placement_kind": "M2",
+      "model_family": "gryphonroost01",
+      "source_model_path": "world/generic/human/passive doodads/gryphonroost/gryphonroost01.m2",
+      "pivot_xyz_north_west_up": [
+        570.53776,
+        -36.86654,
+        37.69062
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        76.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw or assume WMO transform for M2",
+      "source_record_id": "placement.2.5.6.69546.map30.m2.576473"
+    },
+    {
+      "placement_id": 576474,
+      "file_data_id": 198261,
+      "label": "Dun Baldar gryphon roost B",
+      "placement_kind": "M2",
+      "model_family": "gryphonroost01",
+      "source_model_path": "world/generic/human/passive doodads/gryphonroost/gryphonroost01.m2",
+      "pivot_xyz_north_west_up": [
+        577.2487,
+        -39.36263,
+        37.46692
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        55.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw or assume WMO transform for M2",
+      "source_record_id": "placement.2.5.6.69546.map30.m2.576474"
+    },
+    {
+      "placement_id": 576475,
+      "file_data_id": 197383,
+      "label": "Dun Baldar excavation pavilion",
+      "placement_kind": "M2",
+      "model_family": "excavationtentpavillion",
+      "source_model_path": "world/generic/dwarf/passive doodads/excavationtentpavillion/excavationtentpavillion.m2",
+      "pivot_xyz_north_west_up": [
+        586.14128,
+        -43.06185,
+        37.19115
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        327.0,
+        0.0
+      ],
+      "scale": 1.3496094,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw or assume WMO transform for M2",
+      "source_record_id": "placement.2.5.6.69546.map30.m2.576475"
+    },
+    {
+      "placement_id": 577450,
+      "file_data_id": 219413,
+      "label": "Dun Baldar forge",
+      "placement_kind": "M2",
+      "model_family": "tradeskill_forge_02",
+      "source_model_path": "world/skillactivated/tradeskillenablers/tradeskill_forge_02.m2",
+      "pivot_xyz_north_west_up": [
+        645.94206,
+        -56.39779,
+        41.85219
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        111.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw or assume WMO transform for M2",
+      "source_record_id": "placement.2.5.6.69546.map30.m2.577450"
+    },
+    {
+      "placement_id": 577451,
+      "file_data_id": 219403,
+      "label": "Dun Baldar anvil",
+      "placement_kind": "M2",
+      "model_family": "tradeskill_anvil_02",
+      "source_model_path": "world/skillactivated/tradeskillenablers/tradeskill_anvil_02.m2",
+      "pivot_xyz_north_west_up": [
+        646.17643,
+        -57.1224,
+        41.74973
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        61.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw or assume WMO transform for M2",
+      "source_record_id": "placement.2.5.6.69546.map30.m2.577451"
+    },
+    {
+      "placement_id": 1040757,
+      "file_data_id": 200293,
+      "label": "Dun Baldar collision-wall candidate",
+      "placement_kind": "M2",
+      "model_family": "collisionwallpvp01",
+      "source_model_path": "world/generic/pvp/collisionwall/collisionwallpvp01.m2",
+      "pivot_xyz_north_west_up": [
+        666.99089,
+        6.62565,
+        67.47894
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        334.5,
+        0.0
+      ],
+      "scale": 1.0996094,
+      "coordinate_role": "authored model pivot; not necessarily floor, entrance, spawn or functional object",
+      "rotation_role": "raw ADT rotation; do not interpret as native yaw or assume WMO transform for M2",
+      "source_record_id": "placement.2.5.6.69546.map30.m2.1040757",
+      "role_uncertainty": "Model name suggests a collision helper; actual runtime use and gameplay boundary are unverified."
+    },
+    {
+      "placement_id": 483753,
+      "file_data_id": 113944,
+      "label": "Icewing Bunker",
+      "placement_kind": "WMO",
+      "model_family": "dwarven_pvpsnowtower",
+      "source_model_path": "world/wmo/khazmodan/buildings/dwarven_snowtower/dwarven_pvpsnowtower.wmo",
+      "pivot_xyz_north_west_up": [
+        217.51237,
+        -360.67904,
+        43.74503
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        218.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "TBC authored WMO pivot; not marker, banner, floor or entrance",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.483753",
+      "comparison": {
+        "marker": {
+          "source_id": "site.icewing-bunker",
+          "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+          "xyz": [
+            217.42500305176,
+            -359.76400756836,
+            42.38230133057
+          ],
+          "delta_z_from_pivot": -1.3627286694299983,
+          "role": "client AreaPOI map marker"
+        },
+        "banner": {
+          "source_id": "position.trinitycore.BG_AV_ObjectPos.9",
+          "edition": "Wrath community reconstruction; not official server proof",
+          "xyz_heading": [
+            203.281,
+            -360.366,
+            56.3869,
+            -0.925024
+          ],
+          "delta_z_from_pivot": 12.641869999999997,
+          "role": "reconstructed clickable objective position"
+        },
+        "uncertainty": "Cross-edition marker and reconstructed banner are separate roles from the TBC model pivot; proximity supports but does not prove a live-server association."
+      }
+    },
+    {
+      "placement_id": 389537,
+      "file_data_id": 113944,
+      "label": "Stonehearth Bunker",
+      "placement_kind": "WMO",
+      "model_family": "dwarven_pvpsnowtower",
+      "source_model_path": "world/wmo/khazmodan/buildings/dwarven_snowtower/dwarven_pvpsnowtower.wmo",
+      "pivot_xyz_north_west_up": [
+        -145.92904,
+        -454.41536,
+        27.75694
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        157.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "coordinate_role": "TBC authored WMO pivot; not marker, banner, floor or entrance",
+      "source_record_id": "placement.2.5.6.69546.map30.wmo.389537",
+      "comparison": {
+        "marker": {
+          "source_id": "site.stonehearth-bunker",
+          "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+          "xyz": [
+            -160.16999816895,
+            -454.10699462891,
+            50.42359924316
+          ],
+          "delta_z_from_pivot": 22.666659243159998,
+          "role": "client AreaPOI map marker"
+        },
+        "banner": {
+          "source_id": "position.trinitycore.BG_AV_ObjectPos.10",
+          "edition": "Wrath community reconstruction; not official server proof",
+          "xyz_heading": [
+            -152.437,
+            -441.758,
+            40.3982,
+            -1.95477
+          ],
+          "delta_z_from_pivot": 12.641260000000003,
+          "role": "reconstructed clickable objective position"
+        },
+        "uncertainty": "Cross-edition marker and reconstructed banner are separate roles from the TBC model pivot; proximity supports but does not prove a live-server association."
+      }
+    }
+  ],
+  "scope_note": "Includes explicitly typed WMO and M2 model placements. Original top-level WMO transform applies only to WMO records; M2 rotations remain raw ADT values."
+}

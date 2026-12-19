@@ -4,7 +4,21 @@
   "id": "core",
   "dependencies": [],
   "replace": false,
+  "sessions": [
+    {"id":"core:sandbox","name":"Battle sandbox","description":"Choose a battlefield and a role, or watch the armies fight.","order":0}
+  ],
   "files": [
-    "definitions.json"
+    "definitions.json",
+    "frontier.json",
+    "structures.json",
+    "gear.json",
+    "spooky.json",
+    "sunward.json",
+    "runes.json",
+    "classes.json",
+    "class_abilities.json",
+    "actor_art.json",
+    "undergrowth.json",
+    "buildings.json"
   ]
 }

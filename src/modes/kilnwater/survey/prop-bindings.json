@@ -1,0 +1,4934 @@
+[
+  {
+    "id": "binding.prop-190661",
+    "model_id": 190661,
+    "reference_ids": [
+      "model.m2-190661"
+    ],
+    "recipe": "kilnwater:fence_post",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203982",
+    "model_id": 203982,
+    "reference_ids": [
+      "model.m2-203982"
+    ],
+    "recipe": "kilnwater:silver_pine_m203982",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-201830",
+    "model_id": 201830,
+    "reference_ids": [
+      "model.m2-201830"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203977",
+    "model_id": 203977,
+    "reference_ids": [
+      "model.m2-203977"
+    ],
+    "recipe": "kilnwater:silver_pine_m203977",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-203620",
+    "model_id": 203620,
+    "reference_ids": [
+      "model.m2-203620"
+    ],
+    "recipe": "kilnwater:autumn_pine_0_m203620",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-203596",
+    "model_id": 203596,
+    "reference_ids": [
+      "model.m2-203596"
+    ],
+    "recipe": "kilnwater:shrub_2",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190659",
+    "model_id": 190659,
+    "reference_ids": [
+      "model.m2-190659"
+    ],
+    "recipe": "kilnwater:fence",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203617",
+    "model_id": 203617,
+    "reference_ids": [
+      "model.m2-203617"
+    ],
+    "recipe": "kilnwater:autumn_pine_1_m203617",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-190378",
+    "model_id": 190378,
+    "reference_ids": [
+      "model.m2-190378"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204084",
+    "model_id": 204084,
+    "reference_ids": [
+      "model.m2-204084"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190087",
+    "model_id": 190087,
+    "reference_ids": [
+      "model.m2-190087"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190614",
+    "model_id": 190614,
+    "reference_ids": [
+      "model.m2-190614"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189530",
+    "model_id": 189530,
+    "reference_ids": [
+      "model.m2-189530"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189534",
+    "model_id": 189534,
+    "reference_ids": [
+      "model.m2-189534"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189536",
+    "model_id": 189536,
+    "reference_ids": [
+      "model.m2-189536"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203652",
+    "model_id": 203652,
+    "reference_ids": [
+      "model.m2-203652"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203650",
+    "model_id": 203650,
+    "reference_ids": [
+      "model.m2-203650"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203640",
+    "model_id": 203640,
+    "reference_ids": [
+      "model.m2-203640"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190592",
+    "model_id": 190592,
+    "reference_ids": [
+      "model.m2-190592"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203642",
+    "model_id": 203642,
+    "reference_ids": [
+      "model.m2-203642"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203639",
+    "model_id": 203639,
+    "reference_ids": [
+      "model.m2-203639"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203588",
+    "model_id": 203588,
+    "reference_ids": [
+      "model.m2-203588"
+    ],
+    "recipe": "kilnwater:broad_tree_m203588",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-202868",
+    "model_id": 202868,
+    "reference_ids": [
+      "model.m2-202868"
+    ],
+    "recipe": "kilnwater:shrub_3",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203618",
+    "model_id": 203618,
+    "reference_ids": [
+      "model.m2-203618"
+    ],
+    "recipe": "kilnwater:autumn_pine_2_m203618",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-189716",
+    "model_id": 189716,
+    "reference_ids": [
+      "model.m2-189716"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203597",
+    "model_id": 203597,
+    "reference_ids": [
+      "model.m2-203597"
+    ],
+    "recipe": "kilnwater:shrub_3",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190629",
+    "model_id": 190629,
+    "reference_ids": [
+      "model.m2-190629"
+    ],
+    "recipe": "kilnwater:scarecrow",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203971",
+    "model_id": 203971,
+    "reference_ids": [
+      "model.m2-203971"
+    ],
+    "recipe": "kilnwater:shrub_2",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203619",
+    "model_id": 203619,
+    "reference_ids": [
+      "model.m2-203619"
+    ],
+    "recipe": "kilnwater:autumn_pine_3_m203619",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-203967",
+    "model_id": 203967,
+    "reference_ids": [
+      "model.m2-203967"
+    ],
+    "recipe": "kilnwater:shrub_0",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190543",
+    "model_id": 190543,
+    "reference_ids": [
+      "model.m2-190543"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198297",
+    "model_id": 198297,
+    "reference_ids": [
+      "model.m2-198297"
+    ],
+    "recipe": "kilnwater:hay",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198296",
+    "model_id": 198296,
+    "reference_ids": [
+      "model.m2-198296"
+    ],
+    "recipe": "kilnwater:hay",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189894",
+    "model_id": 189894,
+    "reference_ids": [
+      "model.m2-189894"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198340",
+    "model_id": 198340,
+    "reference_ids": [
+      "model.m2-198340"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190596",
+    "model_id": 190596,
+    "reference_ids": [
+      "model.m2-190596"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190437",
+    "model_id": 190437,
+    "reference_ids": [
+      "model.m2-190437"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190441",
+    "model_id": 190441,
+    "reference_ids": [
+      "model.m2-190441"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189468",
+    "model_id": 189468,
+    "reference_ids": [
+      "model.m2-189468"
+    ],
+    "recipe": "kilnwater:fence",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190658",
+    "model_id": 190658,
+    "reference_ids": [
+      "model.m2-190658"
+    ],
+    "recipe": "kilnwater:chair",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190440",
+    "model_id": 190440,
+    "reference_ids": [
+      "model.m2-190440"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190657",
+    "model_id": 190657,
+    "reference_ids": [
+      "model.m2-190657"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197950",
+    "model_id": 197950,
+    "reference_ids": [
+      "model.m2-197950"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203983",
+    "model_id": 203983,
+    "reference_ids": [
+      "model.m2-203983"
+    ],
+    "recipe": "kilnwater:silver_pine_m203983",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-203310",
+    "model_id": 203310,
+    "reference_ids": [
+      "model.m2-203310"
+    ],
+    "recipe": "kilnwater:fence",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203623",
+    "model_id": 203623,
+    "reference_ids": [
+      "model.m2-203623"
+    ],
+    "recipe": "kilnwater:autumn_pine_0_m203623",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-199886",
+    "model_id": 199886,
+    "reference_ids": [
+      "model.m2-199886"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197853",
+    "model_id": 197853,
+    "reference_ids": [
+      "model.m2-197853"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190439",
+    "model_id": 190439,
+    "reference_ids": [
+      "model.m2-190439"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199820",
+    "model_id": 199820,
+    "reference_ids": [
+      "model.m2-199820"
+    ],
+    "recipe": "kilnwater:fire",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189815",
+    "model_id": 189815,
+    "reference_ids": [
+      "model.m2-189815"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190379",
+    "model_id": 190379,
+    "reference_ids": [
+      "model.m2-190379"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199739",
+    "model_id": 199739,
+    "reference_ids": [
+      "model.m2-199739"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203266",
+    "model_id": 203266,
+    "reference_ids": [
+      "model.m2-203266"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198301",
+    "model_id": 198301,
+    "reference_ids": [
+      "model.m2-198301"
+    ],
+    "recipe": "kilnwater:coffin",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190633",
+    "model_id": 190633,
+    "reference_ids": [
+      "model.m2-190633"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198160",
+    "model_id": 198160,
+    "reference_ids": [
+      "model.m2-198160"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199737",
+    "model_id": 199737,
+    "reference_ids": [
+      "model.m2-199737"
+    ],
+    "recipe": "kilnwater:barrel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190400",
+    "model_id": 190400,
+    "reference_ids": [
+      "model.m2-190400"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189854",
+    "model_id": 189854,
+    "reference_ids": [
+      "model.m2-189854"
+    ],
+    "recipe": "kilnwater:tools",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199122",
+    "model_id": 199122,
+    "reference_ids": [
+      "model.m2-199122"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198069",
+    "model_id": 198069,
+    "reference_ids": [
+      "model.m2-198069"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199746",
+    "model_id": 199746,
+    "reference_ids": [
+      "model.m2-199746"
+    ],
+    "recipe": "kilnwater:sack",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198168",
+    "model_id": 198168,
+    "reference_ids": [
+      "model.m2-198168"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-201811",
+    "model_id": 201811,
+    "reference_ids": [
+      "model.m2-201811"
+    ],
+    "recipe": "kilnwater:shrub_1",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197872",
+    "model_id": 197872,
+    "reference_ids": [
+      "model.m2-197872"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189538",
+    "model_id": 189538,
+    "reference_ids": [
+      "model.m2-189538"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189485",
+    "model_id": 189485,
+    "reference_ids": [
+      "model.m2-189485"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190436",
+    "model_id": 190436,
+    "reference_ids": [
+      "model.m2-190436"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189295",
+    "model_id": 189295,
+    "reference_ids": [
+      "model.m2-189295"
+    ],
+    "recipe": "kilnwater:sign",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189297",
+    "model_id": 189297,
+    "reference_ids": [
+      "model.m2-189297"
+    ],
+    "recipe": "kilnwater:sign",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197807",
+    "model_id": 197807,
+    "reference_ids": [
+      "model.m2-197807"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199028",
+    "model_id": 199028,
+    "reference_ids": [
+      "model.m2-199028"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200252",
+    "model_id": 200252,
+    "reference_ids": [
+      "model.m2-200252"
+    ],
+    "recipe": "kilnwater:well",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202877",
+    "model_id": 202877,
+    "reference_ids": [
+      "model.m2-202877"
+    ],
+    "recipe": "kilnwater:broad_tree_m202877",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-204124",
+    "model_id": 204124,
+    "reference_ids": [
+      "model.m2-204124"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197379",
+    "model_id": 197379,
+    "reference_ids": [
+      "model.m2-197379"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198211",
+    "model_id": 198211,
+    "reference_ids": [
+      "model.m2-198211"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197607",
+    "model_id": 197607,
+    "reference_ids": [
+      "model.m2-197607"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190401",
+    "model_id": 190401,
+    "reference_ids": [
+      "model.m2-190401"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190430",
+    "model_id": 190430,
+    "reference_ids": [
+      "model.m2-190430"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204129",
+    "model_id": 204129,
+    "reference_ids": [
+      "model.m2-204129"
+    ],
+    "recipe": "kilnwater:canopy_tree_m204129",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-204130",
+    "model_id": 204130,
+    "reference_ids": [
+      "model.m2-204130"
+    ],
+    "recipe": "kilnwater:canopy_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189820",
+    "model_id": 189820,
+    "reference_ids": [
+      "model.m2-189820"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203270",
+    "model_id": 203270,
+    "reference_ids": [
+      "model.m2-203270"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203268",
+    "model_id": 203268,
+    "reference_ids": [
+      "model.m2-203268"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203978",
+    "model_id": 203978,
+    "reference_ids": [
+      "model.m2-203978"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203979",
+    "model_id": 203979,
+    "reference_ids": [
+      "model.m2-203979"
+    ],
+    "recipe": "kilnwater:silver_pine_m203979",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-204132",
+    "model_id": 204132,
+    "reference_ids": [
+      "model.m2-204132"
+    ],
+    "recipe": "kilnwater:canopy_tree_m204132",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-202044",
+    "model_id": 202044,
+    "reference_ids": [
+      "model.m2-202044"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203587",
+    "model_id": 203587,
+    "reference_ids": [
+      "model.m2-203587"
+    ],
+    "recipe": "kilnwater:broad_tree_m203587",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-189471",
+    "model_id": 189471,
+    "reference_ids": [
+      "model.m2-189471"
+    ],
+    "recipe": "kilnwater:fence_post",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198060",
+    "model_id": 198060,
+    "reference_ids": [
+      "model.m2-198060"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199153",
+    "model_id": 199153,
+    "reference_ids": [
+      "model.m2-199153"
+    ],
+    "recipe": "kilnwater:trough",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189462",
+    "model_id": 189462,
+    "reference_ids": [
+      "model.m2-189462"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197842",
+    "model_id": 197842,
+    "reference_ids": [
+      "model.m2-197842"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190545",
+    "model_id": 190545,
+    "reference_ids": [
+      "model.m2-190545"
+    ],
+    "recipe": "kilnwater:carcass",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203262",
+    "model_id": 203262,
+    "reference_ids": [
+      "model.m2-203262"
+    ],
+    "recipe": "kilnwater:broad_tree_m203262",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-201812",
+    "model_id": 201812,
+    "reference_ids": [
+      "model.m2-201812"
+    ],
+    "recipe": "kilnwater:shrub_2",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190612",
+    "model_id": 190612,
+    "reference_ids": [
+      "model.m2-190612"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190476",
+    "model_id": 190476,
+    "reference_ids": [
+      "model.m2-190476"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199745",
+    "model_id": 199745,
+    "reference_ids": [
+      "model.m2-199745"
+    ],
+    "recipe": "kilnwater:sack",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200668",
+    "model_id": 200668,
+    "reference_ids": [
+      "model.m2-200668"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200670",
+    "model_id": 200670,
+    "reference_ids": [
+      "model.m2-200670"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200671",
+    "model_id": 200671,
+    "reference_ids": [
+      "model.m2-200671"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200672",
+    "model_id": 200672,
+    "reference_ids": [
+      "model.m2-200672"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204086",
+    "model_id": 204086,
+    "reference_ids": [
+      "model.m2-204086"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198360",
+    "model_id": 198360,
+    "reference_ids": [
+      "model.m2-198360"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198139",
+    "model_id": 198139,
+    "reference_ids": [
+      "model.m2-198139"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198633",
+    "model_id": 198633,
+    "reference_ids": [
+      "model.m2-198633"
+    ],
+    "recipe": "kilnwater:wardrobe",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198052",
+    "model_id": 198052,
+    "reference_ids": [
+      "model.m2-198052"
+    ],
+    "recipe": "kilnwater:bookcase",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198230",
+    "model_id": 198230,
+    "reference_ids": [
+      "model.m2-198230"
+    ],
+    "recipe": "kilnwater:tools",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198599",
+    "model_id": 198599,
+    "reference_ids": [
+      "model.m2-198599"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190636",
+    "model_id": 190636,
+    "reference_ids": [
+      "model.m2-190636"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189491",
+    "model_id": 189491,
+    "reference_ids": [
+      "model.m2-189491"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189494",
+    "model_id": 189494,
+    "reference_ids": [
+      "model.m2-189494"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200640",
+    "model_id": 200640,
+    "reference_ids": [
+      "model.m2-200640"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199156",
+    "model_id": 199156,
+    "reference_ids": [
+      "model.m2-199156"
+    ],
+    "recipe": "kilnwater:fire",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189760",
+    "model_id": 189760,
+    "reference_ids": [
+      "model.m2-189760"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189467",
+    "model_id": 189467,
+    "reference_ids": [
+      "model.m2-189467"
+    ],
+    "recipe": "kilnwater:fence_post",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189469",
+    "model_id": 189469,
+    "reference_ids": [
+      "model.m2-189469"
+    ],
+    "recipe": "kilnwater:fence",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189904",
+    "model_id": 189904,
+    "reference_ids": [
+      "model.m2-189904"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190104",
+    "model_id": 190104,
+    "reference_ids": [
+      "model.m2-190104"
+    ],
+    "recipe": "kilnwater:rowboat",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203286",
+    "model_id": 203286,
+    "reference_ids": [
+      "model.m2-203286"
+    ],
+    "recipe": "kilnwater:broad_tree_m203286",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-189793",
+    "model_id": 189793,
+    "reference_ids": [
+      "model.m2-189793"
+    ],
+    "recipe": "kilnwater:fence",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198158",
+    "model_id": 198158,
+    "reference_ids": [
+      "model.m2-198158"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203589",
+    "model_id": 203589,
+    "reference_ids": [
+      "model.m2-203589"
+    ],
+    "recipe": "kilnwater:broad_tree_m203589",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-189472",
+    "model_id": 189472,
+    "reference_ids": [
+      "model.m2-189472"
+    ],
+    "recipe": "kilnwater:fence_post",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198459",
+    "model_id": 198459,
+    "reference_ids": [
+      "model.m2-198459"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198664",
+    "model_id": 198664,
+    "reference_ids": [
+      "model.m2-198664"
+    ],
+    "recipe": "kilnwater:ruined_silo",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204131",
+    "model_id": 204131,
+    "reference_ids": [
+      "model.m2-204131"
+    ],
+    "recipe": "kilnwater:canopy_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190535",
+    "model_id": 190535,
+    "reference_ids": [
+      "model.m2-190535"
+    ],
+    "recipe": "kilnwater:barrel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203734",
+    "model_id": 203734,
+    "reference_ids": [
+      "model.m2-203734"
+    ],
+    "recipe": "kilnwater:shrub_3",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190410",
+    "model_id": 190410,
+    "reference_ids": [
+      "model.m2-190410"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190617",
+    "model_id": 190617,
+    "reference_ids": [
+      "model.m2-190617"
+    ],
+    "recipe": "kilnwater:outhouse",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190653",
+    "model_id": 190653,
+    "reference_ids": [
+      "model.m2-190653"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199566",
+    "model_id": 199566,
+    "reference_ids": [
+      "model.m2-199566"
+    ],
+    "recipe": "kilnwater:broken_barrel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198346",
+    "model_id": 198346,
+    "reference_ids": [
+      "model.m2-198346"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198189",
+    "model_id": 198189,
+    "reference_ids": [
+      "model.m2-198189"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198328",
+    "model_id": 198328,
+    "reference_ids": [
+      "model.m2-198328"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189465",
+    "model_id": 189465,
+    "reference_ids": [
+      "model.m2-189465"
+    ],
+    "recipe": "kilnwater:fence",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198327",
+    "model_id": 198327,
+    "reference_ids": [
+      "model.m2-198327"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198322",
+    "model_id": 198322,
+    "reference_ids": [
+      "model.m2-198322"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189415",
+    "model_id": 189415,
+    "reference_ids": [
+      "model.m2-189415"
+    ],
+    "recipe": "kilnwater:coffin",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198198",
+    "model_id": 198198,
+    "reference_ids": [
+      "model.m2-198198"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190279",
+    "model_id": 190279,
+    "reference_ids": [
+      "model.m2-190279"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190277",
+    "model_id": 190277,
+    "reference_ids": [
+      "model.m2-190277"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190275",
+    "model_id": 190275,
+    "reference_ids": [
+      "model.m2-190275"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190271",
+    "model_id": 190271,
+    "reference_ids": [
+      "model.m2-190271"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190287",
+    "model_id": 190287,
+    "reference_ids": [
+      "model.m2-190287"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190280",
+    "model_id": 190280,
+    "reference_ids": [
+      "model.m2-190280"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189817",
+    "model_id": 189817,
+    "reference_ids": [
+      "model.m2-189817"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189361",
+    "model_id": 189361,
+    "reference_ids": [
+      "model.m2-189361"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189359",
+    "model_id": 189359,
+    "reference_ids": [
+      "model.m2-189359"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204136",
+    "model_id": 204136,
+    "reference_ids": [
+      "model.m2-204136"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204135",
+    "model_id": 204135,
+    "reference_ids": [
+      "model.m2-204135"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190660",
+    "model_id": 190660,
+    "reference_ids": [
+      "model.m2-190660"
+    ],
+    "recipe": "kilnwater:fence_post",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189294",
+    "model_id": 189294,
+    "reference_ids": [
+      "model.m2-189294"
+    ],
+    "recipe": "kilnwater:sign",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189296",
+    "model_id": 189296,
+    "reference_ids": [
+      "model.m2-189296"
+    ],
+    "recipe": "kilnwater:sign",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203276",
+    "model_id": 203276,
+    "reference_ids": [
+      "model.m2-203276"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203265",
+    "model_id": 203265,
+    "reference_ids": [
+      "model.m2-203265"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190142",
+    "model_id": 190142,
+    "reference_ids": [
+      "model.m2-190142"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198057",
+    "model_id": 198057,
+    "reference_ids": [
+      "model.m2-198057"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198634",
+    "model_id": 198634,
+    "reference_ids": [
+      "model.m2-198634"
+    ],
+    "recipe": "kilnwater:wardrobe",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189834",
+    "model_id": 189834,
+    "reference_ids": [
+      "model.m2-189834"
+    ],
+    "recipe": "kilnwater:tools",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198013",
+    "model_id": 198013,
+    "reference_ids": [
+      "model.m2-198013"
+    ],
+    "recipe": "kilnwater:bench",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198120",
+    "model_id": 198120,
+    "reference_ids": [
+      "model.m2-198120"
+    ],
+    "recipe": "kilnwater:chair",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198609",
+    "model_id": 198609,
+    "reference_ids": [
+      "model.m2-198609"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198608",
+    "model_id": 198608,
+    "reference_ids": [
+      "model.m2-198608"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-201829",
+    "model_id": 201829,
+    "reference_ids": [
+      "model.m2-201829"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198011",
+    "model_id": 198011,
+    "reference_ids": [
+      "model.m2-198011"
+    ],
+    "recipe": "kilnwater:bench",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198209",
+    "model_id": 198209,
+    "reference_ids": [
+      "model.m2-198209"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200370",
+    "model_id": 200370,
+    "reference_ids": [
+      "model.m2-200370"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198210",
+    "model_id": 198210,
+    "reference_ids": [
+      "model.m2-198210"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200669",
+    "model_id": 200669,
+    "reference_ids": [
+      "model.m2-200669"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198321",
+    "model_id": 198321,
+    "reference_ids": [
+      "model.m2-198321"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203004",
+    "model_id": 203004,
+    "reference_ids": [
+      "model.m2-203004"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190546",
+    "model_id": 190546,
+    "reference_ids": [
+      "model.m2-190546"
+    ],
+    "recipe": "kilnwater:carcass",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200359",
+    "model_id": 200359,
+    "reference_ids": [
+      "model.m2-200359"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204133",
+    "model_id": 204133,
+    "reference_ids": [
+      "model.m2-204133"
+    ],
+    "recipe": "kilnwater:canopy_tree_m204133",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-190286",
+    "model_id": 190286,
+    "reference_ids": [
+      "model.m2-190286"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190273",
+    "model_id": 190273,
+    "reference_ids": [
+      "model.m2-190273"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190278",
+    "model_id": 190278,
+    "reference_ids": [
+      "model.m2-190278"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190285",
+    "model_id": 190285,
+    "reference_ids": [
+      "model.m2-190285"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200623",
+    "model_id": 200623,
+    "reference_ids": [
+      "model.m2-200623"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197330",
+    "model_id": 197330,
+    "reference_ids": [
+      "model.m2-197330"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190377",
+    "model_id": 190377,
+    "reference_ids": [
+      "model.m2-190377"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197382",
+    "model_id": 197382,
+    "reference_ids": [
+      "model.m2-197382"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198452",
+    "model_id": 198452,
+    "reference_ids": [
+      "model.m2-198452"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197385",
+    "model_id": 197385,
+    "reference_ids": [
+      "model.m2-197385"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198602",
+    "model_id": 198602,
+    "reference_ids": [
+      "model.m2-198602"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198159",
+    "model_id": 198159,
+    "reference_ids": [
+      "model.m2-198159"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203522",
+    "model_id": 203522,
+    "reference_ids": [
+      "model.m2-203522"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199054",
+    "model_id": 199054,
+    "reference_ids": [
+      "model.m2-199054"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199050",
+    "model_id": 199050,
+    "reference_ids": [
+      "model.m2-199050"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189794",
+    "model_id": 189794,
+    "reference_ids": [
+      "model.m2-189794"
+    ],
+    "recipe": "kilnwater:fence_post",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198318",
+    "model_id": 198318,
+    "reference_ids": [
+      "model.m2-198318"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190677",
+    "model_id": 190677,
+    "reference_ids": [
+      "model.m2-190677"
+    ],
+    "recipe": "kilnwater:rowboat",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198205",
+    "model_id": 198205,
+    "reference_ids": [
+      "model.m2-198205"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198288",
+    "model_id": 198288,
+    "reference_ids": [
+      "model.m2-198288"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198466",
+    "model_id": 198466,
+    "reference_ids": [
+      "model.m2-198466"
+    ],
+    "recipe": "kilnwater:sign",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198253",
+    "model_id": 198253,
+    "reference_ids": [
+      "model.m2-198253"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197608",
+    "model_id": 197608,
+    "reference_ids": [
+      "model.m2-197608"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198319",
+    "model_id": 198319,
+    "reference_ids": [
+      "model.m2-198319"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198320",
+    "model_id": 198320,
+    "reference_ids": [
+      "model.m2-198320"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189493",
+    "model_id": 189493,
+    "reference_ids": [
+      "model.m2-189493"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198323",
+    "model_id": 198323,
+    "reference_ids": [
+      "model.m2-198323"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189652",
+    "model_id": 189652,
+    "reference_ids": [
+      "model.m2-189652"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198465",
+    "model_id": 198465,
+    "reference_ids": [
+      "model.m2-198465"
+    ],
+    "recipe": "kilnwater:sign",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197858",
+    "model_id": 197858,
+    "reference_ids": [
+      "model.m2-197858"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197851",
+    "model_id": 197851,
+    "reference_ids": [
+      "model.m2-197851"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190915",
+    "model_id": 190915,
+    "reference_ids": [
+      "model.m2-190915"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200666",
+    "model_id": 200666,
+    "reference_ids": [
+      "model.m2-200666"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189527",
+    "model_id": 189527,
+    "reference_ids": [
+      "model.m2-189527"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198339",
+    "model_id": 198339,
+    "reference_ids": [
+      "model.m2-198339"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189458",
+    "model_id": 189458,
+    "reference_ids": [
+      "model.m2-189458"
+    ],
+    "recipe": "kilnwater:scarecrow",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204144",
+    "model_id": 204144,
+    "reference_ids": [
+      "model.m2-204144"
+    ],
+    "recipe": "kilnwater:windpump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203986",
+    "model_id": 203986,
+    "reference_ids": [
+      "model.m2-203986"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198461",
+    "model_id": 198461,
+    "reference_ids": [
+      "model.m2-198461"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200638",
+    "model_id": 200638,
+    "reference_ids": [
+      "model.m2-200638"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190353",
+    "model_id": 190353,
+    "reference_ids": [
+      "model.m2-190353"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190347",
+    "model_id": 190347,
+    "reference_ids": [
+      "model.m2-190347"
+    ],
+    "recipe": "kilnwater:sack",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197908",
+    "model_id": 197908,
+    "reference_ids": [
+      "model.m2-197908"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197898",
+    "model_id": 197898,
+    "reference_ids": [
+      "model.m2-197898"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197866",
+    "model_id": 197866,
+    "reference_ids": [
+      "model.m2-197866"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198657",
+    "model_id": 198657,
+    "reference_ids": [
+      "model.m2-198657"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189523",
+    "model_id": 189523,
+    "reference_ids": [
+      "model.m2-189523"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189524",
+    "model_id": 189524,
+    "reference_ids": [
+      "model.m2-189524"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190343",
+    "model_id": 190343,
+    "reference_ids": [
+      "model.m2-190343"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190342",
+    "model_id": 190342,
+    "reference_ids": [
+      "model.m2-190342"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190341",
+    "model_id": 190341,
+    "reference_ids": [
+      "model.m2-190341"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190284",
+    "model_id": 190284,
+    "reference_ids": [
+      "model.m2-190284"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200202",
+    "model_id": 200202,
+    "reference_ids": [
+      "model.m2-200202"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203647",
+    "model_id": 203647,
+    "reference_ids": [
+      "model.m2-203647"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198596",
+    "model_id": 198596,
+    "reference_ids": [
+      "model.m2-198596"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198330",
+    "model_id": 198330,
+    "reference_ids": [
+      "model.m2-198330"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203663",
+    "model_id": 203663,
+    "reference_ids": [
+      "model.m2-203663"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203661",
+    "model_id": 203661,
+    "reference_ids": [
+      "model.m2-203661"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203660",
+    "model_id": 203660,
+    "reference_ids": [
+      "model.m2-203660"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198172",
+    "model_id": 198172,
+    "reference_ids": [
+      "model.m2-198172"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199049",
+    "model_id": 199049,
+    "reference_ids": [
+      "model.m2-199049"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198038",
+    "model_id": 198038,
+    "reference_ids": [
+      "model.m2-198038"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198037",
+    "model_id": 198037,
+    "reference_ids": [
+      "model.m2-198037"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198551",
+    "model_id": 198551,
+    "reference_ids": [
+      "model.m2-198551"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203641",
+    "model_id": 203641,
+    "reference_ids": [
+      "model.m2-203641"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198030",
+    "model_id": 198030,
+    "reference_ids": [
+      "model.m2-198030"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198138",
+    "model_id": 198138,
+    "reference_ids": [
+      "model.m2-198138"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-201356",
+    "model_id": 201356,
+    "reference_ids": [
+      "model.m2-201356"
+    ],
+    "recipe": "kilnwater:coral",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203657",
+    "model_id": 203657,
+    "reference_ids": [
+      "model.m2-203657"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203656",
+    "model_id": 203656,
+    "reference_ids": [
+      "model.m2-203656"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199754",
+    "model_id": 199754,
+    "reference_ids": [
+      "model.m2-199754"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198096",
+    "model_id": 198096,
+    "reference_ids": [
+      "model.m2-198096"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198097",
+    "model_id": 198097,
+    "reference_ids": [
+      "model.m2-198097"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198099",
+    "model_id": 198099,
+    "reference_ids": [
+      "model.m2-198099"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189852",
+    "model_id": 189852,
+    "reference_ids": [
+      "model.m2-189852"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190595",
+    "model_id": 190595,
+    "reference_ids": [
+      "model.m2-190595"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190731",
+    "model_id": 190731,
+    "reference_ids": [
+      "model.m2-190731"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198462",
+    "model_id": 198462,
+    "reference_ids": [
+      "model.m2-198462"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198676",
+    "model_id": 198676,
+    "reference_ids": [
+      "model.m2-198676"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202293",
+    "model_id": 202293,
+    "reference_ids": [
+      "model.m2-202293"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197391",
+    "model_id": 197391,
+    "reference_ids": [
+      "model.m2-197391"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197366",
+    "model_id": 197366,
+    "reference_ids": [
+      "model.m2-197366"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198084",
+    "model_id": 198084,
+    "reference_ids": [
+      "model.m2-198084"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189816",
+    "model_id": 189816,
+    "reference_ids": [
+      "model.m2-189816"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202874",
+    "model_id": 202874,
+    "reference_ids": [
+      "model.m2-202874"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204128",
+    "model_id": 204128,
+    "reference_ids": [
+      "model.m2-204128"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203731",
+    "model_id": 203731,
+    "reference_ids": [
+      "model.m2-203731"
+    ],
+    "recipe": "kilnwater:shrub_0",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203645",
+    "model_id": 203645,
+    "reference_ids": [
+      "model.m2-203645"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203566",
+    "model_id": 203566,
+    "reference_ids": [
+      "model.m2-203566"
+    ],
+    "recipe": "kilnwater:shrub_2",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203269",
+    "model_id": 203269,
+    "reference_ids": [
+      "model.m2-203269"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198677",
+    "model_id": 198677,
+    "reference_ids": [
+      "model.m2-198677"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189488",
+    "model_id": 189488,
+    "reference_ids": [
+      "model.m2-189488"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189492",
+    "model_id": 189492,
+    "reference_ids": [
+      "model.m2-189492"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198581",
+    "model_id": 198581,
+    "reference_ids": [
+      "model.m2-198581"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203732",
+    "model_id": 203732,
+    "reference_ids": [
+      "model.m2-203732"
+    ],
+    "recipe": "kilnwater:shrub_1",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203802",
+    "model_id": 203802,
+    "reference_ids": [
+      "model.m2-203802"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198570",
+    "model_id": 198570,
+    "reference_ids": [
+      "model.m2-198570"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-219226",
+    "model_id": 219226,
+    "reference_ids": [
+      "model.m2-219226"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203969",
+    "model_id": 203969,
+    "reference_ids": [
+      "model.m2-203969"
+    ],
+    "recipe": "kilnwater:shrub_1",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203591",
+    "model_id": 203591,
+    "reference_ids": [
+      "model.m2-203591"
+    ],
+    "recipe": "kilnwater:broad_tree_m203591",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-189510",
+    "model_id": 189510,
+    "reference_ids": [
+      "model.m2-189510"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203565",
+    "model_id": 203565,
+    "reference_ids": [
+      "model.m2-203565"
+    ],
+    "recipe": "kilnwater:shrub_1",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198166",
+    "model_id": 198166,
+    "reference_ids": [
+      "model.m2-198166"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199823",
+    "model_id": 199823,
+    "reference_ids": [
+      "model.m2-199823"
+    ],
+    "recipe": "kilnwater:fire",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189464",
+    "model_id": 189464,
+    "reference_ids": [
+      "model.m2-189464"
+    ],
+    "recipe": "kilnwater:fence",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189416",
+    "model_id": 189416,
+    "reference_ids": [
+      "model.m2-189416"
+    ],
+    "recipe": "kilnwater:coffin",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198032",
+    "model_id": 198032,
+    "reference_ids": [
+      "model.m2-198032"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198074",
+    "model_id": 198074,
+    "reference_ids": [
+      "model.m2-198074"
+    ],
+    "recipe": "kilnwater:candelabra",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190635",
+    "model_id": 190635,
+    "reference_ids": [
+      "model.m2-190635"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190634",
+    "model_id": 190634,
+    "reference_ids": [
+      "model.m2-190634"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190431",
+    "model_id": 190431,
+    "reference_ids": [
+      "model.m2-190431"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190587",
+    "model_id": 190587,
+    "reference_ids": [
+      "model.m2-190587"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198422",
+    "model_id": 198422,
+    "reference_ids": [
+      "model.m2-198422"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199567",
+    "model_id": 199567,
+    "reference_ids": [
+      "model.m2-199567"
+    ],
+    "recipe": "kilnwater:broken_barrel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190536",
+    "model_id": 190536,
+    "reference_ids": [
+      "model.m2-190536"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203985",
+    "model_id": 203985,
+    "reference_ids": [
+      "model.m2-203985"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190537",
+    "model_id": 190537,
+    "reference_ids": [
+      "model.m2-190537"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189409",
+    "model_id": 189409,
+    "reference_ids": [
+      "model.m2-189409"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203646",
+    "model_id": 203646,
+    "reference_ids": [
+      "model.m2-203646"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198061",
+    "model_id": 198061,
+    "reference_ids": [
+      "model.m2-198061"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189540",
+    "model_id": 189540,
+    "reference_ids": [
+      "model.m2-189540"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190095",
+    "model_id": 190095,
+    "reference_ids": [
+      "model.m2-190095"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203288",
+    "model_id": 203288,
+    "reference_ids": [
+      "model.m2-203288"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189410",
+    "model_id": 189410,
+    "reference_ids": [
+      "model.m2-189410"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190438",
+    "model_id": 190438,
+    "reference_ids": [
+      "model.m2-190438"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198238",
+    "model_id": 198238,
+    "reference_ids": [
+      "model.m2-198238"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198055",
+    "model_id": 198055,
+    "reference_ids": [
+      "model.m2-198055"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198056",
+    "model_id": 198056,
+    "reference_ids": [
+      "model.m2-198056"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198115",
+    "model_id": 198115,
+    "reference_ids": [
+      "model.m2-198115"
+    ],
+    "recipe": "kilnwater:chair",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198405",
+    "model_id": 198405,
+    "reference_ids": [
+      "model.m2-198405"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198116",
+    "model_id": 198116,
+    "reference_ids": [
+      "model.m2-198116"
+    ],
+    "recipe": "kilnwater:chair",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199121",
+    "model_id": 199121,
+    "reference_ids": [
+      "model.m2-199121"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198012",
+    "model_id": 198012,
+    "reference_ids": [
+      "model.m2-198012"
+    ],
+    "recipe": "kilnwater:bench",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198603",
+    "model_id": 198603,
+    "reference_ids": [
+      "model.m2-198603"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198604",
+    "model_id": 198604,
+    "reference_ids": [
+      "model.m2-198604"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198605",
+    "model_id": 198605,
+    "reference_ids": [
+      "model.m2-198605"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189906",
+    "model_id": 189906,
+    "reference_ids": [
+      "model.m2-189906"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197852",
+    "model_id": 197852,
+    "reference_ids": [
+      "model.m2-197852"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197832",
+    "model_id": 197832,
+    "reference_ids": [
+      "model.m2-197832"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197831",
+    "model_id": 197831,
+    "reference_ids": [
+      "model.m2-197831"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198256",
+    "model_id": 198256,
+    "reference_ids": [
+      "model.m2-198256"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198022",
+    "model_id": 198022,
+    "reference_ids": [
+      "model.m2-198022"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190376",
+    "model_id": 190376,
+    "reference_ids": [
+      "model.m2-190376"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203560",
+    "model_id": 203560,
+    "reference_ids": [
+      "model.m2-203560"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198451",
+    "model_id": 198451,
+    "reference_ids": [
+      "model.m2-198451"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190654",
+    "model_id": 190654,
+    "reference_ids": [
+      "model.m2-190654"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198053",
+    "model_id": 198053,
+    "reference_ids": [
+      "model.m2-198053"
+    ],
+    "recipe": "kilnwater:bookcase",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189687",
+    "model_id": 189687,
+    "reference_ids": [
+      "model.m2-189687"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203622",
+    "model_id": 203622,
+    "reference_ids": [
+      "model.m2-203622"
+    ],
+    "recipe": "kilnwater:autumn_pine_3_m203622",
+    "measured_crown": true
+  },
+  {
+    "id": "binding.prop-198167",
+    "model_id": 198167,
+    "reference_ids": [
+      "model.m2-198167"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198161",
+    "model_id": 198161,
+    "reference_ids": [
+      "model.m2-198161"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198243",
+    "model_id": 198243,
+    "reference_ids": [
+      "model.m2-198243"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189674",
+    "model_id": 189674,
+    "reference_ids": [
+      "model.m2-189674"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198467",
+    "model_id": 198467,
+    "reference_ids": [
+      "model.m2-198467"
+    ],
+    "recipe": "kilnwater:sign",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190114",
+    "model_id": 190114,
+    "reference_ids": [
+      "model.m2-190114"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203602",
+    "model_id": 203602,
+    "reference_ids": [
+      "model.m2-203602"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203603",
+    "model_id": 203603,
+    "reference_ids": [
+      "model.m2-203603"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203607",
+    "model_id": 203607,
+    "reference_ids": [
+      "model.m2-203607"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203634",
+    "model_id": 203634,
+    "reference_ids": [
+      "model.m2-203634"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203541",
+    "model_id": 203541,
+    "reference_ids": [
+      "model.m2-203541"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198675",
+    "model_id": 198675,
+    "reference_ids": [
+      "model.m2-198675"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190116",
+    "model_id": 190116,
+    "reference_ids": [
+      "model.m2-190116"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202872",
+    "model_id": 202872,
+    "reference_ids": [
+      "model.m2-202872"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190574",
+    "model_id": 190574,
+    "reference_ids": [
+      "model.m2-190574"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203595",
+    "model_id": 203595,
+    "reference_ids": [
+      "model.m2-203595"
+    ],
+    "recipe": "kilnwater:shrub_1",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198033",
+    "model_id": 198033,
+    "reference_ids": [
+      "model.m2-198033"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199803",
+    "model_id": 199803,
+    "reference_ids": [
+      "model.m2-199803"
+    ],
+    "recipe": "kilnwater:candelabra",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198178",
+    "model_id": 198178,
+    "reference_ids": [
+      "model.m2-198178"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203232",
+    "model_id": 203232,
+    "reference_ids": [
+      "model.m2-203232"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203621",
+    "model_id": 203621,
+    "reference_ids": [
+      "model.m2-203621"
+    ],
+    "recipe": "kilnwater:autumn_pine_2",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197859",
+    "model_id": 197859,
+    "reference_ids": [
+      "model.m2-197859"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199755",
+    "model_id": 199755,
+    "reference_ids": [
+      "model.m2-199755"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189258",
+    "model_id": 189258,
+    "reference_ids": [
+      "model.m2-189258"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200441",
+    "model_id": 200441,
+    "reference_ids": [
+      "model.m2-200441"
+    ],
+    "recipe": "kilnwater:sack",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200382",
+    "model_id": 200382,
+    "reference_ids": [
+      "model.m2-200382"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200443",
+    "model_id": 200443,
+    "reference_ids": [
+      "model.m2-200443"
+    ],
+    "recipe": "kilnwater:sack",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189705",
+    "model_id": 189705,
+    "reference_ids": [
+      "model.m2-189705"
+    ],
+    "recipe": "kilnwater:fire",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203692",
+    "model_id": 203692,
+    "reference_ids": [
+      "model.m2-203692"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203690",
+    "model_id": 203690,
+    "reference_ids": [
+      "model.m2-203690"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190078",
+    "model_id": 190078,
+    "reference_ids": [
+      "model.m2-190078"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198095",
+    "model_id": 198095,
+    "reference_ids": [
+      "model.m2-198095"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189925",
+    "model_id": 189925,
+    "reference_ids": [
+      "model.m2-189925"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197109",
+    "model_id": 197109,
+    "reference_ids": [
+      "model.m2-197109"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197108",
+    "model_id": 197108,
+    "reference_ids": [
+      "model.m2-197108"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199035",
+    "model_id": 199035,
+    "reference_ids": [
+      "model.m2-199035"
+    ],
+    "recipe": "kilnwater:fire",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190519",
+    "model_id": 190519,
+    "reference_ids": [
+      "model.m2-190519"
+    ],
+    "recipe": "kilnwater:windpump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198437",
+    "model_id": 198437,
+    "reference_ids": [
+      "model.m2-198437"
+    ],
+    "recipe": "kilnwater:sack",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203558",
+    "model_id": 203558,
+    "reference_ids": [
+      "model.m2-203558"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203561",
+    "model_id": 203561,
+    "reference_ids": [
+      "model.m2-203561"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203674",
+    "model_id": 203674,
+    "reference_ids": [
+      "model.m2-203674"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203559",
+    "model_id": 203559,
+    "reference_ids": [
+      "model.m2-203559"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197240",
+    "model_id": 197240,
+    "reference_ids": [
+      "model.m2-197240"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197246",
+    "model_id": 197246,
+    "reference_ids": [
+      "model.m2-197246"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190739",
+    "model_id": 190739,
+    "reference_ids": [
+      "model.m2-190739"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197552",
+    "model_id": 197552,
+    "reference_ids": [
+      "model.m2-197552"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190375",
+    "model_id": 190375,
+    "reference_ids": [
+      "model.m2-190375"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203605",
+    "model_id": 203605,
+    "reference_ids": [
+      "model.m2-203605"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190599",
+    "model_id": 190599,
+    "reference_ids": [
+      "model.m2-190599"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198613",
+    "model_id": 198613,
+    "reference_ids": [
+      "model.m2-198613"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198512",
+    "model_id": 198512,
+    "reference_ids": [
+      "model.m2-198512"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199684",
+    "model_id": 199684,
+    "reference_ids": [
+      "model.m2-199684"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197241",
+    "model_id": 197241,
+    "reference_ids": [
+      "model.m2-197241"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197331",
+    "model_id": 197331,
+    "reference_ids": [
+      "model.m2-197331"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203226",
+    "model_id": 203226,
+    "reference_ids": [
+      "model.m2-203226"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189821",
+    "model_id": 189821,
+    "reference_ids": [
+      "model.m2-189821"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197463",
+    "model_id": 197463,
+    "reference_ids": [
+      "model.m2-197463"
+    ],
+    "recipe": "kilnwater:barrel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197464",
+    "model_id": 197464,
+    "reference_ids": [
+      "model.m2-197464"
+    ],
+    "recipe": "kilnwater:barrel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197244",
+    "model_id": 197244,
+    "reference_ids": [
+      "model.m2-197244"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197602",
+    "model_id": 197602,
+    "reference_ids": [
+      "model.m2-197602"
+    ],
+    "recipe": "kilnwater:barrel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197243",
+    "model_id": 197243,
+    "reference_ids": [
+      "model.m2-197243"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197242",
+    "model_id": 197242,
+    "reference_ids": [
+      "model.m2-197242"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203153",
+    "model_id": 203153,
+    "reference_ids": [
+      "model.m2-203153"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189496",
+    "model_id": 189496,
+    "reference_ids": [
+      "model.m2-189496"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189535",
+    "model_id": 189535,
+    "reference_ids": [
+      "model.m2-189535"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190517",
+    "model_id": 190517,
+    "reference_ids": [
+      "model.m2-190517"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189226",
+    "model_id": 189226,
+    "reference_ids": [
+      "model.m2-189226"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190076",
+    "model_id": 190076,
+    "reference_ids": [
+      "model.m2-190076"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190077",
+    "model_id": 190077,
+    "reference_ids": [
+      "model.m2-190077"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198324",
+    "model_id": 198324,
+    "reference_ids": [
+      "model.m2-198324"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189506",
+    "model_id": 189506,
+    "reference_ids": [
+      "model.m2-189506"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203539",
+    "model_id": 203539,
+    "reference_ids": [
+      "model.m2-203539"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189532",
+    "model_id": 189532,
+    "reference_ids": [
+      "model.m2-189532"
+    ],
+    "recipe": "kilnwater:gravestone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189657",
+    "model_id": 189657,
+    "reference_ids": [
+      "model.m2-189657"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203307",
+    "model_id": 203307,
+    "reference_ids": [
+      "model.m2-203307"
+    ],
+    "recipe": "kilnwater:fence",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203643",
+    "model_id": 203643,
+    "reference_ids": [
+      "model.m2-203643"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197411",
+    "model_id": 197411,
+    "reference_ids": [
+      "model.m2-197411"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203533",
+    "model_id": 203533,
+    "reference_ids": [
+      "model.m2-203533"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198247",
+    "model_id": 198247,
+    "reference_ids": [
+      "model.m2-198247"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-204091",
+    "model_id": 204091,
+    "reference_ids": [
+      "model.m2-204091"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199756",
+    "model_id": 199756,
+    "reference_ids": [
+      "model.m2-199756"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189715",
+    "model_id": 189715,
+    "reference_ids": [
+      "model.m2-189715"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189611",
+    "model_id": 189611,
+    "reference_ids": [
+      "model.m2-189611"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190088",
+    "model_id": 190088,
+    "reference_ids": [
+      "model.m2-190088"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197875",
+    "model_id": 197875,
+    "reference_ids": [
+      "model.m2-197875"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203666",
+    "model_id": 203666,
+    "reference_ids": [
+      "model.m2-203666"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198361",
+    "model_id": 198361,
+    "reference_ids": [
+      "model.m2-198361"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198595",
+    "model_id": 198595,
+    "reference_ids": [
+      "model.m2-198595"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198660",
+    "model_id": 198660,
+    "reference_ids": [
+      "model.m2-198660"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199563",
+    "model_id": 199563,
+    "reference_ids": [
+      "model.m2-199563"
+    ],
+    "recipe": "kilnwater:barrel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198015",
+    "model_id": 198015,
+    "reference_ids": [
+      "model.m2-198015"
+    ],
+    "recipe": "kilnwater:bench",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197383",
+    "model_id": 197383,
+    "reference_ids": [
+      "model.m2-197383"
+    ],
+    "recipe": "kilnwater:shelter",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190650",
+    "model_id": 190650,
+    "reference_ids": [
+      "model.m2-190650"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198004",
+    "model_id": 198004,
+    "reference_ids": [
+      "model.m2-198004"
+    ],
+    "recipe": "kilnwater:keg",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198006",
+    "model_id": 198006,
+    "reference_ids": [
+      "model.m2-198006"
+    ],
+    "recipe": "kilnwater:keg",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190115",
+    "model_id": 190115,
+    "reference_ids": [
+      "model.m2-190115"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190613",
+    "model_id": 190613,
+    "reference_ids": [
+      "model.m2-190613"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203624",
+    "model_id": 203624,
+    "reference_ids": [
+      "model.m2-203624"
+    ],
+    "recipe": "kilnwater:autumn_pine_1",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203682",
+    "model_id": 203682,
+    "reference_ids": [
+      "model.m2-203682"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203681",
+    "model_id": 203681,
+    "reference_ids": [
+      "model.m2-203681"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203679",
+    "model_id": 203679,
+    "reference_ids": [
+      "model.m2-203679"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203691",
+    "model_id": 203691,
+    "reference_ids": [
+      "model.m2-203691"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198165",
+    "model_id": 198165,
+    "reference_ids": [
+      "model.m2-198165"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190620",
+    "model_id": 190620,
+    "reference_ids": [
+      "model.m2-190620"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190673",
+    "model_id": 190673,
+    "reference_ids": [
+      "model.m2-190673"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199655",
+    "model_id": 199655,
+    "reference_ids": [
+      "model.m2-199655"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189810",
+    "model_id": 189810,
+    "reference_ids": [
+      "model.m2-189810"
+    ],
+    "recipe": "kilnwater:hay",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197394",
+    "model_id": 197394,
+    "reference_ids": [
+      "model.m2-197394"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198177",
+    "model_id": 198177,
+    "reference_ids": [
+      "model.m2-198177"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190117",
+    "model_id": 190117,
+    "reference_ids": [
+      "model.m2-190117"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202045",
+    "model_id": 202045,
+    "reference_ids": [
+      "model.m2-202045"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203673",
+    "model_id": 203673,
+    "reference_ids": [
+      "model.m2-203673"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198261",
+    "model_id": 198261,
+    "reference_ids": [
+      "model.m2-198261"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197968",
+    "model_id": 197968,
+    "reference_ids": [
+      "model.m2-197968"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197995",
+    "model_id": 197995,
+    "reference_ids": [
+      "model.m2-197995"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203540",
+    "model_id": 203540,
+    "reference_ids": [
+      "model.m2-203540"
+    ],
+    "recipe": "kilnwater:stump",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198396",
+    "model_id": 198396,
+    "reference_ids": [
+      "model.m2-198396"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198397",
+    "model_id": 198397,
+    "reference_ids": [
+      "model.m2-198397"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197951",
+    "model_id": 197951,
+    "reference_ids": [
+      "model.m2-197951"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197948",
+    "model_id": 197948,
+    "reference_ids": [
+      "model.m2-197948"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189508",
+    "model_id": 189508,
+    "reference_ids": [
+      "model.m2-189508"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190619",
+    "model_id": 190619,
+    "reference_ids": [
+      "model.m2-190619"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198101",
+    "model_id": 198101,
+    "reference_ids": [
+      "model.m2-198101"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198199",
+    "model_id": 198199,
+    "reference_ids": [
+      "model.m2-198199"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190143",
+    "model_id": 190143,
+    "reference_ids": [
+      "model.m2-190143"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189507",
+    "model_id": 189507,
+    "reference_ids": [
+      "model.m2-189507"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189512",
+    "model_id": 189512,
+    "reference_ids": [
+      "model.m2-189512"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198380",
+    "model_id": 198380,
+    "reference_ids": [
+      "model.m2-198380"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198385",
+    "model_id": 198385,
+    "reference_ids": [
+      "model.m2-198385"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198386",
+    "model_id": 198386,
+    "reference_ids": [
+      "model.m2-198386"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189684",
+    "model_id": 189684,
+    "reference_ids": [
+      "model.m2-189684"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198399",
+    "model_id": 198399,
+    "reference_ids": [
+      "model.m2-198399"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198398",
+    "model_id": 198398,
+    "reference_ids": [
+      "model.m2-198398"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189509",
+    "model_id": 189509,
+    "reference_ids": [
+      "model.m2-189509"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189544",
+    "model_id": 189544,
+    "reference_ids": [
+      "model.m2-189544"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198014",
+    "model_id": 198014,
+    "reference_ids": [
+      "model.m2-198014"
+    ],
+    "recipe": "kilnwater:bench",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190434",
+    "model_id": 190434,
+    "reference_ids": [
+      "model.m2-190434"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190435",
+    "model_id": 190435,
+    "reference_ids": [
+      "model.m2-190435"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197896",
+    "model_id": 197896,
+    "reference_ids": [
+      "model.m2-197896"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189541",
+    "model_id": 189541,
+    "reference_ids": [
+      "model.m2-189541"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203675",
+    "model_id": 203675,
+    "reference_ids": [
+      "model.m2-203675"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203677",
+    "model_id": 203677,
+    "reference_ids": [
+      "model.m2-203677"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198552",
+    "model_id": 198552,
+    "reference_ids": [
+      "model.m2-198552"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197860",
+    "model_id": 197860,
+    "reference_ids": [
+      "model.m2-197860"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190726",
+    "model_id": 190726,
+    "reference_ids": [
+      "model.m2-190726"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198381",
+    "model_id": 198381,
+    "reference_ids": [
+      "model.m2-198381"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198085",
+    "model_id": 198085,
+    "reference_ids": [
+      "model.m2-198085"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198382",
+    "model_id": 198382,
+    "reference_ids": [
+      "model.m2-198382"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198031",
+    "model_id": 198031,
+    "reference_ids": [
+      "model.m2-198031"
+    ],
+    "recipe": "kilnwater:book",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190727",
+    "model_id": 190727,
+    "reference_ids": [
+      "model.m2-190727"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190725",
+    "model_id": 190725,
+    "reference_ids": [
+      "model.m2-190725"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203981",
+    "model_id": 203981,
+    "reference_ids": [
+      "model.m2-203981"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203604",
+    "model_id": 203604,
+    "reference_ids": [
+      "model.m2-203604"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202292",
+    "model_id": 202292,
+    "reference_ids": [
+      "model.m2-202292"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199632",
+    "model_id": 199632,
+    "reference_ids": [
+      "model.m2-199632"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198175",
+    "model_id": 198175,
+    "reference_ids": [
+      "model.m2-198175"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198254",
+    "model_id": 198254,
+    "reference_ids": [
+      "model.m2-198254"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199184",
+    "model_id": 199184,
+    "reference_ids": [
+      "model.m2-199184"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198597",
+    "model_id": 198597,
+    "reference_ids": [
+      "model.m2-198597"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189676",
+    "model_id": 189676,
+    "reference_ids": [
+      "model.m2-189676"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189678",
+    "model_id": 189678,
+    "reference_ids": [
+      "model.m2-189678"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189680",
+    "model_id": 189680,
+    "reference_ids": [
+      "model.m2-189680"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198344",
+    "model_id": 198344,
+    "reference_ids": [
+      "model.m2-198344"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198068",
+    "model_id": 198068,
+    "reference_ids": [
+      "model.m2-198068"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198100",
+    "model_id": 198100,
+    "reference_ids": [
+      "model.m2-198100"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197849",
+    "model_id": 197849,
+    "reference_ids": [
+      "model.m2-197849"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200358",
+    "model_id": 200358,
+    "reference_ids": [
+      "model.m2-200358"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200384",
+    "model_id": 200384,
+    "reference_ids": [
+      "model.m2-200384"
+    ],
+    "recipe": "kilnwater:vessel",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200442",
+    "model_id": 200442,
+    "reference_ids": [
+      "model.m2-200442"
+    ],
+    "recipe": "kilnwater:sack",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199806",
+    "model_id": 199806,
+    "reference_ids": [
+      "model.m2-199806"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199808",
+    "model_id": 199808,
+    "reference_ids": [
+      "model.m2-199808"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199438",
+    "model_id": 199438,
+    "reference_ids": [
+      "model.m2-199438"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198343",
+    "model_id": 198343,
+    "reference_ids": [
+      "model.m2-198343"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199807",
+    "model_id": 199807,
+    "reference_ids": [
+      "model.m2-199807"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199436",
+    "model_id": 199436,
+    "reference_ids": [
+      "model.m2-199436"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189204",
+    "model_id": 189204,
+    "reference_ids": [
+      "model.m2-189204"
+    ],
+    "recipe": "kilnwater:shelf",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199203",
+    "model_id": 199203,
+    "reference_ids": [
+      "model.m2-199203"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199396",
+    "model_id": 199396,
+    "reference_ids": [
+      "model.m2-199396"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197949",
+    "model_id": 197949,
+    "reference_ids": [
+      "model.m2-197949"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203590",
+    "model_id": 203590,
+    "reference_ids": [
+      "model.m2-203590"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189505",
+    "model_id": 189505,
+    "reference_ids": [
+      "model.m2-189505"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189511",
+    "model_id": 189511,
+    "reference_ids": [
+      "model.m2-189511"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189513",
+    "model_id": 189513,
+    "reference_ids": [
+      "model.m2-189513"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198008",
+    "model_id": 198008,
+    "reference_ids": [
+      "model.m2-198008"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199428",
+    "model_id": 199428,
+    "reference_ids": [
+      "model.m2-199428"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189621",
+    "model_id": 189621,
+    "reference_ids": [
+      "model.m2-189621"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189622",
+    "model_id": 189622,
+    "reference_ids": [
+      "model.m2-189622"
+    ],
+    "recipe": "kilnwater:boardwalk",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203680",
+    "model_id": 203680,
+    "reference_ids": [
+      "model.m2-203680"
+    ],
+    "recipe": "kilnwater:boulder",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189528",
+    "model_id": 189528,
+    "reference_ids": [
+      "model.m2-189528"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-196976",
+    "model_id": 196976,
+    "reference_ids": [
+      "model.m2-196976"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199052",
+    "model_id": 199052,
+    "reference_ids": [
+      "model.m2-199052"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198203",
+    "model_id": 198203,
+    "reference_ids": [
+      "model.m2-198203"
+    ],
+    "recipe": "kilnwater:herb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190640",
+    "model_id": 190640,
+    "reference_ids": [
+      "model.m2-190640"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190639",
+    "model_id": 190639,
+    "reference_ids": [
+      "model.m2-190639"
+    ],
+    "recipe": "kilnwater:broad_tree",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200762",
+    "model_id": 200762,
+    "reference_ids": [
+      "model.m2-200762"
+    ],
+    "recipe": "kilnwater:sign",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200644",
+    "model_id": 200644,
+    "reference_ids": [
+      "model.m2-200644"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-198304",
+    "model_id": 198304,
+    "reference_ids": [
+      "model.m2-198304"
+    ],
+    "recipe": "kilnwater:lamp",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197854",
+    "model_id": 197854,
+    "reference_ids": [
+      "model.m2-197854"
+    ],
+    "recipe": "kilnwater:ruin_prop",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189998",
+    "model_id": 189998,
+    "reference_ids": [
+      "model.m2-189998"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202619",
+    "model_id": 202619,
+    "reference_ids": [
+      "model.m2-202619"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202618",
+    "model_id": 202618,
+    "reference_ids": [
+      "model.m2-202618"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190675",
+    "model_id": 190675,
+    "reference_ids": [
+      "model.m2-190675"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200064",
+    "model_id": 200064,
+    "reference_ids": [
+      "model.m2-200064"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200062",
+    "model_id": 200062,
+    "reference_ids": [
+      "model.m2-200062"
+    ],
+    "recipe": "kilnwater:bone",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-200393",
+    "model_id": 200393,
+    "reference_ids": [
+      "model.m2-200393"
+    ],
+    "recipe": "kilnwater:dead_wood",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189595",
+    "model_id": 189595,
+    "reference_ids": [
+      "model.m2-189595"
+    ],
+    "recipe": "kilnwater:cobweb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-202617",
+    "model_id": 202617,
+    "reference_ids": [
+      "model.m2-202617"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197293",
+    "model_id": 197293,
+    "reference_ids": [
+      "model.m2-197293"
+    ],
+    "recipe": "kilnwater:fire",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-219402",
+    "model_id": 219402,
+    "reference_ids": [
+      "model.m2-219402"
+    ],
+    "recipe": "kilnwater:table",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189597",
+    "model_id": 189597,
+    "reference_ids": [
+      "model.m2-189597"
+    ],
+    "recipe": "kilnwater:cobweb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189263",
+    "model_id": 189263,
+    "reference_ids": [
+      "model.m2-189263"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-189596",
+    "model_id": 189596,
+    "reference_ids": [
+      "model.m2-189596"
+    ],
+    "recipe": "kilnwater:cobweb",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-197820",
+    "model_id": 197820,
+    "reference_ids": [
+      "model.m2-197820"
+    ],
+    "recipe": "kilnwater:small_goods",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-190405",
+    "model_id": 190405,
+    "reference_ids": [
+      "model.m2-190405"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199414",
+    "model_id": 199414,
+    "reference_ids": [
+      "model.m2-199414"
+    ],
+    "recipe": "kilnwater:wagon",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199094",
+    "model_id": 199094,
+    "reference_ids": [
+      "model.m2-199094"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199634",
+    "model_id": 199634,
+    "reference_ids": [
+      "model.m2-199634"
+    ],
+    "recipe": "kilnwater:crate",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-199816",
+    "model_id": 199816,
+    "reference_ids": [
+      "model.m2-199816"
+    ],
+    "recipe": "kilnwater:fire",
+    "measured_crown": false
+  },
+  {
+    "id": "binding.prop-203598",
+    "model_id": 203598,
+    "reference_ids": [
+      "model.m2-203598"
+    ],
+    "recipe": "kilnwater:dome",
+    "measured_crown": false
+  }
+]

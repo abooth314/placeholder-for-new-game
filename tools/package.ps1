@@ -1,5 +1,10 @@
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
+$outputStorageScript = Join-Path $PSScriptRoot 'output-storage.ps1'
+if (Test-Path -LiteralPath $outputStorageScript -PathType Leaf) {
+    . $outputStorageScript
+    Initialize-ProjectOutputStorage -RepositoryRoot $root
+}
 $exe=Join-Path $root 'dist/curved_world.exe'
 $hash=(Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash.ToLower()
 $packages=Join-Path $root 'out/packages'

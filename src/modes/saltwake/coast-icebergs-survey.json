@@ -1,0 +1,553 @@
+{
+  "schema": 1,
+  "source_id": "src.client-retail-70783",
+  "source_build": "12.1.5.70783",
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "scope": "39 offshore iceberg placement transforms and six model bounding envelopes; independent procedural shapes, no source mesh or texture",
+  "input_sha256": {
+    "placements.csv": "c165f0d85936b3782648088e9471e27c984e09b6508e4b4db30760d9e4241634",
+    "scenery-models.json": "b42ca22290d214837a7ce0dc256a4c7103ef61d9b46fa69f6aebe52634a3d6d8"
+  },
+  "models": [
+    {
+      "file_data_id": 194597,
+      "bounds_source": [
+        [
+          -47.53737258911133,
+          47.53737258911133
+        ],
+        [
+          -76.93423461914062,
+          80.34251403808594
+        ],
+        [
+          -68.14299011230469,
+          80.62398529052734
+        ]
+      ],
+      "source_collision_triangles": 686
+    },
+    {
+      "file_data_id": 194598,
+      "bounds_source": [
+        [
+          -66.46377563476562,
+          67.40093994140625
+        ],
+        [
+          -111.26238250732422,
+          111.19226837158203
+        ],
+        [
+          -93.82878875732422,
+          45.078285217285156
+        ]
+      ],
+      "source_collision_triangles": 528
+    },
+    {
+      "file_data_id": 194599,
+      "bounds_source": [
+        [
+          -53.294891357421875,
+          55.12372589111328
+        ],
+        [
+          -63.35661697387695,
+          63.35660934448242
+        ],
+        [
+          -69.29417419433594,
+          67.1227798461914
+        ]
+      ],
+      "source_collision_triangles": 752
+    },
+    {
+      "file_data_id": 194600,
+      "bounds_source": [
+        [
+          -165.12655639648438,
+          151.2604217529297
+        ],
+        [
+          -111.44182586669922,
+          81.42203521728516
+        ],
+        [
+          -85.96974182128906,
+          69.66943359375
+        ]
+      ],
+      "source_collision_triangles": 856
+    },
+    {
+      "file_data_id": 194601,
+      "bounds_source": [
+        [
+          -54.131752014160156,
+          53.88661193847656
+        ],
+        [
+          -109.13033294677734,
+          69.41738891601562
+        ],
+        [
+          -105.60401916503906,
+          138.56710815429688
+        ]
+      ],
+      "source_collision_triangles": 810
+    },
+    {
+      "file_data_id": 194602,
+      "bounds_source": [
+        [
+          -7.47404670715332,
+          47.10804748535156
+        ],
+        [
+          -33.12466049194336,
+          32.2838020324707
+        ],
+        [
+          -78.23025512695312,
+          100.87397003173828
+        ]
+      ],
+      "source_collision_triangles": 706
+    }
+  ],
+  "records": [
+    {
+      "id": "placement.retail.4166803",
+      "asset": "coast_iceberg_194597",
+      "north": 1427.81803,
+      "west": -1750.10286,
+      "up": 0.30805,
+      "yaw_deg": 24.0,
+      "source_scale": 0.9394531,
+      "native_scale": 1.1482204555555555,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4166804",
+      "asset": "coast_iceberg_194598",
+      "north": 1246.37565,
+      "west": -1698.38997,
+      "up": 1.26967,
+      "yaw_deg": 119.5,
+      "source_scale": 0.6894531,
+      "native_scale": 0.8426649,
+      "file_data_id": 194598
+    },
+    {
+      "id": "placement.retail.4166806",
+      "asset": "coast_iceberg_194600",
+      "north": 1998.15007,
+      "west": -1792.11654,
+      "up": 0.1741,
+      "yaw_deg": 59.0,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 194600
+    },
+    {
+      "id": "placement.retail.4166807",
+      "asset": "coast_iceberg_194601",
+      "north": 2081.40299,
+      "west": -1542.57357,
+      "up": 3.47873,
+      "yaw_deg": -13.0,
+      "source_scale": 0.7099609,
+      "native_scale": 0.867729988888889,
+      "file_data_id": 194601
+    },
+    {
+      "id": "placement.retail.4197885",
+      "asset": "coast_iceberg_194602",
+      "north": 77.11393,
+      "west": -1491.51497,
+      "up": -0.90359,
+      "yaw_deg": 316.5,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4222454",
+      "asset": "coast_iceberg_194602",
+      "north": -58.13607,
+      "west": -924.99349,
+      "up": -3.29711,
+      "yaw_deg": 82.200073,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4222455",
+      "asset": "coast_iceberg_194598",
+      "north": -298.32552,
+      "west": -731.58529,
+      "up": 1.29812,
+      "yaw_deg": 39.32196,
+      "source_scale": 1.1894531,
+      "native_scale": 1.453776011111111,
+      "file_data_id": 194598
+    },
+    {
+      "id": "placement.retail.4222456",
+      "asset": "coast_iceberg_194599",
+      "north": 53.66471,
+      "west": -475.18099,
+      "up": -0.5456,
+      "yaw_deg": 299.92099,
+      "source_scale": 0.5,
+      "native_scale": 0.6111111111111112,
+      "file_data_id": 194599
+    },
+    {
+      "id": "placement.retail.4222458",
+      "asset": "coast_iceberg_194598",
+      "north": 155.89518,
+      "west": -302.43099,
+      "up": 0.31601,
+      "yaw_deg": 153.226379,
+      "source_scale": 0.3798828,
+      "native_scale": 0.4643012000000001,
+      "file_data_id": 194598
+    },
+    {
+      "id": "placement.retail.4223051",
+      "asset": "coast_iceberg_194597",
+      "north": 628.39323,
+      "west": -2352.41341,
+      "up": 0.25591,
+      "yaw_deg": 44.0,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4223056",
+      "asset": "coast_iceberg_194597",
+      "north": 741.82194,
+      "west": -2727.39583,
+      "up": 0.35635,
+      "yaw_deg": -41.5,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4223057",
+      "asset": "coast_iceberg_194602",
+      "north": 900.50944,
+      "west": -2688.44661,
+      "up": -4.04545,
+      "yaw_deg": -19.0,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4223068",
+      "asset": "coast_iceberg_194597",
+      "north": 337.22331,
+      "west": -1602.31966,
+      "up": 1.2938,
+      "yaw_deg": -109.0,
+      "source_scale": 0.6699219,
+      "native_scale": 0.8187934333333333,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4223069",
+      "asset": "coast_iceberg_194602",
+      "north": 433.93229,
+      "west": -1734.02279,
+      "up": -0.63254,
+      "yaw_deg": -86.5,
+      "source_scale": 0.8193359,
+      "native_scale": 1.0014105444444446,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4225903",
+      "asset": "coast_iceberg_194602",
+      "north": 1373.54362,
+      "west": -1676.03646,
+      "up": 1.04017,
+      "yaw_deg": -32.369019,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4225922",
+      "asset": "coast_iceberg_194597",
+      "north": 114.35807,
+      "west": -1304.34505,
+      "up": 0.43767,
+      "yaw_deg": 76.832458,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4225923",
+      "asset": "coast_iceberg_194599",
+      "north": 91.41276,
+      "west": -1349.67904,
+      "up": 0.97811,
+      "yaw_deg": 24.162231,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194599
+    },
+    {
+      "id": "placement.retail.4225928",
+      "asset": "coast_iceberg_194597",
+      "north": 408.51823,
+      "west": -1420.09505,
+      "up": 0.25297,
+      "yaw_deg": 340.332458,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4225929",
+      "asset": "coast_iceberg_194599",
+      "north": 366.07292,
+      "west": -1392.16341,
+      "up": 0.79376,
+      "yaw_deg": 287.662231,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194599
+    },
+    {
+      "id": "placement.retail.4225934",
+      "asset": "coast_iceberg_194597",
+      "north": 937.53581,
+      "west": -1987.65169,
+      "up": 0.24055,
+      "yaw_deg": -129.167557,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4225935",
+      "asset": "coast_iceberg_194599",
+      "north": 857.73014,
+      "west": -2025.64193,
+      "up": 0.81619,
+      "yaw_deg": -33.337769,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194599
+    },
+    {
+      "id": "placement.retail.4235506",
+      "asset": "coast_iceberg_194597",
+      "north": 494.6862,
+      "west": -21.8763,
+      "up": 0.09243,
+      "yaw_deg": 67.832489,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4235507",
+      "asset": "coast_iceberg_194599",
+      "north": 464.93034,
+      "west": -63.0599,
+      "up": 0.63506,
+      "yaw_deg": 15.162201,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194599
+    },
+    {
+      "id": "placement.retail.4235513",
+      "asset": "coast_iceberg_194602",
+      "north": 1607.68424,
+      "west": -260.85286,
+      "up": -1.364,
+      "yaw_deg": 0.0,
+      "source_scale": 0.5097656,
+      "native_scale": 0.6230468444444445,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4235514",
+      "asset": "coast_iceberg_194602",
+      "north": 454.14714,
+      "west": -31.83919,
+      "up": 0.1587,
+      "yaw_deg": 279.5,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4235515",
+      "asset": "coast_iceberg_194602",
+      "north": 216.7487,
+      "west": -12.1888,
+      "up": -0.85698,
+      "yaw_deg": 290.546234,
+      "source_scale": 0.5097656,
+      "native_scale": 0.6230468444444445,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4235521",
+      "asset": "coast_iceberg_194602",
+      "north": 909.18327,
+      "west": 32.00456,
+      "up": -0.10848,
+      "yaw_deg": 296.046234,
+      "source_scale": 0.5595703,
+      "native_scale": 0.6839192555555555,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4235527",
+      "asset": "coast_iceberg_194602",
+      "north": 1618.43424,
+      "west": -627.15951,
+      "up": -0.41088,
+      "yaw_deg": 119.546227,
+      "source_scale": 0.5097656,
+      "native_scale": 0.6230468444444445,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4235533",
+      "asset": "coast_iceberg_194602",
+      "north": 258.70964,
+      "west": -321.99154,
+      "up": -0.58994,
+      "yaw_deg": 327.04599,
+      "source_scale": 0.5097656,
+      "native_scale": 0.6230468444444445,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4235539",
+      "asset": "coast_iceberg_194601",
+      "north": 967.97331,
+      "west": 115.37174,
+      "up": 0.79248,
+      "yaw_deg": -107.5,
+      "source_scale": 0.5791016,
+      "native_scale": 0.7077908444444444,
+      "file_data_id": 194601
+    },
+    {
+      "id": "placement.retail.4235540",
+      "asset": "coast_iceberg_194597",
+      "north": 1711.02116,
+      "west": -528.26693,
+      "up": 1.38928,
+      "yaw_deg": 19.5,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4304184",
+      "asset": "coast_iceberg_194602",
+      "north": 1458.18327,
+      "west": -1589.55404,
+      "up": -1.32681,
+      "yaw_deg": 46.5,
+      "source_scale": 0.8496094,
+      "native_scale": 1.038411488888889,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4305341",
+      "asset": "coast_iceberg_194597",
+      "north": 1344.77507,
+      "west": -156.49935,
+      "up": -0.04201,
+      "yaw_deg": 134.832443,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4305342",
+      "asset": "coast_iceberg_194599",
+      "north": 1371.05827,
+      "west": -199.97982,
+      "up": 0.50104,
+      "yaw_deg": 82.162231,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194599
+    },
+    {
+      "id": "placement.retail.4305397",
+      "asset": "coast_iceberg_194602",
+      "north": 537.11784,
+      "west": -1558.39388,
+      "up": -0.68536,
+      "yaw_deg": 176.546265,
+      "source_scale": 0.5097656,
+      "native_scale": 0.6230468444444445,
+      "file_data_id": 194602
+    },
+    {
+      "id": "placement.retail.4307117",
+      "asset": "coast_iceberg_194597",
+      "north": 843.49186,
+      "west": -1553.64779,
+      "up": 0.44725,
+      "yaw_deg": 39.832458,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4307118",
+      "asset": "coast_iceberg_194599",
+      "north": 797.88444,
+      "west": -1576.04232,
+      "up": 0.9863,
+      "yaw_deg": 347.162231,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194599
+    },
+    {
+      "id": "placement.retail.4307129",
+      "asset": "coast_iceberg_194597",
+      "north": 1456.07194,
+      "west": -1202.35091,
+      "up": 0.11049,
+      "yaw_deg": 136.832443,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194597
+    },
+    {
+      "id": "placement.retail.4307130",
+      "asset": "coast_iceberg_194599",
+      "north": 1483.85612,
+      "west": -1244.88802,
+      "up": 0.65245,
+      "yaw_deg": 84.162231,
+      "source_scale": 0.2998047,
+      "native_scale": 0.36642796666666666,
+      "file_data_id": 194599
+    }
+  ]
+}

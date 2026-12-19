@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/terrain_grids.inc",
+  "source_bytes": 19925259,
+  "source_sha256": "145342b69790c2a1deefbd86803b748098a03104cd7f51e09e00536af045f516",
+  "attachment_bytes": 8643911,
+  "attachment_sha256": "91fd6bd2e025458efd10255ae2e244d96009a48202c4fe48d98ff27ca1f01d36",
+  "tables": [
+    {
+      "id": "cinderlock/terrain_grids/surface_depths",
+      "element": "std::uint16_t",
+      "rows": 1742023,
+      "scalar": 2,
+      "payload_bytes": 3484046,
+      "payload_sha256": "e59b399c8e11ce299157d1437406d89e19d31a6a3ea2313bc251b030f57f6e29"
+    },
+    {
+      "id": "cinderlock/terrain_grids/surface_paint",
+      "element": "std::uint8_t",
+      "rows": 1742023,
+      "scalar": 1,
+      "payload_bytes": 1742023,
+      "payload_sha256": "2bc3a3bd41de75779a7bf70c122ddfaa1f96ebd46c2e4c6fb66fbe24d42f3d7c"
+    },
+    {
+      "id": "cinderlock/terrain_grids/surface_cells",
+      "element": "std::uint8_t",
+      "rows": 1487106,
+      "scalar": 1,
+      "payload_bytes": 1487106,
+      "payload_sha256": "be0d3543a648d869368617bd8b5cfc06f41139516d5f8087783eb68092e93293"
+    },
+    {
+      "id": "cinderlock/terrain_grids/surface_palette",
+      "element": "TerrainSurfacePaint",
+      "rows": 9,
+      "scalar": 0,
+      "payload_bytes": 583,
+      "payload_sha256": "a99095505ff97156b203ecacb48d90f8f415a4ce156c50d52d5cdd458db71a13"
+    },
+    {
+      "id": "cinderlock/terrain_grids/surface_descriptors",
+      "element": "GridDescriptor",
+      "rows": 15126,
+      "scalar": 0,
+      "payload_bytes": 1473753,
+      "payload_sha256": "132ef0616f4f93ccbde98cbc2598a55deb72987b7b4ac4bdc54b83f7e0427312"
+    },
+    {
+      "id": "cinderlock/terrain_grids/floor_depths",
+      "element": "std::uint16_t",
+      "rows": 225423,
+      "scalar": 2,
+      "payload_bytes": 450846,
+      "payload_sha256": "858f97042dc06159dbc3e1a4e06d5f57a56a43bf8b38a01ad08974e22d572fc7"
+    },
+    {
+      "id": "cinderlock/terrain_grids/floor_tiles",
+      "element": "FloorTile",
+      "rows": 207,
+      "scalar": 0,
+      "payload_bytes": 3377,
+      "payload_sha256": "019edfdc957ede9eaf6f8dd2184bc1127f750e4fe10d02908a6613e645b540d9"
+    },
+    {
+      "id": "cinderlock/terrain_grids/floor_lookup",
+      "element": "int",
+      "rows": 441,
+      "scalar": 4,
+      "payload_bytes": 1764,
+      "payload_sha256": "e4f49cc1561b77619083f3c91fbbbebb9af1d422f9f1d82081ceb7bdefbaee9c"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Regular depth fields, independent fixed-grid topology. No source mesh/UV/image."
+    }
+  ]
+}

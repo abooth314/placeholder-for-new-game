@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "reference.owner.ship-20261122",
+  "source": "Owner-supplied Gilneas ship screenshot, 22 November 2026",
+  "sha256": "6c40e7228bc97301c06d6feb77524fecc320e4ef862782582564d9c81fd9c1fc",
+  "official_scene": "https://worldofwarcraft.blizzard.com/en-gb/news/9984674/the-battle-for-gilneas-battleground",
+  "visual_features": [
+    "Broad purple square canvas with ripped hems and curved sail bellies",
+    "Green swept spars and broad pale-green curved hull ribs",
+    "Upward-swept bow/stern and pale horned skull ornament",
+    "Weathered timber and brass trim, Gothic stern gallery"
+  ],
+  "qualification": "Procedural visual interpretation of the supplied image; every contour and decoration remains independently authored. No image, client mesh or baked material is a runtime asset.",
+  "copyright_sensitive": true,
+  "distribution_review_required": true
+}

@@ -1,0 +1,2 @@
+<div class="panel"><div id="console-lines"></div></div><label for="command">Command</label><input id="command" type="text" maxlength="4095" data-action="console-edit" data-submit="console-send" />
+<button id="console-send" class="primary" data-action="console-send">Submit request</button><div class="muted">Preview requests are recorded without running game commands.</div>

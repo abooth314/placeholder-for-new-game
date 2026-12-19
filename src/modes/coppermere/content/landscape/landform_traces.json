@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "source": "src/modes/coppermere/landform_traces.inc",
+  "source_bytes": 12705,
+  "source_sha256": "fc082e4d612dc435b56e99fded54ef03d6be7f72d56af793fbcd59bd3fdd5618",
+  "attachment_bytes": 1275,
+  "attachment_sha256": "d07ff517d95eae7bf54610225e56f3fe9e9aabb72ee9ce355c97a4681ef85986",
+  "tables": [
+    {
+      "id": "coppermere/landform_traces/watch_area",
+      "element": "Point",
+      "rows": 12,
+      "scalar": 0,
+      "payload_bytes": 181,
+      "payload_sha256": "0aa3aac172b061963f4f039c51d8613f3add068058ed3546b8f6b393bb934479"
+    },
+    {
+      "id": "coppermere/landform_traces/company_area",
+      "element": "Point",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 61,
+      "payload_sha256": "80832aaeee32c223de2f7838014f6da694b0598379c632587d8cc50fb6148549"
+    },
+    {
+      "id": "coppermere/landform_traces/stable_area",
+      "element": "Point",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 58,
+      "payload_sha256": "f5dea8897447e301475dcf107527bf1c003e782981d06930d743a07a17374fd4"
+    },
+    {
+      "id": "coppermere/landform_traces/forge_area",
+      "element": "Point",
+      "rows": 16,
+      "scalar": 0,
+      "payload_bytes": 213,
+      "payload_sha256": "6efbf3b97de73c4e2a427432c0e87a989d1d1f274091a8b9193de5e6f7b8769a"
+    },
+    {
+      "id": "coppermere/landform_traces/farm_area",
+      "element": "Point",
+      "rows": 8,
+      "scalar": 0,
+      "payload_bytes": 117,
+      "payload_sha256": "c327bd65239e747b62ac151f1b399ebf9ff57d417f2642468ad5db576f1bd468"
+    },
+    {
+      "id": "coppermere/landform_traces/mill_area",
+      "element": "Point",
+      "rows": 14,
+      "scalar": 0,
+      "payload_bytes": 215,
+      "payload_sha256": "00d4661ac32d9de6391c6f0cd9c0a6c335c918f0c2d738b29b12ea936fd2bb2c"
+    },
+    {
+      "id": "coppermere/landform_traces/mine_area",
+      "element": "Point",
+      "rows": 6,
+      "scalar": 0,
+      "payload_bytes": 79,
+      "payload_sha256": "9a95603ad2412ebd8f6b7dc51fcbf4e267b2e10425973d84847a955663e69ddf"
+    }
+  ],
+  "native_expressions_retained": [
+    "district_areas: nonliteral initializer token 'stable_area'",
+    "camp_areas: nonliteral initializer token 'watch_area'",
+    "roads: nonliteral initializer token 'camps'"
+  ],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "TBC Anniversary terrain chunk transitions fitted to the native Fermi"
+    },
+    {
+      "line": 2,
+      "note": "authoring chart. These provide map labels and never restrict movement."
+    },
+    {
+      "line": 37,
+      "note": "Fitted approach centerlines and feeder channels in the Fermi authoring chart."
+    },
+    {
+      "line": 43,
+      "note": "North gate and low stable yard"
+    },
+    {
+      "line": 51,
+      "note": "Stable fence and road to the west crossing"
+    },
+    {
+      "line": 62,
+      "note": "Stable flag turnout"
+    },
+    {
+      "line": 66,
+      "note": "Stable graveyard shelf"
+    },
+    {
+      "line": 69,
+      "note": "North causeway approach"
+    },
+    {
+      "line": 76,
+      "note": "Mine descent along the northern fork"
+    },
+    {
+      "line": 90,
+      "note": "Mine flag and turnout"
+    },
+    {
+      "line": 96,
+      "note": "Mine road up to the eastern shoulder"
+    },
+    {
+      "line": 106,
+      "note": "Low eastern lakeside road"
+    },
+    {
+      "line": 119,
+      "note": "A break in the dry escarpment lets the lakeside road descend to the mine."
+    },
+    {
+      "line": 125,
+      "note": "East crossing toward the Farm"
+    },
+    {
+      "line": 130,
+      "note": "Island north saddle"
+    },
+    {
+      "line": 137,
+      "note": "Island fork and workyard"
+    },
+    {
+      "line": 143,
+      "note": "Island south saddle"
+    },
+    {
+      "line": 149,
+      "note": "South causeway and lane past the field"
+    },
+    {
+      "line": 159,
+      "note": "Farm flag lane"
+    },
+    {
+      "line": 163,
+      "note": "South gate road"
+    },
+    {
+      "line": 168,
+      "note": "Mill cleft and crest road"
+    },
+    {
+      "line": 178,
+      "note": "Mill clearing turn"
+    },
+    {
+      "line": 187,
+      "note": "Mill south descent"
+    },
+    {
+      "line": 192,
+      "note": "West lakeshore fork below the mill"
+    },
+    {
+      "line": 201,
+      "note": "Forge graveyard bench"
+    },
+    {
+      "line": 204,
+      "note": "Farm workyard path"
+    },
+    {
+      "line": 210,
+      "note": "Mill graveyard turn"
+    },
+    {
+      "line": 215,
+      "note": "Mine upper ledge"
+    }
+  ]
+}

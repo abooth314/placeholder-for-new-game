@@ -1,0 +1,1 @@
+<button id="join-{{key}}" class="wide primary" data-action="deployment-team" data-value="{{id}}">Join {{label}}</button>

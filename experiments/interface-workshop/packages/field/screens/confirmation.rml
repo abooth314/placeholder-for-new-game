@@ -1,0 +1,1 @@
+<div class="menu-stack"><p>The session owner handles leaving the battlefield.</p><button id="cancel-leave" class="primary" data-action="back">Cancel</button><button id="confirm-leave" class="danger" data-action="confirm-leave">Return to title</button></div>

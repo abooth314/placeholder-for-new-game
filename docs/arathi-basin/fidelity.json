@@ -1,0 +1,7044 @@
+[
+  {
+    "id": "fidelity.orientation-20261118",
+    "title": "Legacy source to native orientation and faction audit",
+    "summary": "Both camps and all five objectives preserve north-up arrangement, neutral initial state, team arrays and headings. Seven flag/gate fit errors below 0.009 m; best alternative reflection/rotation RMS 264.75 m.",
+    "source_ids": [
+      "blizzard-classic",
+      "classic-core-header",
+      "wrath-core-data",
+      "legacy-ui-map-table"
+    ],
+    "media_ids": [
+      "frame.hud-classic-map",
+      "diagram.cynwise-initial-neutral",
+      "fidelity-data.classic-header",
+      "fidelity-data.wrath-header"
+    ],
+    "read": "fidelity-20261118.md#arrangement-gate",
+    "editions": [
+      "tbc-anniversary",
+      "classic",
+      "wrath"
+    ],
+    "confidence": "high identity and orientation; reconstruction anchor provenance qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.anchor-residuals",
+    "title": "Native graveyard and pickup adaptation residuals",
+    "summary": "Retained Stables/Farm/Mill/Alliance-camp graveyards differ by 7.582/7.186/6.742/5.462 m from the current fit of reconstruction coordinates; Mill pickup differs 3.712 m. Matching-build WorldSafeLocs unavailable.",
+    "source_ids": [
+      "wrath-core-data",
+      "legacy-worldsafelocs-unavailable"
+    ],
+    "media_ids": [
+      "fidelity-data.matching-build-tables"
+    ],
+    "read": "fidelity-20261118.md#measured-anchor-residuals",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "confidence": "measured native adaptation, not live original collision",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203688",
+    "title": "Measured arathitree01 static envelope",
+    "summary": "2 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203688,
+    "size_xyz_local": [
+      61.6358585357666,
+      68.93293762207031,
+      45.365986347198486
+    ],
+    "bounds_local": [
+      [
+        -31.263418197631836,
+        30.372440338134766
+      ],
+      [
+        -33.03224563598633,
+        35.900691986083984
+      ],
+      [
+        -2.1072239875793457,
+        43.25876235961914
+      ]
+    ],
+    "placement_ids": [
+      600813,
+      600814
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203689",
+    "title": "Measured arathitree02 static envelope",
+    "summary": "4 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203689,
+    "size_xyz_local": [
+      49.0972900390625,
+      54.909912109375,
+      52.90770494937897
+    ],
+    "bounds_local": [
+      [
+        -24.4538516998291,
+        24.6434383392334
+      ],
+      [
+        -27.30088996887207,
+        27.60902214050293
+      ],
+      [
+        -1.476178765296936,
+        51.43152618408203
+      ]
+    ],
+    "placement_ids": [
+      600815,
+      600819,
+      600820,
+      600830
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203690",
+    "title": "Measured arathitree03 static envelope",
+    "summary": "70 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203690,
+    "size_xyz_local": [
+      33.48121356964111,
+      42.2438850402832,
+      33.932600140571594
+    ],
+    "bounds_local": [
+      [
+        -18.025535583496094,
+        15.45567798614502
+      ],
+      [
+        -21.948766708374023,
+        20.29511833190918
+      ],
+      [
+        -0.04196369647979736,
+        33.8906364440918
+      ]
+    ],
+    "placement_ids": [
+      599995,
+      599996,
+      599997,
+      600001,
+      600002,
+      600003,
+      600005,
+      600006,
+      600009,
+      600013,
+      600015,
+      600016,
+      600033,
+      600035,
+      600046,
+      600047,
+      600471,
+      600477,
+      600478,
+      600480,
+      600485,
+      600486,
+      600490,
+      600491,
+      600492,
+      600497,
+      600498,
+      600766,
+      600769,
+      600817,
+      600824,
+      600827,
+      600829,
+      601107,
+      601113,
+      601325,
+      601515,
+      601944,
+      602056,
+      602057,
+      602602,
+      602654,
+      602667,
+      602681,
+      603686,
+      603694,
+      603697,
+      603698,
+      603699,
+      603719,
+      603720,
+      603727,
+      603728,
+      603729,
+      603730,
+      603731,
+      603732,
+      603733,
+      603742,
+      603773,
+      603841,
+      603856,
+      603857,
+      603858,
+      603859,
+      603860,
+      603862,
+      603863,
+      603865,
+      603878
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203691",
+    "title": "Measured arathitree04 static envelope",
+    "summary": "61 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203691,
+    "size_xyz_local": [
+      14.797214031219482,
+      15.125875473022461,
+      16.66850757598877
+    ],
+    "bounds_local": [
+      [
+        -7.36000919342041,
+        7.437204837799072
+      ],
+      [
+        -7.05489444732666,
+        8.0709810256958
+      ],
+      [
+        -0.40252208709716797,
+        16.2659854888916
+      ]
+    ],
+    "placement_ids": [
+      599993,
+      599999,
+      600007,
+      600010,
+      600011,
+      600012,
+      600017,
+      600018,
+      600044,
+      600045,
+      600048,
+      600049,
+      600050,
+      600051,
+      600467,
+      600472,
+      600473,
+      600474,
+      600475,
+      600476,
+      600481,
+      600482,
+      600483,
+      600484,
+      600487,
+      600488,
+      600489,
+      600765,
+      600767,
+      600768,
+      600812,
+      600821,
+      600822,
+      600825,
+      600826,
+      600831,
+      601055,
+      601114,
+      601327,
+      601328,
+      601453,
+      601644,
+      601803,
+      602052,
+      602088,
+      602089,
+      602139,
+      602162,
+      602659,
+      603690,
+      603691,
+      603723,
+      603724,
+      603734,
+      603741,
+      603743,
+      603774,
+      603855,
+      603864,
+      603872,
+      603873
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203692",
+    "title": "Measured arathitree05 static envelope",
+    "summary": "19 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203692,
+    "size_xyz_local": [
+      92.38653945922852,
+      94.8404541015625,
+      58.721601247787476
+    ],
+    "bounds_local": [
+      [
+        -47.0196533203125,
+        45.366886138916016
+      ],
+      [
+        -55.292457580566406,
+        39.547996520996094
+      ],
+      [
+        -2.049733877182007,
+        56.67186737060547
+      ]
+    ],
+    "placement_ids": [
+      599994,
+      599998,
+      600000,
+      600004,
+      600008,
+      600014,
+      600034,
+      600468,
+      600469,
+      600470,
+      600479,
+      600496,
+      600816,
+      600818,
+      600823,
+      600828,
+      602192,
+      602605,
+      603659
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203643",
+    "title": "Measured arathiplant01 static envelope",
+    "summary": "5 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203643,
+    "size_xyz_local": [
+      5.174481153488159,
+      5.608818769454956,
+      3.188906505703926
+    ],
+    "bounds_local": [
+      [
+        -2.4539835453033447,
+        2.7204976081848145
+      ],
+      [
+        -2.375666379928589,
+        3.233152389526367
+      ],
+      [
+        -0.16163761913776398,
+        3.027268886566162
+      ]
+    ],
+    "placement_ids": [
+      600870,
+      600962,
+      600974,
+      601139,
+      601483
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203645",
+    "title": "Measured arathiplant02 static envelope",
+    "summary": "237 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203645,
+    "size_xyz_local": [
+      1.0496447086334229,
+      0.79205322265625,
+      1.4474002942442894
+    ],
+    "bounds_local": [
+      [
+        -0.5793803334236145,
+        0.47026437520980835
+      ],
+      [
+        -0.4822223484516144,
+        0.3098308742046356
+      ],
+      [
+        -0.10531087964773178,
+        1.3420894145965576
+      ]
+    ],
+    "placement_ids": [
+      600793,
+      600872,
+      600873,
+      600880,
+      600884,
+      600889,
+      600893,
+      600898,
+      600899,
+      600900,
+      600955,
+      600956,
+      600957,
+      600981,
+      600982,
+      600983,
+      600996,
+      601005,
+      601006,
+      601014,
+      601020,
+      601021,
+      601022,
+      601023,
+      601027,
+      601031,
+      601032,
+      601042,
+      601050,
+      601059,
+      601060,
+      601084,
+      601099,
+      601100,
+      601117,
+      601126,
+      601127,
+      601135,
+      601303,
+      601304,
+      601344,
+      601416,
+      601417,
+      601426,
+      601427,
+      601435,
+      601436,
+      601444,
+      601445,
+      601446,
+      601467,
+      601468,
+      601474,
+      601475,
+      601491,
+      601509,
+      601523,
+      601524,
+      601540,
+      601541,
+      601542,
+      601565,
+      601566,
+      601583,
+      601584,
+      601592,
+      601597,
+      601598,
+      601606,
+      601615,
+      601626,
+      601627,
+      601630,
+      601631,
+      601642,
+      601643,
+      601657,
+      601658,
+      601659,
+      601674,
+      601696,
+      601697,
+      601708,
+      601718,
+      601719,
+      601736,
+      601737,
+      601748,
+      601749,
+      601783,
+      601791,
+      601792,
+      601813,
+      601814,
+      601817,
+      601818,
+      601850,
+      601851,
+      601864,
+      601865,
+      601877,
+      601878,
+      601896,
+      601897,
+      601921,
+      601922,
+      601937,
+      601938,
+      601957,
+      601958,
+      601959,
+      601960,
+      601983,
+      601988,
+      601989,
+      601999,
+      602000,
+      602006,
+      602007,
+      602020,
+      602021,
+      602022,
+      602032,
+      602033,
+      602046,
+      602047,
+      602048,
+      602051,
+      602064,
+      602065,
+      602080,
+      602113,
+      602123,
+      602124,
+      602147,
+      602148,
+      602153,
+      602160,
+      602161,
+      602174,
+      602175,
+      602176,
+      602182,
+      602183,
+      602190,
+      602191,
+      602196,
+      602209,
+      602210,
+      602220,
+      602225,
+      602231,
+      602232,
+      602240,
+      602241,
+      602254,
+      602255,
+      602265,
+      602266,
+      602277,
+      602278,
+      602282,
+      602294,
+      602295,
+      602296,
+      602305,
+      602329,
+      602339,
+      602345,
+      602346,
+      602355,
+      602356,
+      602364,
+      602365,
+      602383,
+      602384,
+      602389,
+      602409,
+      602410,
+      602416,
+      602417,
+      602427,
+      602428,
+      602447,
+      602448,
+      602455,
+      602456,
+      602457,
+      602476,
+      602609,
+      602610,
+      602620,
+      602627,
+      602629,
+      602632,
+      602635,
+      602636,
+      602651,
+      602676,
+      602689,
+      603128,
+      603129,
+      603138,
+      603159,
+      603160,
+      603168,
+      603169,
+      603791,
+      603792,
+      603793,
+      604013,
+      604014,
+      604025,
+      604026,
+      604034,
+      604035,
+      604041,
+      604042,
+      604050,
+      604051,
+      604062,
+      604063,
+      604069,
+      604070,
+      604079,
+      604093,
+      604094,
+      604100,
+      604107,
+      604108,
+      604109,
+      604110,
+      604115,
+      604116,
+      604120,
+      604121,
+      604130
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203646",
+    "title": "Measured arathiplant03 static envelope",
+    "summary": "4 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203646,
+    "size_xyz_local": [
+      2.976799964904785,
+      3.1364099979400635,
+      1.6364989876747131
+    ],
+    "bounds_local": [
+      [
+        -1.2410399913787842,
+        1.735759973526001
+      ],
+      [
+        -1.419100046157837,
+        1.7173099517822266
+      ],
+      [
+        -0.11236900091171265,
+        1.5241299867630005
+      ]
+    ],
+    "placement_ids": [
+      600874,
+      600901,
+      600951,
+      601112
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203647",
+    "title": "Measured arathiplant04 static envelope",
+    "summary": "346 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203647,
+    "size_xyz_local": [
+      1.4052640199661255,
+      1.3068639636039734,
+      1.503842979669571
+    ],
+    "bounds_local": [
+      [
+        -0.699167013168335,
+        0.7060970067977905
+      ],
+      [
+        -0.6356499791145325,
+        0.6712139844894409
+      ],
+      [
+        -0.4476830065250397,
+        1.0561599731445312
+      ]
+    ],
+    "placement_ids": [
+      600795,
+      600871,
+      600878,
+      600879,
+      600892,
+      600894,
+      600896,
+      600902,
+      600903,
+      600908,
+      600952,
+      600953,
+      600954,
+      600961,
+      600967,
+      600970,
+      600986,
+      600990,
+      601002,
+      601008,
+      601025,
+      601026,
+      601039,
+      601040,
+      601041,
+      601043,
+      601045,
+      601058,
+      601064,
+      601065,
+      601066,
+      601067,
+      601068,
+      601083,
+      601094,
+      601111,
+      601118,
+      601123,
+      601124,
+      601132,
+      601296,
+      601305,
+      601306,
+      601313,
+      601314,
+      601331,
+      601418,
+      601419,
+      601420,
+      601440,
+      601441,
+      601451,
+      601452,
+      601462,
+      601471,
+      601472,
+      601473,
+      601484,
+      601507,
+      601508,
+      601513,
+      601525,
+      601537,
+      601539,
+      601543,
+      601547,
+      601570,
+      601572,
+      601573,
+      601574,
+      601576,
+      601581,
+      601589,
+      601591,
+      601593,
+      601600,
+      601607,
+      601608,
+      601622,
+      601623,
+      601624,
+      601634,
+      601635,
+      601636,
+      601648,
+      601649,
+      601652,
+      601660,
+      601661,
+      601662,
+      601673,
+      601703,
+      601704,
+      601709,
+      601710,
+      601712,
+      601713,
+      601716,
+      601717,
+      601724,
+      601725,
+      601726,
+      601730,
+      601741,
+      601742,
+      601746,
+      601747,
+      601752,
+      601753,
+      601754,
+      601755,
+      601759,
+      601761,
+      601762,
+      601769,
+      601770,
+      601771,
+      601772,
+      601774,
+      601781,
+      601782,
+      601786,
+      601788,
+      601793,
+      601794,
+      601795,
+      601796,
+      601797,
+      601798,
+      601800,
+      601821,
+      601822,
+      601834,
+      601835,
+      601836,
+      601837,
+      601867,
+      601868,
+      601879,
+      601898,
+      601899,
+      601900,
+      601906,
+      601907,
+      601910,
+      601913,
+      601923,
+      601929,
+      601930,
+      601931,
+      601932,
+      601939,
+      601940,
+      601941,
+      601942,
+      601948,
+      601949,
+      601953,
+      601961,
+      601964,
+      601972,
+      601973,
+      601980,
+      601981,
+      601982,
+      601991,
+      601992,
+      601993,
+      601994,
+      601995,
+      601996,
+      601997,
+      601998,
+      602008,
+      602009,
+      602010,
+      602011,
+      602012,
+      602025,
+      602026,
+      602027,
+      602028,
+      602034,
+      602035,
+      602036,
+      602037,
+      602042,
+      602043,
+      602044,
+      602045,
+      602071,
+      602072,
+      602073,
+      602074,
+      602075,
+      602081,
+      602082,
+      602084,
+      602085,
+      602097,
+      602098,
+      602099,
+      602106,
+      602107,
+      602108,
+      602109,
+      602114,
+      602115,
+      602116,
+      602121,
+      602122,
+      602125,
+      602129,
+      602137,
+      602138,
+      602143,
+      602166,
+      602167,
+      602184,
+      602185,
+      602186,
+      602202,
+      602203,
+      602204,
+      602211,
+      602212,
+      602213,
+      602214,
+      602237,
+      602248,
+      602249,
+      602250,
+      602256,
+      602257,
+      602258,
+      602259,
+      602267,
+      602268,
+      602284,
+      602285,
+      602286,
+      602287,
+      602288,
+      602289,
+      602297,
+      602298,
+      602299,
+      602300,
+      602301,
+      602306,
+      602307,
+      602308,
+      602309,
+      602311,
+      602312,
+      602318,
+      602319,
+      602320,
+      602322,
+      602323,
+      602325,
+      602333,
+      602334,
+      602335,
+      602336,
+      602340,
+      602341,
+      602342,
+      602347,
+      602348,
+      602357,
+      602358,
+      602359,
+      602360,
+      602366,
+      602367,
+      602368,
+      602375,
+      602376,
+      602377,
+      602385,
+      602386,
+      602387,
+      602388,
+      602394,
+      602395,
+      602396,
+      602411,
+      602412,
+      602413,
+      602425,
+      602426,
+      602431,
+      602432,
+      602433,
+      602449,
+      602450,
+      602458,
+      602459,
+      602460,
+      602461,
+      602485,
+      602486,
+      602487,
+      602600,
+      602601,
+      602612,
+      602615,
+      602619,
+      602621,
+      602624,
+      602625,
+      602643,
+      602652,
+      602653,
+      602674,
+      602675,
+      602677,
+      602678,
+      602688,
+      603122,
+      603123,
+      603131,
+      603132,
+      603134,
+      603136,
+      603137,
+      603143,
+      603144,
+      603151,
+      603152,
+      603154,
+      603155,
+      603166,
+      603174,
+      604011,
+      604022,
+      604023,
+      604024,
+      604036,
+      604049,
+      604059,
+      604061,
+      604071,
+      604072,
+      604252
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203650",
+    "title": "Measured arathiplant05 static envelope",
+    "summary": "112 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203650,
+    "size_xyz_local": [
+      1.4052640199661255,
+      1.3068639636039734,
+      1.5037709772586823
+    ],
+    "bounds_local": [
+      [
+        -0.699167013168335,
+        0.7060970067977905
+      ],
+      [
+        -0.6356499791145325,
+        0.6712139844894409
+      ],
+      [
+        -0.447611004114151,
+        1.0561599731445312
+      ]
+    ],
+    "placement_ids": [
+      600882,
+      600883,
+      600886,
+      600895,
+      600907,
+      600949,
+      600950,
+      600971,
+      600975,
+      600977,
+      600995,
+      601003,
+      601004,
+      601011,
+      601012,
+      601013,
+      601051,
+      601097,
+      601098,
+      601110,
+      601133,
+      601134,
+      601140,
+      601297,
+      601337,
+      601433,
+      601434,
+      601486,
+      601487,
+      601488,
+      601532,
+      601538,
+      601567,
+      601568,
+      601569,
+      601575,
+      601582,
+      601601,
+      601602,
+      601651,
+      601731,
+      601732,
+      601760,
+      601775,
+      601785,
+      601787,
+      601806,
+      601856,
+      601869,
+      601891,
+      601892,
+      601893,
+      601895,
+      601902,
+      601911,
+      601915,
+      601920,
+      601954,
+      601962,
+      601965,
+      601966,
+      602120,
+      602130,
+      602131,
+      602132,
+      602133,
+      602142,
+      602221,
+      602233,
+      602234,
+      602238,
+      602275,
+      602276,
+      602293,
+      602403,
+      602404,
+      602405,
+      602406,
+      602418,
+      602419,
+      602420,
+      602424,
+      602430,
+      602467,
+      602468,
+      602469,
+      602470,
+      602471,
+      602472,
+      602477,
+      602478,
+      602479,
+      602480,
+      602481,
+      602482,
+      602606,
+      602613,
+      602641,
+      602644,
+      603787,
+      603788,
+      603794,
+      603795,
+      603796,
+      603797,
+      603798,
+      603799,
+      604027,
+      604037,
+      604048,
+      604058,
+      604253
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203652",
+    "title": "Measured arathiplant06 static envelope",
+    "summary": "202 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203652,
+    "size_xyz_local": [
+      5.7334043979644775,
+      5.659718036651611,
+      5.544908106327057
+    ],
+    "bounds_local": [
+      [
+        -2.866702079772949,
+        2.8667023181915283
+      ],
+      [
+        -2.8298590183258057,
+        2.8298590183258057
+      ],
+      [
+        -0.43450504541397095,
+        5.110403060913086
+      ]
+    ],
+    "placement_ids": [
+      600794,
+      600875,
+      600876,
+      600881,
+      600885,
+      600888,
+      600905,
+      600906,
+      600958,
+      600963,
+      600968,
+      600969,
+      600972,
+      600978,
+      600979,
+      600980,
+      600987,
+      600988,
+      600991,
+      600997,
+      600998,
+      601001,
+      601007,
+      601015,
+      601016,
+      601019,
+      601028,
+      601033,
+      601037,
+      601038,
+      601044,
+      601046,
+      601049,
+      601052,
+      601053,
+      601061,
+      601075,
+      601085,
+      601086,
+      601095,
+      601103,
+      601108,
+      601116,
+      601121,
+      601122,
+      601125,
+      601128,
+      601129,
+      601136,
+      601141,
+      601142,
+      601300,
+      601308,
+      601315,
+      601324,
+      601332,
+      601335,
+      601338,
+      601411,
+      601423,
+      601428,
+      601438,
+      601439,
+      601447,
+      601457,
+      601465,
+      601477,
+      601490,
+      601495,
+      601496,
+      601497,
+      601511,
+      601520,
+      601526,
+      601533,
+      601545,
+      601550,
+      601571,
+      601594,
+      601610,
+      601611,
+      601637,
+      601647,
+      601653,
+      601667,
+      601672,
+      601675,
+      601681,
+      601684,
+      601685,
+      601689,
+      601699,
+      601700,
+      601707,
+      601714,
+      601715,
+      601728,
+      601729,
+      601733,
+      601743,
+      601764,
+      601773,
+      601779,
+      601808,
+      601810,
+      601815,
+      601823,
+      601826,
+      601830,
+      601852,
+      601855,
+      601863,
+      601870,
+      601874,
+      601881,
+      601904,
+      601912,
+      601916,
+      601917,
+      601925,
+      601950,
+      601968,
+      601974,
+      601984,
+      602001,
+      602016,
+      602023,
+      602029,
+      602039,
+      602050,
+      602060,
+      602061,
+      602068,
+      602083,
+      602110,
+      602117,
+      602134,
+      602144,
+      602168,
+      602173,
+      602179,
+      602187,
+      602193,
+      602198,
+      602206,
+      602217,
+      602222,
+      602228,
+      602236,
+      602242,
+      602252,
+      602303,
+      602326,
+      602349,
+      602350,
+      602362,
+      602371,
+      602397,
+      602421,
+      602429,
+      602434,
+      602451,
+      602454,
+      602598,
+      602603,
+      602611,
+      602617,
+      602618,
+      602634,
+      602638,
+      602639,
+      602642,
+      602646,
+      602670,
+      602671,
+      602680,
+      603120,
+      603126,
+      603133,
+      603146,
+      603162,
+      603693,
+      603706,
+      603707,
+      603711,
+      603714,
+      603718,
+      603861,
+      603897,
+      604008,
+      604087,
+      604088,
+      604091,
+      604095,
+      604096,
+      604101,
+      604104,
+      604112,
+      604114,
+      604122,
+      604126,
+      604132
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203296",
+    "title": "Measured lochmodanshrub01 static envelope",
+    "summary": "129 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203296,
+    "size_xyz_local": [
+      5.359027624130249,
+      5.047796130180359,
+      3.480051338672638
+    ],
+    "bounds_local": [
+      [
+        -2.9898521900177,
+        2.369175434112549
+      ],
+      [
+        -3.1567602157592773,
+        1.8910359144210815
+      ],
+      [
+        -0.43450504541397095,
+        3.045546293258667
+      ]
+    ],
+    "placement_ids": [
+      601299,
+      601311,
+      601320,
+      601326,
+      601339,
+      601429,
+      601455,
+      601463,
+      601480,
+      601502,
+      601503,
+      601505,
+      601517,
+      601521,
+      601529,
+      601535,
+      601556,
+      601578,
+      601587,
+      601616,
+      601618,
+      601619,
+      601638,
+      601639,
+      601654,
+      601678,
+      601680,
+      601698,
+      601706,
+      601720,
+      601722,
+      601734,
+      601767,
+      601840,
+      601842,
+      601847,
+      601862,
+      601872,
+      601884,
+      601885,
+      601887,
+      601888,
+      601919,
+      601933,
+      601943,
+      601946,
+      601986,
+      602003,
+      602017,
+      602024,
+      602040,
+      602054,
+      602059,
+      602091,
+      602095,
+      602102,
+      602112,
+      602157,
+      602165,
+      602170,
+      602171,
+      602178,
+      602180,
+      602189,
+      602194,
+      602197,
+      602199,
+      602224,
+      602229,
+      602244,
+      602261,
+      602290,
+      602310,
+      602315,
+      602328,
+      602351,
+      602353,
+      602381,
+      602414,
+      602443,
+      602464,
+      602608,
+      602626,
+      602631,
+      602656,
+      602662,
+      602669,
+      602672,
+      602683,
+      603119,
+      603130,
+      603147,
+      603153,
+      603167,
+      603688,
+      603689,
+      603692,
+      603696,
+      603702,
+      603703,
+      603705,
+      603713,
+      603716,
+      603722,
+      603726,
+      603809,
+      603871,
+      603874,
+      603876,
+      603880,
+      603882,
+      604009,
+      604015,
+      604031,
+      604039,
+      604055,
+      604056,
+      604066,
+      604074,
+      604081,
+      604089,
+      604097,
+      604102,
+      604123,
+      604127,
+      604134,
+      604137,
+      604138,
+      615753
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203297",
+    "title": "Measured lochmodanshrub02 static envelope",
+    "summary": "79 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203297,
+    "size_xyz_local": [
+      5.39877986907959,
+      5.329400062561035,
+      3.335545912384987
+    ],
+    "bounds_local": [
+      [
+        -2.699389934539795,
+        2.699389934539795
+      ],
+      [
+        -2.6647000312805176,
+        2.6647000312805176
+      ],
+      [
+        -0.1460060030221939,
+        3.189539909362793
+      ]
+    ],
+    "placement_ids": [
+      601301,
+      601329,
+      601341,
+      601430,
+      601431,
+      601482,
+      601501,
+      601522,
+      601536,
+      601552,
+      601586,
+      601613,
+      601692,
+      601693,
+      601777,
+      601839,
+      601848,
+      601860,
+      601903,
+      601934,
+      601977,
+      601987,
+      602030,
+      602092,
+      602096,
+      602103,
+      602111,
+      602141,
+      602146,
+      602158,
+      602164,
+      602172,
+      602223,
+      602251,
+      602262,
+      602271,
+      602316,
+      602344,
+      602374,
+      602380,
+      602391,
+      602408,
+      602415,
+      602437,
+      602442,
+      602444,
+      602452,
+      602463,
+      602614,
+      602648,
+      602657,
+      602658,
+      602663,
+      602686,
+      602687,
+      603127,
+      603157,
+      603172,
+      603701,
+      603717,
+      603807,
+      603808,
+      603877,
+      604016,
+      604032,
+      604040,
+      604045,
+      604060,
+      604067,
+      604075,
+      604082,
+      604090,
+      604092,
+      604103,
+      604113,
+      604124,
+      604129,
+      604133,
+      604135
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203302",
+    "title": "Measured lochmodanshurb05 static envelope",
+    "summary": "134 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203302,
+    "size_xyz_local": [
+      5.439574956893921,
+      5.128977298736572,
+      3.9555466920137405
+    ],
+    "bounds_local": [
+      [
+        -2.8520705699920654,
+        2.5875043869018555
+      ],
+      [
+        -2.463095188140869,
+        2.665882110595703
+      ],
+      [
+        -0.18359215557575226,
+        3.7719545364379883
+      ]
+    ],
+    "placement_ids": [
+      601302,
+      601310,
+      601317,
+      601321,
+      601330,
+      601336,
+      601340,
+      601412,
+      601421,
+      601448,
+      601458,
+      601459,
+      601464,
+      601481,
+      601500,
+      601504,
+      601534,
+      601551,
+      601555,
+      601559,
+      601562,
+      601563,
+      601577,
+      601585,
+      601612,
+      601617,
+      601645,
+      601655,
+      601668,
+      601679,
+      601705,
+      601721,
+      601735,
+      601778,
+      601804,
+      601811,
+      601816,
+      601838,
+      601841,
+      601846,
+      601853,
+      601854,
+      601861,
+      601871,
+      601873,
+      601875,
+      601882,
+      601883,
+      601886,
+      601889,
+      601905,
+      601926,
+      601935,
+      601945,
+      601985,
+      602002,
+      602031,
+      602038,
+      602053,
+      602058,
+      602090,
+      602094,
+      602101,
+      602135,
+      602140,
+      602145,
+      602156,
+      602163,
+      602169,
+      602200,
+      602205,
+      602260,
+      602272,
+      602291,
+      602304,
+      602314,
+      602327,
+      602352,
+      602361,
+      602379,
+      602390,
+      602400,
+      602407,
+      602436,
+      602453,
+      602462,
+      602616,
+      602628,
+      602640,
+      602655,
+      602660,
+      602664,
+      602668,
+      602673,
+      602682,
+      602685,
+      603115,
+      603124,
+      603150,
+      603171,
+      603687,
+      603695,
+      603700,
+      603704,
+      603708,
+      603712,
+      603715,
+      603721,
+      603725,
+      603805,
+      603806,
+      603869,
+      603870,
+      603875,
+      603879,
+      603881,
+      603883,
+      604005,
+      604010,
+      604019,
+      604028,
+      604038,
+      604043,
+      604044,
+      604054,
+      604065,
+      604073,
+      604076,
+      604083,
+      604085,
+      604086,
+      604111,
+      604128,
+      604136
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203595",
+    "title": "Measured alteracshrub01 static envelope",
+    "summary": "28 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203595,
+    "size_xyz_local": [
+      2.42246413230896,
+      2.6223379373550415,
+      3.334319695830345
+    ],
+    "bounds_local": [
+      [
+        -1.2353310585021973,
+        1.1871330738067627
+      ],
+      [
+        -1.354596734046936,
+        1.2677412033081055
+      ],
+      [
+        -0.09694252908229828,
+        3.237377166748047
+      ]
+    ],
+    "placement_ids": [
+      601312,
+      601334,
+      601342,
+      601432,
+      601454,
+      601514,
+      601530,
+      601554,
+      601633,
+      601646,
+      601768,
+      601849,
+      601947,
+      601978,
+      601979,
+      602055,
+      602093,
+      602438,
+      602661,
+      602665,
+      602666,
+      603117,
+      603790,
+      603802,
+      603803,
+      603804,
+      604080,
+      604125
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203596",
+    "title": "Measured alteracshrub02 static envelope",
+    "summary": "201 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203596,
+    "size_xyz_local": [
+      4.661294460296631,
+      4.6013946533203125,
+      3.786163851618767
+    ],
+    "bounds_local": [
+      [
+        -2.3306472301483154,
+        2.3306472301483154
+      ],
+      [
+        -2.3006973266601562,
+        2.3006973266601562
+      ],
+      [
+        -0.10919694602489471,
+        3.676966905593872
+      ]
+    ],
+    "placement_ids": [
+      600052,
+      600493,
+      600770,
+      600796,
+      600877,
+      600887,
+      600890,
+      600891,
+      600897,
+      600904,
+      600947,
+      600948,
+      600959,
+      600960,
+      600964,
+      600965,
+      600966,
+      600973,
+      600976,
+      600984,
+      600985,
+      600989,
+      600992,
+      600993,
+      600994,
+      600999,
+      601000,
+      601009,
+      601010,
+      601017,
+      601018,
+      601029,
+      601030,
+      601034,
+      601035,
+      601036,
+      601047,
+      601048,
+      601054,
+      601056,
+      601057,
+      601062,
+      601063,
+      601076,
+      601087,
+      601096,
+      601104,
+      601105,
+      601106,
+      601109,
+      601115,
+      601119,
+      601120,
+      601130,
+      601131,
+      601137,
+      601138,
+      601143,
+      601307,
+      601309,
+      601316,
+      601333,
+      601413,
+      601414,
+      601422,
+      601425,
+      601437,
+      601449,
+      601456,
+      601466,
+      601476,
+      601478,
+      601479,
+      601493,
+      601494,
+      601506,
+      601510,
+      601519,
+      601527,
+      601528,
+      601546,
+      601549,
+      601560,
+      601561,
+      601580,
+      601588,
+      601595,
+      601596,
+      601604,
+      601605,
+      601625,
+      601628,
+      601629,
+      601650,
+      601656,
+      601666,
+      601686,
+      601687,
+      601688,
+      601711,
+      601727,
+      601744,
+      601745,
+      601763,
+      601765,
+      601766,
+      601780,
+      601789,
+      601790,
+      601805,
+      601809,
+      601825,
+      601827,
+      601831,
+      601832,
+      601843,
+      601844,
+      601845,
+      601857,
+      601880,
+      601908,
+      601914,
+      601924,
+      601951,
+      601952,
+      601956,
+      601969,
+      601970,
+      601975,
+      601976,
+      602015,
+      602041,
+      602049,
+      602062,
+      602063,
+      602069,
+      602077,
+      602078,
+      602118,
+      602119,
+      602151,
+      602152,
+      602207,
+      602208,
+      602215,
+      602216,
+      602230,
+      602235,
+      602243,
+      602253,
+      602273,
+      602274,
+      602280,
+      602281,
+      602292,
+      602302,
+      602317,
+      602337,
+      602338,
+      602363,
+      602372,
+      602373,
+      602398,
+      602399,
+      602422,
+      602423,
+      602435,
+      602473,
+      602474,
+      602475,
+      602599,
+      602604,
+      602630,
+      602633,
+      602637,
+      602647,
+      602679,
+      603118,
+      603135,
+      603140,
+      603142,
+      603161,
+      603163,
+      603165,
+      603789,
+      603800,
+      603801,
+      603867,
+      603868,
+      604006,
+      604007,
+      604012,
+      604020,
+      604021,
+      604029,
+      604030,
+      604046,
+      604047,
+      604052,
+      604053,
+      604068
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.203597",
+    "title": "Measured alteracshrub03 static envelope",
+    "summary": "204 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 203597,
+    "size_xyz_local": [
+      2.6601500511169434,
+      3.431960105895996,
+      4.799345970153809
+    ],
+    "bounds_local": [
+      [
+        -1.4121400117874146,
+        1.2480100393295288
+      ],
+      [
+        -1.431730031967163,
+        2.000230073928833
+      ],
+      [
+        -0.9454560279846191,
+        3.8538899421691895
+      ]
+    ],
+    "placement_ids": [
+      601298,
+      601318,
+      601319,
+      601322,
+      601323,
+      601343,
+      601415,
+      601424,
+      601442,
+      601443,
+      601450,
+      601460,
+      601461,
+      601469,
+      601470,
+      601485,
+      601489,
+      601492,
+      601498,
+      601499,
+      601512,
+      601518,
+      601531,
+      601544,
+      601548,
+      601553,
+      601557,
+      601558,
+      601564,
+      601579,
+      601590,
+      601599,
+      601603,
+      601609,
+      601614,
+      601620,
+      601621,
+      601632,
+      601640,
+      601641,
+      601663,
+      601664,
+      601665,
+      601669,
+      601670,
+      601671,
+      601676,
+      601677,
+      601682,
+      601683,
+      601690,
+      601691,
+      601694,
+      601695,
+      601701,
+      601702,
+      601723,
+      601738,
+      601739,
+      601740,
+      601750,
+      601751,
+      601756,
+      601757,
+      601758,
+      601776,
+      601784,
+      601799,
+      601801,
+      601802,
+      601807,
+      601812,
+      601819,
+      601820,
+      601824,
+      601828,
+      601829,
+      601833,
+      601858,
+      601859,
+      601866,
+      601876,
+      601890,
+      601894,
+      601901,
+      601909,
+      601918,
+      601927,
+      601928,
+      601936,
+      601955,
+      601963,
+      601967,
+      601971,
+      601990,
+      602004,
+      602005,
+      602013,
+      602014,
+      602018,
+      602019,
+      602066,
+      602067,
+      602070,
+      602076,
+      602079,
+      602086,
+      602087,
+      602100,
+      602104,
+      602105,
+      602126,
+      602127,
+      602128,
+      602136,
+      602149,
+      602150,
+      602154,
+      602155,
+      602159,
+      602177,
+      602181,
+      602188,
+      602195,
+      602201,
+      602218,
+      602219,
+      602226,
+      602227,
+      602239,
+      602245,
+      602246,
+      602247,
+      602263,
+      602264,
+      602269,
+      602270,
+      602279,
+      602283,
+      602313,
+      602321,
+      602324,
+      602330,
+      602331,
+      602332,
+      602343,
+      602354,
+      602369,
+      602370,
+      602378,
+      602382,
+      602392,
+      602393,
+      602401,
+      602402,
+      602439,
+      602440,
+      602441,
+      602445,
+      602446,
+      602465,
+      602466,
+      602483,
+      602484,
+      602607,
+      602622,
+      602623,
+      602645,
+      602649,
+      602650,
+      602684,
+      603116,
+      603121,
+      603125,
+      603139,
+      603141,
+      603145,
+      603148,
+      603149,
+      603156,
+      603158,
+      603164,
+      603170,
+      603173,
+      603709,
+      603710,
+      603884,
+      604017,
+      604018,
+      604033,
+      604057,
+      604064,
+      604077,
+      604078,
+      604084,
+      604098,
+      604099,
+      604105,
+      604106,
+      604117,
+      604118,
+      604119,
+      604131,
+      604251
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.201930",
+    "title": "Measured feralasferns01 static envelope",
+    "summary": "105 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 201930,
+    "size_xyz_local": [
+      6.123263835906982,
+      5.070785760879517,
+      3.5343979448080063
+    ],
+    "bounds_local": [
+      [
+        -3.596463203430176,
+        2.5268006324768066
+      ],
+      [
+        -2.318303346633911,
+        2.7524824142456055
+      ],
+      [
+        -0.24574433267116547,
+        3.288653612136841
+      ]
+    ],
+    "placement_ids": [
+      602756,
+      602757,
+      602758,
+      602759,
+      602760,
+      602785,
+      602786,
+      602787,
+      602788,
+      602789,
+      602802,
+      602803,
+      602804,
+      602824,
+      602881,
+      602882,
+      602883,
+      602884,
+      602885,
+      602886,
+      602887,
+      602888,
+      602889,
+      602890,
+      602891,
+      602892,
+      602893,
+      602894,
+      602895,
+      602896,
+      602897,
+      602898,
+      602899,
+      602900,
+      602901,
+      602902,
+      603003,
+      603004,
+      603005,
+      603006,
+      603007,
+      603008,
+      603009,
+      603010,
+      603011,
+      603017,
+      603018,
+      603019,
+      603021,
+      603079,
+      603080,
+      603081,
+      603094,
+      603095,
+      603096,
+      603097,
+      603098,
+      603099,
+      603216,
+      603217,
+      603218,
+      603219,
+      603220,
+      603250,
+      603251,
+      603252,
+      603253,
+      603276,
+      603277,
+      603278,
+      603279,
+      603302,
+      603305,
+      603306,
+      603345,
+      603346,
+      603356,
+      603357,
+      603370,
+      603371,
+      603372,
+      603373,
+      603388,
+      603389,
+      603390,
+      603398,
+      603405,
+      603442,
+      603443,
+      603444,
+      603445,
+      603446,
+      603453,
+      603454,
+      603455,
+      603497,
+      603498,
+      603499,
+      603500,
+      603517,
+      603518,
+      603534,
+      603535,
+      603536,
+      603537
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.2198499",
+    "title": "Measured seaweed01 static envelope",
+    "summary": "177 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 2198499,
+    "size_xyz_local": [
+      2.04073703289032,
+      1.9408565759658813,
+      0.7954617738723755
+    ],
+    "bounds_local": [
+      [
+        -1.0006773471832275,
+        1.0400596857070923
+      ],
+      [
+        -0.8835639953613281,
+        1.0572925806045532
+      ],
+      [
+        0.0,
+        0.7954617738723755
+      ]
+    ],
+    "placement_ids": [
+      602743,
+      602744,
+      602749,
+      602750,
+      602751,
+      602754,
+      602755,
+      602770,
+      602771,
+      602772,
+      602773,
+      602775,
+      602776,
+      602777,
+      602778,
+      602779,
+      602790,
+      602791,
+      602794,
+      602795,
+      602796,
+      602797,
+      602800,
+      602807,
+      602808,
+      602811,
+      602812,
+      602815,
+      602825,
+      602828,
+      602829,
+      602830,
+      602831,
+      602832,
+      602833,
+      602834,
+      602835,
+      602843,
+      602844,
+      602845,
+      602846,
+      602847,
+      602848,
+      602849,
+      602850,
+      602903,
+      602904,
+      602905,
+      602909,
+      602910,
+      602911,
+      602918,
+      602919,
+      602920,
+      602921,
+      602922,
+      602925,
+      602926,
+      602927,
+      602928,
+      602929,
+      602930,
+      602936,
+      602937,
+      602938,
+      602939,
+      602940,
+      602944,
+      602945,
+      602946,
+      602949,
+      602950,
+      602952,
+      602953,
+      602957,
+      602958,
+      602959,
+      602962,
+      602965,
+      602966,
+      602970,
+      602971,
+      602973,
+      602974,
+      602975,
+      602976,
+      602977,
+      602978,
+      603206,
+      603209,
+      603210,
+      603214,
+      603215,
+      603222,
+      603223,
+      603224,
+      603225,
+      603240,
+      603241,
+      603242,
+      603243,
+      603244,
+      603254,
+      603257,
+      603261,
+      603262,
+      603265,
+      603266,
+      603275,
+      603280,
+      603282,
+      603289,
+      603290,
+      603291,
+      603292,
+      603293,
+      603294,
+      603304,
+      603330,
+      603331,
+      603332,
+      603334,
+      603335,
+      603350,
+      603351,
+      603352,
+      603355,
+      603367,
+      603368,
+      603369,
+      603378,
+      603379,
+      603383,
+      603384,
+      603395,
+      603396,
+      603397,
+      603402,
+      603416,
+      603418,
+      603419,
+      603420,
+      603421,
+      603422,
+      603429,
+      603430,
+      603431,
+      603432,
+      603433,
+      603434,
+      603435,
+      603441,
+      603465,
+      603466,
+      603471,
+      603472,
+      603473,
+      603474,
+      603475,
+      603476,
+      603477,
+      603478,
+      603484,
+      603487,
+      603489,
+      603510,
+      603512,
+      603513,
+      603519,
+      603520,
+      603524,
+      603525,
+      603526,
+      603527,
+      603528,
+      603531,
+      603532
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.2198548",
+    "title": "Measured seaweed02 static envelope",
+    "summary": "129 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 2198548,
+    "size_xyz_local": [
+      1.2283903360366821,
+      1.2916058897972107,
+      0.9120379285886884
+    ],
+    "bounds_local": [
+      [
+        -0.5296615362167358,
+        0.6987287998199463
+      ],
+      [
+        -0.6613894701004028,
+        0.6302164196968079
+      ],
+      [
+        -0.012250562198460102,
+        0.8997873663902283
+      ]
+    ],
+    "placement_ids": [
+      602739,
+      602742,
+      602752,
+      602753,
+      602774,
+      602780,
+      602792,
+      602793,
+      602798,
+      602799,
+      602801,
+      602805,
+      602806,
+      602809,
+      602810,
+      602813,
+      602814,
+      602826,
+      602827,
+      602836,
+      602837,
+      602838,
+      602839,
+      602840,
+      602841,
+      602842,
+      602851,
+      602906,
+      602907,
+      602908,
+      602912,
+      602913,
+      602914,
+      602915,
+      602916,
+      602917,
+      602923,
+      602924,
+      602931,
+      602932,
+      602933,
+      602934,
+      602935,
+      602941,
+      602942,
+      602943,
+      602947,
+      602948,
+      602951,
+      602954,
+      602955,
+      602956,
+      602960,
+      602961,
+      602963,
+      602964,
+      602967,
+      602968,
+      602969,
+      602972,
+      602979,
+      602980,
+      602981,
+      602982,
+      602983,
+      602984,
+      602985,
+      602986,
+      602987,
+      602988,
+      603002,
+      603207,
+      603208,
+      603211,
+      603212,
+      603213,
+      603221,
+      603226,
+      603238,
+      603239,
+      603245,
+      603246,
+      603247,
+      603255,
+      603256,
+      603263,
+      603264,
+      603273,
+      603274,
+      603281,
+      603288,
+      603295,
+      603296,
+      603303,
+      603333,
+      603336,
+      603337,
+      603338,
+      603353,
+      603354,
+      603380,
+      603381,
+      603382,
+      603403,
+      603404,
+      603417,
+      603423,
+      603424,
+      603436,
+      603437,
+      603438,
+      603439,
+      603440,
+      603467,
+      603468,
+      603469,
+      603470,
+      603479,
+      603480,
+      603485,
+      603488,
+      603511,
+      603514,
+      603521,
+      603522,
+      603523,
+      603529,
+      603530,
+      603533
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.189772",
+    "title": "Measured elwynnseaweed01 static envelope",
+    "summary": "163 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 189772,
+    "size_xyz_local": [
+      2.8037999868392944,
+      2.394193410873413,
+      4.616677608340979
+    ],
+    "bounds_local": [
+      [
+        -1.4299029111862183,
+        1.3738970756530762
+      ],
+      [
+        -1.110762119293213,
+        1.2834312915802002
+      ],
+      [
+        -0.05129226669669151,
+        4.565385341644287
+      ]
+    ],
+    "placement_ids": [
+      602740,
+      602741,
+      602745,
+      602746,
+      602747,
+      602748,
+      602781,
+      602782,
+      602783,
+      602784,
+      602816,
+      602817,
+      602818,
+      602819,
+      602820,
+      602821,
+      602822,
+      602823,
+      602852,
+      602853,
+      602854,
+      602855,
+      602856,
+      602857,
+      602858,
+      602859,
+      602860,
+      602861,
+      602862,
+      602863,
+      602864,
+      602865,
+      602867,
+      602868,
+      602869,
+      602870,
+      602871,
+      602872,
+      602873,
+      602874,
+      602875,
+      602876,
+      602877,
+      602878,
+      602879,
+      602880,
+      602989,
+      602990,
+      602991,
+      602992,
+      602993,
+      602994,
+      602995,
+      602996,
+      602997,
+      602998,
+      602999,
+      603000,
+      603001,
+      603012,
+      603013,
+      603014,
+      603015,
+      603016,
+      603020,
+      603082,
+      603083,
+      603084,
+      603085,
+      603086,
+      603087,
+      603088,
+      603089,
+      603090,
+      603091,
+      603092,
+      603093,
+      603227,
+      603228,
+      603229,
+      603230,
+      603231,
+      603232,
+      603233,
+      603234,
+      603235,
+      603236,
+      603237,
+      603248,
+      603249,
+      603258,
+      603259,
+      603260,
+      603267,
+      603268,
+      603269,
+      603270,
+      603271,
+      603272,
+      603283,
+      603284,
+      603285,
+      603286,
+      603287,
+      603297,
+      603298,
+      603299,
+      603300,
+      603301,
+      603339,
+      603340,
+      603341,
+      603342,
+      603343,
+      603344,
+      603358,
+      603359,
+      603360,
+      603361,
+      603362,
+      603363,
+      603364,
+      603365,
+      603366,
+      603385,
+      603386,
+      603387,
+      603391,
+      603392,
+      603393,
+      603394,
+      603399,
+      603400,
+      603401,
+      603425,
+      603426,
+      603427,
+      603428,
+      603447,
+      603448,
+      603449,
+      603450,
+      603451,
+      603452,
+      603481,
+      603482,
+      603483,
+      603486,
+      603490,
+      603491,
+      603492,
+      603493,
+      603494,
+      603495,
+      603496,
+      603515,
+      603516,
+      603538,
+      603539,
+      603540,
+      603541,
+      603542,
+      603543
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199713",
+    "title": "Measured floatingbarrel01 static envelope",
+    "summary": "2 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199713,
+    "size_xyz_local": [
+      1.0916216969490051,
+      1.0000212788581848,
+      1.182301104068756
+    ],
+    "bounds_local": [
+      [
+        -0.5465537905693054,
+        0.5450679063796997
+      ],
+      [
+        -0.4717835783958435,
+        0.5282377004623413
+      ],
+      [
+        -0.6287217736244202,
+        0.5535793304443359
+      ]
+    ],
+    "placement_ids": [
+      603984,
+      603989
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199714",
+    "title": "Measured floatingbarrel02 static envelope",
+    "summary": "6 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199714,
+    "size_xyz_local": [
+      0.9176466166973114,
+      1.0026832818984985,
+      1.0976887345314026
+    ],
+    "bounds_local": [
+      [
+        -0.4595756530761719,
+        0.4580709636211395
+      ],
+      [
+        -0.4670987129211426,
+        0.535584568977356
+      ],
+      [
+        -0.4845156669616699,
+        0.6131730675697327
+      ]
+    ],
+    "placement_ids": [
+      603983,
+      603987,
+      603997,
+      603998,
+      603999,
+      604000
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199715",
+    "title": "Measured floatingboards01 static envelope",
+    "summary": "2 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199715,
+    "size_xyz_local": [
+      5.820107698440552,
+      2.2358333468437195,
+      0.20969002693891525
+    ],
+    "bounds_local": [
+      [
+        -2.767502784729004,
+        3.052604913711548
+      ],
+      [
+        -0.8408363461494446,
+        1.394997000694275
+      ],
+      [
+        -0.06489885598421097,
+        0.14479117095470428
+      ]
+    ],
+    "placement_ids": [
+      603985,
+      603996
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199717",
+    "title": "Measured floatingcoffin01 static envelope",
+    "summary": "2 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199717,
+    "size_xyz_local": [
+      2.838035821914673,
+      1.0749222338199615,
+      1.3779054284095764
+    ],
+    "bounds_local": [
+      [
+        -1.3791102170944214,
+        1.4589256048202515
+      ],
+      [
+        -0.37865617871284485,
+        0.6962660551071167
+      ],
+      [
+        -0.5859225988388062,
+        0.7919828295707703
+      ]
+    ],
+    "placement_ids": [
+      603994,
+      603995
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199718",
+    "title": "Measured floatingcrate01 static envelope",
+    "summary": "10 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199718,
+    "size_xyz_local": [
+      1.2314070463180542,
+      1.3239079117774963,
+      1.242969572544098
+    ],
+    "bounds_local": [
+      [
+        -0.6322020888328552,
+        0.599204957485199
+      ],
+      [
+        -0.6310160756111145,
+        0.6928918361663818
+      ],
+      [
+        -0.5611756443977356,
+        0.6817939281463623
+      ]
+    ],
+    "placement_ids": [
+      603982,
+      603986,
+      603988,
+      603991,
+      603993,
+      604001,
+      604002,
+      604003,
+      604141,
+      604142
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199719",
+    "title": "Measured floatingtree01 static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199719,
+    "size_xyz_local": [
+      7.164312124252319,
+      1.7507973909378052,
+      1.7830328941345215
+    ],
+    "bounds_local": [
+      [
+        -3.9010539054870605,
+        3.263258218765259
+      ],
+      [
+        -0.8278191089630127,
+        0.9229782819747925
+      ],
+      [
+        -1.0119776725769043,
+        0.7710552215576172
+      ]
+    ],
+    "placement_ids": [
+      604004
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199720",
+    "title": "Measured floatingtree02 static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199720,
+    "size_xyz_local": [
+      11.534492015838623,
+      3.470793128013611,
+      3.3654778003692627
+    ],
+    "bounds_local": [
+      [
+        -6.4746527671813965,
+        5.059839248657227
+      ],
+      [
+        -1.7267510890960693,
+        1.7440420389175415
+      ],
+      [
+        -2.3072826862335205,
+        1.0581951141357422
+      ]
+    ],
+    "placement_ids": [
+      603990
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199721",
+    "title": "Measured floatingtree03 static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199721,
+    "size_xyz_local": [
+      10.693159580230713,
+      1.9781968593597412,
+      2.080692231655121
+    ],
+    "bounds_local": [
+      [
+        -5.2757568359375,
+        5.417402744293213
+      ],
+      [
+        2.8407938480377197,
+        4.818990707397461
+      ],
+      [
+        -1.2309744358062744,
+        0.8497177958488464
+      ]
+    ],
+    "placement_ids": [
+      603992
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.190619",
+    "title": "Measured plow static envelope",
+    "summary": "3 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 190619,
+    "size_xyz_local": [
+      5.348720073699951,
+      2.314011037349701,
+      1.3382260203361511
+    ],
+    "bounds_local": [
+      [
+        -3.5235800743103027,
+        1.8251399993896484
+      ],
+      [
+        -0.6573110222816467,
+        1.6567000150680542
+      ],
+      [
+        -0.2605159878730774,
+        1.0777100324630737
+      ]
+    ],
+    "placement_ids": [
+      600125,
+      600126,
+      600192
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.190537",
+    "title": "Measured butterchurner static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 190537,
+    "size_xyz_local": [
+      0.8403571844100952,
+      0.9703609943389893,
+      2.3152887027245015
+    ],
+    "bounds_local": [
+      [
+        -0.4201785922050476,
+        0.4201785922050476
+      ],
+      [
+        -0.48518049716949463,
+        0.48518049716949463
+      ],
+      [
+        -0.0034665267448872328,
+        2.3118221759796143
+      ]
+    ],
+    "placement_ids": [
+      600119
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.190596",
+    "title": "Measured harness static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 190596,
+    "size_xyz_local": [
+      1.4933571219444275,
+      2.660002112388611,
+      1.598380297422409
+    ],
+    "bounds_local": [
+      [
+        -0.794209897518158,
+        0.6991472244262695
+      ],
+      [
+        -1.3508286476135254,
+        1.3091734647750854
+      ],
+      [
+        -0.48458513617515564,
+        1.1137951612472534
+      ]
+    ],
+    "placement_ids": [
+      601249
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.189834",
+    "title": "Measured pick static envelope",
+    "summary": "9 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 189834,
+    "size_xyz_local": [
+      0.1467152014374733,
+      0.6622200012207031,
+      0.8771888306364417
+    ],
+    "bounds_local": [
+      [
+        -0.07301080226898193,
+        0.07370439916849136
+      ],
+      [
+        -0.2572700083255768,
+        0.40494999289512634
+      ],
+      [
+        -0.006910829804837704,
+        0.870278000831604
+      ]
+    ],
+    "placement_ids": [
+      600200,
+      600212,
+      600643,
+      600644,
+      600917,
+      601166,
+      601167,
+      601168,
+      601259
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.189854",
+    "title": "Measured shovel static envelope",
+    "summary": "10 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 189854,
+    "size_xyz_local": [
+      0.11167102307081223,
+      0.3738187402486801,
+      1.557835565879941
+    ],
+    "bounds_local": [
+      [
+        -0.05536174774169922,
+        0.05630927532911301
+      ],
+      [
+        -0.18649613857269287,
+        0.18732260167598724
+      ],
+      [
+        0.0013195406645536423,
+        1.5591551065444946
+      ]
+    ],
+    "placement_ids": [
+      600199,
+      600213,
+      600225,
+      600645,
+      600646,
+      600916,
+      600923,
+      601165,
+      601215,
+      601258
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.197617",
+    "title": "Measured lunchbox01 static envelope",
+    "summary": "4 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 197617,
+    "size_xyz_local": [
+      0.8463288247585297,
+      0.5564168393611908,
+      0.817999105900526
+    ],
+    "bounds_local": [
+      [
+        -0.4142540991306305,
+        0.43207472562789917
+      ],
+      [
+        -0.2867816686630249,
+        0.2696351706981659
+      ],
+      [
+        -0.0460461787879467,
+        0.7719529271125793
+      ]
+    ],
+    "placement_ids": [
+      600617,
+      600926,
+      601216,
+      601260
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.197618",
+    "title": "Measured mallet01 static envelope",
+    "summary": "3 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 197618,
+    "size_xyz_local": [
+      0.20887316390872002,
+      0.3799545019865036,
+      0.7421806156635284
+    ],
+    "bounds_local": [
+      [
+        -0.2665543556213379,
+        -0.057681191712617874
+      ],
+      [
+        -0.18374082446098328,
+        0.19621367752552032
+      ],
+      [
+        -0.27039945125579834,
+        0.4717811644077301
+      ]
+    ],
+    "placement_ids": [
+      600616,
+      600925,
+      601223
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.197619",
+    "title": "Measured screwdriver01 static envelope",
+    "summary": "2 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 197619,
+    "size_xyz_local": [
+      0.1459992527961731,
+      0.1685853973031044,
+      1.1043046116828918
+    ],
+    "bounds_local": [
+      [
+        -0.07309042662382126,
+        0.07290882617235184
+      ],
+      [
+        -0.08448618650436401,
+        0.08409921079874039
+      ],
+      [
+        -0.5044203996658325,
+        0.5998842120170593
+      ]
+    ],
+    "placement_ids": [
+      600613,
+      600928
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.197621",
+    "title": "Measured toolbox01 static envelope",
+    "summary": "3 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 197621,
+    "size_xyz_local": [
+      1.0379679799079895,
+      0.7358351945877075,
+      0.7428128868341446
+    ],
+    "bounds_local": [
+      [
+        -0.526222288608551,
+        0.5117456912994385
+      ],
+      [
+        -0.36840251088142395,
+        0.36743268370628357
+      ],
+      [
+        -0.1422950178384781,
+        0.6005178689956665
+      ]
+    ],
+    "placement_ids": [
+      600615,
+      600924,
+      601224
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.197622",
+    "title": "Measured wrench01 static envelope",
+    "summary": "2 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 197622,
+    "size_xyz_local": [
+      0.0872587189078331,
+      0.31388260424137115,
+      0.9927432239055634
+    ],
+    "bounds_local": [
+      [
+        -0.13174565136432648,
+        -0.04448693245649338
+      ],
+      [
+        -0.15742303431034088,
+        0.15645956993103027
+      ],
+      [
+        -0.36555036902427673,
+        0.6271928548812866
+      ]
+    ],
+    "placement_ids": [
+      600614,
+      600927
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.197641",
+    "title": "Measured gnomebucket02 static envelope",
+    "summary": "2 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 197641,
+    "size_xyz_local": [
+      0.9843185245990753,
+      1.2509834170341492,
+      0.7461787573993206
+    ],
+    "bounds_local": [
+      [
+        -0.4664476215839386,
+        0.5178709030151367
+      ],
+      [
+        -0.6254915595054626,
+        0.6254918575286865
+      ],
+      [
+        0.012153614312410355,
+        0.758332371711731
+      ]
+    ],
+    "placement_ids": [
+      600619,
+      600929
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.197643",
+    "title": "Measured gnomebucket04 static envelope",
+    "summary": "2 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 197643,
+    "size_xyz_local": [
+      1.0306189060211182,
+      0.9322093427181244,
+      1.1733844308182597
+    ],
+    "bounds_local": [
+      [
+        -0.5173720717430115,
+        0.5132468342781067
+      ],
+      [
+        -0.5275962948799133,
+        0.40461304783821106
+      ],
+      [
+        0.011785146780312061,
+        1.1851695775985718
+      ]
+    ],
+    "placement_ids": [
+      600618,
+      600930
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.198422",
+    "title": "Measured cavekoboldropecoil static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 198422,
+    "size_xyz_local": [
+      1.2605212330818176,
+      1.1662114262580872,
+      0.10216310620307936
+    ],
+    "bounds_local": [
+      [
+        -0.5466424822807312,
+        0.7138787508010864
+      ],
+      [
+        -0.612675130367279,
+        0.5535362958908081
+      ],
+      [
+        -1.389329380470513e-16,
+        0.10216310620307922
+      ]
+    ],
+    "placement_ids": [
+      601172
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.198637",
+    "title": "Measured 2sidedpickaxe static envelope",
+    "summary": "4 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 198637,
+    "size_xyz_local": [
+      0.9715329259634018,
+      0.12799078971147537,
+      0.8212740421295166
+    ],
+    "bounds_local": [
+      [
+        -0.9057873487472534,
+        0.06574557721614838
+      ],
+      [
+        -0.06400725990533829,
+        0.06398352980613708
+      ],
+      [
+        -0.41250520944595337,
+        0.40876883268356323
+      ]
+    ],
+    "placement_ids": [
+      601203,
+      601204,
+      601205,
+      601206
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.198644",
+    "title": "Measured humanaxe01 static envelope",
+    "summary": "3 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 198644,
+    "size_xyz_local": [
+      0.47693899273872375,
+      0.15305669605731964,
+      1.8674259781837463
+    ],
+    "bounds_local": [
+      [
+        -0.15329700708389282,
+        0.32364198565483093
+      ],
+      [
+        -0.08049249649047852,
+        0.07256419956684113
+      ],
+      [
+        -1.086169958114624,
+        0.7812560200691223
+      ]
+    ],
+    "placement_ids": [
+      601069,
+      601070,
+      601071
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.198649",
+    "title": "Measured humanhammer02 static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 198649,
+    "size_xyz_local": [
+      1.4113296046853065,
+      0.37886272370815277,
+      0.5867199599742889
+    ],
+    "bounds_local": [
+      [
+        -0.0873238816857338,
+        1.3240057229995728
+      ],
+      [
+        -0.18759243190288544,
+        0.19127029180526733
+      ],
+      [
+        -0.2936030328273773,
+        0.2931169271469116
+      ]
+    ],
+    "placement_ids": [
+      601202
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.189642",
+    "title": "Measured anvil static envelope",
+    "summary": "3 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 189642,
+    "size_xyz_local": [
+      1.4586585760116577,
+      0.7131012678146362,
+      0.9684218019906439
+    ],
+    "bounds_local": [
+      [
+        -0.6842730641365051,
+        0.7743855118751526
+      ],
+      [
+        -0.35470888018608093,
+        0.3583923876285553
+      ],
+      [
+        2.6970442377205472e-06,
+        0.9684244990348816
+      ]
+    ],
+    "placement_ids": [
+      601237,
+      601238,
+      601254
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.198008",
+    "title": "Measured bellows static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 198008,
+    "size_xyz_local": [
+      9.456994533538818,
+      7.266178369522095,
+      9.087201259098947
+    ],
+    "bounds_local": [
+      [
+        -4.054646968841553,
+        5.402347564697266
+      ],
+      [
+        -3.530043601989746,
+        3.7361347675323486
+      ],
+      [
+        -0.014448306523263454,
+        9.072752952575684
+      ]
+    ],
+    "placement_ids": [
+      601178
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.189820",
+    "title": "Measured jug01 static envelope",
+    "summary": "4 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 189820,
+    "size_xyz_local": [
+      0.5008237212896347,
+      0.572531670331955,
+      0.6867813087737886
+    ],
+    "bounds_local": [
+      [
+        -0.25196534395217896,
+        0.24885837733745575
+      ],
+      [
+        -0.2885051369667053,
+        0.28402653336524963
+      ],
+      [
+        5.809294816572219e-05,
+        0.6868394017219543
+      ]
+    ],
+    "placement_ids": [
+      600140,
+      601232,
+      601271,
+      601272
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.199122",
+    "title": "Measured bowlwood02 static envelope",
+    "summary": "3 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 199122,
+    "size_xyz_local": [
+      0.6079640090465546,
+      0.7020139992237091,
+      0.1776140034198761
+    ],
+    "bounds_local": [
+      [
+        -0.3053250014781952,
+        0.3026390075683594
+      ],
+      [
+        -0.3493030071258545,
+        0.3527109920978546
+      ],
+      [
+        0.0,
+        0.1776140034198761
+      ]
+    ],
+    "placement_ids": [
+      600128,
+      600209,
+      600941
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.198177",
+    "title": "Measured doghouse static envelope",
+    "summary": "1 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 198177,
+    "size_xyz_local": [
+      2.9267271757125854,
+      2.07976496219635,
+      2.0448697209358215
+    ],
+    "bounds_local": [
+      [
+        -1.4326298236846924,
+        1.494097352027893
+      ],
+      [
+        -1.030816674232483,
+        1.0489482879638672
+      ],
+      [
+        -0.11037129163742065,
+        1.9344984292984009
+      ]
+    ],
+    "placement_ids": [
+      601210
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.197337",
+    "title": "Measured excavationbarrierplank static envelope",
+    "summary": "3 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 197337,
+    "size_xyz_local": [
+      0.4958091527223587,
+      11.386787414550781,
+      2.2881551978643984
+    ],
+    "bounds_local": [
+      [
+        -0.279039204120636,
+        0.21676994860172272
+      ],
+      [
+        -5.565014362335205,
+        5.821773052215576
+      ],
+      [
+        -0.0018700358923524618,
+        2.286285161972046
+      ]
+    ],
+    "placement_ids": [
+      856004,
+      856005,
+      856006
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.bounds.198372",
+    "title": "Measured oildrum01 static envelope",
+    "summary": "5 placed instances; source Z up, local dimensions in source units. LOD0 triangle-referenced vertices, no texture alpha or animation.",
+    "file_data_id": 198372,
+    "size_xyz_local": [
+      1.8748860359191895,
+      2.231205105781555,
+      2.8487435868009925
+    ],
+    "bounds_local": [
+      [
+        -0.9374430179595947,
+        0.9374430179595947
+      ],
+      [
+        -1.0731455087661743,
+        1.1580595970153809
+      ],
+      [
+        -0.00880232360213995,
+        2.8399412631988525
+      ]
+    ],
+    "placement_ids": [
+      600632,
+      600633,
+      600634,
+      670071,
+      681675
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.additional-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#static-scenery-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.189834",
+    "title": "Measured active pick static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 189834,
+    "size_xyz_local": [
+      0.1467152014374733,
+      0.6622200012207031,
+      0.8771888306364417
+    ],
+    "bounds_local": [
+      [
+        -0.07301080226898193,
+        0.07370439916849136
+      ],
+      [
+        -0.2572700083255768,
+        0.40494999289512634
+      ],
+      [
+        -0.006910829804837704,
+        0.870278000831604
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.189854",
+    "title": "Measured active shovel static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 189854,
+    "size_xyz_local": [
+      0.11167102307081223,
+      0.3738187402486801,
+      1.557835565879941
+    ],
+    "bounds_local": [
+      [
+        -0.05536174774169922,
+        0.05630927532911301
+      ],
+      [
+        -0.18649613857269287,
+        0.18732260167598724
+      ],
+      [
+        0.0013195406645536423,
+        1.5591551065444946
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.190256",
+    "title": "Measured active gemminecar02 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 190256,
+    "size_xyz_local": [
+      2.0500000715255737,
+      1.8324587941169739,
+      2.4624909460544586
+    ],
+    "bounds_local": [
+      [
+        -1.0237550735473633,
+        1.0262449979782104
+      ],
+      [
+        -0.766922652721405,
+        1.0655361413955688
+      ],
+      [
+        -0.2890068590641022,
+        2.1734840869903564
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.190535",
+    "title": "Measured active westfallbarrel01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 190535,
+    "size_xyz_local": [
+      0.859152227640152,
+      0.9920635521411896,
+      0.9920636286955729
+    ],
+    "bounds_local": [
+      [
+        -0.43031901121139526,
+        0.4288332164287567
+      ],
+      [
+        -0.4678060710430145,
+        0.524257481098175
+      ],
+      [
+        1.2852583886058255e-08,
+        0.9920636415481567
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.190671",
+    "title": "Measured active westfallskeleton static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 190671,
+    "size_xyz_local": [
+      1.7270551323890686,
+      1.4932283163070679,
+      0.5736712403595448
+    ],
+    "bounds_local": [
+      [
+        -0.7965837121009827,
+        0.9304714202880859
+      ],
+      [
+        -0.6975886225700378,
+        0.79563969373703
+      ],
+      [
+        -0.059422869235277176,
+        0.5142483711242676
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.190890",
+    "title": "Measured active innchandelier static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 190890,
+    "size_xyz_local": [
+      3.1203699111938477,
+      2.9676480293273926,
+      2.452866072925957
+    ],
+    "bounds_local": [
+      [
+        -1.5208451747894287,
+        1.599524736404419
+      ],
+      [
+        -1.4834578037261963,
+        1.4841902256011963
+      ],
+      [
+        -2.452866315841675,
+        -2.429157177630259e-07
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.197911",
+    "title": "Measured active armorstandmailblue static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 197911,
+    "size_xyz_local": [
+      0.8958249986171722,
+      0.8686390221118927,
+      1.785110538592562
+    ],
+    "bounds_local": [
+      [
+        -0.44853898882865906,
+        0.4472860097885132
+      ],
+      [
+        -0.439736008644104,
+        0.4289030134677887
+      ],
+      [
+        0.0026194399688392878,
+        1.7877299785614014
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.197912",
+    "title": "Measured active armorstandmailcoifblue static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 197912,
+    "size_xyz_local": [
+      0.8958269953727722,
+      0.8686360120773315,
+      1.8119772747159004
+    ],
+    "bounds_local": [
+      [
+        -0.45480799674987793,
+        0.4410189986228943
+      ],
+      [
+        -0.4379329979419708,
+        0.4307030141353607
+      ],
+      [
+        -0.007337220013141632,
+        1.8046400547027588
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198086",
+    "title": "Measured active deadminecargonetboxes static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198086,
+    "size_xyz_local": [
+      3.741389036178589,
+      4.022390246391296,
+      1.7378755807876587
+    ],
+    "bounds_local": [
+      [
+        -1.821891188621521,
+        1.9194978475570679
+      ],
+      [
+        -1.9938308000564575,
+        2.028559446334839
+      ],
+      [
+        -0.2567335367202759,
+        1.4811420440673828
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198090",
+    "title": "Measured active deadminecargonethangshort static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198090,
+    "size_xyz_local": [
+      2.3391648530960083,
+      3.061030387878418,
+      7.55565619468689
+    ],
+    "bounds_local": [
+      [
+        -0.9371740818023682,
+        1.4019907712936401
+      ],
+      [
+        -1.5660005807876587,
+        1.4950298070907593
+      ],
+      [
+        3.635606050491333,
+        11.191262245178223
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198168",
+    "title": "Measured active stormwindcrate01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198168,
+    "size_xyz_local": [
+      1.2314074039459229,
+      1.323907494544983,
+      1.2429699897766113
+    ],
+    "bounds_local": [
+      [
+        -0.6157037019729614,
+        0.6157037019729614
+      ],
+      [
+        -0.6619537472724915,
+        0.6619537472724915
+      ],
+      [
+        0.0,
+        1.2429699897766113
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198189",
+    "title": "Measured active cavekobolddredge static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198189,
+    "size_xyz_local": [
+      7.0316243171691895,
+      2.360979676246643,
+      2.4995648860931396
+    ],
+    "bounds_local": [
+      [
+        -3.7274577617645264,
+        3.304166555404663
+      ],
+      [
+        -1.2057501077651978,
+        1.1552295684814453
+      ],
+      [
+        0.0,
+        2.4995648860931396
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198291",
+    "title": "Measured active generalhanginglantern01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198291,
+    "size_xyz_local": [
+      0.7105896472930908,
+      1.5893396735191345,
+      2.3745990097522736
+    ],
+    "bounds_local": [
+      [
+        -0.35529476404190063,
+        0.3552948832511902
+      ],
+      [
+        -0.7897078990936279,
+        0.7996317744255066
+      ],
+      [
+        -0.262830525636673,
+        2.1117684841156006
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198328",
+    "title": "Measured active generallantern02 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198328,
+    "size_xyz_local": [
+      0.715800553560257,
+      0.7158006131649017,
+      1.3756692030001432
+    ],
+    "bounds_local": [
+      [
+        -0.3536750376224518,
+        0.3621255159378052
+      ],
+      [
+        -0.35233959555625916,
+        0.3634610176086426
+      ],
+      [
+        -0.003823600010946393,
+        1.3718456029891968
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198329",
+    "title": "Measured active generallantern03 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198329,
+    "size_xyz_local": [
+      0.715800553560257,
+      0.7158006131649017,
+      1.796266994671896
+    ],
+    "bounds_local": [
+      [
+        -0.3536750376224518,
+        0.3621255159378052
+      ],
+      [
+        -0.35233959555625916,
+        0.3634610176086426
+      ],
+      [
+        -0.003823600010946393,
+        1.7924433946609497
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198346",
+    "title": "Measured active cavekoboldminemachine static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198346,
+    "size_xyz_local": [
+      7.029709815979004,
+      2.2911700010299683,
+      3.9068311601877213
+    ],
+    "bounds_local": [
+      [
+        -3.4423298835754395,
+        3.5873799324035645
+      ],
+      [
+        -1.1905100345611572,
+        1.100659966468811
+      ],
+      [
+        -0.02529110014438629,
+        3.881540060043335
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198422",
+    "title": "Measured active cavekoboldropecoil static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198422,
+    "size_xyz_local": [
+      1.2605212330818176,
+      1.1662114262580872,
+      0.10216310620307936
+    ],
+    "bounds_local": [
+      [
+        -0.5466424822807312,
+        0.7138787508010864
+      ],
+      [
+        -0.612675130367279,
+        0.5535362958908081
+      ],
+      [
+        -1.389329380470513e-16,
+        0.10216310620307922
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198636",
+    "title": "Measured active generalweaponrack01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198636,
+    "size_xyz_local": [
+      1.292672038078308,
+      1.057299256324768,
+      2.9085356295108795
+    ],
+    "bounds_local": [
+      [
+        -0.5983708500862122,
+        0.694301187992096
+      ],
+      [
+        -0.3484728932380676,
+        0.7088263630867004
+      ],
+      [
+        -0.12303343415260315,
+        2.7855021953582764
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198644",
+    "title": "Measured active humanaxe01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198644,
+    "size_xyz_local": [
+      0.47693899273872375,
+      0.15305669605731964,
+      1.8674259781837463
+    ],
+    "bounds_local": [
+      [
+        -0.15329700708389282,
+        0.32364198565483093
+      ],
+      [
+        -0.08049249649047852,
+        0.07256419956684113
+      ],
+      [
+        -1.086169958114624,
+        0.7812560200691223
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198645",
+    "title": "Measured active humanaxe02 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198645,
+    "size_xyz_local": [
+      0.15126720070838928,
+      0.8641160130500793,
+      1.6986459493637085
+    ],
+    "bounds_local": [
+      [
+        -0.07563360035419464,
+        0.07563360035419464
+      ],
+      [
+        -0.44153299927711487,
+        0.4225830137729645
+      ],
+      [
+        -0.377236008644104,
+        1.3214099407196045
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198650",
+    "title": "Measured active humanmace01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198650,
+    "size_xyz_local": [
+      0.7264279723167419,
+      0.2114740014076233,
+      0.20196549594402313
+    ],
+    "bounds_local": [
+      [
+        -0.35558098554611206,
+        0.3708469867706299
+      ],
+      [
+        -0.10573700070381165,
+        0.10573700070381165
+      ],
+      [
+        -0.0997224971652031,
+        0.10224299877882004
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198651",
+    "title": "Measured active humanmace02 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198651,
+    "size_xyz_local": [
+      1.3589390218257904,
+      0.33340100944042206,
+      0.28873400390148163
+    ],
+    "bounds_local": [
+      [
+        -0.36980000138282776,
+        0.9891390204429626
+      ],
+      [
+        -0.17020000517368317,
+        0.1632010042667389
+      ],
+      [
+        -0.10303500294685364,
+        0.185699000954628
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198652",
+    "title": "Measured active humanspear01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198652,
+    "size_xyz_local": [
+      2.6033198833465576,
+      0.1435040980577469,
+      0.32499200105667114
+    ],
+    "bounds_local": [
+      [
+        -1.3016599416732788,
+        1.3016599416732788
+      ],
+      [
+        -0.07175219804048538,
+        0.0717519000172615
+      ],
+      [
+        -0.16249600052833557,
+        0.16249600052833557
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198653",
+    "title": "Measured active humanspear02 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198653,
+    "size_xyz_local": [
+      2.750059962272644,
+      0.18485809862613678,
+      0.2723819985985756
+    ],
+    "bounds_local": [
+      [
+        -1.3368899822235107,
+        1.4131699800491333
+      ],
+      [
+        -0.09242919832468033,
+        0.09242890030145645
+      ],
+      [
+        -0.15675599873065948,
+        0.11562599986791611
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198660",
+    "title": "Measured active wallshield03 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198660,
+    "size_xyz_local": [
+      0.09539599983538771,
+      0.7288075387477875,
+      1.053861916065216
+    ],
+    "bounds_local": [
+      [
+        -1.7569915300441608e-08,
+        0.09539598226547241
+      ],
+      [
+        -0.36440375447273254,
+        0.36440378427505493
+      ],
+      [
+        -0.5269309878349304,
+        0.5269309282302856
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.198662",
+    "title": "Measured active wallsword01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 198662,
+    "size_xyz_local": [
+      0.3807118684053421,
+      0.06986329331994057,
+      1.4981619119644165
+    ],
+    "bounds_local": [
+      [
+        -0.19120380282402039,
+        0.18950806558132172
+      ],
+      [
+        -0.03493160754442215,
+        0.03493168577551842
+      ],
+      [
+        -1.047564148902893,
+        0.45059776306152344
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.199563",
+    "title": "Measured active barrel01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 199563,
+    "size_xyz_local": [
+      0.859152227640152,
+      0.9920635521411896,
+      0.9933193945325911
+    ],
+    "bounds_local": [
+      [
+        -0.43031901121139526,
+        0.4288332164287567
+      ],
+      [
+        -0.4678060710430145,
+        0.524257481098175
+      ],
+      [
+        -0.0012557529844343662,
+        0.9920636415481567
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.199634",
+    "title": "Measured active crate02 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 199634,
+    "size_xyz_local": [
+      0.8646329939365387,
+      1.5277778506278992,
+      0.5001942713279277
+    ],
+    "bounds_local": [
+      [
+        -0.4357098639011383,
+        0.4289231300354004
+      ],
+      [
+        -0.7637712955474854,
+        0.7640065550804138
+      ],
+      [
+        0.0031507413368672132,
+        0.5033450126647949
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.199876",
+    "title": "Measured active caveminecar01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 199876,
+    "size_xyz_local": [
+      2.0500000715255737,
+      1.5210304260253906,
+      1.493188951164484
+    ],
+    "bounds_local": [
+      [
+        -1.0237550735473633,
+        1.0262449979782104
+      ],
+      [
+        -0.766922652721405,
+        0.7541077733039856
+      ],
+      [
+        -0.014932248741388321,
+        1.4782567024230957
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.199883",
+    "title": "Measured active caveminepulley02 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 199883,
+    "size_xyz_local": [
+      0.45253290235996246,
+      1.1825302839279175,
+      2.9335530027747154
+    ],
+    "bounds_local": [
+      [
+        -0.22938524186611176,
+        0.2231476604938507
+      ],
+      [
+        -0.5505546927452087,
+        0.6319755911827087
+      ],
+      [
+        -2.848752975463867,
+        0.08480002731084824
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.199886",
+    "title": "Measured active caveminewheelbarrow01 static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 199886,
+    "size_xyz_local": [
+      2.8859626054763794,
+      1.5849693417549133,
+      1.2396054528653622
+    ],
+    "bounds_local": [
+      [
+        -1.7277629375457764,
+        1.158199667930603
+      ],
+      [
+        -0.7881148457527161,
+        0.7968544960021973
+      ],
+      [
+        -0.008782532066106796,
+        1.2308229207992554
+      ]
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.interior-bounds.199929",
+    "title": "Measured active blacksmith_smoke static envelope",
+    "summary": "Active source hall, forge or mine attachment family. Source Z up, no texture alpha or animation; empty bounds indicate particle-only presentation.",
+    "file_data_id": 199929,
+    "size_xyz_local": [],
+    "bounds_local": [],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-m2-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.interior-fixture-bounds"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high static mesh envelope; alpha/collision qualification",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.599405",
+    "title": "Legacy Blacksmith active placed attachment set",
+    "summary": "Selected sets [0]: 30 active of 30 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 106732,
+    "placement_id": 599405,
+    "active_count": 30,
+    "active_family_counts": {
+      "blacksmith_smoke.m2": 1,
+      "armorstandmailblue.m2": 2,
+      "armorstandmailcoifblue.m2": 1,
+      "barrel01.m2": 4,
+      "crate02.m2": 2,
+      "deadminecargonetboxes.m2": 1,
+      "deadminecargonethangshort.m2": 2,
+      "generalweaponrack01.m2": 2,
+      "humanaxe01.m2": 3,
+      "humanaxe02.m2": 2,
+      "humanmace02.m2": 1,
+      "humanmace01.m2": 1,
+      "humanspear02.m2": 2,
+      "humanspear01.m2": 1,
+      "wallshield03.m2": 2,
+      "wallsword01.m2": 3
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.599009",
+    "title": "Legacy Lumber Mill active placed attachment set",
+    "summary": "Selected sets [0]: 41 active of 41 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 106759,
+    "placement_id": 599009,
+    "active_count": 41,
+    "active_family_counts": {
+      "generalhanginglanternlong.m2": 2,
+      "deadminelumberpilelarge.m2": 9,
+      "barrel01.m2": 11,
+      "carvinghammer01.m2": 2,
+      "carvinghatchet01.m2": 2,
+      "stormwindcrate01.m2": 7,
+      "deadminelumberpilesmall.m2": 8
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.599002",
+    "title": "Legacy Stables active placed attachment set",
+    "summary": "Selected sets [0]: 2 active of 2 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 106779,
+    "placement_id": 599002,
+    "active_count": 2,
+    "active_family_counts": {
+      "torch.m2": 2
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.600053",
+    "title": "Legacy Defiler's Den active placed attachment set",
+    "summary": "Selected sets [0]: 6 active of 444 total variant attachments. Name set 3 is distinct.",
+    "file_data_id": 106787,
+    "placement_id": 600053,
+    "active_count": 6,
+    "active_family_counts": {
+      "generalhanginglantern01.m2": 2,
+      "innchandelier.m2": 4
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.599012",
+    "title": "Legacy Trollbane Hall active placed attachment set",
+    "summary": "Selected sets [0]: 6 active of 442 total variant attachments. Name set 1 is distinct.",
+    "file_data_id": 107973,
+    "placement_id": 599012,
+    "active_count": 6,
+    "active_family_counts": {
+      "generalhanginglantern01.m2": 2,
+      "innchandelier.m2": 4
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.603784",
+    "title": "Legacy perimeter tunnel active placed attachment set",
+    "summary": "Selected sets [0, 2]: 7 active of 75 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 110594,
+    "placement_id": 603784,
+    "active_count": 7,
+    "active_family_counts": {
+      "alteracshrub01.m2": 3,
+      "alteracshrub02.m2": 1,
+      "alteracshrub03.m2": 1,
+      "instanceportal_red.m2": 1,
+      "instanceportalcollision.m2": 1
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.603810",
+    "title": "Legacy perimeter tunnel active placed attachment set",
+    "summary": "Selected sets [0, 2]: 7 active of 75 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 110594,
+    "placement_id": 603810,
+    "active_count": 7,
+    "active_family_counts": {
+      "alteracshrub01.m2": 3,
+      "alteracshrub02.m2": 1,
+      "alteracshrub03.m2": 1,
+      "instanceportal_red.m2": 1,
+      "instanceportalcollision.m2": 1
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.599001",
+    "title": "Legacy Gold Mine active placed attachment set",
+    "summary": "Selected sets [0]: 34 active of 34 total variant attachments. Name set 5 is distinct.",
+    "file_data_id": 110761,
+    "placement_id": 599001,
+    "active_count": 34,
+    "active_family_counts": {
+      "westfallskeleton.m2": 4,
+      "generallantern03.m2": 7,
+      "westfallbarrel01.m2": 3,
+      "stormwindcrate01.m2": 4,
+      "shovel.m2": 4,
+      "pick.m2": 2,
+      "cavekoboldropecoil.m2": 1,
+      "generallantern02.m2": 1,
+      "caveminepulley02.m2": 2,
+      "cavekobolddredge.m2": 1,
+      "caveminecar01.m2": 2,
+      "gemminecar02.m2": 1,
+      "caveminewheelbarrow01.m2": 1,
+      "cavekoboldminemachine.m2": 1
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.599003",
+    "title": "Legacy outer stone bridge 02 active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 114547,
+    "placement_id": 599003,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.599007",
+    "title": "Legacy outer stone bridge 02 active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 114547,
+    "placement_id": 599007,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.604139",
+    "title": "Legacy Blacksmith bridge 03 active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 114549,
+    "placement_id": 604139,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.604140",
+    "title": "Legacy Blacksmith bridge 03 active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 114549,
+    "placement_id": 604140,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.615752",
+    "title": "Legacy Alliance fence active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 116294,
+    "placement_id": 615752,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.614541",
+    "title": "Legacy Horde fence active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 116296,
+    "placement_id": 614541,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.599406",
+    "title": "Legacy Farm active placed attachment set",
+    "summary": "Selected sets [0]: 5 active of 131 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 337761,
+    "placement_id": 599406,
+    "active_count": 5,
+    "active_family_counts": {
+      "barrel01.m2": 4,
+      "housesmoke.m2": 1
+    },
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.29312229",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 29312229,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31615787",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31615787,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31618742",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31618742,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31618743",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31618743,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31618744",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31618744,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31618745",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31618745,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31618746",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31618746,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31618747",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31618747,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31618748",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31618748,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.attachments.31618749",
+    "title": "Legacy WMO collision wall active placed attachment set",
+    "summary": "Selected sets [0]: 0 active of 0 total variant attachments. Name set 0 is distinct.",
+    "file_data_id": 1719969,
+    "placement_id": 31618749,
+    "active_count": 0,
+    "active_family_counts": {},
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-adt-reader",
+      "wowexport-adt-doodad-selection"
+    ],
+    "media_ids": [
+      "fidelity-data.active-attachments"
+    ],
+    "read": "fidelity-20261118.md#active-interiors-and-upper-spaces",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high selected static attachment data; live traversal unverified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.106732",
+    "title": "Legacy Blacksmith visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 106732,
+    "visible_size_xyz_metres": [
+      40.004815127563475,
+      34.12575217666626,
+      27.286929639816282
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.106759",
+    "title": "Legacy Lumber Mill visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 106759,
+    "visible_size_xyz_metres": [
+      43.845287976837156,
+      40.2012298828125,
+      29.56234002456665
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.106779",
+    "title": "Legacy Stables visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 106779,
+    "visible_size_xyz_metres": [
+      21.60616025390625,
+      19.847362376403808,
+      10.931962812423706
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.106787",
+    "title": "Legacy Defiler's Den visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 106787,
+    "visible_size_xyz_metres": [
+      51.3834650642395,
+      50.62038751373291,
+      55.6615409992218
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.107973",
+    "title": "Legacy Trollbane Hall visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 107973,
+    "visible_size_xyz_metres": [
+      51.3834650642395,
+      51.97911271820068,
+      55.6615409992218
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.110594",
+    "title": "Legacy perimeter tunnel visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 110594,
+    "visible_size_xyz_metres": [
+      213.2812239944458,
+      72.42959351348877,
+      25.585878673553466
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.110761",
+    "title": "Legacy Gold Mine visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 110761,
+    "visible_size_xyz_metres": [
+      97.0214314086914,
+      58.438417868041995,
+      25.19541021080017
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.114547",
+    "title": "Legacy outer stone bridge 02 visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 114547,
+    "visible_size_xyz_metres": [
+      16.08191895904541,
+      36.36435070953369,
+      8.103097002124786
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.114549",
+    "title": "Legacy Blacksmith bridge 03 visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 114549,
+    "visible_size_xyz_metres": [
+      16.08191895904541,
+      35.894516596984865,
+      6.325375316047668
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.116294",
+    "title": "Legacy Alliance fence visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 116294,
+    "visible_size_xyz_metres": [
+      98.99109286880493,
+      96.69198349456786,
+      9.010765726947785
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.116296",
+    "title": "Legacy Horde fence visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 116296,
+    "visible_size_xyz_metres": [
+      66.59997085876465,
+      102.73765400848389,
+      11.260022384691238
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.337761",
+    "title": "Legacy Farm visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 337761,
+    "visible_size_xyz_metres": [
+      17.258219542694093,
+      16.475720793914796,
+      15.432025488281285
+    ],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.visible-bounds.1719969",
+    "title": "Legacy WMO collision wall visible triangle envelope",
+    "summary": "Original WMO visible triangle-referenced vertices, excluding material-255 helper faces. Source X/Y horizontal and Z up, 0.9144 m conversion before instance scale; not collision or a walkable-room proof.",
+    "file_data_id": 1719969,
+    "visible_size_xyz_metres": [],
+    "source_ids": [
+      "tbc-anniversary-client-69546",
+      "wowexport-wmo-reader"
+    ],
+    "media_ids": [
+      "fidelity-data.visible-wmo-bounds"
+    ],
+    "read": "fidelity-20261118.md#exterior-dimensions",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "high visible static envelope; alpha and original collision qualified",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity.measured-outer-terrain",
+    "title": "Native perimeter and dry-pool collar source-height residuals",
+    "summary": "Outer 3 m authoring-chart survey reduced 32 perimeter-probe RMSE from 7.2105 to 1.0382 m, maximum 23.0768 to 3.2728 m; 48 dry-collar RMSE 23.2853 to 1.1602 m, maximum 65.8951 to 3.7460 m. Exact water beds, inner route grades and foundations retain their own priority.",
+    "source_ids": [
+      "tbc-anniversary-client-69546"
+    ],
+    "media_ids": [
+      "fidelity-data.native-perimeter-fit",
+      "fidelity-data.terrain-source-probes",
+      "fidelity-data.native-terrain-residuals"
+    ],
+    "read": "fidelity-20261118.md#measured-terrain-pass",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "build": "2.5.6.69546",
+    "confidence": "measured original static height samples through the declared native horizontal fit",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "cinderlock",
+  "dependencies": [
+    "core"
+  ],
+  "replace": false,
+  "sessions": [
+    {
+      "id": "cinderlock:works",
+      "name": "Cinderlock Works",
+      "description": "Escort ore carts, switch the points and claim four terminals in a deep mine.",
+      "native_rules": "cinderlock",
+      "scenario": "cinderlock:works",
+      "order": 40,
+      "rules": "cinderlock:works"
+    }
+  ],
+  "files": [
+    "teams.json",
+    "visuals.json",
+    "details.json",
+    "rock_0.json"
+  ]
+}

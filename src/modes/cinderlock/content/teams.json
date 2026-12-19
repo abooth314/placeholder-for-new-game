@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "factions": [
+    {"id":"cinderlock:verdigris","name":"Verdigris Union","short":"Verdigris","color":[0.24,0.53,0.95]},
+    {"id":"cinderlock:ochre","name":"Ochre Foundry","short":"Ochre","color":[0.91,0.22,0.17]}
+  ],
+  "scenarios": [
+    {"id":"cinderlock:works","factions":["cinderlock:verdigris","cinderlock:ochre"],
+     "starting_per_faction":0,"relations":[[1,-1],[-1,1]]}
+  ]
+}

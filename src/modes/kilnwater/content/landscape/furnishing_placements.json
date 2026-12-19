@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/kilnwater/furnishing_placements.inc",
+  "source_bytes": 85435,
+  "source_sha256": "c685b345a88f9268ca06e911a517b4f58d7720e943a358cee603af18abd7d43e",
+  "attachment_bytes": 80867,
+  "attachment_sha256": "ec3d4622dabbee8c5d15c69d69a937cb8345c4280922d1f003feaf9244abd513",
+  "tables": [
+    {
+      "id": "kilnwater/furnishing_placements/furniture",
+      "element": "Furnishing",
+      "rows": 1048,
+      "scalar": 0,
+      "payload_bytes": 80806,
+      "payload_sha256": "d586a69d24e616910e3a6eca1e354ce148b228fe3b638e3745cc19ccbe8e4bad"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Active selected sets. Recipe primitives are independently authored."
+    }
+  ]
+}

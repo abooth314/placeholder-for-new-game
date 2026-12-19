@@ -1,0 +1,22 @@
+{
+  "visuals": 128,
+  "architecture_families": 40,
+  "prop_families": 68,
+  "measured_plant_variants": 20,
+  "prop_visuals": 88,
+  "parts": 6974,
+  "maximum_parts": 613,
+  "source_vertices_used": 0,
+  "source_pixels_used": 0,
+  "source_audio_used": 0,
+  "payload_scope": "No original model mesh vertices, texture pixels or audio samples. Numeric terrain heights and placement measurements are retained separately.",
+  "structures": 286,
+  "terrain_props": 17590,
+  "selected_furnishings": 1048,
+  "source_particle_emitters_excluded": 3,
+  "unused_base_recipes_omitted": [
+    "autumn_pine_0",
+    "autumn_pine_3",
+    "silver_pine"
+  ]
+}

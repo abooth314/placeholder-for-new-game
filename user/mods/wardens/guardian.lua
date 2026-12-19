@@ -1,4 +1,4 @@
--- Shared policy with an authored Vanguard exception, not a C++ identity branch.
+-- The unit recipe's ignore_injured flag selects flanking.
 return function(self)
     if self.ignore_injured then
         native.flank()

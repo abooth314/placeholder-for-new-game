@@ -1,0 +1,1968 @@
+{
+  "schema": 1,
+  "mode": "coppermere",
+  "scope": "Source and runtime removal inventory. Reference IDs identify comparison evidence, including later corroboration. Inherited fields on grouped records apply to each listed asset.",
+  "provenance_classes": {
+    "external-reference-only": {
+      "rights": "Third-party images, footage, game data, models and recordings remain reference material. Redistribution permission is not documented here. Owner review is required for publication of the archive or its extracts."
+    },
+    "project-authored-recreation": {
+      "rights": "Project-authored code and procedural recipes patterned after World of Warcraft. No public license or permission for the reference resemblance is recorded here. Owner review is required before distribution."
+    },
+    "reusable-project-content": {
+      "rights": "Project-authored generic recipes or infrastructure. No public project license is assigned by this inventory. Review mode-specific bindings and labels before distribution."
+    }
+  },
+  "reference_index": [
+    "docs/arathi-basin/sources.json",
+    "docs/arathi-basin/media.json",
+    "docs/arathi-basin/layout.json",
+    "docs/arathi-basin/survey.json",
+    "docs/arathi-basin/survey-assets.json",
+    "docs/arathi-basin/presentation.json",
+    "docs/arathi-basin/scoring.json",
+    "docs/arathi-basin/models.json",
+    "docs/arathi-basin/fidelity.json",
+    "docs/arathi-basin/local-detail.json"
+  ],
+  "visual_groups": [
+    {
+      "id": "visuals.camps",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/camps.json"
+      ],
+      "composition": "Native multipart structures with local-metre geometry, walls, stairs, portals and furnished rooms.",
+      "reference_ids": [
+        "site.trollbane-hall",
+        "site.defilers-den",
+        "fidelity-data.visible-wmo-bounds",
+        "fidelity-data.native-exterior-fit",
+        "local-detail.compact-roof-details",
+        "local-data.building-detail-fit"
+      ],
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/landform.cpp"
+      ],
+      "removal": "Remove or replace the listed visuals by ID in src/modes/coppermere/content/camps.json and update the named mode consumers together. Keep placements, solids and walk supports aligned when replacing a structure.",
+      "assets": [
+        {
+          "id": "coppermere:watch_hall",
+          "composition": "Stone and timber hall with raised entry, tower, interior platforms and room openings.",
+          "reference_ids": [
+            "structure.trollbane-hall-main",
+            "legacy-wmo.107973",
+            "frame.trollbane-hall-front",
+            "frame.trollbane-hall-interior"
+          ]
+        },
+        {
+          "id": "coppermere:company_den",
+          "composition": "Starting hall with stone entry, roof and furnished rooms.",
+          "reference_ids": [
+            "structure.defilers-compound",
+            "legacy-wmo.106787",
+            "frame.defilers-den-front"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visuals.worksites",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/worksites.json"
+      ],
+      "composition": "Multipart local-metre site structures with usable supports and openings.",
+      "reference_ids": [
+        "fidelity-data.visible-wmo-bounds",
+        "fidelity-data.native-exterior-fit",
+        "local-detail.compact-roof-details",
+        "local-data.building-detail-fit"
+      ],
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/landform.cpp"
+      ],
+      "removal": "Remove or replace the listed visuals by ID in src/modes/coppermere/content/worksites.json and update the named mode consumers together. Keep placements, solids and walk supports aligned when replacing a structure.",
+      "assets": [
+        {
+          "id": "coppermere:stable",
+          "composition": "Stable barn, stalls and sheltered doorway.",
+          "reference_ids": [
+            "structure.stables-house",
+            "structure.stables-paddock",
+            "legacy-wmo.106779",
+            "frame.stables-doorway"
+          ]
+        },
+        {
+          "id": "coppermere:forge",
+          "composition": "Island smithy with open working space, fire and interior.",
+          "reference_ids": [
+            "structure.blacksmith-forge",
+            "legacy-wmo.106732",
+            "frame.blacksmith-forge-interior",
+            "frame.blacksmith-forge-reverse"
+          ]
+        },
+        {
+          "id": "coppermere:farmhouse",
+          "composition": "Farm cottage with roof, timberwork and entry.",
+          "reference_ids": [
+            "structure.farm-house",
+            "legacy-wmo.337761",
+            "frame.farm-roofs-and-fields"
+          ]
+        },
+        {
+          "id": "coppermere:mill",
+          "composition": "Timber saw house with graded deck and interior work area.",
+          "reference_ids": [
+            "structure.lumber-sawhouse",
+            "legacy-wmo.106759",
+            "frame.lumber-mill-interior",
+            "frame.lumber-mill-saw"
+          ]
+        },
+        {
+          "id": "coppermere:mine_portal",
+          "composition": "Timbered headworks and walkable entrance ramp.",
+          "reference_ids": [
+            "structure.mine-portal",
+            "legacy-wmo.110761",
+            "frame.gold-mine-headworks"
+          ]
+        },
+        {
+          "id": "coppermere:mine_chamber",
+          "composition": "Entrance descent gallery with lights, rock and timber braces.",
+          "reference_ids": [
+            "structure.mine-interior",
+            "legacy-wmo.110761"
+          ]
+        },
+        {
+          "id": "coppermere:mine_elbow",
+          "composition": "Underground turn with structural supports.",
+          "reference_ids": [
+            "structure.mine-interior",
+            "legacy-wmo.110761"
+          ]
+        },
+        {
+          "id": "coppermere:mine_passage",
+          "composition": "Braced deep passage below the hillside.",
+          "reference_ids": [
+            "structure.mine-interior",
+            "legacy-wmo.110761"
+          ]
+        },
+        {
+          "id": "coppermere:mine_rear",
+          "composition": "Rear chamber beneath the ridge.",
+          "reference_ids": [
+            "structure.mine-interior",
+            "legacy-wmo.110761"
+          ]
+        },
+        {
+          "id": "coppermere:farm_silo",
+          "composition": "Standalone grain tower.",
+          "reference_ids": [
+            "structure.farm-silo",
+            "frame.farm-backyard"
+          ]
+        },
+        {
+          "id": "coppermere:farm_windpump",
+          "composition": "Wind-driven farm landmark.",
+          "reference_ids": [
+            "structure.farm-windmill",
+            "frame.farm-roofs-and-fields"
+          ]
+        },
+        {
+          "id": "coppermere:mill_hoist",
+          "composition": "Timber hoist beside the saw house.",
+          "reference_ids": [
+            "structure.lumber-hoist",
+            "frame.lumber-mill-log-hoist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visuals.crossings",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/landmarks.json"
+      ],
+      "composition": "Stone arch recipes with explicit deck support and separate landing grades.",
+      "reference_ids": [
+        "structure.bridges",
+        "legacy-crossing.599003",
+        "legacy-crossing.599007",
+        "legacy-crossing.604139",
+        "legacy-crossing.604140",
+        "fidelity-data.visible-wmo-bounds",
+        "fidelity-data.native-exterior-fit"
+      ],
+      "consumers": [
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/hud.cpp"
+      ],
+      "removal": "Remove or replace the listed visuals by ID in src/modes/coppermere/content/landmarks.json and update the named mode consumers together. Keep placements, solids and walk supports aligned when replacing a structure.",
+      "assets": [
+        {
+          "id": "coppermere:bridge",
+          "composition": "Outer bridge masonry and arch deck at the Stable and Farm crossings. Short procedural stone approach aprons with native walk support meet the restored banks without raising the surveyed submerged bed. These fitted approach details are a native adaptation.",
+          "reference_ids": [
+            "legacy-wmo.114547",
+            "frame.west-bridge",
+            "frame.east-bridge-waterfall"
+          ]
+        },
+        {
+          "id": "coppermere:island_bridge",
+          "composition": "Lower island approach bridge at both Blacksmith crossings.",
+          "reference_ids": [
+            "legacy-wmo.114549",
+            "route.north-blacksmith",
+            "route.south-blacksmith"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visuals.gates",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/landmarks.json"
+      ],
+      "composition": "Camp entry and perimeter components placed from tangent-frame offsets.",
+      "reference_ids": [
+        "structure.alliance-gate",
+        "structure.horde-gate",
+        "legacy-wmo.116294",
+        "legacy-wmo.116296",
+        "frame.trollbane-gate",
+        "frame.defilers-den-gate"
+      ],
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/match.cpp"
+      ],
+      "removal": "Remove or replace the listed visuals by ID in src/modes/coppermere/content/landmarks.json and update the named mode consumers together. Keep placements, solids and walk supports aligned when replacing a structure.",
+      "assets": [
+        {
+          "id": "coppermere:gate",
+          "composition": "Camp gate structure."
+        },
+        {
+          "id": "coppermere:gate_leaf",
+          "composition": "Gate leaf moved when preparation ends."
+        },
+        {
+          "id": "coppermere:camp_rail",
+          "composition": "Modular iron rail."
+        },
+        {
+          "id": "coppermere:company_rail",
+          "composition": "Company-side perimeter variant."
+        },
+        {
+          "id": "coppermere:gatepost",
+          "composition": "Gate-side post."
+        },
+        {
+          "id": "coppermere:camp_lamp",
+          "composition": "Camp light fixture."
+        }
+      ]
+    },
+    {
+      "id": "visuals.objectives",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/landmarks.json",
+        "tools/battlegrounds/author_powerups.py"
+      ],
+      "composition": "Tintable flag and beacon recipes, graveyard fittings and rotating pickup meshes.",
+      "reference_ids": [
+        "structure.banners",
+        "structure.graveyards",
+        "structure.pickup"
+      ],
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/match.cpp",
+        "src/modes/coppermere/hud.cpp"
+      ],
+      "removal": "Remove or replace the listed visuals by ID in src/modes/coppermere/content/landmarks.json and update the named mode consumers together. Keep placements, solids and walk supports aligned when replacing a structure.",
+      "assets": [
+        {
+          "id": "coppermere:banner",
+          "composition": "Faction-color banner."
+        },
+        {
+          "id": "coppermere:contested",
+          "composition": "Contested-state flag."
+        },
+        {
+          "id": "coppermere:banner_beacon",
+          "composition": "Translucent team beacon."
+        },
+        {
+          "id": "coppermere:yard_lantern",
+          "composition": "Graveyard light fixture."
+        },
+        {
+          "id": "coppermere:grave_curb",
+          "composition": "Short graveyard boundary segment."
+        },
+        {
+          "id": "coppermere:grave_marker",
+          "composition": "Graveyard monument."
+        },
+        {
+          "id": "coppermere:swiftness",
+          "composition": "Winged boots, halo and motes.",
+          "copyright_sensitive": true,
+          "authoring_source": "tools/battlegrounds/author_powerups.py",
+          "qualification": "Shared editable recipe with Gulch; source game pickup geometry is not imported."
+        },
+        {
+          "id": "coppermere:renewal",
+          "composition": "Green orb, leaves and healing glyph.",
+          "copyright_sensitive": true,
+          "authoring_source": "tools/battlegrounds/author_powerups.py",
+          "qualification": "Shared editable recipe with Gulch; source game pickup geometry is not imported."
+        },
+        {
+          "id": "coppermere:fury",
+          "composition": "Red armored fist, halo and motes.",
+          "copyright_sensitive": true,
+          "authoring_source": "tools/battlegrounds/author_powerups.py",
+          "qualification": "Shared editable recipe with Gulch; source game pickup geometry is not imported."
+        }
+      ]
+    },
+    {
+      "id": "visuals.workyard-dressing",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/modes/coppermere/content/landmarks.json"
+      ],
+      "composition": "Generic procedural props composed and placed to form the yards, mine bench and crop field.",
+      "reference_ids": [
+        "structure.stables-paddock",
+        "structure.blacksmith-yard",
+        "structure.mine-yard",
+        "structure.farm-field",
+        "structure.lumber-hoist",
+        "frame.farm-crop-rows"
+      ],
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/landform.cpp"
+      ],
+      "removal": "Remove or replace the listed visuals by ID in src/modes/coppermere/content/landmarks.json and update the named mode consumers together. Keep placements, solids and walk supports aligned when replacing a structure.",
+      "assets": [
+        {
+          "id": "coppermere:mine_cart",
+          "composition": "Loaded ore cart."
+        },
+        {
+          "id": "coppermere:empty_mine_cart",
+          "composition": "Empty ore cart."
+        },
+        {
+          "id": "coppermere:barrel",
+          "composition": "Stave container."
+        },
+        {
+          "id": "coppermere:bucket",
+          "composition": "Open pail."
+        },
+        {
+          "id": "coppermere:crate",
+          "composition": "Timber storage box."
+        },
+        {
+          "id": "coppermere:trough",
+          "composition": "Livestock trough."
+        },
+        {
+          "id": "coppermere:hayrick",
+          "composition": "Hay mound."
+        },
+        {
+          "id": "coppermere:stump",
+          "composition": "Cut tree base."
+        },
+        {
+          "id": "coppermere:pit_hoist",
+          "composition": "Mine-yard hoist."
+        },
+        {
+          "id": "coppermere:pumpkin",
+          "composition": "Cultivated gourd."
+        },
+        {
+          "id": "coppermere:farm_fence",
+          "composition": "Field fence segment."
+        },
+        {
+          "id": "coppermere:hay",
+          "composition": "Hay prop."
+        },
+        {
+          "id": "coppermere:log_stack",
+          "composition": "Cut timber."
+        },
+        {
+          "id": "coppermere:ore",
+          "composition": "Mineral cluster."
+        },
+        {
+          "id": "coppermere:crop",
+          "composition": "Planted row component."
+        }
+      ]
+    },
+    {
+      "id": "visuals.landscape-dressing",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/modes/coppermere/content/landmarks.json"
+      ],
+      "composition": "Faceted stone, procedural tree crowns, verge tufts and shore reeds. Locations and densities are authored by the mode.",
+      "reference_ids": [
+        "site.basin",
+        "structure.boundary",
+        "structure.waterfalls"
+      ],
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/landform.cpp"
+      ],
+      "removal": "Remove or replace the listed visuals by ID in src/modes/coppermere/content/landmarks.json and update the named mode consumers together. Keep placements, solids and walk supports aligned when replacing a structure.",
+      "assets": [
+        {
+          "id": "coppermere:rock",
+          "composition": "Boulder."
+        },
+        {
+          "id": "coppermere:cliff_rock",
+          "composition": "Cliff rock profile."
+        },
+        {
+          "id": "coppermere:field_grass",
+          "composition": "Grass tuft."
+        },
+        {
+          "id": "coppermere:meadow_oak",
+          "composition": "Meadow canopy and trunk."
+        },
+        {
+          "id": "coppermere:slope_oak",
+          "composition": "Slope variant."
+        },
+        {
+          "id": "coppermere:bank_alder",
+          "composition": "Shore tree."
+        },
+        {
+          "id": "coppermere:camp_snag",
+          "composition": "Bare wood snag."
+        },
+        {
+          "id": "coppermere:thorn",
+          "composition": "Thorny shrub."
+        },
+        {
+          "id": "coppermere:reeds",
+          "composition": "Water-edge plants."
+        }
+      ]
+    },
+    {
+      "id": "visuals.details",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/details.json"
+      ],
+      "composition": "Editable multipart recipes for ruined stone boundaries, varied graves, workyard equipment, sheds and rear tunnel facades. The older generic cascade recipe remains available in the pack. Geometry uses project-authored procedural primitives.",
+      "reference_ids": [
+        "structure.graveyards",
+        "structure.waterfalls"
+      ],
+      "consumers": [
+        "src/modes/coppermere/details.cpp",
+        "src/modes/coppermere/detail_placements.inc",
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/content/pack.json",
+        "src/modes/coppermere/detail_landform.cpp"
+      ],
+      "removal": "Remove these recipes and details.json from the mode pack, remove matching place_details bindings and placement records, then remove corresponding tunnel cuts, graveyard terraces and aprons. Review the retained generic cascade recipe separately. Keep physical supports and colliders aligned with replacements.",
+      "assets": [
+        {
+          "id": "coppermere:stone_wall",
+          "composition": "stone wall generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.189580"
+          ]
+        },
+        {
+          "id": "coppermere:wall_end",
+          "composition": "wall end generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.189477"
+          ]
+        },
+        {
+          "id": "coppermere:headstone_round",
+          "composition": "headstone round generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.189530",
+            "legacy-asset.190634"
+          ]
+        },
+        {
+          "id": "coppermere:headstone_slab",
+          "composition": "headstone slab generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.189534",
+            "legacy-asset.190633",
+            "legacy-asset.190636"
+          ]
+        },
+        {
+          "id": "coppermere:headstone_cross",
+          "composition": "headstone cross generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.190635"
+          ]
+        },
+        {
+          "id": "coppermere:dirt_mound",
+          "composition": "dirt mound generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.189528"
+          ]
+        },
+        {
+          "id": "coppermere:wagon",
+          "composition": "wagon generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.190599",
+            "legacy-asset.190657"
+          ]
+        },
+        {
+          "id": "coppermere:broken_cart",
+          "composition": "broken cart generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.190536",
+            "legacy-asset.190620"
+          ]
+        },
+        {
+          "id": "coppermere:water_wagon",
+          "composition": "water wagon generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.197394"
+          ]
+        },
+        {
+          "id": "coppermere:well",
+          "composition": "well generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.200252"
+          ]
+        },
+        {
+          "id": "coppermere:scarecrow",
+          "composition": "scarecrow generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.190629"
+          ]
+        },
+        {
+          "id": "coppermere:outhouse",
+          "composition": "outhouse generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.190617"
+          ]
+        },
+        {
+          "id": "coppermere:fallen_log",
+          "composition": "fallen log generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.198389",
+            "legacy-asset.202633",
+            "legacy-asset.202634",
+            "legacy-asset.202635"
+          ]
+        },
+        {
+          "id": "coppermere:workbench",
+          "composition": "workbench generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.198331",
+            "legacy-asset.198332",
+            "legacy-asset.198333"
+          ]
+        },
+        {
+          "id": "coppermere:wheelbarrow",
+          "composition": "wheelbarrow generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.199886"
+          ]
+        },
+        {
+          "id": "coppermere:tunnel_portal",
+          "composition": "tunnel portal generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.110594",
+            "legacy-wmo.110594"
+          ]
+        },
+        {
+          "id": "coppermere:fence_post",
+          "composition": "fence post generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.190660",
+            "legacy-asset.190661"
+          ]
+        },
+        {
+          "id": "coppermere:field_shed",
+          "composition": "field shed generated from local physical primitive parts.",
+          "reference_ids": [
+            "legacy-asset.198459"
+          ]
+        },
+        {
+          "id": "coppermere:cascade",
+          "composition": "Retained generic translucent cascade recipe. Current fitted waterfall placements use the separately inventoried fall_* recipes.",
+          "reference_ids": [
+            "boundary.water",
+            "legacy-asset.189959",
+            "legacy-asset.190361",
+            "structure.waterfalls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visuals.surveyed-waterfalls",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/waterfalls.json",
+        "src/modes/coppermere/content/waterfalls-east.json",
+        "src/modes/coppermere/waterfall_placements.inc"
+      ],
+      "reference_ids": [
+        "boundary.water",
+        "structure.waterfalls",
+        "legacy-asset.189959",
+        "legacy-asset.190361",
+        "survey-data.liquid-layers"
+      ],
+      "composition": "Sixteen project-authored procedural ribbon and foam recipes are fitted in native tangent frames between exposed boundaries of measured source pools from offline client build 2.5.6.69546. Their piecewise profiles follow the source benches and cliffs, with positive-depth lower endpoints and 83 short spill curtains along connected upper mask edges. Flow connections, widths and sheet style are inferred. The recipes use native primitives and a procedural waterfall finish.",
+      "consumers": [
+        "src/modes/coppermere/details.cpp",
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/content/pack.json",
+        "src/view/renderer.cpp"
+      ],
+      "removal": "Remove waterfalls.json and waterfalls-east.json from content/pack.json, remove waterfall_placements.inc and cascades references from details.cpp and landform.hpp, and remove each fall_* visual by ID. Review the retained generic cascade recipe in details.json separately. Measured pool data is independently inventoried under terrain.measured-water-survey.",
+      "assets": [
+        {
+          "id": "coppermere:fall_17_15",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 17 to 15 in an endpoint-fitted native tangent frame.",
+          "upper_body": 17,
+          "lower_body": 15
+        },
+        {
+          "id": "coppermere:fall_15_14",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 15 to 14 in an endpoint-fitted native tangent frame.",
+          "upper_body": 15,
+          "lower_body": 14
+        },
+        {
+          "id": "coppermere:fall_14_10",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 14 to 10 in an endpoint-fitted native tangent frame.",
+          "upper_body": 14,
+          "lower_body": 10
+        },
+        {
+          "id": "coppermere:fall_10_08",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 10 to 8 in an endpoint-fitted native tangent frame.",
+          "upper_body": 10,
+          "lower_body": 8
+        },
+        {
+          "id": "coppermere:fall_08_07",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 8 to 7 in an endpoint-fitted native tangent frame.",
+          "upper_body": 8,
+          "lower_body": 7
+        },
+        {
+          "id": "coppermere:fall_07_05",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 7 to 5 in an endpoint-fitted native tangent frame.",
+          "upper_body": 7,
+          "lower_body": 5
+        },
+        {
+          "id": "coppermere:fall_05_03",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 5 to 3 in an endpoint-fitted native tangent frame.",
+          "upper_body": 5,
+          "lower_body": 3
+        },
+        {
+          "id": "coppermere:fall_18_16",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 18 to 16 in an endpoint-fitted native tangent frame.",
+          "upper_body": 18,
+          "lower_body": 16
+        },
+        {
+          "id": "coppermere:fall_16_13",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 16 to 13 in an endpoint-fitted native tangent frame.",
+          "upper_body": 16,
+          "lower_body": 13
+        },
+        {
+          "id": "coppermere:fall_13_12",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 13 to 12 in an endpoint-fitted native tangent frame.",
+          "upper_body": 13,
+          "lower_body": 12
+        },
+        {
+          "id": "coppermere:fall_12_11",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 12 to 11 in an endpoint-fitted native tangent frame.",
+          "upper_body": 12,
+          "lower_body": 11
+        },
+        {
+          "id": "coppermere:fall_11_09",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 11 to 9 in an endpoint-fitted native tangent frame.",
+          "upper_body": 11,
+          "lower_body": 9
+        },
+        {
+          "id": "coppermere:fall_09_06",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 9 to 6 in an endpoint-fitted native tangent frame.",
+          "upper_body": 9,
+          "lower_body": 6
+        },
+        {
+          "id": "coppermere:fall_06_03",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 6 to 3 in an endpoint-fitted native tangent frame.",
+          "upper_body": 6,
+          "lower_body": 3
+        },
+        {
+          "id": "coppermere:fall_06_02",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 6 to 2 in an endpoint-fitted native tangent frame.",
+          "upper_body": 6,
+          "lower_body": 2
+        },
+        {
+          "id": "coppermere:fall_02_01",
+          "composition": "Procedural translucent ribbons and lower foam connecting survey body 2 to 1 in an endpoint-fitted native tangent frame.",
+          "upper_body": 2,
+          "lower_body": 1
+        }
+      ]
+    },
+    {
+      "id": "visuals.surveyed-scenery",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/fidelity.json"
+      ],
+      "composition": "Editable branch, canopy, leaf, tool and farm-equipment primitives. Source static dimensions and origin records guide new procedural shapes; no finished mesh, material or image is loaded.",
+      "reference_ids": [
+        "fidelity-data.additional-fixture-bounds",
+        "survey-data.assets"
+      ],
+      "consumers": [
+        "src/modes/coppermere/fidelity.cpp",
+        "src/modes/coppermere/fidelity_placements.inc",
+        "tools/coppermere/author_fidelity.py"
+      ],
+      "removal": "Remove or replace these recipe IDs with their placement bindings and authoring script together; remove fidelity.json from the pack. Preserve shared World, geometry, swimming and scenery APIs.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "assets": [
+        {
+          "id": "coppermere:survey_oak_tall",
+          "reference_ids": [
+            "fidelity.bounds.203689",
+            "fidelity.bounds.203690"
+          ],
+          "composition": "Project-authored procedural survey oak tall"
+        },
+        {
+          "id": "coppermere:survey_oak_broad",
+          "reference_ids": [
+            "fidelity.bounds.203688",
+            "fidelity.bounds.203692"
+          ],
+          "composition": "Project-authored procedural survey oak broad"
+        },
+        {
+          "id": "coppermere:survey_oak_small",
+          "reference_ids": [
+            "fidelity.bounds.203691"
+          ],
+          "composition": "Project-authored procedural survey oak small"
+        },
+        {
+          "id": "coppermere:highland_shrub",
+          "reference_ids": [
+            "fidelity.bounds.203296",
+            "fidelity.bounds.203297",
+            "fidelity.bounds.203302",
+            "fidelity.bounds.203595",
+            "fidelity.bounds.203596",
+            "fidelity.bounds.203597",
+            "fidelity.bounds.203643",
+            "fidelity.bounds.203646",
+            "fidelity.bounds.203652"
+          ],
+          "composition": "Project-authored procedural highland shrub"
+        },
+        {
+          "id": "coppermere:highland_fern",
+          "reference_ids": [
+            "fidelity.bounds.201930"
+          ],
+          "composition": "Project-authored procedural highland fern"
+        },
+        {
+          "id": "coppermere:waterweed",
+          "reference_ids": [
+            "fidelity.bounds.2198499",
+            "fidelity.bounds.2198548",
+            "fidelity.bounds.189772"
+          ],
+          "composition": "Project-authored procedural waterweed"
+        },
+        {
+          "id": "coppermere:tool_cache",
+          "reference_ids": [
+            "fidelity.bounds.197617",
+            "fidelity.bounds.197621"
+          ],
+          "composition": "Project-authored procedural tool cache"
+        },
+        {
+          "id": "coppermere:field_plow",
+          "reference_ids": [
+            "fidelity.bounds.190619"
+          ],
+          "composition": "Project-authored procedural field plow"
+        }
+      ]
+    },
+    {
+      "id": "visuals.active-interior-fixtures",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/interior_fixtures.json"
+      ],
+      "composition": "Editable primitive armor and weapon displays, work tools, lamps, pulley gear, rope, cargo and old bones. Active source attachment identities guide the recreation; placement is fitted to the existing compact native room plans.",
+      "reference_ids": [
+        "fidelity-data.active-attachments",
+        "fidelity-data.interior-fixture-bounds"
+      ],
+      "consumers": [
+        "src/modes/coppermere/fidelity.cpp",
+        "src/modes/coppermere/interior_placements.inc",
+        "tools/coppermere/author_interiors.py"
+      ],
+      "removal": "Remove or replace recipe IDs and their active-room placement bindings together; remove interior_fixtures.json from the Coppermere pack. Preserve generic native structures, lights, simulation and swimming.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "assets": [
+        {
+          "id": "coppermere:armour_stand",
+          "reference_ids": [
+            "fidelity.interior-bounds.197911",
+            "fidelity.interior-bounds.197912"
+          ],
+          "composition": "Project-authored procedural armour stand"
+        },
+        {
+          "id": "coppermere:weapon_rack",
+          "reference_ids": [
+            "fidelity.interior-bounds.198636"
+          ],
+          "composition": "Project-authored procedural weapon rack"
+        },
+        {
+          "id": "coppermere:wall_weapon",
+          "reference_ids": [
+            "fidelity.interior-bounds.189834",
+            "fidelity.interior-bounds.189854",
+            "fidelity.interior-bounds.198644",
+            "fidelity.interior-bounds.198645",
+            "fidelity.interior-bounds.198650",
+            "fidelity.interior-bounds.198651",
+            "fidelity.interior-bounds.198652",
+            "fidelity.interior-bounds.198653",
+            "fidelity.interior-bounds.198662"
+          ],
+          "composition": "Project-authored procedural wall weapon"
+        },
+        {
+          "id": "coppermere:wall_shield",
+          "reference_ids": [
+            "fidelity.interior-bounds.198660"
+          ],
+          "composition": "Project-authored procedural wall shield"
+        },
+        {
+          "id": "coppermere:mine_lantern",
+          "reference_ids": [
+            "fidelity.interior-bounds.198328",
+            "fidelity.interior-bounds.198329"
+          ],
+          "composition": "Project-authored procedural mine lantern"
+        },
+        {
+          "id": "coppermere:mine_pulley",
+          "reference_ids": [
+            "fidelity.interior-bounds.199883",
+            "fidelity.interior-bounds.198189",
+            "fidelity.interior-bounds.198346"
+          ],
+          "composition": "Project-authored procedural mine pulley"
+        },
+        {
+          "id": "coppermere:rope_coil",
+          "reference_ids": [
+            "fidelity.interior-bounds.198422"
+          ],
+          "composition": "Project-authored procedural rope coil"
+        },
+        {
+          "id": "coppermere:cargo_sling",
+          "reference_ids": [
+            "fidelity.interior-bounds.198086",
+            "fidelity.interior-bounds.198090"
+          ],
+          "composition": "Project-authored procedural cargo sling"
+        },
+        {
+          "id": "coppermere:old_bones",
+          "reference_ids": [
+            "fidelity.interior-bounds.190671"
+          ],
+          "composition": "Project-authored procedural old bones"
+        }
+      ]
+    },
+    {
+      "id": "visuals.measured-upper-exteriors",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/uppers.json"
+      ],
+      "composition": "Procedural compact tapered tower shafts with broad clock caps, bent sawmill roof with dormer/open turret, and forge stack. Source-like silhouette proportions replace the superseded height-only tower/loft trial. Retained compact ground-floor plans and full assemblies are measured separately; source full heights remain underfit.",
+      "reference_ids": [
+        "fidelity-data.visible-wmo-bounds",
+        "fidelity-data.native-exterior-fit"
+      ],
+      "consumers": [
+        "src/modes/coppermere/fidelity.cpp",
+        "src/modes/coppermere/content/pack.json",
+        "tools/coppermere/author_exteriors.py"
+      ],
+      "removal": "Remove or replace all six recipe IDs and place_upper_structures bindings together, and remove uppers.json from the pack. Replace the source-guided Stable roof, Farm chimney and bridge width changes in their original recipe groups if removing the resemblance. Retain generic native mesh, structure support, water and movement owners.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "assets": [
+        {
+          "id": "coppermere:watch_tower_shaft",
+          "reference_ids": [
+            "fidelity.visible-bounds.107973"
+          ],
+          "composition": "Editable procedural upper exterior; compact taper/clock cap or bent roof/open turret where applicable. No walkable upper floor is claimed."
+        },
+        {
+          "id": "coppermere:watch_tower_cap",
+          "reference_ids": [
+            "fidelity.visible-bounds.107973"
+          ],
+          "composition": "Editable procedural upper exterior; compact taper/clock cap or bent roof/open turret where applicable. No walkable upper floor is claimed."
+        },
+        {
+          "id": "coppermere:company_tower_shaft",
+          "reference_ids": [
+            "fidelity.visible-bounds.106787"
+          ],
+          "composition": "Editable procedural upper exterior; compact taper/clock cap or bent roof/open turret where applicable. No walkable upper floor is claimed."
+        },
+        {
+          "id": "coppermere:company_tower_cap",
+          "reference_ids": [
+            "fidelity.visible-bounds.106787"
+          ],
+          "composition": "Editable procedural upper exterior; compact taper/clock cap or bent roof/open turret where applicable. No walkable upper floor is claimed."
+        },
+        {
+          "id": "coppermere:mill_upper",
+          "reference_ids": [
+            "fidelity.visible-bounds.106759"
+          ],
+          "composition": "Editable procedural upper exterior; compact taper/clock cap or bent roof/open turret where applicable. No walkable upper floor is claimed."
+        },
+        {
+          "id": "coppermere:forge_stack_upper",
+          "reference_ids": [
+            "fidelity.visible-bounds.106732"
+          ],
+          "composition": "Editable procedural upper exterior; compact taper/clock cap or bent roof/open turret where applicable. No walkable upper floor is claimed."
+        }
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "terrain.bounds-water-and-roads",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/landform_traces.inc",
+        "src/modes/coppermere/grade_stations.hpp",
+        "src/modes/coppermere/hydrology.hpp",
+        "src/modes/coppermere/hydrology.cpp"
+      ],
+      "reference_ids": [
+        "site.basin",
+        "boundary.map.legacy",
+        "boundary.collision.legacy",
+        "boundary.water",
+        "boundary.holes",
+        "boundary.area.stables",
+        "boundary.area.blacksmith",
+        "boundary.area.farm",
+        "boundary.area.lumber-mill",
+        "boundary.area.gold-mine",
+        "boundary.area.trollbane-hall",
+        "boundary.area.defilers-den",
+        "structure.waterfalls",
+        "route.stables-mine",
+        "route.mine-farm",
+        "route.lumber-farm"
+      ],
+      "composition": "Perimeter and named-area outlines, station grades, road anchor chains, shelves, terrain foundations and native field recipe fitted to the prototype's 256 m hyperboloid. The water survey supplies measured liquid masks, flat levels and four-triangle bed samples at the original source-cell scale. The liquid bed retains its measured relief.",
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/match.cpp",
+        "src/modes/coppermere/hud.cpp",
+        "src/modes/coppermere/tests.cpp"
+      ],
+      "removal": "Remove the mode landform files with the battlefield, or replace the traces, stations and road/water/height functions together. Refit district/camp/crossing anchors and update the geographic and grade assertions in tests.cpp."
+    },
+    {
+      "id": "shared.terrain-covered-excavations",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/world/terrain.hpp",
+        "src/world/terrain.cpp",
+        "src/world/terrain_sampling.cpp",
+        "docs/GEOMETRY.md"
+      ],
+      "reference_ids": [],
+      "composition": "A native excavation can retain the surface above a fully covered room. Height, support, collision and visibility share the terrain volume. The programmatic terrain API is map-independent.",
+      "consumers": [
+        "src/modes/coppermere/landform.cpp",
+        "src/world/terrain.cpp",
+        "src/world/terrain_sampling.cpp"
+      ],
+      "removal": "Remove the mine's covered placements in landform.cpp with the mode. The generic feature can remain or be retired after checking for other callers of ExcavationRecipe::open_to_surface."
+    },
+    {
+      "id": "terrain.placement-and-supports",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/battlefield.cpp"
+      ],
+      "reference_ids": [
+        "legacy-anchor.stables",
+        "legacy-anchor.blacksmith",
+        "legacy-anchor.farm",
+        "legacy-anchor.lumber-mill",
+        "legacy-anchor.gold-mine",
+        "legacy-anchor.trollbane-hall",
+        "legacy-anchor.defilers-den",
+        "legacy-wmo.110761",
+        "route.stables-lumber",
+        "route.north-blacksmith",
+        "route.south-blacksmith"
+      ],
+      "composition": "District and camp locations, worksite bearings, crossing placement and approach grades, camp footings, mine sections and excavation, mill floor pitch, farm field furrows, native spawn/flag/yard/pickup points and dressing placements.",
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/match.cpp",
+        "src/modes/coppermere/hud.cpp",
+        "src/modes/coppermere/tests.cpp"
+      ],
+      "removal": "Replace districts, camps, crossings, worksites, camp_halls, mine_sections and farm parameters in landform.hpp and their grade and placement code in landform.cpp and Battlefield::place_camps/::place_worksites. Align authored supports in the corresponding visual groups and update geographic tests."
+    },
+    {
+      "id": "shared.core-actors-and-dressing",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "assets/core/definitions.json",
+        "assets/core/undergrowth.json",
+        "assets/core/spooky.json",
+        "src/modes/coppermere/content/teams.json",
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/match.cpp"
+      ],
+      "reference_ids": [],
+      "composition": "Shared native actor roles and mounts, trees, undergrowth and grave crosses used in mode placements or roster.",
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/match.cpp",
+        "src/modes/coppermere/content/teams.json"
+      ],
+      "removal": "Remove the mode bindings and placements. Retain the shared core recipes and roster records for other consumers.",
+      "record_ids": [
+        "core:stable_mounts",
+        "core:spooky_grave_cross",
+        "core:tree_pine",
+        "core:heath_fern",
+        "core:low_scree",
+        "core:moor_sedge"
+      ]
+    },
+    {
+      "id": "match.capture-and-score",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/rules.hpp",
+        "src/modes/coppermere/rules.cpp",
+        "src/modes/coppermere/match.hpp",
+        "src/modes/coppermere/match.cpp",
+        "src/modes/coppermere/content/teams.json"
+      ],
+      "reference_ids": [
+        "rules.classic",
+        "structure.banners",
+        "structure.graveyards",
+        "structure.pickup",
+        "hud.classic-worldstates"
+      ],
+      "composition": "Local flag state machine, eight-second channel and interruption, one-minute contention, Classic-pattern resource cadence, wave respawns, pickups, prep gates, rewards, local factions and mounts. Rewards and mode tuning are prototype policy.",
+      "consumers": [
+        "src/modes/coppermere/client.cpp",
+        "src/modes/coppermere/hud.cpp",
+        "src/modes/coppermere/combat_objectives.cpp",
+        "src/modes/coppermere/scouting.cpp",
+        "src/modes/coppermere/tests.cpp"
+      ],
+      "removal": "Remove the native match and rules owners with the mode, or replace their rule tables/state machine, native tests, notices and presentation contracts together.",
+      "record_ids": [
+        "coppermere:blue",
+        "coppermere:red",
+        "coppermere:field"
+      ]
+    },
+    {
+      "id": "match.hud-and-labels",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/hud.cpp",
+        "src/modes/coppermere/hud.hpp",
+        "src/modes/coppermere/client.cpp",
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/match.cpp",
+        "src/modes/coppermere/content/pack.json"
+      ],
+      "reference_ids": [
+        "hud.classic",
+        "hud.classic-worldstates",
+        "hud.graveyard",
+        "frame.hud-classic-map",
+        "frame.hud-classic-player",
+        "hud.retail",
+        "frame.hud-retail-player",
+        "structure.banners"
+      ],
+      "composition": "Paired resource bars patterned after the 2020 Retail layout, with project-authored procedural team crests and five landmark silhouettes. The mode also draws the five-site atlas and state markers, graveyards, flag and beacon visibility, action feed, channel display, score and result panels, local labels and spectator presentation.",
+      "consumers": [
+        "src/modes/coppermere/client.cpp",
+        "src/modes/coppermere/tests.cpp"
+      ],
+      "removal": "Remove mode HUD sources, presentation cues and diagnostic entry points with the mode, or replace resources/atlas/field_labels/player_status/scores_panel in hud.cpp together with districts in landform.hpp, labels in pack.json and Match::show_site/::announce_change."
+    },
+    {
+      "id": "match.ai-and-chat",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/modes/coppermere/scouting.cpp",
+        "src/modes/coppermere/combat_objectives.cpp",
+        "src/modes/coppermere/match.cpp",
+        "src/modes/coppermere/client.cpp"
+      ],
+      "reference_ids": [
+        "site.stables",
+        "site.blacksmith",
+        "site.lumber-mill",
+        "site.gold-mine",
+        "site.farm"
+      ],
+      "composition": "Mode bindings for the shared team-chat and adaptive AI code, native lookout calls, reinforcements, objective selection and local movement.",
+      "consumers": [
+        "src/modes/coppermere/client.cpp",
+        "src/modes/coppermere/tests.cpp"
+      ],
+      "removal": "Remove mode bindings, site aliases and tests with the mode. Preserve shared AI, visibility, team-chat parser and World APIs."
+    },
+    {
+      "id": "integration.native-build-and-pack",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "CMakeLists.txt",
+        "src/app/main.cpp",
+        "src/modes/coppermere/CMakeLists.txt",
+        "src/modes/coppermere/content/pack.json",
+        "src/modes/coppermere/content/teams.json",
+        "src/modes/coppermere/content/worksites.json",
+        "src/modes/coppermere/content/camps.json",
+        "src/modes/coppermere/content/landmarks.json",
+        "tools/test.ps1",
+        "tools/playtest.ps1",
+        "src/content/catalog.cpp",
+        "docs/CONTENT.md"
+      ],
+      "reference_ids": [],
+      "composition": "CURVED_BUILD_COPPERMERE, CURVED_HAS_COPPERMERE, Coppermere targets, native title dispatch and coppermere:field session, console alias and diagnostic/report commands. The runtime pack depends on core. The shared bundled visual budget includes space for the additional mode recipes.",
+      "consumers": [
+        "src/app/main.cpp",
+        "tools/test.ps1",
+        "tools/playtest.ps1"
+      ],
+      "removal": "For runtime exclusion, configure CURVED_BUILD_COPPERMERE=OFF and use a fresh install. For source removal, remove src/modes/coppermere, root option/conditional add_subdirectory, link, definition and install, main.cpp Coppermere option fields/CLI parsing/run dispatch/pack registration and coc/launch aliases, tools/test.ps1 optional target and tools/playtest.ps1 protected legacy output entry if retired. Review residual shared records below and already-installed assets/coppermere separately."
+    },
+    {
+      "id": "shared.audio-cues",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "assets/audio/cues.json",
+        "tests/presentation_tests.cpp",
+        "src/modes/coppermere/client.cpp"
+      ],
+      "reference_ids": [
+        "sound.battle-start",
+        "sound.assault",
+        "sound.neutral-claim",
+        "sound.occupied",
+        "sound.near-victory",
+        "sound.victory"
+      ],
+      "composition": "Synthesized listener cues built from field-brass, horn, ui-note and wood-knock patches identified by cue IDs 183â€“188 and 190. The group also contains the generic supply-pickup cue 189.",
+      "consumers": [
+        "src/audio/bank.cpp",
+        "src/app/runtime.cpp",
+        "src/audio/synth.cpp",
+        "src/modes/coppermere/client.cpp",
+        "tests/presentation_tests.cpp"
+      ],
+      "removal": "Remove cue entries by ID under Coppermere objective signals, remove Coppermere assertions in presentation_tests.cpp, and remove or replace the mapping in the mode client. Keep reusable synth patches and retain supply-pickup under a generic group if desired. Review these shared audio records even with CURVED_BUILD_COPPERMERE=OFF.",
+      "record_ids": [
+        "coppermere-countdown",
+        "coppermere-assault",
+        "coppermere-defense",
+        "coppermere-capture",
+        "coppermere-warning",
+        "coppermere-victory",
+        "coppermere-gates"
+      ],
+      "shared_record_ids": [
+        "supply-pickup"
+      ]
+    },
+    {
+      "id": "shared.icon-recipes-and-aliases",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "assets/icons/icon_recipes.json",
+        "tools/icons/author_icons.py",
+        "tools/icons/render_icons.py"
+      ],
+      "reference_ids": [],
+      "composition": "Procedural layers mark structures, props and trees. Some mode-namespaced subjects provide an icon to other packs and some mode aliases point to generic icons.",
+      "consumers": [
+        "src/ui/icons.cpp",
+        "tools/icons/author_icons.py",
+        "tools/icons/render_icons.py"
+      ],
+      "removal": "Remove or re-key icon records whose id/subject includes coppermere:. Remove individual coppermere: aliases from shared records. Before removing variant records, preserve or replace icons used by other packs. Apply corresponding changes to author_icons.py, including the pit_hoist override, and drop the mode content glob in render_icons.py. Regenerate and check the runtime registry. These shared records remain with the mode switch OFF.",
+      "shared_alias_subjects": [
+        "valley:crate_stack",
+        "valley:ore_cart",
+        "gulch:wreck",
+        "valley:split_boulder",
+        "core:low_scree",
+        "gulch:snag"
+      ],
+      "record_ids": [
+        "structure/coppermere:watch_hall",
+        "structure/coppermere:company_den",
+        "structure/coppermere:gate",
+        "structure/coppermere:bridge",
+        "structure/coppermere:stable",
+        "structure/coppermere:forge",
+        "structure/coppermere:farmhouse",
+        "structure/coppermere:mill",
+        "structure/coppermere:mine_portal",
+        "structure/coppermere:mine_chamber",
+        "structure/coppermere:pit_hoist",
+        "structure/coppermere:farm_silo",
+        "structure/coppermere:farm_windpump",
+        "neutral/coppermere:barrel",
+        "neutral/coppermere:bucket",
+        "neutral/coppermere:crate",
+        "neutral/coppermere:trough",
+        "neutral/coppermere:hayrick",
+        "neutral/coppermere:mine_cart",
+        "neutral/coppermere:rock",
+        "tree/coppermere:meadow_oak",
+        "tree/coppermere:bank_alder",
+        "tree/coppermere:camp_snag"
+      ],
+      "mode_aliases": {
+        "neutral/core:spooky_pumpkin": [
+          "coppermere:pumpkin"
+        ],
+        "neutral/core:spooky_grave": [
+          "coppermere:grave_marker"
+        ],
+        "neutral/core:spooky_fence": [
+          "coppermere:farm_fence"
+        ],
+        "neutral/valley:standard": [
+          "coppermere:banner"
+        ],
+        "neutral/coppermere:hayrick": [
+          "coppermere:hay"
+        ],
+        "neutral/coppermere:mine_cart": [
+          "coppermere:empty_mine_cart"
+        ],
+        "neutral/gulch:log_stack": [
+          "coppermere:log_stack"
+        ],
+        "neutral/coppermere:rock": [
+          "coppermere:cliff_rock"
+        ],
+        "neutral/valley:lantern_post": [
+          "coppermere:yard_lantern"
+        ],
+        "neutral/gulch:speed": [
+          "coppermere:swiftness"
+        ],
+        "neutral/gulch:restoration": [
+          "coppermere:renewal"
+        ],
+        "neutral/gulch:fury": [
+          "coppermere:fury"
+        ],
+        "tree/coppermere:meadow_oak": [
+          "coppermere:slope_oak"
+        ]
+      }
+    },
+    {
+      "id": "shared.chat-tools-and-console-tests",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "tools/team-chat/catalog.json",
+        "tools/team-chat/chat.py",
+        "tools/team-chat/playground.py",
+        "tools/team-chat/seed.py",
+        "tools/team-chat/README.md",
+        "tools/team-chat/teacher_bots.py",
+        "tools/team-chat/teacher_bots_large.py",
+        "tools/team-chat/teacher_field.py",
+        "tools/team-chat/teacher_field_large.py",
+        "tools/team-chat/teacher_threads.py",
+        "tools/team-chat/teacher_threads_large.py",
+        "tests/team_chat_tests.cpp",
+        "tests/presentation_tests.cpp",
+        "src/ui/feedback_dictionary.cpp"
+      ],
+      "reference_ids": [],
+      "composition": "Mode catalog/example data, site vocabulary, include-by-default fixtures and prompts, coc parser test example and feedback vocabulary.",
+      "consumers": [
+        "tools/team-chat/chat.py",
+        "tools/team-chat/playground.py",
+        "tests/team_chat_tests.cpp",
+        "tests/presentation_tests.cpp",
+        "src/ui/feedback_dictionary.cpp"
+      ],
+      "removal": "Remove the catalog entry and Coppermere examples/defaults from the listed tools; retarget shared fixtures to another map and remove the Coppermere spelling entry. Review local generated team-chat datasets/models before any separate distribution."
+    },
+    {
+      "id": "docs.mode-index",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "README.md",
+        "docs/ARCHITECTURE.md",
+        "docs/BUILD_WORKFLOW.md",
+        "docs/COMBAT_AI.md",
+        "docs/CONSOLE.md",
+        "docs/SIMULATION.md",
+        "src/modes/coppermere/README.md",
+        "src/modes/coppermere/provenance.json",
+        "docs/GEOMETRY.md",
+        "docs/RECIPES.md"
+      ],
+      "reference_ids": [],
+      "composition": "Mode index, native ownership and documented usage, diagnostics, console, physics and AI descriptions.",
+      "consumers": [],
+      "removal": "Remove or retarget Coppermere sections, references and examples from the listed publishable docs and remove the mode-local readme and inventory with the mode source."
+    },
+    {
+      "id": "research.arathi-basin",
+      "provenance": "external-reference-only",
+      "paths": [
+        "docs/arathi-basin/",
+        "CMakeLists.txt"
+      ],
+      "reference_ids": [
+        "survey.offline-client",
+        "photo.classic-panorama",
+        "archive.implave-wmo",
+        "boundary.map.legacy",
+        "tbc-anniversary-client-69546",
+        "frame.hud-classic-player",
+        "audio.retail-open-gates"
+      ],
+      "composition": "Source and media manifests, reference summaries, gameplay timing, model/placement/boundary/sound indexes, and offline Python search utility. D:\\Battleground Research\\Arathi Basin contains the separately stored downloaded/captured artifacts and inspection outputs.",
+      "consumers": [
+        "docs/arathi-basin/search.py"
+      ],
+      "removal": "Keep the arathi-basin exclusion in the Runtime docs install in CMakeLists.txt. For source distribution, omit docs/arathi-basin and its publication links if the archive is out of scope. D:\\Battleground Research\\Arathi Basin is locally managed outside the repository, installed runtime and build inputs.",
+      "external_roots": [
+        "D:\\Battleground Research\\Arathi Basin"
+      ]
+    },
+    {
+      "id": "terrain.surveyed-small-scenes",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/details.cpp",
+        "src/modes/coppermere/detail_placements.inc",
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/detail_landform.cpp",
+        "src/modes/coppermere/detail_landform.hpp"
+      ],
+      "reference_ids": [
+        "legacy-asset.110594",
+        "legacy-asset.189477",
+        "legacy-asset.189528",
+        "legacy-asset.189530",
+        "legacy-asset.189534",
+        "legacy-asset.189536",
+        "legacy-asset.189544",
+        "legacy-asset.189547",
+        "legacy-asset.189580",
+        "legacy-asset.189959",
+        "legacy-asset.190361",
+        "legacy-asset.190536",
+        "legacy-asset.190599",
+        "legacy-asset.190617",
+        "legacy-asset.190620",
+        "legacy-asset.190629",
+        "legacy-asset.190633",
+        "legacy-asset.190634",
+        "legacy-asset.190635",
+        "legacy-asset.190636",
+        "legacy-asset.190657",
+        "legacy-asset.190659",
+        "legacy-asset.190660",
+        "legacy-asset.190661",
+        "legacy-asset.197394",
+        "legacy-asset.198331",
+        "legacy-asset.198332",
+        "legacy-asset.198333",
+        "legacy-asset.198339",
+        "legacy-asset.198340",
+        "legacy-asset.198389",
+        "legacy-asset.198459",
+        "legacy-asset.199886",
+        "legacy-asset.200252",
+        "legacy-asset.202633",
+        "legacy-asset.202634",
+        "legacy-asset.202635",
+        "legacy-asset.203684",
+        "legacy-asset.203686",
+        "legacy-asset.203687",
+        "legacy-asset.203693",
+        "legacy-asset.203694",
+        "legacy-asset.203695",
+        "legacy-asset.203696"
+      ],
+      "composition": "374 small-object placements fitted offline from legacy build 2.5.6.69546 into the existing native hyperboloid. Runtime placements sample native terrain height. Seven graveyards use surveyed layouts with native terraces beneath walls and monuments. Wagon 600637 moves four metres sideways for pickup clearance. Two exterior camp mouths use short closed native alcoves. Water bodies now use the measured hydrology survey, and sixteen separate procedural falls connect inferred pairs of exposed pool boundaries.",
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/tests.cpp",
+        "src/modes/coppermere/client.cpp"
+      ],
+      "removal": "Remove the detail placement table and place_details bindings, then remove matching tunnel cuts, graveyard terraces and aprons from detail_landform.cpp and landform.cpp. Remove source-fitted waterfall placements and their recipes through visuals.surveyed-waterfalls. Keep replacement supports and colliders aligned."
+    },
+    {
+      "id": "shared.procedural-waterfall-finish",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/content/catalog.hpp",
+        "src/content/catalog.cpp",
+        "src/view/renderer.cpp",
+        "docs/RECIPES.md"
+      ],
+      "reference_ids": [],
+      "composition": "Generic waterfall surface finish with downward-moving strands, procedural noise and native-clock pause behavior. Project-authored procedural recipe geometry supplies the ribbons and foam.",
+      "consumers": [
+        "src/modes/coppermere/content/waterfalls.json",
+        "src/modes/coppermere/content/waterfalls-east.json",
+        "src/modes/coppermere/content/details.json"
+      ],
+      "removal": "Replace the waterfall finish on mode recipes when removing that mode. The generic Finish::Waterfall enum, catalog label and shader branch can remain, or be removed together if unused by other content."
+    },
+    {
+      "id": "shared.powerup-observer",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/view/renderer.cpp",
+        "tools/battlegrounds/author_powerups.py"
+      ],
+      "reference_ids": [],
+      "composition": "Native-clock bob and rotation for non-solid Swiftness, Renewal and Fury objects. Each mode retains contact, hidden state, effects and cooldowns.",
+      "consumers": [
+        "src/modes/gulch/battlefield.cpp",
+        "src/modes/coppermere/battlefield.cpp"
+      ],
+      "removal": "Replace or remove the three pickup recipes in each owning pack together with their mode placements. The generic ground-effect observer can remain for other uses."
+    },
+    {
+      "id": "terrain.measured-water-survey",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/water_survey.inc",
+        "src/modes/coppermere/water_survey.json",
+        "src/modes/coppermere/hydrology.hpp",
+        "src/modes/coppermere/hydrology.cpp"
+      ],
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples",
+        "survey.offline-client"
+      ],
+      "composition": "Offline client build 2.5.6.69546 MH2O masks and original terrain fan samples supply 19 freshwater components at 17 flat surface levels. The compiled table holds 3,868 liquid-mask cells plus 1,465 surrounding dry cells. Measured bed heights retain relief and use millimetre native samples. Source-mask cells beneath terrain remain in the inventory. The zero-depth type-2 domain-edge strip is recorded as background. Hydrology provides water identity, surface, bed, refinement hints and clipped liquid triangles.",
+      "consumers": [
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/details.cpp",
+        "src/modes/coppermere/tests.cpp",
+        "src/world/terrain_sampling.cpp",
+        "src/view/landscape.cpp"
+      ],
+      "removal": "Remove the mode hydrology module and compiled survey files together, remove water query, surface_detail and liquid_triangles bindings from the field recipe, and replace corresponding tests. Retain shared terrain APIs for other maps. Preserve offline survey archive ownership.",
+      "source_build": "2.5.6.69546",
+      "source_files": [
+        "D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/liquid-layers.csv",
+        "D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/river-cell-centers.csv",
+        "D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/terrain-height-array.f32.gz",
+        "D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/boundaries.json"
+      ],
+      "body_ids": [
+        {
+          "body": 1,
+          "id": "type5.z-104.07533.component1",
+          "name": "Deep eastern pool (-104.07533)"
+        },
+        {
+          "body": 2,
+          "id": "type5.z-66.98064.component1",
+          "name": "Eastern connecting stream (-66.98064)"
+        },
+        {
+          "body": 3,
+          "id": "type5.z-66.88999.component1",
+          "name": "Main lake (-66.88999)"
+        },
+        {
+          "body": 4,
+          "id": "type5.z-66.88999.component2",
+          "name": "Buried lake island remnant (-66.88999)"
+        },
+        {
+          "body": 5,
+          "id": "type5.z-59.55587.component1",
+          "name": "Northwestern cascade pool (-59.55587)"
+        },
+        {
+          "body": 6,
+          "id": "type5.z-54.26435.component1",
+          "name": "Southeastern pond (-54.26435)"
+        },
+        {
+          "body": 7,
+          "id": "type5.z-45.33934.component1",
+          "name": "Northwestern cascade pool (-45.33934)"
+        },
+        {
+          "body": 8,
+          "id": "type5.z-22.89945.component1",
+          "name": "Northwestern cascade pool (-22.89945)"
+        },
+        {
+          "body": 9,
+          "id": "type5.z-5.73157.component1",
+          "name": "Southeastern cascade pool (-5.73157)"
+        },
+        {
+          "body": 10,
+          "id": "type5.z27.20782.component1",
+          "name": "Northwestern cascade pool (27.20782)"
+        },
+        {
+          "body": 11,
+          "id": "type5.z37.48711.component1",
+          "name": "Southeastern cascade pool (37.48711)"
+        },
+        {
+          "body": 12,
+          "id": "type5.z50.40404.component1",
+          "name": "Southeastern cascade pool (50.40404)"
+        },
+        {
+          "body": 13,
+          "id": "type5.z70.59290.component1",
+          "name": "Southeastern cascade pool (70.59290)"
+        },
+        {
+          "body": 14,
+          "id": "type5.z80.87790.component1",
+          "name": "Northwestern cascade pool (80.87790)"
+        },
+        {
+          "body": 15,
+          "id": "type5.z104.83821.component1",
+          "name": "Northwestern cascade pool (104.83821)"
+        },
+        {
+          "body": 16,
+          "id": "type5.z113.07281.component1",
+          "name": "Southeastern cascade pool (113.07281)"
+        },
+        {
+          "body": 17,
+          "id": "type5.z126.57144.component1",
+          "name": "Northwestern cascade pool (126.57144)"
+        },
+        {
+          "body": 18,
+          "id": "type5.z127.14720.component1",
+          "name": "Southeastern cascade pool (127.14720)"
+        },
+        {
+          "body": 19,
+          "id": "type5.z127.14720.component2",
+          "name": "Southeastern cascade pool isolated rim fragment (127.14720)"
+        }
+      ],
+      "geometry_status": "Liquid mask shapes, source bed samples and flat pool levels are measured. The horizontal authoring fit maps them to native geometry. Swimming movement belongs to its separate implementation owner."
+    },
+    {
+      "id": "shared.explicit-liquid-surfaces-and-structure-domains",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/world/terrain.hpp",
+        "src/world/terrain.cpp",
+        "src/world/terrain_sampling.cpp",
+        "src/view/landscape.cpp",
+        "docs/GEOMETRY.md"
+      ],
+      "reference_ids": [],
+      "composition": "TerrainLayout liquid_triangles stores explicit native water faces. surface_detail requests presentation refinement near fine survey features. structure_portals conservatively joins navigation domain admission labels at authored structure endpoints. Structure support and traversal determine movement through those locations.",
+      "consumers": [
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/hydrology.cpp",
+        "src/view/landscape.cpp",
+        "src/world/terrain_sampling.cpp"
+      ],
+      "removal": "Remove Coppermere field-recipe bindings with the mode. Retain shared liquid_triangles, surface_detail and structure_portals APIs for other callers, or remove their definitions, validators and consumers together after checking remaining references."
+    },
+    {
+      "id": "scenery.measured-legacy-layout",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/fidelity.cpp",
+        "src/modes/coppermere/fidelity_placements.inc",
+        "tools/coppermere/author_fidelity.py"
+      ],
+      "reference_ids": [
+        "survey-data.assets",
+        "fidelity-data.additional-fixture-bounds",
+        "fidelity.orientation-20261118"
+      ],
+      "source_files": [
+        "D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/object-placements.csv",
+        "D:/Battleground Research/Arathi Basin/documents/fidelity-20261118/additional-fixture-bounds.json"
+      ],
+      "source_build": "2.5.6.69546",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "composition": "156 living-tree origins, 1786 land-plant origins, 469 underwater-plant origins, 25 floating-object origins and 27 small-prop origins in the L=256 native chart, before native clearance and water admission. Static-source dimensions use 0.9144 m per source unit. Original texture-alpha silhouettes, animation and collision are not imported. The tree recipes normalize their full evaluated mesh envelope to 16 m; per-source minimum-Z ground offsets seat the visible root correctly. Land plants and trunks protect the complete worksite, outbuilding and widened crossing clearances.",
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/battlefield.hpp",
+        "src/modes/coppermere/CMakeLists.txt",
+        "src/modes/coppermere/client.cpp"
+      ],
+      "removal": "Remove the compiled survey scenery module and its creation call, replace recipe IDs and update mode tests/provenance together. The owning D: archive remains external research. Keep source-derived body, gameplay and swimming systems independent."
+    },
+    {
+      "id": "interiors.active-legacy-attachment-sets",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/interior_placements.inc",
+        "tools/coppermere/author_interiors.py",
+        "src/modes/coppermere/fidelity_terrain_probes.inc"
+      ],
+      "reference_ids": [
+        "fidelity-data.active-attachments",
+        "fidelity-data.native-interior-fit",
+        "fidelity-data.native-hall-fit",
+        "fidelity-data.terrain-source-probes"
+      ],
+      "source_files": [
+        "D:/Battleground Research/Arathi Basin/documents/fidelity-20261118/active-attachments.json",
+        "D:/Battleground Research/Arathi Basin/documents/fidelity-20261118/interior-fixture-bounds.json"
+      ],
+      "source_build": "2.5.6.69546",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "composition": "The two compact native halls retain their structural and traversal recipes and use two entry lanterns and four chandeliers each. 103 recognized analogue decorative parts per hall were removed. All 63 non-particle active forge/mine attachment IDs are fitted by source room and portal extents; explicit center-route and ceiling adaptations are recorded. Eighty source fan probes are diagnostic evidence only.",
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/fidelity.cpp",
+        "src/modes/coppermere/client.cpp"
+      ],
+      "removal": "Replace the mode interior placement module, recipe file and source-derived diagnostic probes together; retain general native room, lighting, navigation and mesh APIs. Source archive ownership remains separate."
+    },
+    {
+      "id": "terrain.measured-outer-survey",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/perimeter_survey.inc",
+        "src/modes/coppermere/landform.cpp",
+        "tools/coppermere/author_perimeter.py"
+      ],
+      "source_build": "2.5.6.69546",
+      "source_files": [
+        "D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/terrain-height-array.f32.gz"
+      ],
+      "reference_ids": [
+        "fidelity-data.native-perimeter-fit",
+        "fidelity-data.terrain-source-probes"
+      ],
+      "composition": "62,321 stations at 3 m authoring-chart spacing, 0.1 m normal-height quantization, fitted from original ADT fan samples. Blend confined to the outer band; verified source beds are applied last. Invalid inverse-fit stations preserve the existing grade. Three metres in this chart is not a constant physical edge length.",
+      "consumers": [
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/tests.cpp"
+      ],
+      "removal": "Replace the outer survey table, blend and source-specific height regressions together. Preserve the generic Terrain geometry, exact water survey and shared swimming systems.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true
+    },
+    {
+      "id": "terrain.local-source-banks",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/bank_survey.inc",
+        "tools/coppermere/author_banks.py",
+        "src/modes/coppermere/hydrology.cpp",
+        "src/modes/coppermere/landform.cpp"
+      ],
+      "source_files": [
+        "D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546/terrain-height-array.f32.gz",
+        "src/modes/coppermere/water_survey.inc"
+      ],
+      "source_build": "2.5.6.69546",
+      "reference_ids": [
+        "local-detail.source-bank-fans",
+        "local-data.bank-source"
+      ],
+      "composition": "5,275 original ADT dry-bank cells at millimetre normal-height precision. Full source grade through two dry rings, shared-corner fade over two more rings. Apply before roads/pads/foundations. The existing wet survey arrays and final wet-bed precedence are unchanged.",
+      "consumers": [
+        "src/modes/coppermere/hydrology.cpp",
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/coppermere/tests.cpp"
+      ],
+      "removal": "Remove or replace the bank table, generator, dry_bank_grade binding and source bank regressions together. Remove the associated source records/media pointers if removing the resemblance. Preserve generic terrain, structure and swimming owners.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true
+    },
+    {
+      "id": "water.source-coordinate-contour-subdivision",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/hydrology.cpp"
+      ],
+      "source_build": "2.5.6.69546",
+      "reference_ids": [
+        "local-detail.source-contour-refinement",
+        "local-data.shoreline-diagnostics"
+      ],
+      "composition": "Subdivide only zero-depth source contour edges before the declared nonlinear horizontal fit. Original source masks, measured wet fans, 19 components and 17 levels remain unchanged; this changes the native polygon approximation, within the existing 65,536-face core budget.",
+      "consumers": [
+        "src/modes/coppermere/landform.cpp",
+        "src/view/landscape.cpp",
+        "src/modes/coppermere/terrain_audit.cpp"
+      ],
+      "removal": "Replace the mode-specific contour subdivision with its hydrology binding and source-derived tests/receipts. Retain the shared explicit liquid face API for other modes.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true
+    },
+    {
+      "id": "shared.render-detail-pass-budget",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/world/terrain.hpp",
+        "src/world/terrain.cpp",
+        "src/view/landscape.cpp",
+        "tests/landscape_tests.cpp",
+        "docs/GEOMETRY.md"
+      ],
+      "reference_ids": [
+        "local-detail.observer-seam-policy"
+      ],
+      "composition": "Native observer-only surface_detail_passes is bounded to 1..8, default5 with a detail callback. Callback-free layouts retain2. Existing Gulch, Kilnwater and Tideglass callbacks keep their previous5; Coppermere explicitly selects7. It adds no navigation nodes and changes no authoritative heights, masks, supports or movement rules.",
+      "consumers": [
+        "src/modes/coppermere/landform.cpp",
+        "src/modes/gulch/landform.cpp",
+        "src/modes/kilnwater/landform.cpp",
+        "src/modes/tideglass/landform.cpp"
+      ],
+      "removal": "Remove Coppermere binding with the mode. Retain the generic bounded observer API for remaining callers, or remove its field, validator, renderer read and documentation together after checking all callbacks."
+    },
+    {
+      "id": "diagnostics.dense-native-and-render-audits",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/modes/coppermere/audit_io.hpp",
+        "src/modes/coppermere/terrain_audit.cpp",
+        "src/modes/coppermere/visual_audit.cpp",
+        "src/modes/coppermere/CMakeLists.txt",
+        "src/modes/coppermere/tests.cpp",
+        "src/modes/coppermere/landform.hpp",
+        "src/modes/coppermere/landform.cpp"
+      ],
+      "reference_ids": [
+        "local-detail.dense-bank-and-render-baseline",
+        "local-data.bank-stage-attribution"
+      ],
+      "composition": "Bounded CSV inspection tools for source versus native field, actual height-stage deltas, explicit liquid faces and CPU landscape normal-ray intersections. The optional trace observes the existing height calculation without a second height policy. Terrain points remain native H3; Klein coordinates only conservatively index render candidates. No window/GPU, gameplay rule or installed art is added.",
+      "removal": "Remove mode audit targets, sources, optional height trace and CLI dispatch together with Coppermere. Research CSV inputs and outputs remain separately indexed external evidence."
+    },
+    {
+      "id": "terrain.source-fan-observer-detail",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/hydrology.cpp",
+        "src/modes/coppermere/hydrology.hpp",
+        "src/modes/coppermere/landform.cpp"
+      ],
+      "reference_ids": [
+        "local-detail.observer-seam-policy",
+        "local-data.observer-profiles",
+        "local-data.observer-production"
+      ],
+      "source_build": "2.5.6.69546",
+      "composition": "Coppermere selects seven observer refinement passes. Within the steep contour band, request 0.20 m except 0.12 m within 0.04 source cell of a fan seam; use the existing inverse grid once. Bank span is 1.2 m. Production matches the selected measured 2,700,085-face trial, with 13 hidden shore probes including three playable. No native bed, mask, navigation or movement changes.",
+      "consumers": [
+        "src/view/landscape.cpp",
+        "src/modes/coppermere/visual_audit.cpp"
+      ],
+      "removal": "Replace the mode detail callback, source seam helper and experimental audit-profile binding together. Retain generic landscape refinement and other mode defaults.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true
+    },
+    {
+      "id": "visuals.compact-source-roof-details",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/coppermere/content/camps.json",
+        "src/modes/coppermere/content/worksites.json",
+        "src/modes/coppermere/content/uppers.json",
+        "tools/coppermere/author_local_buildings.py"
+      ],
+      "reference_ids": [
+        "local-detail.compact-roof-details",
+        "local-data.building-detail-fit",
+        "local-data.placed-building-envelopes",
+        "legacy-wmo.107973",
+        "legacy-wmo.106787",
+        "legacy-wmo.106759"
+      ],
+      "source_build": "2.5.6.69546",
+      "composition": "Existing procedural Hall and Mill visual IDs gain shaped projecting eaves, entry and window articulation, a rounded dormer, shaped open vent and low bay canopy. Original lower structure, surfaces, interiors, lights and doors remain; two Mill edge posts add bounded solid support. Compact full-assembly dimensions remain a documented adaptation and no upper-room or source roof traversal is claimed.",
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp",
+        "src/modes/coppermere/landform.hpp"
+      ],
+      "removal": "Remove or replace the added parts with these same visual IDs and generator, retaining aligned native floors, door openings, source-active lights and Mill circulation. Check collision and supports together when changing canopy posts. Preserve generic recipe evaluators.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true
+    },
+    {
+      "id": "fixtures.source-handedness",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "tools/coppermere/author_interiors.py",
+        "src/modes/coppermere/interior_placements.inc",
+        "src/modes/coppermere/fidelity.cpp",
+        "src/modes/coppermere/tests.cpp"
+      ],
+      "reference_ids": [
+        "local-detail.mine-fixture-handedness",
+        "local-data.fixture-fit",
+        "local-data.fixture-identities",
+        "local-data.placed-building-envelopes"
+      ],
+      "source_build": "2.5.6.69546",
+      "composition": "Full placed source axes establish positive model V as positive native local X. Correct the mirrored 34 Mine attachment placements and transport fixture headings through the room frame. All 63 active non-particle fixture identities remain, and all 29 Forge fit records are unchanged; original source particle smoke remains the sole omission.",
+      "consumers": [
+        "src/modes/coppermere/battlefield.cpp"
+      ],
+      "removal": "Remove or replace source-derived placements with active fixture IDs and recipes together. Re-run asymmetric Mine passage clearance, grounding and route checks. Shared Gulch pickup recipes are unrelated and remain compatible.",
+      "copyright_sensitive": true,
+      "distribution_review_required": true
+    }
+  ]
+}

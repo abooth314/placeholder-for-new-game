@@ -1,0 +1,4942 @@
+{
+  "schema": 2,
+  "mode": "kilnwater",
+  "session_id": "kilnwater:narrows",
+  "reference_product": "World of Warcraft / Tarren Mill versus Southshore / map 1280 TrollRaid2",
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "public_license_assigned": false,
+  "reference_index": {
+    "archive": "D:/Battleground Research/Tarren Mill vs Southshore",
+    "geometry_build": "12.1.5.70783",
+    "queue": 789,
+    "brawl": 2,
+    "ui_map": 623,
+    "rules": "post-2017 Brawl",
+    "anchor_build": "8.1.5.29683",
+    "comparison_environments": "Old Hillsbrad/overworld are comparisons only; no geometry substituted from them.",
+    "source_hashes": "src/modes/kilnwater/survey/receipt.json",
+    "runtime_requires_archive": false
+  },
+  "provenance_classes": {
+    "external-reference-only": "Original client files, imagery, recordings and research viewers are external evidence. They are not installed or copied into runtime assets.",
+    "project-authored-recreation": "New procedural code, materials, meshes and synthesis intentionally patterned after the named reference; publication review remains required.",
+    "reusable-project-content": "Generic native infrastructure and original core classes, combat, movement, mounting, water and UI primitives. No public license is assigned."
+  },
+  "assets": [
+    {
+      "id": "kilnwater:guard_tower",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:guard_tower"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106869",
+        "structure.bg-9871686",
+        "measurement.detail-profile-106869"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:town_hall",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:town_hall"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-108063",
+        "structure.bg-9861239"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:barn",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:barn"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106701",
+        "structure.bg-9855584"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:footbridge",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:footbridge"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-114119",
+        "structure.bg-9856985"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:abandoned_barn",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:abandoned_barn"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106793",
+        "structure.bg-10268968"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:abandoned_hall",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:abandoned_hall"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106836",
+        "structure.bg-9860171"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:chapel",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:chapel"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106695",
+        "structure.bg-10268972",
+        "measurement.detail-profile-106695"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:stable",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:stable"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-108051",
+        "structure.bg-9860327"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:dock",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:dock"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-108193",
+        "structure.bg-9865495"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:open_grave",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:open_grave"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-462301",
+        "structure.bg-10293403"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:guard_tower_upper",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:guard_tower_upper"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106869",
+        "structure.bg-9871686",
+        "measurement.detail-profile-106869"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:guard_tower_collision",
+      "path": "src/modes/kilnwater/content/architecture.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:guard_tower_collision"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106869",
+        "structure.bg-9871686",
+        "measurement.detail-profile-106869"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:small_house",
+      "path": "src/modes/kilnwater/content/architecture-dwellings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:small_house"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-108016",
+        "structure.bg-9861235"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:two_storey",
+      "path": "src/modes/kilnwater/content/architecture-dwellings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:two_storey"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-108024",
+        "structure.bg-9861238",
+        "measurement.detail-profile-108024"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:abandoned_inn",
+      "path": "src/modes/kilnwater/content/architecture-dwellings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:abandoned_inn"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106822",
+        "structure.bg-9856989"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:south_inn",
+      "path": "src/modes/kilnwater/content/architecture-dwellings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:south_inn"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-108031",
+        "structure.bg-9860326",
+        "measurement.detail-profile-108031"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:abandoned_two_storey",
+      "path": "src/modes/kilnwater/content/architecture-dwellings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:abandoned_two_storey"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106803",
+        "structure.bg-10268971"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:abandoned_house",
+      "path": "src/modes/kilnwater/content/architecture-dwellings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:abandoned_house"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106800",
+        "structure.bg-10268969"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:curtain_wall",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:curtain_wall"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-107001",
+        "structure.bg-9855139"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:wall_tower",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:wall_tower"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-107021",
+        "structure.bg-9855243"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:mine",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:mine"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-110796",
+        "structure.bg-9855392"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:forge",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:forge"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106848",
+        "structure.bg-9855393",
+        "measurement.detail-profile-106848"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:wall_gate",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:wall_gate"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106986",
+        "structure.bg-9855553"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:cave",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:cave"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-111137",
+        "structure.bg-9855555"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:sawmill",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:sawmill"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106834",
+        "structure.bg-9855561",
+        "measurement.detail-profile-106834"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:grain_silo",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:grain_silo"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-108191",
+        "structure.bg-9855562"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:burnt_house",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:burnt_house"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106738",
+        "structure.bg-9855575"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:ruin",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:ruin"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-114582",
+        "structure.bg-9857277"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:prison_tower",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:prison_tower"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106982",
+        "structure.bg-9857314"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:manor",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:manor"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-113897",
+        "structure.bg-9857454"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:hut",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:hut"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-113200",
+        "structure.bg-9860328"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:shrine",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:shrine"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-114424",
+        "structure.bg-9860334"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:ship",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:ship"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-111424",
+        "structure.bg-9860601"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:prison_hall",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:prison_hall"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-107099",
+        "structure.bg-9860817"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:prison_longhouse",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:prison_longhouse"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-107111",
+        "structure.bg-9860818",
+        "measurement.detail-profile-107111"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:greenhouse",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:greenhouse"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-114127",
+        "structure.bg-9860819",
+        "measurement.detail-profile-114127"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broken_wall",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broken_wall"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-107015",
+        "structure.bg-9861228"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:ruin_gate",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:ruin_gate"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-106992",
+        "structure.bg-9862497"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:wall_stairs",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:wall_stairs"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-107019",
+        "structure.bg-9864347"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:wall_tunnel",
+      "path": "src/modes/kilnwater/content/architecture-outskirts.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:wall_tunnel"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.battleground-70783-107027",
+        "structure.bg-9864351"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:aid_cache",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:aid_cache"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [],
+      "reference_ids": [],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:autumn_pine_1",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:autumn_pine_1"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203617",
+        "model.m2-203624"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:autumn_pine_2",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:autumn_pine_2"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203618",
+        "model.m2-203621"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:barrel",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:barrel"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190535",
+        "model.m2-197463",
+        "model.m2-197464",
+        "model.m2-197602",
+        "model.m2-198280",
+        "model.m2-199563",
+        "model.m2-199737"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:bed",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:bed"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190887"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:bed_plain",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:bed_plain"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190886"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:bench",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:bench"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198011",
+        "model.m2-198012",
+        "model.m2-198013",
+        "model.m2-198014",
+        "model.m2-198015"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:boardwalk",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:boardwalk"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189621",
+        "model.m2-189622",
+        "model.m2-189904",
+        "model.m2-190088",
+        "model.m2-198138",
+        "model.m2-199203",
+        "model.m2-203639",
+        "model.m2-203640",
+        "model.m2-203641",
+        "model.m2-203642",
+        "model.m2-204084"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:bone",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:bone"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189674",
+        "model.m2-189684",
+        "model.m2-189893",
+        "model.m2-189894",
+        "model.m2-190400",
+        "model.m2-190401",
+        "model.m2-190436",
+        "model.m2-190437",
+        "model.m2-190438",
+        "model.m2-190439",
+        "model.m2-190440",
+        "model.m2-197330",
+        "model.m2-199049",
+        "model.m2-199050",
+        "model.m2-199052",
+        "model.m2-199054",
+        "model.m2-199754",
+        "model.m2-199755",
+        "model.m2-200062",
+        "model.m2-200064",
+        "model.m2-200623",
+        "model.m2-200638",
+        "model.m2-203522"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:book",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:book"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198021",
+        "model.m2-198022",
+        "model.m2-198026",
+        "model.m2-198030",
+        "model.m2-198031",
+        "model.m2-198032",
+        "model.m2-198033",
+        "model.m2-198037",
+        "model.m2-198038",
+        "model.m2-198055",
+        "model.m2-198056",
+        "model.m2-198451",
+        "model.m2-198452",
+        "model.m2-198453"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:bookcase",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:bookcase"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198052",
+        "model.m2-198053"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:boulder",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:boulder"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189715",
+        "model.m2-189716",
+        "model.m2-198084",
+        "model.m2-203558",
+        "model.m2-203559",
+        "model.m2-203560",
+        "model.m2-203561",
+        "model.m2-203666",
+        "model.m2-203673",
+        "model.m2-203674",
+        "model.m2-203675",
+        "model.m2-203677",
+        "model.m2-203679",
+        "model.m2-203680",
+        "model.m2-203681",
+        "model.m2-203682"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broad_tree",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broad_tree"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189544",
+        "model.m2-190639",
+        "model.m2-190640",
+        "model.m2-201829",
+        "model.m2-201830",
+        "model.m2-202877",
+        "model.m2-203262",
+        "model.m2-203276",
+        "model.m2-203286",
+        "model.m2-203288",
+        "model.m2-203533",
+        "model.m2-203587",
+        "model.m2-203588",
+        "model.m2-203589",
+        "model.m2-203590",
+        "model.m2-203591",
+        "model.m2-203690",
+        "model.m2-203691",
+        "model.m2-203692",
+        "model.m2-203802",
+        "model.m2-204124"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broken_barrel",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broken_barrel"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-199566",
+        "model.m2-199567"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:canopy_tree",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:canopy_tree"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-204129",
+        "model.m2-204130",
+        "model.m2-204131",
+        "model.m2-204132",
+        "model.m2-204133"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:carcass",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:carcass"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190545",
+        "model.m2-190546"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:cargo_bundle",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:cargo_bundle"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198086"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:cargo_net",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:cargo_net"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198089",
+        "model.m2-198090"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:chair",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:chair"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190658",
+        "model.m2-198114",
+        "model.m2-198115",
+        "model.m2-198116",
+        "model.m2-198119",
+        "model.m2-198120"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:cobweb",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:cobweb"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189595",
+        "model.m2-189596",
+        "model.m2-189597"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:coffin",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:coffin"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189415",
+        "model.m2-189416",
+        "model.m2-198301"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:coral",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:coral"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-201356"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:crate",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:crate"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190543",
+        "model.m2-196976",
+        "model.m2-198085",
+        "model.m2-198158",
+        "model.m2-198159",
+        "model.m2-198160",
+        "model.m2-198161",
+        "model.m2-198165",
+        "model.m2-198166",
+        "model.m2-198167",
+        "model.m2-198168",
+        "model.m2-199094",
+        "model.m2-199632",
+        "model.m2-199634",
+        "model.m2-199739"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:dead_wood",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:dead_wood"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189226",
+        "model.m2-190114",
+        "model.m2-190115",
+        "model.m2-190116",
+        "model.m2-190117",
+        "model.m2-198198",
+        "model.m2-198339",
+        "model.m2-198340",
+        "model.m2-199655",
+        "model.m2-200393",
+        "model.m2-202044",
+        "model.m2-202045",
+        "model.m2-202872",
+        "model.m2-202874",
+        "model.m2-203978",
+        "model.m2-203981",
+        "model.m2-204128"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:dome",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:dome"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203598"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:fence",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:fence"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189464",
+        "model.m2-189465",
+        "model.m2-189468",
+        "model.m2-189469",
+        "model.m2-189793",
+        "model.m2-190659",
+        "model.m2-203307",
+        "model.m2-203310"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:fence_post",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:fence_post"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189467",
+        "model.m2-189471",
+        "model.m2-189472",
+        "model.m2-189794",
+        "model.m2-190660",
+        "model.m2-190661"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:fire",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:fire"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189705",
+        "model.m2-197293",
+        "model.m2-199035",
+        "model.m2-199156",
+        "model.m2-199816",
+        "model.m2-199820",
+        "model.m2-199823"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:gravestone",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:gravestone"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189485",
+        "model.m2-189530",
+        "model.m2-189532",
+        "model.m2-189534",
+        "model.m2-189535",
+        "model.m2-189536",
+        "model.m2-189538",
+        "model.m2-190633",
+        "model.m2-190634",
+        "model.m2-190635",
+        "model.m2-190636"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:hanging_lamp",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:hanging_lamp"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198291",
+        "model.m2-198292"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:hay",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:hay"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189810",
+        "model.m2-198296",
+        "model.m2-198297"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:herb",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:herb"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189409",
+        "model.m2-189410",
+        "model.m2-189462",
+        "model.m2-190377",
+        "model.m2-190378",
+        "model.m2-190379",
+        "model.m2-198203",
+        "model.m2-198205",
+        "model.m2-198209",
+        "model.m2-198210",
+        "model.m2-198211",
+        "model.m2-198396",
+        "model.m2-198397",
+        "model.m2-198398",
+        "model.m2-198399",
+        "model.m2-203643",
+        "model.m2-203645",
+        "model.m2-203646",
+        "model.m2-203647",
+        "model.m2-203650",
+        "model.m2-203652"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:keg",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:keg"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198004",
+        "model.m2-198006"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:lamp",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:lamp"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190612",
+        "model.m2-190613",
+        "model.m2-190614",
+        "model.m2-197411",
+        "model.m2-198304",
+        "model.m2-198318",
+        "model.m2-198319",
+        "model.m2-198320",
+        "model.m2-198321",
+        "model.m2-198322",
+        "model.m2-198323",
+        "model.m2-198324",
+        "model.m2-198327",
+        "model.m2-198328",
+        "model.m2-198330"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:outhouse",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:outhouse"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190617"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:rowboat",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:rowboat"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190104",
+        "model.m2-190677"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:rug_rack",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:rug_rack"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190626"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:ruin_prop",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:ruin_prop"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189488",
+        "model.m2-189491",
+        "model.m2-189492",
+        "model.m2-189493",
+        "model.m2-189494",
+        "model.m2-189506",
+        "model.m2-189507",
+        "model.m2-189508",
+        "model.m2-189509",
+        "model.m2-189510",
+        "model.m2-189511",
+        "model.m2-189512",
+        "model.m2-189513",
+        "model.m2-189657",
+        "model.m2-189852",
+        "model.m2-190271",
+        "model.m2-190273",
+        "model.m2-190275",
+        "model.m2-190277",
+        "model.m2-190278",
+        "model.m2-190279",
+        "model.m2-190280",
+        "model.m2-190284",
+        "model.m2-190285",
+        "model.m2-190286",
+        "model.m2-190287",
+        "model.m2-190353",
+        "model.m2-190476",
+        "model.m2-197849",
+        "model.m2-197851",
+        "model.m2-197852",
+        "model.m2-197853",
+        "model.m2-197854",
+        "model.m2-197858",
+        "model.m2-197859",
+        "model.m2-198605",
+        "model.m2-200640",
+        "model.m2-203232"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:ruined_silo",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:ruined_silo"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198664"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:sack",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:sack"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190347",
+        "model.m2-198437",
+        "model.m2-199745",
+        "model.m2-199746",
+        "model.m2-200441",
+        "model.m2-200442",
+        "model.m2-200443"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:scarecrow",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:scarecrow"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189458",
+        "model.m2-190629"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:shelf",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:shelf"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189204",
+        "model.m2-198047"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:shelter",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:shelter"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189359",
+        "model.m2-189361",
+        "model.m2-190410",
+        "model.m2-190430",
+        "model.m2-190431",
+        "model.m2-197108",
+        "model.m2-197109",
+        "model.m2-197383",
+        "model.m2-197385",
+        "model.m2-197391",
+        "model.m2-198459"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:shrub_0",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:shrub_0"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203731",
+        "model.m2-203967"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:shrub_1",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:shrub_1"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-201811",
+        "model.m2-203565",
+        "model.m2-203595",
+        "model.m2-203732",
+        "model.m2-203969"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:shrub_2",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:shrub_2"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-201812",
+        "model.m2-203566",
+        "model.m2-203596",
+        "model.m2-203971"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:shrub_3",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:shrub_3"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-202868",
+        "model.m2-203597",
+        "model.m2-203734"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:sign",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:sign"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189294",
+        "model.m2-189295",
+        "model.m2-189296",
+        "model.m2-189297",
+        "model.m2-198465",
+        "model.m2-198466",
+        "model.m2-198467",
+        "model.m2-200762"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:small_goods",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:small_goods"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189258",
+        "model.m2-189263",
+        "model.m2-189496",
+        "model.m2-189505",
+        "model.m2-189523",
+        "model.m2-189524",
+        "model.m2-189527",
+        "model.m2-189528",
+        "model.m2-189540",
+        "model.m2-189541",
+        "model.m2-189611",
+        "model.m2-189652",
+        "model.m2-189676",
+        "model.m2-189678",
+        "model.m2-189680",
+        "model.m2-189687",
+        "model.m2-189760",
+        "model.m2-189906",
+        "model.m2-189925",
+        "model.m2-190076",
+        "model.m2-190077",
+        "model.m2-190078",
+        "model.m2-190087",
+        "model.m2-190095",
+        "model.m2-190142",
+        "model.m2-190143",
+        "model.m2-190375",
+        "model.m2-190376",
+        "model.m2-190434",
+        "model.m2-190435",
+        "model.m2-190441",
+        "model.m2-190517",
+        "model.m2-190537",
+        "model.m2-190574",
+        "model.m2-190587",
+        "model.m2-190592",
+        "model.m2-190595",
+        "model.m2-190596",
+        "model.m2-190619",
+        "model.m2-190675",
+        "model.m2-190725",
+        "model.m2-190726",
+        "model.m2-190727",
+        "model.m2-190731",
+        "model.m2-190739",
+        "model.m2-190895",
+        "model.m2-190915",
+        "model.m2-197240",
+        "model.m2-197241",
+        "model.m2-197242",
+        "model.m2-197243",
+        "model.m2-197244",
+        "model.m2-197246",
+        "model.m2-197331",
+        "model.m2-197366",
+        "model.m2-197379",
+        "model.m2-197382",
+        "model.m2-197607",
+        "model.m2-197608",
+        "model.m2-197610",
+        "model.m2-197807",
+        "model.m2-197820",
+        "model.m2-197841",
+        "model.m2-197842",
+        "model.m2-197860",
+        "model.m2-197872",
+        "model.m2-197875",
+        "model.m2-197908",
+        "model.m2-197948",
+        "model.m2-197949",
+        "model.m2-197950",
+        "model.m2-197951",
+        "model.m2-197968",
+        "model.m2-197995",
+        "model.m2-198008",
+        "model.m2-198095",
+        "model.m2-198096",
+        "model.m2-198097",
+        "model.m2-198099",
+        "model.m2-198100",
+        "model.m2-198101",
+        "model.m2-198139",
+        "model.m2-198141",
+        "model.m2-198144",
+        "model.m2-198145",
+        "model.m2-198147",
+        "model.m2-198148",
+        "model.m2-198154",
+        "model.m2-198157",
+        "model.m2-198172",
+        "model.m2-198177",
+        "model.m2-198178",
+        "model.m2-198189",
+        "model.m2-198199",
+        "model.m2-198232",
+        "model.m2-198236",
+        "model.m2-198238",
+        "model.m2-198243",
+        "model.m2-198247",
+        "model.m2-198253",
+        "model.m2-198254",
+        "model.m2-198261",
+        "model.m2-198267",
+        "model.m2-198343",
+        "model.m2-198344",
+        "model.m2-198346",
+        "model.m2-198380",
+        "model.m2-198381",
+        "model.m2-198382",
+        "model.m2-198385",
+        "model.m2-198386",
+        "model.m2-198407",
+        "model.m2-198422",
+        "model.m2-198445",
+        "model.m2-198449",
+        "model.m2-198461",
+        "model.m2-198462",
+        "model.m2-198512",
+        "model.m2-198551",
+        "model.m2-198552",
+        "model.m2-198570",
+        "model.m2-198581",
+        "model.m2-198613",
+        "model.m2-198626",
+        "model.m2-198643",
+        "model.m2-198644",
+        "model.m2-198645",
+        "model.m2-198650",
+        "model.m2-198651",
+        "model.m2-198652",
+        "model.m2-198653",
+        "model.m2-198657",
+        "model.m2-198660",
+        "model.m2-198662",
+        "model.m2-198675",
+        "model.m2-198676",
+        "model.m2-198677",
+        "model.m2-199028",
+        "model.m2-199396",
+        "model.m2-199428",
+        "model.m2-199436",
+        "model.m2-199438",
+        "model.m2-199684",
+        "model.m2-199756",
+        "model.m2-199806",
+        "model.m2-199807",
+        "model.m2-199808",
+        "model.m2-199810",
+        "model.m2-199811",
+        "model.m2-199812",
+        "model.m2-199886",
+        "model.m2-200202",
+        "model.m2-200358",
+        "model.m2-200359",
+        "model.m2-200370",
+        "model.m2-200644",
+        "model.m2-202617",
+        "model.m2-202618",
+        "model.m2-202619",
+        "model.m2-203153",
+        "model.m2-203226",
+        "model.m2-203607",
+        "model.m2-203634",
+        "model.m2-203656",
+        "model.m2-203657",
+        "model.m2-203660",
+        "model.m2-203661",
+        "model.m2-203663",
+        "model.m2-204086",
+        "model.m2-204091",
+        "model.m2-219226"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:sprint_cache",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:sprint_cache"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [],
+      "reference_ids": [],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:staging_dome",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:staging_dome"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "hud.pregame-dome",
+        "rule.pregame"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:stump",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:stump"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203265",
+        "model.m2-203266",
+        "model.m2-203268",
+        "model.m2-203269",
+        "model.m2-203270",
+        "model.m2-203539",
+        "model.m2-203540",
+        "model.m2-203541",
+        "model.m2-203985",
+        "model.m2-203986",
+        "model.m2-204135",
+        "model.m2-204136"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:table",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:table"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190673",
+        "model.m2-197831",
+        "model.m2-197832",
+        "model.m2-197835",
+        "model.m2-198175",
+        "model.m2-198599",
+        "model.m2-198602",
+        "model.m2-198603",
+        "model.m2-198604",
+        "model.m2-198608",
+        "model.m2-198609",
+        "model.m2-219402"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:tools",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:tools"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189834",
+        "model.m2-189854",
+        "model.m2-198230"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:trough",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:trough"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-199153"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:vessel",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:vessel"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189815",
+        "model.m2-189816",
+        "model.m2-189817",
+        "model.m2-189820",
+        "model.m2-189821",
+        "model.m2-190341",
+        "model.m2-190342",
+        "model.m2-190343",
+        "model.m2-190650",
+        "model.m2-190653",
+        "model.m2-190654",
+        "model.m2-197552",
+        "model.m2-197866",
+        "model.m2-197896",
+        "model.m2-197898",
+        "model.m2-198057",
+        "model.m2-198058",
+        "model.m2-198060",
+        "model.m2-198061",
+        "model.m2-198068",
+        "model.m2-198069",
+        "model.m2-198256",
+        "model.m2-198360",
+        "model.m2-198361",
+        "model.m2-198367",
+        "model.m2-198405",
+        "model.m2-198595",
+        "model.m2-198596",
+        "model.m2-198597",
+        "model.m2-198630",
+        "model.m2-199121",
+        "model.m2-199122",
+        "model.m2-199184",
+        "model.m2-200382",
+        "model.m2-200384",
+        "model.m2-203602",
+        "model.m2-203603",
+        "model.m2-203604",
+        "model.m2-203605"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:wagon",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:wagon"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-189998",
+        "model.m2-190405",
+        "model.m2-190536",
+        "model.m2-190599",
+        "model.m2-190620",
+        "model.m2-190657",
+        "model.m2-197394",
+        "model.m2-198288",
+        "model.m2-199414",
+        "model.m2-200666",
+        "model.m2-200668",
+        "model.m2-200669",
+        "model.m2-200670",
+        "model.m2-200671",
+        "model.m2-200672",
+        "model.m2-202292",
+        "model.m2-202293",
+        "model.m2-203004"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:wardrobe",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:wardrobe"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198633",
+        "model.m2-198634"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:weapon_rack",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:weapon_rack"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198636"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:well",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:well"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-200252"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:windpump",
+      "path": "src/modes/kilnwater/content/scenery.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:windpump"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190519",
+        "model.m2-204144"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:candelabra",
+      "path": "src/modes/kilnwater/content/scenery-furnishings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:candelabra"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198074",
+        "model.m2-198076",
+        "model.m2-199803"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:candelabra_tipped",
+      "path": "src/modes/kilnwater/content/scenery-furnishings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:candelabra_tipped"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198074"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:chandelier",
+      "path": "src/modes/kilnwater/content/scenery-furnishings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:chandelier"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-190890"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:church_pew",
+      "path": "src/modes/kilnwater/content/scenery-furnishings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:church_pew"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198390"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:cloth_roll",
+      "path": "src/modes/kilnwater/content/scenery-furnishings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:cloth_roll"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198124",
+        "model.m2-198125",
+        "model.m2-198126",
+        "model.m2-198127",
+        "model.m2-198129",
+        "model.m2-198131",
+        "model.m2-198133",
+        "model.m2-198135",
+        "model.m2-198142",
+        "model.m2-198143"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:painting",
+      "path": "src/modes/kilnwater/content/scenery-furnishings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:painting"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-197939",
+        "model.m2-197940",
+        "model.m2-197941",
+        "model.m2-197942",
+        "model.m2-197943"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:rug",
+      "path": "src/modes/kilnwater/content/scenery-furnishings.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:rug"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-198426",
+        "model.m2-198435",
+        "model.m2-198436"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:autumn_pine_2_m203618",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:autumn_pine_2_m203618"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203618"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:autumn_pine_0_m203620",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:autumn_pine_0_m203620"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203620"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:autumn_pine_1_m203617",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:autumn_pine_1_m203617"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203617"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:autumn_pine_3_m203619",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:autumn_pine_3_m203619"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203619"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:silver_pine_m203977",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:silver_pine_m203977"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203977"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:silver_pine_m203982",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:silver_pine_m203982"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203982"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:silver_pine_m203979",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:silver_pine_m203979"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203979"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broad_tree_m203588",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broad_tree_m203588"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203588"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broad_tree_m203591",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broad_tree_m203591"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203591"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:autumn_pine_0_m203623",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:autumn_pine_0_m203623"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203623"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:canopy_tree_m204132",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:canopy_tree_m204132"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-204132"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broad_tree_m203587",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broad_tree_m203587"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203587"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broad_tree_m203589",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broad_tree_m203589"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203589"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:silver_pine_m203983",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:silver_pine_m203983"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203983"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broad_tree_m202877",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broad_tree_m202877"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-202877"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broad_tree_m203262",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broad_tree_m203262"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203262"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:canopy_tree_m204133",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:canopy_tree_m204133"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-204133"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:broad_tree_m203286",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:broad_tree_m203286"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203286"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:autumn_pine_3_m203622",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:autumn_pine_3_m203622"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-203622"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:canopy_tree_m204129",
+      "path": "src/modes/kilnwater/content/scenery-trees.json",
+      "selector": {
+        "collection": "visuals",
+        "id": "kilnwater:canopy_tree_m204129"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "model.m2-204129"
+      ],
+      "derivation": "New editable primitive family. No original client mesh, image, texture, or audio payload is included.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/content/pack.json"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/recipe_kit.py"
+      ],
+      "replacement": "Replace this complete visual record and its placement bindings, preserving or retesting supports, solids and apertures.",
+      "removal": "Remove the record and matching generated placement rows; regenerate the inventory and run the optional-pack audit."
+    },
+    {
+      "id": "kilnwater:regional-ground-palette",
+      "path": "src/modes/kilnwater/landform.cpp",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "evidence/atlas/battlefield-original-minimap.png",
+        "evidence/atlas/ground-texture-palette.png"
+      ],
+      "runtime_consumers": [
+        "TerrainLayout::surface_color",
+        "Terrain::sample_ground",
+        "Renderer native terrain atlas"
+      ],
+      "dependencies": [
+        "src/world/terrain.hpp",
+        "src/world/terrain.cpp",
+        "src/view/landscape.hpp",
+        "src/view/landscape.cpp",
+        "src/view/landscape_shaders.hpp",
+        "src/view/renderer.cpp"
+      ],
+      "replacement": "Re-author regional_color and the mode grass, road, water and fog colors together.",
+      "removal": "Remove the mode callback binding and function. Keep the generic optional callback if any other map consumes it."
+    },
+    {
+      "id": "kilnwater-gates",
+      "path": "src/modes/kilnwater/content/audio/cues.json",
+      "selector": {
+        "collection": "groups[].cues",
+        "id": "kilnwater-gates"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.db2-retail"
+      ],
+      "reference_ids": [
+        "SoundKit.3439"
+      ],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    },
+    {
+      "id": "kilnwater-score",
+      "path": "src/modes/kilnwater/content/audio/cues.json",
+      "selector": {
+        "collection": "groups[].cues",
+        "id": "kilnwater-score"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [],
+      "reference_ids": [],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    },
+    {
+      "id": "kilnwater-rank",
+      "path": "src/modes/kilnwater/content/audio/cues.json",
+      "selector": {
+        "collection": "groups[].cues",
+        "id": "kilnwater-rank"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [],
+      "reference_ids": [],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    },
+    {
+      "id": "kilnwater-respawn",
+      "path": "src/modes/kilnwater/content/audio/cues.json",
+      "selector": {
+        "collection": "groups[].cues",
+        "id": "kilnwater-respawn"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [],
+      "reference_ids": [],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    },
+    {
+      "id": "kilnwater-result",
+      "path": "src/modes/kilnwater/content/audio/cues.json",
+      "selector": {
+        "collection": "groups[].cues",
+        "id": "kilnwater-result"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.db2-retail"
+      ],
+      "reference_ids": [
+        "SoundKit.8454",
+        "SoundKit.8455"
+      ],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    },
+    {
+      "id": "kilnwater-cache",
+      "path": "src/modes/kilnwater/content/audio/cues.json",
+      "selector": {
+        "collection": "groups[].cues",
+        "id": "kilnwater-cache"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [],
+      "reference_ids": [],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    },
+    {
+      "id": "kilnwater-estuary",
+      "path": "src/modes/kilnwater/content/audio/cues.json",
+      "selector": {
+        "collection": "groups[].cues",
+        "id": "kilnwater-estuary"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.db2-retail"
+      ],
+      "reference_ids": [
+        "SoundAmbience.31"
+      ],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    },
+    {
+      "id": "kilnwater-forest",
+      "path": "src/modes/kilnwater/content/audio/cues.json",
+      "selector": {
+        "collection": "groups[].cues",
+        "id": "kilnwater-forest"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.db2-retail"
+      ],
+      "reference_ids": [
+        "SoundAmbience.31"
+      ],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    },
+    {
+      "id": "kilnwater-glass-and-tide",
+      "path": "src/modes/kilnwater/content/audio/music.json",
+      "selector": {
+        "collection": "tracks",
+        "id": "kilnwater-glass-and-tide"
+      },
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "source_ids": [
+        "src.db2-retail"
+      ],
+      "reference_ids": [
+        "SoundKit.2523"
+      ],
+      "derivation": "Original editable synthesis, not an imported recording. Reference candidates and exact original playback remain distinct.",
+      "runtime_consumers": [
+        "src/modes/kilnwater/client.cpp",
+        "Audio per-session soundscape"
+      ],
+      "dependencies": [
+        "src/modes/kilnwater/content/audio/patches.json",
+        "native synthesis and music evaluators"
+      ],
+      "replacement": "Replace this complete cue/track and update its matching client event/emitter binding.",
+      "removal": "Remove the cue/track and matching client binding; retain patches still used by other cues."
+    }
+  ],
+  "collections": [
+    {
+      "id": "kilnwater:structures-records",
+      "path": "src/modes/kilnwater/survey/structures.json",
+      "record_collection": null,
+      "stable_id_field": "id",
+      "reference_fields": [
+        "reference_ids"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 286,
+      "runtime_consumers": [
+        "src/modes/kilnwater/structure_placements.inc",
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/landform.cpp"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:props-records",
+      "path": "src/modes/kilnwater/survey/props.json",
+      "record_collection": null,
+      "stable_id_field": "id",
+      "reference_fields": [
+        "id",
+        "model_id"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 17590,
+      "runtime_consumers": [
+        "src/modes/kilnwater/prop_placements.inc",
+        "src/modes/kilnwater/battlefield.cpp"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:furnishings-records",
+      "path": "src/modes/kilnwater/survey/furnishings.json",
+      "record_collection": null,
+      "stable_id_field": "id",
+      "reference_fields": [
+        "id",
+        "parent_placement_id",
+        "file_data_id"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 1048,
+      "runtime_consumers": [
+        "src/modes/kilnwater/furnishing_placements.inc",
+        "src/modes/kilnwater/battlefield.cpp"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:runtime-placements-records",
+      "path": "src/modes/kilnwater/survey/runtime-placements.json",
+      "record_collection": null,
+      "stable_id_field": "id",
+      "reference_fields": [
+        "id",
+        "family_reference"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 286,
+      "runtime_consumers": [
+        "src/modes/kilnwater/structure_placements.inc",
+        "src/modes/kilnwater/battlefield.cpp"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:anchors-records",
+      "path": "src/modes/kilnwater/survey/anchors.json",
+      "record_collection": "anchors",
+      "stable_id_field": "id",
+      "reference_fields": [
+        "id",
+        "safe_location_id"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 4,
+      "runtime_consumers": [
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/match.cpp"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:prop-models-records",
+      "path": "src/modes/kilnwater/survey/prop-models.json",
+      "record_collection": null,
+      "stable_id_field": "model_id",
+      "reference_fields": [
+        "model_id"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 553,
+      "runtime_consumers": [
+        "src/modes/kilnwater/author_scene.py",
+        "src/modes/kilnwater/author_props.py"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:prop-bindings-records",
+      "path": "src/modes/kilnwater/survey/prop-bindings.json",
+      "record_collection": null,
+      "stable_id_field": "id",
+      "reference_fields": [
+        "reference_ids"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 548,
+      "runtime_consumers": [
+        "src/modes/kilnwater/author_scene.py",
+        "src/modes/kilnwater/prop_placements.inc"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:fixture-fits-records",
+      "path": "src/modes/kilnwater/survey/fixture-fits.json",
+      "record_collection": null,
+      "stable_id_field": "id",
+      "reference_fields": [
+        "reference_model_id",
+        "reference_ids"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 16,
+      "runtime_consumers": [
+        "src/modes/kilnwater/author_pose.py",
+        "src/modes/kilnwater/content/scenery.json",
+        "src/modes/kilnwater/content/scenery-furnishings.json"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:fixture-pose-adaptations-records",
+      "path": "src/modes/kilnwater/survey/fixture-pose-adaptations.json",
+      "record_collection": null,
+      "stable_id_field": "id",
+      "reference_fields": [
+        "reference_ids"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 103,
+      "runtime_consumers": [
+        "src/modes/kilnwater/author_pose.py",
+        "src/modes/kilnwater/furnishing_placements.inc"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:detail-controls-records",
+      "path": "src/modes/kilnwater/survey/detail-controls.json",
+      "record_collection": "records",
+      "stable_id_field": "id",
+      "reference_fields": [
+        "reference_ids"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 14,
+      "runtime_consumers": [
+        "src/modes/kilnwater/author_roof_detail.py",
+        "src/modes/kilnwater/author_outbuildings.py",
+        "src/modes/kilnwater/author_architecture.py"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:emitter-exclusions-records",
+      "path": "src/modes/kilnwater/survey/emitter-exclusions.json",
+      "record_collection": null,
+      "stable_id_field": "id",
+      "reference_fields": [
+        "reference_ids"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 3,
+      "runtime_consumers": [
+        "src/modes/kilnwater/author_survey.py",
+        "src/modes/kilnwater/author_scene.py"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    },
+    {
+      "id": "kilnwater:landcover-records",
+      "path": "src/modes/kilnwater/survey/landcover.json",
+      "record_collection": "records",
+      "stable_id_field": "id",
+      "reference_fields": [
+        "source_ids"
+      ],
+      "record_metadata_defaults": {
+        "provenance": "project-authored-recreation",
+        "copyright_sensitive": true,
+        "distribution_review_required": true,
+        "source_ids": [
+          "src.mirror-retail"
+        ]
+      },
+      "metadata_resolution": "These defaults apply to every record; per-record fields supplement them.",
+      "records": 282,
+      "runtime_consumers": [
+        "src/modes/kilnwater/author_landcover.py",
+        "src/modes/kilnwater/survey_landcover.inc",
+        "src/modes/kilnwater/landcover.cpp"
+      ],
+      "replacement": "Edit a stable-ID row in this numeric authoring inventory, regenerate with author_recipes.py and retest the affected region.",
+      "removal": "Remove the stable-ID row and its corresponding generated runtime row; retain unrelated rows and source evidence."
+    }
+  ],
+  "items": [
+    {
+      "id": "kilnwater:kill-rank-clock-rules",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "paths": [
+        "src/modes/kilnwater/match.cpp",
+        "src/modes/kilnwater/match.hpp",
+        "src/modes/kilnwater/tests.cpp"
+      ],
+      "source_ids": [
+        "src.hotfix-2017",
+        "src.db2-bfa",
+        "src.wowhead-brawl",
+        "src.video-brawl-legion-ninja"
+      ],
+      "reference_ids": [
+        "rule.brawl-one-point",
+        "rule.brawl-clock",
+        "rule.rank-progression",
+        "rule.guard-change",
+        "rule.resurrection"
+      ],
+      "derivation": "Preserve evidenced one-point deaths, 150 cap, 40 fighters, rank participation and clock. Provisional cadence, credit and timeout policies are named in README.",
+      "runtime_consumers": [
+        "kilnwater:narrows",
+        "curved_kilnwater_domain",
+        "curved_kilnwater_client"
+      ],
+      "dependencies": [
+        "core native capabilities and procedural asset evaluators"
+      ],
+      "replacement": "Replace this binding group and update its matching content, tests and inventory together.",
+      "removal": "Exclude the optional mode; for source retirement remove these mode-owned paths after auditing outside_mode_directory."
+    },
+    {
+      "id": "kilnwater:map-layout-and-landform",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "paths": [
+        "src/modes/kilnwater/landform.cpp",
+        "src/modes/kilnwater/landcover.cpp",
+        "src/modes/kilnwater/landcover.hpp",
+        "src/modes/kilnwater/survey_landcover.inc",
+        "src/modes/kilnwater/battlefield.cpp",
+        "src/modes/kilnwater/battlefield.hpp",
+        "src/modes/kilnwater/survey_terrain.inc",
+        "src/modes/kilnwater/structure_placements.inc",
+        "src/modes/kilnwater/prop_placements.inc",
+        "src/modes/kilnwater/furnishing_placements.inc"
+      ],
+      "source_ids": [
+        "src.mirror-retail",
+        "src.db2-bfa"
+      ],
+      "reference_ids": [
+        "map.1280",
+        "route.southshore-approach",
+        "route.tarren-mill-approach",
+        "route.river-bridge",
+        "survey/receipt.json"
+      ],
+      "derivation": "Measured town positions, terrain controls, source model envelopes and selected furnishing sets, fitted to native H3. Outer fit and silhouette approximations remain explicit.",
+      "runtime_consumers": [
+        "kilnwater:narrows",
+        "curved_kilnwater_domain",
+        "curved_kilnwater_client"
+      ],
+      "dependencies": [
+        "core native capabilities and procedural asset evaluators"
+      ],
+      "replacement": "Replace this binding group and update its matching content, tests and inventory together.",
+      "removal": "Exclude the optional mode; for source retirement remove these mode-owned paths after auditing outside_mode_directory."
+    },
+    {
+      "id": "kilnwater:labels-hud-map-icons",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "paths": [
+        "src/modes/kilnwater/hud.cpp",
+        "src/modes/kilnwater/hud.hpp",
+        "src/modes/kilnwater/content/pack.json",
+        "src/modes/kilnwater/content/teams.json"
+      ],
+      "source_ids": [
+        "src.video-brawl-legion-ninja",
+        "src.video-anniversary-lastsecond",
+        "src.db2-retail"
+      ],
+      "reference_ids": [
+        "hud.legion-objectives",
+        "presentation.original-map-art",
+        "evidence/atlas/ui-map-623-content.png"
+      ],
+      "derivation": "Three gold score/clock rows and new procedural team/clock glyphs; native map footprints and reference-derived town labels. Provisional mode/faction/session identities are retained.",
+      "runtime_consumers": [
+        "kilnwater:narrows",
+        "curved_kilnwater_domain",
+        "curved_kilnwater_client"
+      ],
+      "dependencies": [
+        "core native capabilities and procedural asset evaluators"
+      ],
+      "replacement": "Replace this binding group and update its matching content, tests and inventory together.",
+      "removal": "Exclude the optional mode; for source retirement remove these mode-owned paths after auditing outside_mode_directory."
+    },
+    {
+      "id": "kilnwater:audio-bindings",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "paths": [
+        "src/modes/kilnwater/client.cpp",
+        "src/modes/kilnwater/content/audio/cues.json",
+        "src/modes/kilnwater/content/audio/patches.json",
+        "src/modes/kilnwater/content/audio/music.json"
+      ],
+      "source_ids": [
+        "src.db2-retail",
+        "src.video-brawl-legion-ninja",
+        "src.video-anniversary-zafrost"
+      ],
+      "reference_ids": [
+        "SoundKit.2523",
+        "SoundAmbience.31",
+        "SoundKit.3439",
+        "SoundKit.8454",
+        "SoundKit.8455"
+      ],
+      "derivation": "Original synthesis only. Forest score includes a long quiet period. Launch/victory references are candidates; rank/respawn tones are project feedback, not a claim of original playback.",
+      "runtime_consumers": [
+        "kilnwater:narrows",
+        "curved_kilnwater_domain",
+        "curved_kilnwater_client"
+      ],
+      "dependencies": [
+        "core native capabilities and procedural asset evaluators"
+      ],
+      "replacement": "Replace this binding group and update its matching content, tests and inventory together.",
+      "removal": "Exclude the optional mode; for source retirement remove these mode-owned paths after auditing outside_mode_directory."
+    },
+    {
+      "id": "kilnwater:authoring-and-reference-comparisons",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "distribution_review_required": true,
+      "paths": [
+        "src/modes/kilnwater/author_survey.py",
+        "src/modes/kilnwater/author_scene.py",
+        "src/modes/kilnwater/author_architecture.py",
+        "src/modes/kilnwater/author_roof_detail.py",
+        "src/modes/kilnwater/author_outbuildings.py",
+        "src/modes/kilnwater/author_props.py",
+        "src/modes/kilnwater/author_foliage.py",
+        "src/modes/kilnwater/author_fixtures.py",
+        "src/modes/kilnwater/author_landcover.py",
+        "src/modes/kilnwater/author_pose.py",
+        "src/modes/kilnwater/author_recipes.py",
+        "src/modes/kilnwater/author_provenance.py",
+        "src/modes/kilnwater/audit.cpp",
+        "src/modes/kilnwater/audit.hpp",
+        "src/modes/kilnwater/detail_gallery.cpp",
+        "src/modes/kilnwater/detail_gallery.hpp",
+        "src/modes/kilnwater/README.md"
+      ],
+      "source_ids": [
+        "src.mirror-retail"
+      ],
+      "reference_ids": [
+        "survey/receipt.json",
+        "survey/structures.json",
+        "survey/recipe-audit.json"
+      ],
+      "derivation": "Editable reconstruction tools and reference relationships. author_survey is offline research tooling; generation from retained numeric inputs needs only the repository.",
+      "runtime_consumers": [
+        "kilnwater:narrows",
+        "curved_kilnwater_domain",
+        "curved_kilnwater_client"
+      ],
+      "dependencies": [
+        "core native capabilities and procedural asset evaluators"
+      ],
+      "replacement": "Replace this binding group and update its matching content, tests and inventory together.",
+      "removal": "Exclude the optional mode; for source retirement remove these mode-owned paths after auditing outside_mode_directory."
+    }
+  ],
+  "external_reference_only": {
+    "paths": [
+      "D:/Battleground Research/Tarren Mill vs Southshore/evidence",
+      "D:/Battleground Research/Tarren Mill vs Southshore/data",
+      "D:/Battleground Research/Tarren Mill vs Southshore/docs"
+    ],
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "runtime_consumers": [],
+    "removal": "Keep external archives outside all installed runtimes. Remove documentation pointers separately if retiring the relationship."
+  },
+  "reusable_project_content": {
+    "paths": [
+      "assets/core",
+      "src/sim",
+      "src/math",
+      "src/world",
+      "src/assets",
+      "src/audio",
+      "src/ui/character_hud.cpp",
+      "src/modes/starting_area.hpp"
+    ],
+    "provenance": "reusable-project-content",
+    "runtime_consumers": [
+      "all modes"
+    ],
+    "removal": "Retain generic systems and class recipes when excluding Kilnwater."
+  },
+  "outside_mode_directory": [
+    {
+      "path": "CMakeLists.txt",
+      "remove": "Remove only CURVED_BUILD_KILNWATER and its guarded add_subdirectory; preserve every other mode."
+    },
+    {
+      "path": "src/app/main.cpp",
+      "remove": "Remove only CURVED_HAS_KILNWATER guarded include, pack discovery, driver, diagnostic/profile switches and bounded-case checks."
+    },
+    {
+      "path": "tools/test.ps1",
+      "remove": "Remove only guarded kilnwater test-inventory assertion."
+    },
+    {
+      "path": "src/world/terrain.hpp",
+      "remove": "The optional surface_color callback is generic. Retain it for other consumers; remove only after a fresh consumer audit."
+    },
+    {
+      "path": "src/world/terrain.cpp",
+      "remove": "Retain generic surface_color invocation if any other authored layout uses it."
+    },
+    {
+      "path": "src/view/landscape.hpp",
+      "remove": "Retain generic optional regional color vertex data for other terrain palette consumers."
+    },
+    {
+      "path": "src/view/landscape.cpp",
+      "remove": "Retain generic terrain palette sampling and vertex binding for other consumers."
+    },
+    {
+      "path": "src/view/landscape_shaders.hpp",
+      "remove": "Retain generic regional color application while the terrain palette API is supported."
+    },
+    {
+      "path": "src/view/renderer.cpp",
+      "remove": "Retain the generic regional vertex attribute binding; no mode identity is encoded here."
+    },
+    {
+      "path": "tests/landscape_tests.cpp",
+      "remove": "Retain the generic geometry/palette separation regression."
+    },
+    {
+      "path": "docs/RECIPES.md",
+      "remove": "Remove the Kilnwater example; retain the generic palette contract while supported."
+    },
+    {
+      "path": "src/sim/world.hpp",
+      "remove": "Retain the generic actor damage observer."
+    },
+    {
+      "path": "src/sim/combat.cpp",
+      "remove": "Retain generic applied-damage publishing."
+    },
+    {
+      "path": "src/audio/audio.hpp",
+      "remove": "Retain generic per-session soundscape loading."
+    },
+    {
+      "path": "src/audio/audio.cpp",
+      "remove": "Retain generic per-session cue and music loading."
+    }
+  ],
+  "exclusion": {
+    "option": "CURVED_BUILD_KILNWATER=OFF",
+    "fresh_install_required": true,
+    "expected_absent": [
+      "kilnwater:narrows",
+      "assets/kilnwater",
+      "notices/kilnwater-provenance.json",
+      "curved_kilnwater_tests"
+    ],
+    "retirement_archive": "out/kilnwater-rebuild-20261118/rejected-mode.zip",
+    "retirement_manifest": "out/kilnwater-rebuild-20261118/retirement-manifest.json"
+  }
+}

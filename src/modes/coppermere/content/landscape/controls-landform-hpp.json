@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "source": "src/modes/coppermere/landform.hpp",
+  "source_bytes": 8417,
+  "source_sha256": "912b695055a8d8dd6a9ef551ea577f97d22af92b64e4ee2399382b52e2c5c9fa",
+  "attachment_bytes": 1114,
+  "attachment_sha256": "bb9afb5bbc3505286a3b3f37c5a45685c52902a1f79a9c7b2b7773ceccf8fd2b",
+  "tables": [
+    {
+      "id": "coppermere/controls-landform-hpp/districts",
+      "element": "District",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 396,
+      "payload_sha256": "ef106ad654dfa22674f18edde898f2ab043ee64504abd583859fab69da144f43"
+    },
+    {
+      "id": "coppermere/controls-landform-hpp/mine_sections",
+      "element": "MineSection",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 298,
+      "payload_sha256": "21c1396ef835bf9a39e1412572673a9b16df6d89e3c1ee9f68193365037b0932"
+    },
+    {
+      "id": "coppermere/controls-landform-hpp/mine_descent",
+      "element": "Location",
+      "rows": 6,
+      "scalar": 0,
+      "payload_bytes": 112,
+      "payload_sha256": "e88da027c2a0aa48598234486f32969a038bbde75a7e4189fbef6bfeab9af73e"
+    },
+    {
+      "id": "coppermere/controls-landform-hpp/camp_tunnels",
+      "element": "TunnelMouth",
+      "rows": 2,
+      "scalar": 0,
+      "payload_bytes": 74,
+      "payload_sha256": "2fcd6914a35c0c296aefd17b24be2ec73dbed9bcd419b499afcbdcef4518d492"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 12,
+      "note": "The camera looks toward positive north with native negative X on"
+    },
+    {
+      "line": 13,
+      "note": "its right. Survey east is therefore negative Fermi X."
+    },
+    {
+      "line": 24,
+      "note": "Survey anchors fitted together in the native metric. Heights share the"
+    },
+    {
+      "line": 25,
+      "note": "lake datum. The mine is a separate, dry valley below that datum."
+    },
+    {
+      "line": 63,
+      "note": "Fitted between the two surveyed trail mouths in the native tangent frame."
+    },
+    {
+      "line": 79,
+      "note": "Offsets from the headhouse in its physical frame. The first gallery reuses"
+    },
+    {
+      "line": 80,
+      "note": "the entrance shaft. The other three sections stay under the surveyed hillside."
+    },
+    {
+      "line": 114,
+      "note": "The town halls face their own gates from the surveyed building footprints."
+    },
+    {
+      "line": 126,
+      "note": "Exterior portal centres from the two surveyed rear entrances. Only the"
+    },
+    {
+      "line": 127,
+      "note": "short, closed recess is recreated. It stays inside this battlefield."
+    },
+    {
+      "line": 129,
+      "note": "603784"
+    },
+    {
+      "line": 130,
+      "note": "603810"
+    },
+    {
+      "line": 138,
+      "note": "Physical native frames fitted between surveyed exposed pool boundaries."
+    },
+    {
+      "line": 141,
+      "note": "Keep the complete tower and foundation in the same recipe's local frame."
+    },
+    {
+      "line": 174,
+      "note": "Read-only trace of the same height policy used by field_recipe."
+    },
+    {
+      "line": 179,
+      "note": "namespace curved::coppermere"
+    }
+  ]
+}

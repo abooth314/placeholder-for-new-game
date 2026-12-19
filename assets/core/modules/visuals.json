@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "files": [
+    "presentation/spells.json"
+  ],
+  "icons": {
+    "recipes": "presentation/icons.json",
+    "frame": "presentation/frame.svg.in"
+  }
+}

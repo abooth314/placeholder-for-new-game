@@ -1,0 +1,2 @@
+<div class="columns"><div class="column"><div class="map"><div class="map-route"></div><div class="map-river"></div><div class="map-point west"></div><div class="map-point east"></div><div class="map-point middle"></div><div class="map-label">Illustrative chart · not a physical route</div></div></div><div class="column panel"><h2>Objectives</h2><div id="objectives"></div></div></div>
+<div class="actions"><button data-action="navigate" data-value="teams">Team settings</button><button data-action="navigate" data-value="scoreboard">Scoreboard</button></div>

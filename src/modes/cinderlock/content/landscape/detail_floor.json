@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/detail_floor.inc",
+  "source_bytes": 15691,
+  "source_sha256": "757f397f22d9013409a4c179ac5df8737f81eeb103f40db6955a4f6d44ac56fe",
+  "attachment_bytes": 9905,
+  "attachment_sha256": "cf83fbe9ce8a7b5e311ab9ebd4337299b646e571f50989298f303eae22b150ac",
+  "tables": [
+    {
+      "id": "cinderlock/detail_floor/troll_floor_cells",
+      "element": "std::array<double,3>",
+      "rows": 410,
+      "scalar": 6,
+      "payload_bytes": 9840,
+      "payload_sha256": "e07ace3bd2048bed73ca4981de1380ad6f23c81ae474ce954fe52dc4978acca2"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Regular source material-0 floor samples; not original triangles."
+    }
+  ]
+}

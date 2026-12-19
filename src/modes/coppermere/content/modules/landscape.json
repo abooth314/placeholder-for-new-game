@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    "landscape/bank_survey.lnd",
+    "landscape/detail_placements.lnd",
+    "landscape/interior_placements.lnd",
+    "landscape/landform_traces.lnd",
+    "landscape/perimeter_survey.lnd",
+    "landscape/water_survey.lnd",
+    "landscape/waterfall_placements.lnd",
+    "landscape/fidelity_placements.lnd",
+    "landscape/controls-landform-cpp.lnd",
+    "landscape/controls-landform-hpp.lnd",
+    "landscape/generated-controls.lnd"
+  ],
+  "required_tables": [
+    "coppermere/authored/landform-cpp/yards",
+    "coppermere/authored/landform-hpp/camp_halls",
+    "coppermere/authored/landform-hpp/camps",
+    "coppermere/authored/landform-hpp/crossings",
+    "coppermere/authored/landform-hpp/farm_outbuildings",
+    "coppermere/authored/landform-hpp/worksites",
+    "coppermere/authored/roads"
+  ],
+  "schema": 1
+}

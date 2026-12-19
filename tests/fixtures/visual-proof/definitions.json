@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "units": [
+    {
+      "id": "visual-proof:weaver",
+      "mount": "dawnbell-ram",
+      "name": "Aurora Weaver",
+      "extra_abilities": {
+        "right_bumper": "visual-proof:aurora"
+      },
+      "armor": "light",
+      "attack": "core:mend",
+      "appearance": "core:cleric",
+      "health": 78,
+      "speed": 3.3,
+      "capabilities": [
+        "move",
+        "heal",
+        "jump"
+      ],
+      "formation_depth": -9,
+      "weight": 2,
+      "radius": 0.58,
+      "mana": 85,
+      "mana_regen": 4.2,
+      "rigged": true,
+      "pose_art": "core:cleric_pose",
+      "staff_cast": true
+    }
+  ]
+}

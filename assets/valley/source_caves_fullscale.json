@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "visuals": [
+    {
+      "id": "valley:source_cave_span",
+      "interiors": [
+        {
+          "center": [
+            0,
+            3.0,
+            0
+          ],
+          "size": [
+            10,
+            6,
+            30
+          ]
+        }
+      ],
+      "route_points": [
+        [
+          0,
+          0,
+          -15
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          15
+        ]
+      ],
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -0.3,
+            0
+          ],
+          "size": [
+            12,
+            0.6,
+            30
+          ],
+          "color": [
+            0.38,
+            0.44,
+            0.49
+          ],
+          "solid": true,
+          "walkable": true,
+          "material": "stone",
+          "finish": "mineral"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.5,
+            3,
+            0
+          ],
+          "size": [
+            1,
+            6,
+            30
+          ],
+          "color": [
+            0.38,
+            0.44,
+            0.49
+          ],
+          "solid": true,
+          "material": "stone",
+          "finish": "mineral"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.5,
+            3,
+            0
+          ],
+          "size": [
+            1,
+            6,
+            30
+          ],
+          "color": [
+            0.38,
+            0.44,
+            0.49
+          ],
+          "solid": true,
+          "material": "stone",
+          "finish": "mineral"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            6.25,
+            0
+          ],
+          "size": [
+            12,
+            0.5,
+            30
+          ],
+          "color": [
+            0.65,
+            0.76,
+            0.81
+          ],
+          "solid": true,
+          "material": "stone",
+          "finish": "mineral"
+        }
+      ]
+    },
+    {
+      "id": "valley:source_cave_turn",
+      "interiors": [
+        {
+          "center": [
+            0,
+            3,
+            0
+          ],
+          "size": [
+            12,
+            6,
+            12
+          ]
+        }
+      ],
+      "route_points": [
+        [
+          0,
+          0,
+          -6
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          -6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ]
+      ],
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            -0.3,
+            0
+          ],
+          "size": [
+            12,
+            0.6,
+            12
+          ],
+          "color": [
+            0.38,
+            0.44,
+            0.49
+          ],
+          "solid": true,
+          "walkable": true,
+          "material": "stone",
+          "finish": "mineral"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            6.25,
+            0
+          ],
+          "size": [
+            12,
+            0.5,
+            12
+          ],
+          "color": [
+            0.65,
+            0.76,
+            0.81
+          ],
+          "solid": true,
+          "material": "stone",
+          "finish": "mineral"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.5,
+            3,
+            -5.5
+          ],
+          "size": [
+            1,
+            6,
+            1
+          ],
+          "color": [
+            0.38,
+            0.44,
+            0.49
+          ],
+          "solid": true,
+          "material": "stone",
+          "finish": "mineral"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.5,
+            3,
+            5.5
+          ],
+          "size": [
+            1,
+            6,
+            1
+          ],
+          "color": [
+            0.38,
+            0.44,
+            0.49
+          ],
+          "solid": true,
+          "material": "stone",
+          "finish": "mineral"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.5,
+            3,
+            -5.5
+          ],
+          "size": [
+            1,
+            6,
+            1
+          ],
+          "color": [
+            0.38,
+            0.44,
+            0.49
+          ],
+          "solid": true,
+          "material": "stone",
+          "finish": "mineral"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.5,
+            3,
+            5.5
+          ],
+          "size": [
+            1,
+            6,
+            1
+          ],
+          "color": [
+            0.38,
+            0.44,
+            0.49
+          ],
+          "solid": true,
+          "material": "stone",
+          "finish": "mineral"
+        }
+      ]
+    },
+    {
+      "id": "valley:source_cave_gate_frame",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            -5.25,
+            3,
+            0
+          ],
+          "size": [
+            0.5,
+            6,
+            0.65
+          ],
+          "color": [
+            0.3,
+            0.22,
+            0.16
+          ],
+          "solid": true,
+          "material": "wood",
+          "finish": "boards"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.25,
+            3,
+            0
+          ],
+          "size": [
+            0.5,
+            6,
+            0.65
+          ],
+          "color": [
+            0.3,
+            0.22,
+            0.16
+          ],
+          "solid": true,
+          "material": "wood",
+          "finish": "boards"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            5.8,
+            0
+          ],
+          "size": [
+            11,
+            0.4,
+            0.65
+          ],
+          "color": [
+            0.3,
+            0.22,
+            0.16
+          ],
+          "solid": true,
+          "material": "wood",
+          "finish": "boards"
+        }
+      ]
+    },
+    {
+      "id": "valley:source_cave_gate_barrier",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            2.7,
+            0
+          ],
+          "size": [
+            10,
+            5.4,
+            0.4
+          ],
+          "color": [
+            0.3,
+            0.22,
+            0.16
+          ],
+          "solid": true,
+          "material": "wood",
+          "finish": "boards"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4,
+            2.7,
+            0.24
+          ],
+          "size": [
+            0.18,
+            5.4,
+            0.12
+          ],
+          "color": [
+            0.16,
+            0.18,
+            0.19
+          ]
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -2,
+            2.7,
+            0.24
+          ],
+          "size": [
+            0.18,
+            5.4,
+            0.12
+          ],
+          "color": [
+            0.16,
+            0.18,
+            0.19
+          ]
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0,
+            2.7,
+            0.24
+          ],
+          "size": [
+            0.18,
+            5.4,
+            0.12
+          ],
+          "color": [
+            0.16,
+            0.18,
+            0.19
+          ]
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2,
+            2.7,
+            0.24
+          ],
+          "size": [
+            0.18,
+            5.4,
+            0.12
+          ],
+          "color": [
+            0.16,
+            0.18,
+            0.19
+          ]
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4,
+            2.7,
+            0.24
+          ],
+          "size": [
+            0.18,
+            5.4,
+            0.12
+          ],
+          "color": [
+            0.16,
+            0.18,
+            0.19
+          ]
+        }
+      ]
+    }
+  ]
+}

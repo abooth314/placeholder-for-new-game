@@ -1,0 +1,2 @@
+<div id="deployment-faction-picker"><h3>Choose kingdom and deployment site</h3><div id="deployment-factions" class="actions"></div></div>
+<h2 id="session-name"></h2><p id="deployment-note" class="center"></p><div class="columns"><div class="column"><h3>Class</h3><div id="deployment-roles"></div></div><div class="column"><h3>Team</h3><div id="deployment-teams"></div><h3 id="site-heading">Deploy from</h3><div id="deployment-sites"></div><button id="watch" class="wide" data-action="watch">Watch the battle</button></div></div>

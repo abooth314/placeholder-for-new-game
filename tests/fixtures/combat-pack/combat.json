@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "statuses": [
+    {
+      "id": "combatprobe:resolve",
+      "duration": 2,
+      "amount": 3,
+      "period": 0.5,
+      "first_pulse": 0.5,
+      "inclusive_end": true,
+      "healable": true,
+      "scale": "healing"
+    },
+    {
+      "id": "combatprobe:source_stack",
+      "duration": 1,
+      "scope": "source",
+      "refresh": "add",
+      "max_stacks": 2,
+      "modifiers": [
+        {
+          "value": "movement.max_speed",
+          "multiplier": 1.1
+        }
+      ]
+    },
+    {
+      "id": "combatprobe:two_modifiers",
+      "duration": 2,
+      "modifiers": [
+        {
+          "value": "movement.max_speed",
+          "multiplier": 1.1
+        },
+        {
+          "value": "combat.damage_multiplier",
+          "multiplier": 1.1
+        }
+      ]
+    },
+    {
+      "id": "combatprobe:burn",
+      "beneficial": false,
+      "duration": 1,
+      "amount": 2,
+      "period": 0.5,
+      "first_pulse": 0.5,
+      "inclusive_end": true,
+      "periodic_action": "damage",
+      "periodic_damage_type": "arcane",
+      "dispellable": true
+    },
+    {
+      "id": "combatprobe:rested",
+      "duration": 1,
+      "amount": 3,
+      "period": 0.5,
+      "first_pulse": 0.5,
+      "inclusive_end": true,
+      "periodic_action": "restore",
+      "periodic_value": "stamina.current"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "combatprobe:second_wind",
+      "definition": {
+        "name": "Second Wind",
+        "description": "Independent content acceptance fixture.",
+        "cost": 5,
+        "cooldown": 3,
+        "range": 12
+      },
+      "resource": "mana",
+      "target": {
+        "relation": "ally",
+        "self": true,
+        "healable": true,
+        "injured": true,
+        "bot_health": 0.84
+      },
+      "requires": [
+        "move"
+      ],
+      "bot": {
+        "rule": "support"
+      },
+      "operations": [
+        {
+          "op": "status",
+          "select": "target",
+          "status": "combatprobe:resolve",
+          "link": true
+        }
+      ],
+      "script": "second_wind.lua"
+    },
+    {
+      "id": "combatprobe:script_failure",
+      "definition": {
+        "name": "Failed Plan",
+        "description": "Independent content acceptance fixture.",
+        "cost": 5,
+        "cooldown": 3,
+        "range": 12
+      },
+      "resource": "mana",
+      "target": {
+        "relation": "ally",
+        "self": true,
+        "healable": true,
+        "injured": true,
+        "bot_health": 0.84
+      },
+      "requires": [
+        "move"
+      ],
+      "bot": {
+        "rule": "support"
+      },
+      "operations": [
+        {
+          "op": "status",
+          "select": "target",
+          "status": "combatprobe:resolve",
+          "link": true
+        }
+      ],
+      "script": "script_failure.lua"
+    },
+    {
+      "id": "combatprobe:capacity_test",
+      "definition": {
+        "name": "Capacity Test",
+        "description": "Independent content acceptance fixture.",
+        "cost": 5,
+        "cooldown": 3,
+        "range": 12
+      },
+      "resource": "mana",
+      "target": {
+        "relation": "ally",
+        "self": true,
+        "healable": true,
+        "injured": true,
+        "bot_health": 0.84
+      },
+      "requires": [
+        "move"
+      ],
+      "bot": {
+        "rule": "support"
+      },
+      "operations": [
+        {
+          "op": "heal",
+          "select": "target",
+          "amount": 5
+        },
+        {
+          "op": "status",
+          "select": "target",
+          "status": "combatprobe:two_modifiers"
+        }
+      ]
+    }
+  ]
+}

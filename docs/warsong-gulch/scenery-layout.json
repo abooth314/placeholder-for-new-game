@@ -1,0 +1,4742 @@
+{
+  "schema": 1,
+  "source_build": "12.1.5.70783",
+  "source_sha256": "c838bb39ec3f2f3dc2907d0f4653c6580480df18b9fc2fa2690f3925ef525772",
+  "axes": {
+    "source_axes": [
+      "X north",
+      "Y west",
+      "Z up"
+    ],
+    "native_axes": [
+      "W west",
+      "N flag axis",
+      "normal height"
+    ],
+    "source_flag_anchors": [
+      [
+        1540.423,
+        1481.325
+      ],
+      [
+        916.0226,
+        1434.405
+      ]
+    ],
+    "source_origin": [
+      1228.2228,
+      1457.865
+    ],
+    "matrix_source_xy_to_wn": [
+      [
+        -0.06851857874856726,
+        0.9118292407936238
+      ],
+      [
+        0.9018257805285229,
+        0.0677668778277502
+      ]
+    ],
+    "source_unit_to_metres": 0.9144,
+    "north_chart_scale": 0.904368336551209,
+    "height_datum_source_units": 300.0,
+    "geographic_north_from_flag_axis_deg": -4.344849581429605,
+    "qualification": "Fermi coordinates are authoring parameters; distances, routes and collisions use native hyperboloid points."
+  },
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "records": [
+    {
+      "source_id": 22309951,
+      "file_data_id": 199632,
+      "source_path": "world/generic/passivedoodads/crate01/crate01.m2",
+      "source_xyz": [
+        1422.75944,
+        1417.02507,
+        346.30127
+      ],
+      "west": -50.568416,
+      "north": 172.670563,
+      "source_height_m": 42.337881,
+      "source_ground_delta_m": -0.010086,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.53817317,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22309953,
+      "file_data_id": 199632,
+      "source_path": "world/generic/passivedoodads/crate01/crate01.m2",
+      "source_xyz": [
+        1417.97428,
+        1422.90299,
+        346.13022
+      ],
+      "west": -44.880885,
+      "north": 168.75351,
+      "source_height_m": 42.181473,
+      "source_ground_delta_m": -0.021379,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.72076703,
+      "scale": 1.1796875,
+      "radius": 0.89656,
+      "landmark": false
+    },
+    {
+      "source_id": 22309955,
+      "file_data_id": 199095,
+      "source_path": "world/generic/orc/passive doodads/barrelsandcrates/orccrate02.m2",
+      "source_xyz": [
+        1026.61393,
+        1507.9069,
+        341.10034
+      ],
+      "west": 59.443621,
+      "north": -178.424893,
+      "source_height_m": 37.582151,
+      "source_ground_delta_m": -0.111246,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.71637681,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22309957,
+      "file_data_id": 199095,
+      "source_path": "world/generic/orc/passive doodads/barrelsandcrates/orccrate02.m2",
+      "source_xyz": [
+        1233.42643,
+        1314.69303,
+        312.12619
+      ],
+      "west": -130.904934,
+      "north": -5.00955,
+      "source_height_m": 11.088188,
+      "source_ground_delta_m": -0.019852,
+      "visual": "gulch:supply_crate",
+      "yaw": -3.13843821,
+      "scale": 1.1386719,
+      "radius": 0.86539,
+      "landmark": false
+    },
+    {
+      "source_id": 22309958,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1038.97135,
+        1481.13444,
+        342.6355
+      ],
+      "west": 34.184996,
+      "north": -169.094939,
+      "source_height_m": 38.985901,
+      "source_ground_delta_m": 0.938906,
+      "visual": "gulch:supply_crate",
+      "yaw": -3.10306703,
+      "scale": 1.1191406,
+      "radius": 0.85055,
+      "landmark": false
+    },
+    {
+      "source_id": 22309959,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        992.46452,
+        1404.67643,
+        344.3334
+      ],
+      "west": -32.345071,
+      "north": -216.217318,
+      "source_height_m": 40.538461,
+      "source_ground_delta_m": -0.110642,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.00508965,
+      "scale": 1.2890625,
+      "radius": 0.97969,
+      "landmark": false
+    },
+    {
+      "source_id": 22309960,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        997.76139,
+        1414.13639,
+        344.72403
+      ],
+      "west": -24.082137,
+      "north": -210.799392,
+      "source_height_m": 40.895653,
+      "source_ground_delta_m": -0.483964,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.76053202,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22309962,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1025.86198,
+        1499.31315,
+        340.93536
+      ],
+      "west": 51.659111,
+      "north": -179.685393,
+      "source_height_m": 37.431293,
+      "source_ground_delta_m": -0.214372,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.63581534,
+      "scale": 1.3398438,
+      "radius": 1.01828,
+      "landmark": false
+    },
+    {
+      "source_id": 22309963,
+      "file_data_id": 987296,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_cratespice01.m2",
+      "source_xyz": [
+        1025.89811,
+        1499.37077,
+        342.55899
+      ],
+      "west": 51.709175,
+      "north": -179.648905,
+      "source_height_m": 38.91594,
+      "source_ground_delta_m": 1.265429,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.24370598,
+      "scale": 0.8984375,
+      "radius": 0.68281,
+      "landmark": false
+    },
+    {
+      "source_id": 22309964,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        997.08561,
+        1411.67057,
+        344.54315
+      ],
+      "west": -26.28424,
+      "north": -211.575929,
+      "source_height_m": 40.730256,
+      "source_ground_delta_m": -0.405674,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.22604173,
+      "scale": 1.3291016,
+      "radius": 1.01012,
+      "landmark": false
+    },
+    {
+      "source_id": 22309965,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        998.40299,
+        1307.72331,
+        343.50644
+      ],
+      "west": -121.156656,
+      "north": -217.432063,
+      "source_height_m": 39.782289,
+      "source_ground_delta_m": -0.561405,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.12896258,
+      "scale": 1.2089844,
+      "radius": 0.91883,
+      "landmark": false
+    },
+    {
+      "source_id": 22309977,
+      "file_data_id": 199105,
+      "source_path": "world/generic/orc/passive doodads/barrelsandcrates/orccratebroken03.m2",
+      "source_xyz": [
+        1022.39616,
+        1495.05827,
+        341.61685
+      ],
+      "west": 48.01686,
+      "north": -183.099298,
+      "source_height_m": 38.054448,
+      "source_ground_delta_m": -0.182651,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.06707046,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22309979,
+      "file_data_id": 199105,
+      "source_path": "world/generic/orc/passive doodads/barrelsandcrates/orccratebroken03.m2",
+      "source_xyz": [
+        1222.30827,
+        1286.0612,
+        317.0231
+      ],
+      "west": -156.250473,
+      "north": -16.976483,
+      "source_height_m": 15.565923,
+      "source_ground_delta_m": -0.079827,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.40871461,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310124,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1367.38444,
+        1606.2194,
+        323.47168
+      ],
+      "west": 125.738722,
+      "north": 135.553069,
+      "source_height_m": 21.462504,
+      "source_ground_delta_m": 0.000165,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 2.54047739,
+      "scale": 4.0,
+      "radius": 1.6918,
+      "landmark": false
+    },
+    {
+      "source_id": 22310125,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1493.27702,
+        1610.30632,
+        374.31064
+      ],
+      "west": 120.839315,
+      "north": 249.363201,
+      "source_height_m": 67.949649,
+      "source_ground_delta_m": -1.117909,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.07346445,
+      "scale": 1.0,
+      "radius": 0.4,
+      "landmark": false
+    },
+    {
+      "source_id": 22310126,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1480.96745,
+        1604.90885,
+        376.82062
+      ],
+      "west": 116.761178,
+      "north": 237.896344,
+      "source_height_m": 70.244775,
+      "source_ground_delta_m": -7.3e-05,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.07299395,
+      "scale": 1.0,
+      "radius": 0.4,
+      "landmark": false
+    },
+    {
+      "source_id": 22310127,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1299.27311,
+        1322.91862,
+        322.09064
+      ],
+      "west": -127.916321,
+      "north": 54.930106,
+      "source_height_m": 20.199681,
+      "source_ground_delta_m": -5.5e-05,
+      "visual": "gulch:woodland_wisps",
+      "yaw": -2.8866756,
+      "scale": 3.5986328,
+      "radius": 1.43945,
+      "landmark": false
+    },
+    {
+      "source_id": 22310128,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1275.47428,
+        1546.6569,
+        313.26254
+      ],
+      "west": 77.725447,
+      "north": 48.629753,
+      "source_height_m": 12.127267,
+      "source_ground_delta_m": -0.000604,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.06911445,
+      "scale": 1.4296875,
+      "radius": 0.57188,
+      "landmark": false
+    },
+    {
+      "source_id": 22310129,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1295.48307,
+        1547.21257,
+        313.21674
+      ],
+      "west": 76.861149,
+      "north": 66.711851,
+      "source_height_m": 12.085387,
+      "source_ground_delta_m": -0.027213,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.06904295,
+      "scale": 1.4384766,
+      "radius": 0.57539,
+      "landmark": false
+    },
+    {
+      "source_id": 22310130,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1319.97331,
+        1589.68132,
+        320.60513
+      ],
+      "west": 113.90736,
+      "north": 91.675756,
+      "source_height_m": 18.841331,
+      "source_ground_delta_m": -0.457447,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 2.92779693,
+      "scale": 1.9492188,
+      "radius": 0.77969,
+      "landmark": false
+    },
+    {
+      "source_id": 22310131,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1352.26432,
+        1354.6237,
+        326.87488
+      ],
+      "west": -102.637585,
+      "north": 104.8675,
+      "source_height_m": 24.57439,
+      "source_ground_delta_m": -1.313371,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 2.55688941,
+      "scale": 4.0,
+      "radius": 1.66797,
+      "landmark": false
+    },
+    {
+      "source_id": 22310132,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1340.43424,
+        1575.6901,
+        317.73013
+      ],
+      "west": 99.747803,
+      "north": 109.179809,
+      "source_height_m": 16.212431,
+      "source_ground_delta_m": -0.000247,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.07115557,
+      "scale": 1.5986328,
+      "radius": 0.63945,
+      "landmark": false
+    },
+    {
+      "source_id": 22310133,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1418.01139,
+        1254.47135,
+        359.86176
+      ],
+      "west": -198.464322,
+      "north": 157.372891,
+      "source_height_m": 54.737593,
+      "source_ground_delta_m": -0.00086,
+      "visual": "gulch:woodland_wisps",
+      "yaw": -1.85822503,
+      "scale": 2.0488281,
+      "radius": 0.81953,
+      "landmark": false
+    },
+    {
+      "source_id": 22310134,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1411.67936,
+        1354.21549,
+        332.34729
+      ],
+      "west": -107.080837,
+      "north": 158.421852,
+      "source_height_m": 29.578362,
+      "source_ground_delta_m": 0.007215,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 2.73629688,
+      "scale": 1.4697266,
+      "radius": 0.58789,
+      "landmark": false
+    },
+    {
+      "source_id": 22310135,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1423.29948,
+        1361.19987,
+        335.09097
+      ],
+      "west": -101.508469,
+      "north": 169.374485,
+      "source_height_m": 32.087183,
+      "source_ground_delta_m": -0.001856,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 2.49623988,
+      "scale": 1.0,
+      "radius": 0.4,
+      "landmark": false
+    },
+    {
+      "source_id": 22310136,
+      "file_data_id": 199938,
+      "source_path": "world/generic/passivedoodads/particleemitters/druidwisp01.m2",
+      "source_xyz": [
+        1418.83366,
+        1345.05827,
+        331.97916
+      ],
+      "west": -115.92086,
+      "north": 164.253228,
+      "source_height_m": 29.241744,
+      "source_ground_delta_m": 0.202869,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.12085973,
+      "scale": 0.7998047,
+      "radius": 0.31992,
+      "landmark": false
+    },
+    {
+      "source_id": 22310137,
+      "file_data_id": 198057,
+      "source_path": "world/generic/human/passive doodads/bottles/bottle01.m2",
+      "source_xyz": [
+        1233.24674,
+        1314.41862,
+        312.07877
+      ],
+      "west": -131.142837,
+      "north": -5.190195,
+      "source_height_m": 11.044827,
+      "source_ground_delta_m": -0.072631,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.08248834,
+      "scale": 0.8691406,
+      "radius": 0.53887,
+      "landmark": false
+    },
+    {
+      "source_id": 22310139,
+      "file_data_id": 198057,
+      "source_path": "world/generic/human/passive doodads/bottles/bottle01.m2",
+      "source_xyz": [
+        1413.94303,
+        1575.66374,
+        329.38965
+      ],
+      "west": 94.687049,
+      "north": 175.470144,
+      "source_height_m": 26.873896,
+      "source_ground_delta_m": -0.008915,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.75488072,
+      "scale": 1.0585938,
+      "radius": 0.65633,
+      "landmark": false
+    },
+    {
+      "source_id": 22310155,
+      "file_data_id": 189204,
+      "source_path": "world/azeroth/burningsteppes/passivedoodads/orctoolrackburningsteppes/orctoolrackburningsteppes.m2",
+      "source_xyz": [
+        1031.83561,
+        1487.61003,
+        341.19693
+      ],
+      "west": 40.578559,
+      "north": -175.091303,
+      "source_height_m": 37.670473,
+      "source_ground_delta_m": -0.118753,
+      "visual": "gulch:field_weapon_rack",
+      "yaw": 0.23010028,
+      "scale": 1.0,
+      "radius": 1.05,
+      "landmark": false
+    },
+    {
+      "source_id": 22310195,
+      "file_data_id": 2264648,
+      "source_path": "world/expansion07/doodads/human/8hu_pvp_arathibg_logmachine03.m2",
+      "source_xyz": [
+        1048.18132,
+        1290.26432,
+        326.96671
+      ],
+      "west": -140.487014,
+      "north": -173.723823,
+      "source_height_m": 24.65836,
+      "source_ground_delta_m": 0.61284,
+      "visual": "gulch:logging_machine",
+      "yaw": -2.47828815,
+      "scale": 1.2998047,
+      "radius": 3.50947,
+      "landmark": true
+    },
+    {
+      "source_id": 22310196,
+      "file_data_id": 2264648,
+      "source_path": "world/expansion07/doodads/human/8hu_pvp_arathibg_logmachine03.m2",
+      "source_xyz": [
+        1178.64323,
+        1303.91862,
+        319.81778
+      ],
+      "west": -136.975689,
+      "north": -55.1446,
+      "source_height_m": 18.121378,
+      "source_ground_delta_m": 1.374142,
+      "visual": "gulch:logging_machine",
+      "yaw": -2.20186212,
+      "scale": 1.1787109,
+      "radius": 3.18252,
+      "landmark": true
+    },
+    {
+      "source_id": 22310201,
+      "file_data_id": 199184,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc06.m2",
+      "source_xyz": [
+        1169.80143,
+        1347.51139,
+        316.68207
+      ],
+      "west": -96.620699,
+      "north": -60.164217,
+      "source_height_m": 15.254085,
+      "source_ground_delta_m": 1.046869,
+      "visual": "gulch:field_vessels",
+      "yaw": 1.95191855,
+      "scale": 0.7998047,
+      "radius": 0.49588,
+      "landmark": false
+    },
+    {
+      "source_id": 22310202,
+      "file_data_id": 199184,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc06.m2",
+      "source_xyz": [
+        992.36198,
+        1406.1901,
+        344.43301
+      ],
+      "west": -30.957837,
+      "north": -216.207215,
+      "source_height_m": 40.629544,
+      "source_ground_delta_m": -0.05074,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.36658863,
+      "scale": 1.4697266,
+      "radius": 0.91123,
+      "landmark": false
+    },
+    {
+      "source_id": 22310204,
+      "file_data_id": 199207,
+      "source_path": "world/generic/orc/passive doodads/mugs/orcmug01.m2",
+      "source_xyz": [
+        998.91374,
+        1308.32487,
+        344.92154
+      ],
+      "west": -120.643132,
+      "north": -216.93069,
+      "source_height_m": 41.076256,
+      "source_ground_delta_m": 0.898709,
+      "visual": "gulch:field_vessels",
+      "yaw": 0.890823,
+      "scale": 0.8691406,
+      "radius": 0.53887,
+      "landmark": false
+    },
+    {
+      "source_id": 22310216,
+      "file_data_id": 199183,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc05.m2",
+      "source_xyz": [
+        1026.48991,
+        1508.18132,
+        341.11795
+      ],
+      "west": 59.702343,
+      "north": -178.518141,
+      "source_height_m": 37.598253,
+      "source_ground_delta_m": -0.108036,
+      "visual": "gulch:field_vessels",
+      "yaw": -3.11234509,
+      "scale": 0.8291016,
+      "radius": 0.51404,
+      "landmark": false
+    },
+    {
+      "source_id": 22310217,
+      "file_data_id": 199183,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc05.m2",
+      "source_xyz": [
+        1026.66178,
+        1504.57389,
+        342.42377
+      ],
+      "west": 56.401206,
+      "north": -178.607609,
+      "source_height_m": 38.792295,
+      "source_ground_delta_m": 1.019071,
+      "visual": "gulch:field_vessels",
+      "yaw": -3.07780467,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false
+    },
+    {
+      "source_id": 22310220,
+      "file_data_id": 199181,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc03.m2",
+      "source_xyz": [
+        1047.0612,
+        1379.08952,
+        328.47745
+      ],
+      "west": -59.416851,
+      "north": -168.71457,
+      "source_height_m": 26.03978,
+      "source_ground_delta_m": -0.050795,
+      "visual": "gulch:field_vessels",
+      "yaw": 1.91083787,
+      "scale": 1.2597656,
+      "radius": 0.78105,
+      "landmark": false
+    },
+    {
+      "source_id": 22310231,
+      "file_data_id": 199904,
+      "source_path": "world/generic/passivedoodads/particleemitters/ashenvalewisps.m2",
+      "source_xyz": [
+        1328.86491,
+        1462.00944,
+        322.9946
+      ],
+      "west": -3.116833,
+      "north": 91.042505,
+      "source_height_m": 21.026262,
+      "source_ground_delta_m": 2.239914,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.00402237,
+      "scale": 1.5898438,
+      "radius": 0.63594,
+      "landmark": false
+    },
+    {
+      "source_id": 22310236,
+      "file_data_id": 2322505,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_orctent01.m2",
+      "source_xyz": [
+        1029.4362,
+        1501.74382,
+        340.86823
+      ],
+      "west": 53.630566,
+      "north": -176.29735,
+      "source_height_m": 37.36991,
+      "source_ground_delta_m": -0.211199,
+      "visual": "gulch:ember_camp_tent",
+      "yaw": 0.00349886,
+      "scale": 1.3193359,
+      "radius": 4.74961,
+      "landmark": true
+    },
+    {
+      "source_id": 22310472,
+      "file_data_id": 198759,
+      "source_path": "world/generic/nightelf/passive doodads/gardenbenches/gardenbench02.m2",
+      "source_xyz": [
+        1534.69499,
+        1418.74186,
+        372.99692
+      ],
+      "west": -56.672662,
+      "north": 273.733269,
+      "source_height_m": 66.748384,
+      "source_ground_delta_m": -0.101572,
+      "visual": "gulch:woodland_bench",
+      "yaw": 2.02460171,
+      "scale": 1.0,
+      "radius": 1.1,
+      "landmark": false
+    },
+    {
+      "source_id": 22310473,
+      "file_data_id": 198759,
+      "source_path": "world/generic/nightelf/passive doodads/gardenbenches/gardenbench02.m2",
+      "source_xyz": [
+        1528.0651,
+        1420.54557,
+        372.60132
+      ],
+      "west": -54.573716,
+      "north": 267.876495,
+      "source_height_m": 66.386647,
+      "source_ground_delta_m": -0.101663,
+      "visual": "gulch:woodland_bench",
+      "yaw": -1.60252894,
+      "scale": 1.0390625,
+      "radius": 1.14297,
+      "landmark": false
+    },
+    {
+      "source_id": 22310474,
+      "file_data_id": 198759,
+      "source_path": "world/generic/nightelf/passive doodads/gardenbenches/gardenbench02.m2",
+      "source_xyz": [
+        1424.77018,
+        1408.88639,
+        346.20947
+      ],
+      "west": -58.127276,
+      "north": 173.932367,
+      "source_height_m": 42.253939,
+      "source_ground_delta_m": -2.7e-05,
+      "visual": "gulch:woodland_bench",
+      "yaw": 3.06766734,
+      "scale": 1.1484375,
+      "radius": 1.26328,
+      "landmark": false
+    },
+    {
+      "source_id": 22310475,
+      "file_data_id": 2445974,
+      "source_path": "world/wmo/kultiras/nightelf/8ne_pvp_warsongbg_gazebo01.wmo",
+      "source_xyz": [
+        1531.6276,
+        1419.48893,
+        372.36505
+      ],
+      "west": -55.781288,
+      "north": 271.017644,
+      "source_height_m": 66.170602,
+      "source_ground_delta_m": -0.572826,
+      "visual": "gulch:moon_gazebo",
+      "yaw": -0.21203732,
+      "scale": 1.0,
+      "radius": 6.3,
+      "landmark": true
+    },
+    {
+      "source_id": 22310483,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1004.41081,
+        1290.13737,
+        344.284
+      ],
+      "west": -137.603678,
+      "north": -213.2058,
+      "source_height_m": 40.49329,
+      "source_ground_delta_m": -0.319034,
+      "visual": "gulch:supply_crate",
+      "yaw": -0.70993864,
+      "scale": 1.2285156,
+      "radius": 0.93367,
+      "landmark": false
+    },
+    {
+      "source_id": 22310484,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1146.13249,
+        1276.48991,
+        322.26456
+      ],
+      "west": -159.758399,
+      "north": -86.322381,
+      "source_height_m": 20.358714,
+      "source_ground_delta_m": -0.206234,
+      "visual": "gulch:supply_crate",
+      "yaw": 1.66820918,
+      "scale": 1.0791016,
+      "radius": 0.82012,
+      "landmark": false
+    },
+    {
+      "source_id": 22310495,
+      "file_data_id": 987297,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_cratespice02.m2",
+      "source_xyz": [
+        1010.79753,
+        1357.39323,
+        337.40811
+      ],
+      "west": -76.715427,
+      "north": -202.888372,
+      "source_height_m": 34.205976,
+      "source_ground_delta_m": 1.564456,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.01637215,
+      "scale": 1.0693359,
+      "radius": 0.8127,
+      "landmark": false
+    },
+    {
+      "source_id": 22310497,
+      "file_data_id": 198804,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery04.m2",
+      "source_xyz": [
+        1526.73014,
+        1439.45573,
+        371.6142
+      ],
+      "west": -37.239409,
+      "north": 267.954076,
+      "source_height_m": 65.484024,
+      "source_ground_delta_m": -0.101498,
+      "visual": "gulch:field_vessels",
+      "yaw": 1.94940948,
+      "scale": 0.8398438,
+      "radius": 0.5207,
+      "landmark": false
+    },
+    {
+      "source_id": 22310498,
+      "file_data_id": 198804,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery04.m2",
+      "source_xyz": [
+        1480.48112,
+        1540.84049,
+        344.22989
+      ],
+      "west": 58.375096,
+      "north": 233.116046,
+      "source_height_m": 40.443811,
+      "source_ground_delta_m": -0.10169,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.06768329,
+      "scale": 0.8798828,
+      "radius": 0.54553,
+      "landmark": false
+    },
+    {
+      "source_id": 22310499,
+      "file_data_id": 198804,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery04.m2",
+      "source_xyz": [
+        1423.93815,
+        1562.92057,
+        328.92233
+      ],
+      "west": 82.382603,
+      "north": 183.620436,
+      "source_height_m": 26.446579,
+      "source_ground_delta_m": -0.101745,
+      "visual": "gulch:field_vessels",
+      "yaw": -3.0794892,
+      "scale": 0.5693359,
+      "radius": 0.35299,
+      "landmark": false
+    },
+    {
+      "source_id": 22310500,
+      "file_data_id": 198804,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery04.m2",
+      "source_xyz": [
+        1421.23307,
+        1406.51628,
+        346.01263
+      ],
+      "west": -60.046054,
+      "north": 170.581895,
+      "source_height_m": 42.073949,
+      "source_ground_delta_m": -0.200683,
+      "visual": "gulch:field_vessels",
+      "yaw": -2.7855973,
+      "scale": 0.9091797,
+      "radius": 0.56369,
+      "landmark": false
+    },
+    {
+      "source_id": 22310502,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1140.40202,
+        1542.55241,
+        308.21512
+      ],
+      "west": 83.237812,
+      "north": -73.460042,
+      "source_height_m": 7.511906,
+      "source_ground_delta_m": 1.035485,
+      "visual": "gulch:supply_crate",
+      "yaw": 1.72393032,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310504,
+      "file_data_id": 987252,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate02.m2",
+      "source_xyz": [
+        1142.97624,
+        1276.75065,
+        324.17676
+      ],
+      "west": -159.304387,
+      "north": -89.1511,
+      "source_height_m": 22.107229,
+      "source_ground_delta_m": 1.341388,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.14006151,
+      "scale": 0.5898438,
+      "radius": 0.44828,
+      "landmark": false
+    },
+    {
+      "source_id": 22310509,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1033.98991,
+        1483.5319,
+        341.20267
+      ],
+      "west": 36.712392,
+      "north": -173.424862,
+      "source_height_m": 37.675721,
+      "source_ground_delta_m": -0.189583,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.96173084,
+      "scale": 1.1494141,
+      "radius": 0.87355,
+      "landmark": false
+    },
+    {
+      "source_id": 22310510,
+      "file_data_id": 2264646,
+      "source_path": "world/expansion07/doodads/human/8hu_pvp_arathibg_logmachine01.m2",
+      "source_xyz": [
+        949.75456,
+        1340.86686,
+        342.80389
+      ],
+      "west": -87.602077,
+      "north": -259.058437,
+      "source_height_m": 39.139877,
+      "source_ground_delta_m": -1.522119,
+      "visual": "gulch:logging_machine",
+      "yaw": -2.36713318,
+      "scale": 1.4091797,
+      "radius": 3.80479,
+      "landmark": true
+    },
+    {
+      "source_id": 22310513,
+      "file_data_id": 198636,
+      "source_path": "world/generic/human/passive doodads/weaponracks/generalweaponrack01.m2",
+      "source_xyz": [
+        1478.20866,
+        1540.43327,
+        344.30219
+      ],
+      "west": 58.159487,
+      "north": 231.039087,
+      "source_height_m": 40.509923,
+      "source_ground_delta_m": -0.002387,
+      "visual": "gulch:field_weapon_rack",
+      "yaw": -2.4470911,
+      "scale": 1.0,
+      "radius": 1.05,
+      "landmark": false
+    },
+    {
+      "source_id": 22310514,
+      "file_data_id": 198636,
+      "source_path": "world/generic/human/passive doodads/weaponracks/generalweaponrack01.m2",
+      "source_xyz": [
+        1476.47331,
+        1530.76628,
+        344.25455
+      ],
+      "west": 49.463747,
+      "north": 228.819002,
+      "source_height_m": 40.466361,
+      "source_ground_delta_m": -0.000137,
+      "visual": "gulch:field_weapon_rack",
+      "yaw": 1.7941178,
+      "scale": 1.0,
+      "radius": 1.05,
+      "landmark": false
+    },
+    {
+      "source_id": 22310515,
+      "file_data_id": 198636,
+      "source_path": "world/generic/human/passive doodads/weaponracks/generalweaponrack01.m2",
+      "source_xyz": [
+        1416.59049,
+        1420.78581,
+        346.16342
+      ],
+      "west": -46.716576,
+      "north": 167.362098,
+      "source_height_m": 42.211831,
+      "source_ground_delta_m": -0.000165,
+      "visual": "gulch:field_weapon_rack",
+      "yaw": -2.2244246,
+      "scale": 1.0,
+      "radius": 1.05,
+      "landmark": false
+    },
+    {
+      "source_id": 22310524,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1004.76432,
+        1290.0944,
+        345.92471
+      ],
+      "west": -137.667081,
+      "north": -212.889908,
+      "source_height_m": 41.993555,
+      "source_ground_delta_m": 1.280992,
+      "visual": "gulch:supply_crate",
+      "yaw": -0.01994121,
+      "scale": 1.46875,
+      "radius": 1.11625,
+      "landmark": false
+    },
+    {
+      "source_id": 22310529,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1038.88932,
+        1481.1901,
+        341.32175
+      ],
+      "west": 34.241369,
+      "north": -169.165144,
+      "source_height_m": 37.784608,
+      "source_ground_delta_m": -0.259735,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.8128718,
+      "scale": 1.2998047,
+      "radius": 0.98785,
+      "landmark": false
+    },
+    {
+      "source_id": 22310540,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        999.26432,
+        1412.47135,
+        344.43802
+      ],
+      "west": -25.703348,
+      "north": -209.556846,
+      "source_height_m": 40.634125,
+      "source_ground_delta_m": -0.176918,
+      "visual": "gulch:supply_crate",
+      "yaw": 1.99966537,
+      "scale": 1.1689453,
+      "radius": 0.8884,
+      "landmark": false
+    },
+    {
+      "source_id": 22310541,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1026.44303,
+        1504.88639,
+        341.04507
+      ],
+      "west": 56.701141,
+      "north": -178.783706,
+      "source_height_m": 37.531612,
+      "source_ground_delta_m": -0.240423,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.05035088,
+      "scale": 1.1386719,
+      "radius": 0.86539,
+      "landmark": false
+    },
+    {
+      "source_id": 22310546,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1010.7819,
+        1357.29362,
+        335.67773
+      ],
+      "west": -76.805184,
+      "north": -202.909218,
+      "source_height_m": 32.623716,
+      "source_ground_delta_m": -0.017072,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.50825422,
+      "scale": 1.3691406,
+      "radius": 1.04055,
+      "landmark": false
+    },
+    {
+      "source_id": 22310549,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1140.36882,
+        1542.40885,
+        306.74518
+      ],
+      "west": 83.109184,
+      "north": -73.499711,
+      "source_height_m": 6.167793,
+      "source_ground_delta_m": -0.312286,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.40565849,
+      "scale": 1.1191406,
+      "radius": 0.85055,
+      "landmark": false
+    },
+    {
+      "source_id": 22310557,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        992.49382,
+        1404.41569,
+        346.02307
+      ],
+      "west": -32.584829,
+      "north": -216.208564,
+      "source_height_m": 42.083495,
+      "source_ground_delta_m": 1.439787,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.47339547,
+      "scale": 1.0791016,
+      "radius": 0.82012,
+      "landmark": false
+    },
+    {
+      "source_id": 22310570,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1142.77116,
+        1276.47624,
+        322.60001
+      ],
+      "west": -159.54055,
+      "north": -89.354642,
+      "source_height_m": 20.665449,
+      "source_ground_delta_m": -0.167783,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.78620675,
+      "scale": 1.2890625,
+      "radius": 0.97969,
+      "landmark": false
+    },
+    {
+      "source_id": 22310575,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1456.68424,
+        1632.10514,
+        350.207
+      ],
+      "west": 143.223401,
+      "north": 217.840127,
+      "source_height_m": 45.909281,
+      "source_ground_delta_m": -0.051024,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.71908107,
+      "scale": 1.2285156,
+      "radius": 0.93367,
+      "landmark": false
+    },
+    {
+      "source_id": 22310576,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1458.15007,
+        1631.52311,
+        350.65958
+      ],
+      "west": 142.592253,
+      "north": 219.122608,
+      "source_height_m": 46.32312,
+      "source_ground_delta_m": 0.405335,
+      "visual": "gulch:supply_crate",
+      "yaw": 1.08369266,
+      "scale": 1.0898438,
+      "radius": 0.82828,
+      "landmark": false
+    },
+    {
+      "source_id": 22310577,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1466.90202,
+        1530.27116,
+        344.06461
+      ],
+      "west": 49.668093,
+      "north": 220.153813,
+      "source_height_m": 40.292679,
+      "source_ground_delta_m": -0.152696,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.06716068,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310578,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1466.82194,
+        1530.4362,
+        344.87476
+      ],
+      "west": 49.824068,
+      "north": 220.092779,
+      "source_height_m": 41.033481,
+      "source_ground_delta_m": 0.609228,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.57271234,
+      "scale": 0.7597656,
+      "radius": 0.57742,
+      "landmark": false
+    },
+    {
+      "source_id": 22310579,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1434.77311,
+        1538.55827,
+        344.47794
+      ],
+      "west": 59.425949,
+      "north": 191.740726,
+      "source_height_m": 40.670628,
+      "source_ground_delta_m": 0.889565,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.30808979,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310580,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1465.08952,
+        1530.93815,
+        343.82437
+      ],
+      "west": 50.400464,
+      "north": 218.564454,
+      "source_height_m": 40.073004,
+      "source_ground_delta_m": -0.052423,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.7309226,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310581,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1465.70573,
+        1531.94694,
+        344.24133
+      ],
+      "west": 51.278086,
+      "north": 219.18853,
+      "source_height_m": 40.454272,
+      "source_ground_delta_m": 0.3539,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.03165235,
+      "scale": 0.859375,
+      "radius": 0.65312,
+      "landmark": false
+    },
+    {
+      "source_id": 22310582,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1432.17253,
+        1538.34245,
+        343.26736
+      ],
+      "west": 59.407346,
+      "north": 189.38083,
+      "source_height_m": 39.563674,
+      "source_ground_delta_m": -0.093763,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.82563278,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310583,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1426.97331,
+        1415.23893,
+        346.22256
+      ],
+      "west": -52.4858,
+      "north": 176.349698,
+      "source_height_m": 42.265909,
+      "source_ground_delta_m": -0.101718,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.76453747,
+      "scale": 1.1191406,
+      "radius": 0.85055,
+      "landmark": false
+    },
+    {
+      "source_id": 22310584,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1434.92253,
+        1538.53581,
+        343.46146
+      ],
+      "west": 59.395232,
+      "north": 191.873954,
+      "source_height_m": 39.741159,
+      "source_ground_delta_m": -0.041642,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.79403057,
+      "scale": 1.1884766,
+      "radius": 0.90324,
+      "landmark": false
+    },
+    {
+      "source_id": 22310585,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1426.33561,
+        1417.97624,
+        346.20175
+      ],
+      "west": -49.946146,
+      "north": 175.960103,
+      "source_height_m": 42.24688,
+      "source_ground_delta_m": -0.000137,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.65263914,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310586,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1427.05241,
+        1415.18132,
+        347.11148
+      ],
+      "west": -52.54375,
+      "north": 176.417129,
+      "source_height_m": 43.078737,
+      "source_ground_delta_m": 0.711111,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.03275559,
+      "scale": 0.8886719,
+      "radius": 0.67539,
+      "landmark": false
+    },
+    {
+      "source_id": 22310587,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1426.44987,
+        1418.38053,
+        347.44806
+      ],
+      "west": -49.585331,
+      "north": 176.090543,
+      "source_height_m": 43.386506,
+      "source_ground_delta_m": 1.168384,
+      "visual": "gulch:supply_crate",
+      "yaw": -1.99766468,
+      "scale": 0.6992188,
+      "radius": 0.53141,
+      "landmark": false
+    },
+    {
+      "source_id": 22310588,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1419.48991,
+        1396.26237,
+        345.9787
+      ],
+      "west": -69.27643,
+      "north": 168.314993,
+      "source_height_m": 42.042923,
+      "source_ground_delta_m": -0.10159,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.57192275,
+      "scale": 1.1796875,
+      "radius": 0.89656,
+      "landmark": false
+    },
+    {
+      "source_id": 22310589,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1419.48698,
+        1396.15202,
+        346.92526
+      ],
+      "west": -69.376849,
+      "north": 168.304872,
+      "source_height_m": 42.908458,
+      "source_ground_delta_m": 0.762024,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.11951378,
+      "scale": 0.9492188,
+      "radius": 0.72141,
+      "landmark": false
+    },
+    {
+      "source_id": 22310590,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1441.17448,
+        1632.43815,
+        350.59207
+      ],
+      "west": 144.589756,
+      "north": 203.875592,
+      "source_height_m": 46.261389,
+      "source_ground_delta_m": 0.321567,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.40379545,
+      "scale": 1.2285156,
+      "radius": 0.93367,
+      "landmark": false
+    },
+    {
+      "source_id": 22310591,
+      "file_data_id": 198748,
+      "source_path": "world/generic/nightelf/passive doodads/crates/elfcrate01.m2",
+      "source_xyz": [
+        1442.45768,
+        1633.28678,
+        350.21832
+      ],
+      "west": 145.275639,
+      "north": 205.090324,
+      "source_height_m": 45.919632,
+      "source_ground_delta_m": -0.111721,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.16172572,
+      "scale": 0.9892578,
+      "radius": 0.75184,
+      "landmark": false
+    },
+    {
+      "source_id": 22310624,
+      "file_data_id": 2322505,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_orctent01.m2",
+      "source_xyz": [
+        1038.3776,
+        1485.79948,
+        341.31302
+      ],
+      "west": 38.479399,
+      "north": -169.314263,
+      "source_height_m": 37.776625,
+      "source_ground_delta_m": -0.021653,
+      "visual": "gulch:ember_camp_tent",
+      "yaw": 0.99827312,
+      "scale": 1.1484375,
+      "radius": 4.13438,
+      "landmark": true
+    },
+    {
+      "source_id": 22310657,
+      "file_data_id": 198803,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery03.m2",
+      "source_xyz": [
+        1481.00456,
+        1532.34049,
+        344.4007
+      ],
+      "west": 50.588683,
+      "north": 233.012079,
+      "source_height_m": 40.6,
+      "source_ground_delta_m": -0.102596,
+      "visual": "gulch:field_vessels",
+      "yaw": -2.37429299,
+      "scale": 0.6386719,
+      "radius": 0.39598,
+      "landmark": false
+    },
+    {
+      "source_id": 22310659,
+      "file_data_id": 199207,
+      "source_path": "world/generic/orc/passive doodads/mugs/orcmug01.m2",
+      "source_xyz": [
+        1144.22624,
+        1278.74577,
+        323.27048
+      ],
+      "west": -157.570827,
+      "north": -87.888614,
+      "source_height_m": 21.278527,
+      "source_ground_delta_m": 0.933584,
+      "visual": "gulch:field_vessels",
+      "yaw": -2.46181027,
+      "scale": 0.5585938,
+      "radius": 0.34633,
+      "landmark": false
+    },
+    {
+      "source_id": 22310660,
+      "file_data_id": 199184,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc06.m2",
+      "source_xyz": [
+        1028.20378,
+        1499.05143,
+        340.98953
+      ],
+      "west": 51.26001,
+      "north": -177.591233,
+      "source_height_m": 37.480826,
+      "source_ground_delta_m": -0.033805,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.06725037,
+      "scale": 1.1191406,
+      "radius": 0.69387,
+      "landmark": false
+    },
+    {
+      "source_id": 22310691,
+      "file_data_id": 199904,
+      "source_path": "world/generic/passivedoodads/particleemitters/ashenvalewisps.m2",
+      "source_xyz": [
+        1522.71061,
+        1424.04557,
+        371.94583
+      ],
+      "west": -51.015431,
+      "north": 263.284862,
+      "source_height_m": 65.787267,
+      "source_ground_delta_m": -0.203244,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.07588826,
+      "scale": 1.1884766,
+      "radius": 0.47539,
+      "landmark": false
+    },
+    {
+      "source_id": 22310712,
+      "file_data_id": 199179,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc01.m2",
+      "source_xyz": [
+        1190.14616,
+        1294.69303,
+        317.72495
+      ],
+      "west": -146.176016,
+      "north": -45.396151,
+      "source_height_m": 16.207694,
+      "source_ground_delta_m": -0.031867,
+      "visual": "gulch:field_vessels",
+      "yaw": -2.25610792,
+      "scale": 0.9785156,
+      "radius": 0.60668,
+      "landmark": false
+    },
+    {
+      "source_id": 22310713,
+      "file_data_id": 199179,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc01.m2",
+      "source_xyz": [
+        1056.54264,
+        1390.7194,
+        328.55209
+      ],
+      "west": -49.462041,
+      "north": -159.375842,
+      "source_height_m": 26.108031,
+      "source_ground_delta_m": -0.051033,
+      "visual": "gulch:field_vessels",
+      "yaw": -2.99948759,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false
+    },
+    {
+      "source_id": 22310779,
+      "file_data_id": 113721,
+      "source_path": "world/wmo/kalimdor/pvp/collidabledoodads/netents/nightelftent01_pvp.wmo",
+      "source_xyz": [
+        1421.37956,
+        1419.92057,
+        346.16251
+      ],
+      "west": -47.833667,
+      "north": 171.62237,
+      "source_height_m": 42.210999,
+      "source_ground_delta_m": -0.101489,
+      "visual": "gulch:moon_camp_tent",
+      "yaw": 0.79449972,
+      "scale": 0.92,
+      "radius": 2.668,
+      "landmark": true
+    },
+    {
+      "source_id": 22310811,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1012.91374,
+        1353.05436,
+        335.72745
+      ],
+      "west": -80.816736,
+      "north": -201.273951,
+      "source_height_m": 32.66918,
+      "source_ground_delta_m": -0.271531,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.89415638,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310815,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1006.10514,
+        1294.49577,
+        343.94019
+      ],
+      "west": -133.745655,
+      "north": -211.382455,
+      "source_height_m": 40.17891,
+      "source_ground_delta_m": -0.32517,
+      "visual": "gulch:supply_crate",
+      "yaw": -0.39706811,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310819,
+      "file_data_id": 199181,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc03.m2",
+      "source_xyz": [
+        1033.87565,
+        1485.17448,
+        341.20221
+      ],
+      "west": 38.217973,
+      "north": -173.416592,
+      "source_height_m": 37.675301,
+      "source_ground_delta_m": -0.148307,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.06659483,
+      "scale": 1.4384766,
+      "radius": 0.89186,
+      "landmark": false
+    },
+    {
+      "source_id": 22310821,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1144.14616,
+        1278.38639,
+        322.22668
+      ],
+      "west": -157.893033,
+      "north": -87.985187,
+      "source_height_m": 20.324076,
+      "source_ground_delta_m": -0.082131,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.70816851,
+      "scale": 1.0996094,
+      "radius": 0.8357,
+      "landmark": false
+    },
+    {
+      "source_id": 22310850,
+      "file_data_id": 198741,
+      "source_path": "world/generic/nightelf/passive doodads/bowls/nightelfbowl.m2",
+      "source_xyz": [
+        1419.2526,
+        1396.38053,
+        347.72696
+      ],
+      "west": -69.152428,
+      "north": 168.108988,
+      "source_height_m": 43.641532,
+      "source_ground_delta_m": 1.492904,
+      "visual": "gulch:field_vessels",
+      "yaw": 1.8781802,
+      "scale": 0.0996094,
+      "radius": 0.06176,
+      "landmark": false
+    },
+    {
+      "source_id": 22310905,
+      "file_data_id": 199094,
+      "source_path": "world/generic/orc/passive doodads/barrelsandcrates/orccrate01.m2",
+      "source_xyz": [
+        1033.41178,
+        1490.12174,
+        341.26447
+      ],
+      "west": 42.760813,
+      "north": -173.499662,
+      "source_height_m": 37.732231,
+      "source_ground_delta_m": 0.005185,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.36988351,
+      "scale": 1.2998047,
+      "radius": 0.98785,
+      "landmark": false
+    },
+    {
+      "source_id": 22310906,
+      "file_data_id": 1033921,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate05.m2",
+      "source_xyz": [
+        1011.7819,
+        1354.88053,
+        335.65482
+      ],
+      "west": -79.074028,
+      "north": -202.17092,
+      "source_height_m": 32.602767,
+      "source_ground_delta_m": -0.025402,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.65400526,
+      "scale": 0.6494141,
+      "radius": 0.49355,
+      "landmark": false
+    },
+    {
+      "source_id": 22310908,
+      "file_data_id": 987296,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_cratespice01.m2",
+      "source_xyz": [
+        1006.50749,
+        1292.33073,
+        343.9628
+      ],
+      "west": -135.74737,
+      "north": -211.166323,
+      "source_height_m": 40.199584,
+      "source_ground_delta_m": -0.15115,
+      "visual": "gulch:supply_crate",
+      "yaw": -0.39572417,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 22310934,
+      "file_data_id": 198802,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery02.m2",
+      "source_xyz": [
+        1483.17643,
+        1533.47624,
+        344.50381
+      ],
+      "west": 51.475479,
+      "north": 235.047694,
+      "source_height_m": 40.694284,
+      "source_ground_delta_m": -8.2e-05,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.8162679,
+      "scale": 0.9599609,
+      "radius": 0.59518,
+      "landmark": false
+    },
+    {
+      "source_id": 22310936,
+      "file_data_id": 198802,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery02.m2",
+      "source_xyz": [
+        1393.41862,
+        1562.54264,
+        329.43231
+      ],
+      "west": 84.12915,
+      "north": 156.071526,
+      "source_height_m": 26.912904,
+      "source_ground_delta_m": -0.101855,
+      "visual": "gulch:field_vessels",
+      "yaw": -2.66665964,
+      "scale": 0.9492188,
+      "radius": 0.58852,
+      "landmark": false
+    },
+    {
+      "source_id": 22310943,
+      "file_data_id": 198760,
+      "source_path": "world/generic/nightelf/passive doodads/gardenbenches/gardenbench03.m2",
+      "source_xyz": [
+        1530.42741,
+        1416.2819,
+        373.06262
+      ],
+      "west": -58.623317,
+      "north": 269.717951,
+      "source_height_m": 66.80846,
+      "source_ground_delta_m": -0.101572,
+      "visual": "gulch:woodland_bench",
+      "yaw": -2.25525612,
+      "scale": 1.0,
+      "radius": 1.1,
+      "landmark": false
+    },
+    {
+      "source_id": 22310944,
+      "file_data_id": 198760,
+      "source_path": "world/generic/nightelf/passive doodads/gardenbenches/gardenbench03.m2",
+      "source_xyz": [
+        1473.82194,
+        1530.81803,
+        344.21091
+      ],
+      "west": 49.692602,
+      "north": 226.431435,
+      "source_height_m": 40.426456,
+      "source_ground_delta_m": -0.000357,
+      "visual": "gulch:woodland_bench",
+      "yaw": 2.29373175,
+      "scale": 1.0986328,
+      "radius": 1.2085,
+      "landmark": false
+    },
+    {
+      "source_id": 22310945,
+      "file_data_id": 198760,
+      "source_path": "world/generic/nightelf/passive doodads/gardenbenches/gardenbench03.m2",
+      "source_xyz": [
+        1471.00065,
+        1527.79362,
+        343.77902
+      ],
+      "west": 47.128167,
+      "north": 223.682168,
+      "source_height_m": 40.031536,
+      "source_ground_delta_m": -0.000347,
+      "visual": "gulch:woodland_bench",
+      "yaw": -2.69526693,
+      "scale": 1.0986328,
+      "radius": 1.2085,
+      "landmark": false
+    },
+    {
+      "source_id": 22310946,
+      "file_data_id": 198760,
+      "source_path": "world/generic/nightelf/passive doodads/gardenbenches/gardenbench03.m2",
+      "source_xyz": [
+        1424.53678,
+        1412.20573,
+        346.25443
+      ],
+      "west": -55.084612,
+      "north": 173.946822,
+      "source_height_m": 42.295051,
+      "source_ground_delta_m": 2.7e-05,
+      "visual": "gulch:woodland_bench",
+      "yaw": 2.86898853,
+      "scale": 1.0986328,
+      "radius": 1.2085,
+      "landmark": false
+    },
+    {
+      "source_id": 22310947,
+      "file_data_id": 198760,
+      "source_path": "world/generic/nightelf/passive doodads/gardenbenches/gardenbench03.m2",
+      "source_xyz": [
+        1532.25456,
+        1422.84245,
+        372.66843
+      ],
+      "west": -52.766409,
+      "north": 271.81031,
+      "source_height_m": 66.448012,
+      "source_ground_delta_m": 0.000119,
+      "visual": "gulch:woodland_bench",
+      "yaw": 1.86509395,
+      "scale": 1.0390625,
+      "radius": 1.14297,
+      "landmark": false
+    },
+    {
+      "source_id": 22311010,
+      "file_data_id": 113723,
+      "source_path": "world/wmo/kalimdor/pvp/collidabledoodads/netents/nightelftent02_pvp.wmo",
+      "source_xyz": [
+        1424.23991,
+        1410.55143,
+        346.19003
+      ],
+      "west": -56.57271,
+      "north": 173.56699,
+      "source_height_m": 42.236163,
+      "source_ground_delta_m": -0.050173,
+      "visual": "gulch:moon_camp_tent",
+      "yaw": -0.11709608,
+      "scale": 0.92,
+      "radius": 2.668,
+      "landmark": true
+    },
+    {
+      "source_id": 22311013,
+      "file_data_id": 113723,
+      "source_path": "world/wmo/kalimdor/pvp/collidabledoodads/netents/nightelftent02_pvp.wmo",
+      "source_xyz": [
+        1481.79948,
+        1536.8151,
+        344.1442
+      ],
+      "west": 54.614296,
+      "north": 234.032189,
+      "source_height_m": 40.365456,
+      "source_ground_delta_m": -0.151699,
+      "visual": "gulch:moon_camp_tent",
+      "yaw": 0.08113751,
+      "scale": 0.92,
+      "radius": 2.668,
+      "landmark": true
+    },
+    {
+      "source_id": 22311016,
+      "file_data_id": 113723,
+      "source_path": "world/wmo/kalimdor/pvp/collidabledoodads/netents/nightelftent02_pvp.wmo",
+      "source_xyz": [
+        1472.18327,
+        1529.59245,
+        343.86417
+      ],
+      "west": 48.687362,
+      "north": 224.870587,
+      "source_height_m": 40.109397,
+      "source_ground_delta_m": -0.202384,
+      "visual": "gulch:moon_camp_tent",
+      "yaw": -0.97061445,
+      "scale": 0.92,
+      "radius": 2.668,
+      "landmark": true
+    },
+    {
+      "source_id": 22915107,
+      "file_data_id": 1240445,
+      "source_path": "world/expansion06/doodads/nightelf/7ne_druid_bowl_small02.m2",
+      "source_xyz": [
+        1481.66569,
+        1536.51139,
+        345.86328
+      ],
+      "west": 54.346531,
+      "north": 233.890952,
+      "source_height_m": 41.937383,
+      "source_ground_delta_m": 1.403951,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.06743178,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false
+    },
+    {
+      "source_id": 22915109,
+      "file_data_id": 1240447,
+      "source_path": "world/expansion06/doodads/nightelf/7ne_druid_bowl_large02.m2",
+      "source_xyz": [
+        1482.92741,
+        1537.26139,
+        345.83731
+      ],
+      "west": 54.943952,
+      "north": 235.079629,
+      "source_height_m": 41.913636,
+      "source_ground_delta_m": 1.43708,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.07609362,
+      "scale": 1.2197266,
+      "radius": 0.75623,
+      "landmark": false
+    },
+    {
+      "source_id": 22915124,
+      "file_data_id": 1018042,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_storehouse_cratestack05.m2",
+      "source_xyz": [
+        995.3444,
+        1409.58073,
+        344.20117
+      ],
+      "west": -28.070512,
+      "north": -213.287819,
+      "source_height_m": 40.41755,
+      "source_ground_delta_m": -0.442688,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.29779739,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23060557,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1206.97624,
+        1324.95182,
+        314.34726
+      ],
+      "west": -119.73834,
+      "north": -28.167807,
+      "source_height_m": 13.119135,
+      "source_ground_delta_m": 0.801252,
+      "visual": "gulch:log_stack",
+      "yaw": 2.45016795,
+      "scale": 1.9914062,
+      "radius": 4.58023,
+      "landmark": false
+    },
+    {
+      "source_id": 23060558,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1198.61882,
+        1314.23014,
+        315.24854
+      ],
+      "west": -128.942043,
+      "north": -36.431318,
+      "source_height_m": 13.943265,
+      "source_ground_delta_m": 0.910322,
+      "visual": "gulch:log_stack",
+      "yaw": -0.70067471,
+      "scale": 1.9359375,
+      "radius": 4.45266,
+      "landmark": false
+    },
+    {
+      "source_id": 23060560,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1202.96257,
+        1331.96745,
+        316.37183
+      ],
+      "west": -113.066272,
+      "north": -31.312011,
+      "source_height_m": 14.970401,
+      "source_ground_delta_m": 0.865598,
+      "visual": "gulch:log_stack",
+      "yaw": -0.72282123,
+      "scale": 1.6953125,
+      "radius": 3.89922,
+      "landmark": false
+    },
+    {
+      "source_id": 23060561,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1194.86882,
+        1321.91569,
+        316.32901
+      ],
+      "west": -121.677189,
+      "north": -39.292339,
+      "source_height_m": 14.931247,
+      "source_ground_delta_m": 1.007038,
+      "visual": "gulch:log_stack",
+      "yaw": 2.41726227,
+      "scale": 1.8796875,
+      "radius": 4.32328,
+      "landmark": false
+    },
+    {
+      "source_id": 23060897,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1065.61393,
+        1342.12956,
+        324.19815
+      ],
+      "west": -94.38923,
+      "north": -154.487901,
+      "source_height_m": 22.126788,
+      "source_ground_delta_m": 0.879516,
+      "visual": "gulch:log_stack",
+      "yaw": -1.77912251,
+      "scale": 1.9835938,
+      "radius": 4.56227,
+      "landmark": false
+    },
+    {
+      "source_id": 23060912,
+      "file_data_id": 850842,
+      "source_path": "world/expansion05/doodads/orcclans/6oc_orcclans_bowl02.m2",
+      "source_xyz": [
+        1069.98014,
+        1376.03581,
+        328.77081
+      ],
+      "west": -63.771686,
+      "north": -148.252619,
+      "source_height_m": 26.308029,
+      "source_ground_delta_m": -0.018005,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.98243172,
+      "scale": 1.25,
+      "radius": 0.775,
+      "landmark": false
+    },
+    {
+      "source_id": 23060914,
+      "file_data_id": 1261302,
+      "source_path": "world/expansion06/doodads/orc/7or_orc_brokencrate02.m2",
+      "source_xyz": [
+        1072.14616,
+        1393.93327,
+        321.94736
+      ],
+      "west": -47.600671,
+      "north": -145.086391,
+      "source_height_m": 20.068666,
+      "source_ground_delta_m": 0.095884,
+      "visual": "gulch:supply_crate",
+      "yaw": -0.45846846,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23060915,
+      "file_data_id": 1261301,
+      "source_path": "world/expansion06/doodads/orc/7or_orc_brokencrate01.m2",
+      "source_xyz": [
+        1070.77116,
+        1397.65885,
+        322.23312
+      ],
+      "west": -44.109365,
+      "north": -146.073931,
+      "source_height_m": 20.329965,
+      "source_ground_delta_m": -0.062892,
+      "visual": "gulch:supply_crate",
+      "yaw": -0.35330424,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23060918,
+      "file_data_id": 850529,
+      "source_path": "world/expansion05/doodads/orcclans/6oc_orcclans_jar01.m2",
+      "source_xyz": [
+        1073.16374,
+        1396.35514,
+        322.12543
+      ],
+      "west": -45.462063,
+      "north": -144.004589,
+      "source_height_m": 20.231493,
+      "source_ground_delta_m": -0.18779,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.09285693,
+      "scale": 0.859375,
+      "radius": 0.53281,
+      "landmark": false
+    },
+    {
+      "source_id": 23060920,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1130.99382,
+        1360.52116,
+        315.73486
+      ],
+      "west": -82.098968,
+      "north": -94.280289,
+      "source_height_m": 14.387956,
+      "source_ground_delta_m": 1.05893,
+      "visual": "gulch:log_stack",
+      "yaw": 0.33525492,
+      "scale": 1.1835938,
+      "radius": 2.72227,
+      "landmark": false
+    },
+    {
+      "source_id": 23060921,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1130.62077,
+        1354.36491,
+        314.89951
+      ],
+      "west": -87.686856,
+      "north": -95.033905,
+      "source_height_m": 13.624112,
+      "source_ground_delta_m": 0.373724,
+      "visual": "gulch:log_stack",
+      "yaw": 2.81028419,
+      "scale": 1.1273438,
+      "radius": 2.59289,
+      "landmark": false
+    },
+    {
+      "source_id": 23060922,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1132.88053,
+        1362.76628,
+        313.83957
+      ],
+      "west": -80.181077,
+      "north": -92.42666,
+      "source_height_m": 12.654903,
+      "source_ground_delta_m": 0.531788,
+      "visual": "gulch:log_stack",
+      "yaw": 2.82395145,
+      "scale": 1.2796875,
+      "radius": 2.94328,
+      "landmark": false
+    },
+    {
+      "source_id": 23061262,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1079.64616,
+        1323.54557,
+        323.45538
+      ],
+      "west": -112.296124,
+      "north": -143.092653,
+      "source_height_m": 21.447599,
+      "source_ground_delta_m": 1.952591,
+      "visual": "gulch:log_stack",
+      "yaw": -1.93430319,
+      "scale": 1.6796875,
+      "radius": 3.86328,
+      "landmark": false
+    },
+    {
+      "source_id": 23061276,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1059.28678,
+        1317.61882,
+        326.35593
+      ],
+      "west": -116.305312,
+      "north": -161.854904,
+      "source_height_m": 24.099862,
+      "source_ground_delta_m": 1.880857,
+      "visual": "gulch:log_stack",
+      "yaw": -0.56659809,
+      "scale": 1.8078125,
+      "radius": 4.15797,
+      "landmark": false
+    },
+    {
+      "source_id": 23061278,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1066.71061,
+        1332.41178,
+        324.1593
+      ],
+      "west": -103.325329,
+      "north": -154.15743,
+      "source_height_m": 22.091264,
+      "source_ground_delta_m": 0.772942,
+      "visual": "gulch:log_stack",
+      "yaw": -2.22852332,
+      "scale": 1.6476562,
+      "radius": 3.78961,
+      "landmark": false
+    },
+    {
+      "source_id": 23061280,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1051.80143,
+        1307.22624,
+        326.25345
+      ],
+      "west": -125.268685,
+      "north": -169.309658,
+      "source_height_m": 24.006155,
+      "source_ground_delta_m": 1.727987,
+      "visual": "gulch:log_stack",
+      "yaw": -1.18329953,
+      "scale": 2.0632813,
+      "radius": 4.74555,
+      "landmark": false
+    },
+    {
+      "source_id": 23061282,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1064.48307,
+        1299.56999,
+        326.94034
+      ],
+      "west": -133.118805,
+      "north": -158.391868,
+      "source_height_m": 24.634247,
+      "source_ground_delta_m": 1.956761,
+      "visual": "gulch:log_stack",
+      "yaw": -2.54852634,
+      "scale": 1.8476562,
+      "radius": 4.24961,
+      "landmark": false
+    },
+    {
+      "source_id": 23061283,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1061.75456,
+        1297.36882,
+        325.44159
+      ],
+      "west": -134.938943,
+      "north": -161.001675,
+      "source_height_m": 23.26379,
+      "source_ground_delta_m": 0.087133,
+      "visual": "gulch:log_stack",
+      "yaw": -0.10531365,
+      "scale": 1.7679687,
+      "radius": 4.06633,
+      "landmark": false
+    },
+    {
+      "source_id": 23061284,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1069.13639,
+        1306.41764,
+        324.28876
+      ],
+      "west": -127.193757,
+      "north": -153.731341,
+      "source_height_m": 22.209642,
+      "source_ground_delta_m": -0.075292,
+      "visual": "gulch:log_stack",
+      "yaw": -0.99589242,
+      "scale": 1.8078125,
+      "radius": 4.15797,
+      "landmark": false
+    },
+    {
+      "source_id": 23061285,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1056.24577,
+        1312.10319,
+        325.59171
+      ],
+      "west": -121.126259,
+      "north": -164.971142,
+      "source_height_m": 23.40106,
+      "source_ground_delta_m": 1.111462,
+      "visual": "gulch:log_stack",
+      "yaw": -1.32202982,
+      "scale": 2.0796875,
+      "radius": 4.78328,
+      "landmark": false
+    },
+    {
+      "source_id": 23072297,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1026.13932,
+        1328.25749,
+        337.54922
+      ],
+      "west": -104.333445,
+      "north": -191.027188,
+      "source_height_m": 34.335007,
+      "source_ground_delta_m": 0.289517,
+      "visual": "gulch:log_stack",
+      "yaw": 3.12028114,
+      "scale": 1.559375,
+      "radius": 3.58656,
+      "landmark": false
+    },
+    {
+      "source_id": 23072298,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1028.30827,
+        1332.90495,
+        336.73129
+      ],
+      "west": -100.244368,
+      "north": -188.756229,
+      "source_height_m": 33.587092,
+      "source_ground_delta_m": -0.275792,
+      "visual": "gulch:log_stack",
+      "yaw": 3.10377426,
+      "scale": 1.6398438,
+      "radius": 3.77164,
+      "landmark": false
+    },
+    {
+      "source_id": 23072300,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1032.23893,
+        1315.74577,
+        337.51947
+      ],
+      "west": -116.159933,
+      "north": -186.374283,
+      "source_height_m": 34.307803,
+      "source_ground_delta_m": -0.221312,
+      "visual": "gulch:log_stack",
+      "yaw": -3.13055971,
+      "scale": 1.2,
+      "radius": 2.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23072301,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1031.92448,
+        1334.24577,
+        336.54727
+      ],
+      "west": -99.269547,
+      "north": -185.404175,
+      "source_height_m": 33.418824,
+      "source_ground_delta_m": -0.220124,
+      "visual": "gulch:log_stack",
+      "yaw": -2.85871193,
+      "scale": 1.2953125,
+      "radius": 2.97922,
+      "landmark": false
+    },
+    {
+      "source_id": 23072302,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1034.57487,
+        1325.81706,
+        336.74692
+      ],
+      "west": -107.136692,
+      "north": -183.585172,
+      "source_height_m": 33.601384,
+      "source_ground_delta_m": -0.223918,
+      "visual": "gulch:log_stack",
+      "yaw": -2.83721499,
+      "scale": 1.2,
+      "radius": 2.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23072344,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1026.24382,
+        1339.91081,
+        337.70618
+      ],
+      "west": -93.714767,
+      "north": -190.143238,
+      "source_height_m": 34.478531,
+      "source_ground_delta_m": 0.87744,
+      "visual": "gulch:log_stack",
+      "yaw": 3.00416461,
+      "scale": 1.6398438,
+      "radius": 3.77164,
+      "landmark": false
+    },
+    {
+      "source_id": 23072346,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1031.79557,
+        1325.31315,
+        336.87506
+      ],
+      "west": -107.405738,
+      "north": -186.125765,
+      "source_height_m": 33.718555,
+      "source_ground_delta_m": -0.422855,
+      "visual": "gulch:log_stack",
+      "yaw": 3.08797317,
+      "scale": 1.4234375,
+      "radius": 3.27391,
+      "landmark": false
+    },
+    {
+      "source_id": 23072347,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1028.83366,
+        1321.00749,
+        337.60803
+      ],
+      "west": -111.128819,
+      "north": -189.088673,
+      "source_height_m": 34.388783,
+      "source_ground_delta_m": -0.21888,
+      "visual": "gulch:log_stack",
+      "yaw": 3.13661081,
+      "scale": 1.6398438,
+      "radius": 3.77164,
+      "landmark": false
+    },
+    {
+      "source_id": 23245006,
+      "file_data_id": 850846,
+      "source_path": "world/expansion05/doodads/orcclans/6oc_orcclans_bowlstack02.m2",
+      "source_xyz": [
+        1188.23893,
+        1291.46061,
+        320.68082
+      ],
+      "west": -148.992751,
+      "north": -47.335191,
+      "source_height_m": 18.910542,
+      "source_ground_delta_m": 2.225119,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.12209388,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false
+    },
+    {
+      "source_id": 23245007,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1135.77116,
+        1272.48991,
+        326.36124
+      ],
+      "west": -162.695773,
+      "north": -95.937563,
+      "source_height_m": 24.104718,
+      "source_ground_delta_m": 1.327288,
+      "visual": "gulch:log_stack",
+      "yaw": 1.39792405,
+      "scale": 2.2398438,
+      "radius": 5.15164,
+      "landmark": false
+    },
+    {
+      "source_id": 23245008,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1130.55924,
+        1279.23014,
+        326.65137
+      ],
+      "west": -156.19272,
+      "north": -100.181043,
+      "source_height_m": 24.370013,
+      "source_ground_delta_m": 2.410605,
+      "visual": "gulch:log_stack",
+      "yaw": -0.03419466,
+      "scale": 2.0875,
+      "radius": 4.80125,
+      "landmark": false
+    },
+    {
+      "source_id": 23245030,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1188.20768,
+        1291.49186,
+        319.65396
+      ],
+      "west": -148.962115,
+      "north": -47.361255,
+      "source_height_m": 17.971581,
+      "source_ground_delta_m": 1.286067,
+      "visual": "gulch:supply_crate",
+      "yaw": -3.07087184,
+      "scale": 1.0996094,
+      "radius": 0.8357,
+      "landmark": false
+    },
+    {
+      "source_id": 23245031,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1186.18132,
+        1293.21549,
+        319.76721
+      ],
+      "west": -147.251615,
+      "north": -49.071874,
+      "source_height_m": 18.075137,
+      "source_ground_delta_m": 1.337045,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.09939351,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23245033,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1185.43132,
+        1291.46452,
+        320.0549
+      ],
+      "west": -148.796812,
+      "north": -49.866901,
+      "source_height_m": 18.338201,
+      "source_ground_delta_m": 1.27952,
+      "visual": "gulch:supply_crate",
+      "yaw": 3.01661738,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23245039,
+      "file_data_id": 1018414,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_storehouse_crane01.m2",
+      "source_xyz": [
+        958.71452,
+        1288.08366,
+        384.50928
+      ],
+      "west": -136.345266,
+      "north": -254.555066,
+      "source_height_m": 77.275286,
+      "source_ground_delta_m": -2.700516,
+      "visual": "gulch:crane",
+      "yaw": 2.40709048,
+      "scale": 3.7076562,
+      "radius": 18.53828,
+      "landmark": true
+    },
+    {
+      "source_id": 23245043,
+      "file_data_id": 1018414,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_storehouse_crane01.m2",
+      "source_xyz": [
+        922.49674,
+        1367.02995,
+        368.53183
+      ],
+      "west": -61.87814,
+      "north": -281.86725,
+      "source_height_m": 62.665505,
+      "source_ground_delta_m": -5.985361,
+      "visual": "gulch:crane",
+      "yaw": 2.18745797,
+      "scale": 4.0,
+      "radius": 21.13555,
+      "landmark": true
+    },
+    {
+      "source_id": 23462717,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1067.42448,
+        1442.06999,
+        340.86111
+      ],
+      "west": -3.38468,
+      "north": -146.082449,
+      "source_height_m": 37.363399,
+      "source_ground_delta_m": -0.023857,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.66947209,
+      "scale": 1.3291016,
+      "radius": 1.01012,
+      "landmark": false
+    },
+    {
+      "source_id": 23462718,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1066.97331,
+        1444.58561,
+        341.19272
+      ],
+      "west": -1.05995,
+      "north": -146.31885,
+      "source_height_m": 37.666623,
+      "source_ground_delta_m": -0.080266,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.31225799,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23462719,
+      "file_data_id": 199181,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc03.m2",
+      "source_xyz": [
+        1076.60807,
+        1472.24674,
+        341.99039
+      ],
+      "west": 23.502117,
+      "north": -135.755467,
+      "source_height_m": 38.396013,
+      "source_ground_delta_m": -0.025155,
+      "visual": "gulch:field_vessels",
+      "yaw": -0.55802897,
+      "scale": 1.4384766,
+      "radius": 0.89186,
+      "landmark": false
+    },
+    {
+      "source_id": 23462722,
+      "file_data_id": 199181,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc03.m2",
+      "source_xyz": [
+        1076.0651,
+        1490.06706,
+        340.81772
+      ],
+      "west": 39.788409,
+      "north": -135.037504,
+      "source_height_m": 37.323723,
+      "source_ground_delta_m": -0.000347,
+      "visual": "gulch:field_vessels",
+      "yaw": 0.27380267,
+      "scale": 1.4384766,
+      "radius": 0.89186,
+      "landmark": false
+    },
+    {
+      "source_id": 23462739,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1059.07389,
+        1434.85807,
+        338.91208
+      ],
+      "west": -9.388549,
+      "north": -154.101956,
+      "source_height_m": 35.581206,
+      "source_ground_delta_m": -0.18299,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.8367434,
+      "scale": 1.0888672,
+      "radius": 0.82754,
+      "landmark": false
+    },
+    {
+      "source_id": 23462741,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1066.2487,
+        1431.05827,
+        338.54391
+      ],
+      "west": -13.344925,
+      "north": -147.889028,
+      "source_height_m": 35.244551,
+      "source_ground_delta_m": 0.076453,
+      "visual": "gulch:supply_crate",
+      "yaw": 2.60858041,
+      "scale": 1.1689453,
+      "radius": 0.8884,
+      "landmark": false
+    },
+    {
+      "source_id": 23462742,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1060.10319,
+        1432.98014,
+        338.78928
+      ],
+      "west": -11.171426,
+      "north": -153.300968,
+      "source_height_m": 35.468918,
+      "source_ground_delta_m": -0.057717,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.14732811,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23462743,
+      "file_data_id": 1018042,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_storehouse_cratestack05.m2",
+      "source_xyz": [
+        1064.91569,
+        1426.21745,
+        338.06375
+      ],
+      "west": -17.66759,
+      "north": -149.419218,
+      "source_height_m": 34.805493,
+      "source_ground_delta_m": -0.344226,
+      "visual": "gulch:supply_crate",
+      "yaw": -1.68841908,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23463060,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1161.75749,
+        1553.26139,
+        308.19543
+      ],
+      "west": 91.539326,
+      "north": -53.475415,
+      "source_height_m": 7.493901,
+      "source_ground_delta_m": 1.32417,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.90570325,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23463061,
+      "file_data_id": 987250,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate01.m2",
+      "source_xyz": [
+        1161.68815,
+        1553.1569,
+        306.64505
+      ],
+      "west": 91.4488,
+      "north": -53.545028,
+      "source_height_m": 6.076234,
+      "source_ground_delta_m": -0.070089,
+      "visual": "gulch:supply_crate",
+      "yaw": -1.62219273,
+      "scale": 1.1191406,
+      "radius": 0.85055,
+      "landmark": false
+    },
+    {
+      "source_id": 23463063,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1160.83073,
+        1550.33952,
+        306.28589
+      ],
+      "west": 88.93858,
+      "north": -54.509197,
+      "source_height_m": 5.747818,
+      "source_ground_delta_m": -0.031647,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.31550573,
+      "scale": 1.2490234,
+      "radius": 0.94926,
+      "landmark": false
+    },
+    {
+      "source_id": 23463849,
+      "file_data_id": 987296,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_cratespice01.m2",
+      "source_xyz": [
+        1150.85319,
+        1545.53581,
+        307.75522
+      ],
+      "west": 85.242064,
+      "north": -63.832732,
+      "source_height_m": 7.091373,
+      "source_ground_delta_m": 0.00011,
+      "visual": "gulch:supply_crate",
+      "yaw": 1.80199549,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23463852,
+      "file_data_id": 199184,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc06.m2",
+      "source_xyz": [
+        1102.20182,
+        1369.82682,
+        317.34784
+      ],
+      "west": -71.641008,
+      "north": -119.615041,
+      "source_height_m": 15.862865,
+      "source_ground_delta_m": 0.975336,
+      "visual": "gulch:field_vessels",
+      "yaw": 0.65387956,
+      "scale": 0.7998047,
+      "radius": 0.49588,
+      "landmark": false
+    },
+    {
+      "source_id": 23463914,
+      "file_data_id": 987297,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_cratespice02.m2",
+      "source_xyz": [
+        1152.05924,
+        1545.95768,
+        307.59613
+      ],
+      "west": 85.5441,
+      "north": -62.716496,
+      "source_height_m": 6.945901,
+      "source_ground_delta_m": 0.001033,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.92071116,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false
+    },
+    {
+      "source_id": 23463925,
+      "file_data_id": 199184,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc06.m2",
+      "source_xyz": [
+        1068.01432,
+        1508.83366,
+        342.55872
+      ],
+      "west": 57.451972,
+      "north": -141.026151,
+      "source_height_m": 38.915694,
+      "source_ground_delta_m": 1.052584,
+      "visual": "gulch:field_vessels",
+      "yaw": 1.57438159,
+      "scale": 0.7998047,
+      "radius": 0.49588,
+      "landmark": false
+    },
+    {
+      "source_id": 23463961,
+      "file_data_id": 189204,
+      "source_path": "world/azeroth/burningsteppes/passivedoodads/orctoolrackburningsteppes/orctoolrackburningsteppes.m2",
+      "source_xyz": [
+        1076.34928,
+        1496.67253,
+        341.18478
+      ],
+      "west": 45.791998,
+      "north": -134.333591,
+      "source_height_m": 37.659363,
+      "source_ground_delta_m": 0.280428,
+      "visual": "gulch:field_weapon_rack",
+      "yaw": 0.39449916,
+      "scale": 1.0,
+      "radius": 1.05,
+      "landmark": false
+    },
+    {
+      "source_id": 23463962,
+      "file_data_id": 189204,
+      "source_path": "world/azeroth/burningsteppes/passivedoodads/orctoolrackburningsteppes/orctoolrackburningsteppes.m2",
+      "source_xyz": [
+        1073.93132,
+        1500.63737,
+        341.30008
+      ],
+      "west": 49.572931,
+      "north": -136.245484,
+      "source_height_m": 37.764793,
+      "source_ground_delta_m": 0.07734,
+      "visual": "gulch:field_weapon_rack",
+      "yaw": 0.24607969,
+      "scale": 1.0,
+      "radius": 1.05,
+      "landmark": false
+    },
+    {
+      "source_id": 23463968,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1030.05241,
+        1277.97819,
+        332.89902
+      ],
+      "west": -150.4477,
+      "north": -190.905534,
+      "source_height_m": 30.082864,
+      "source_ground_delta_m": 0.542715,
+      "visual": "gulch:log_stack",
+      "yaw": -3.06375964,
+      "scale": 1.9273438,
+      "radius": 4.43289,
+      "landmark": false
+    },
+    {
+      "source_id": 23463969,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1033.80241,
+        1283.68327,
+        328.0419
+      ],
+      "west": -145.502586,
+      "north": -187.137072,
+      "source_height_m": 25.641513,
+      "source_ground_delta_m": 0.404256,
+      "visual": "gulch:log_stack",
+      "yaw": 1.84464163,
+      "scale": 1.6398438,
+      "radius": 3.77164,
+      "landmark": false
+    },
+    {
+      "source_id": 23487042,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        925.47624,
+        1609.83073,
+        372.815
+      ],
+      "west": 159.31056,
+      "north": -262.72641,
+      "source_height_m": 66.582036,
+      "source_ground_delta_m": 2.25994,
+      "visual": "gulch:log_stack",
+      "yaw": -2.35073016,
+      "scale": 2.6234375,
+      "radius": 6.03391,
+      "landmark": false
+    },
+    {
+      "source_id": 23487046,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        889.86491,
+        1633.0612,
+        374.68521
+      ],
+      "west": 182.93282,
+      "north": -293.267369,
+      "source_height_m": 68.292156,
+      "source_ground_delta_m": 2.431033,
+      "visual": "gulch:log_stack",
+      "yaw": -2.69904798,
+      "scale": 3.4601562,
+      "radius": 7.95836,
+      "landmark": false
+    },
+    {
+      "source_id": 23487053,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        921.60319,
+        1616.68424,
+        372.07114
+      ],
+      "west": 165.825167,
+      "north": -265.754785,
+      "source_height_m": 65.90185,
+      "source_ground_delta_m": 0.346137,
+      "visual": "gulch:log_stack",
+      "yaw": -2.34898801,
+      "scale": 2.4445313,
+      "radius": 5.62242,
+      "landmark": false
+    },
+    {
+      "source_id": 23487054,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        909.95768,
+        1621.05143,
+        372.86649
+      ],
+      "west": 170.605232,
+      "north": -275.961055,
+      "source_height_m": 66.629118,
+      "source_ground_delta_m": 2.241917,
+      "visual": "gulch:log_stack",
+      "yaw": -2.3632555,
+      "scale": 2.6234375,
+      "radius": 6.03391,
+      "landmark": false
+    },
+    {
+      "source_id": 23487055,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        917.23503,
+        1610.84049,
+        373.64276
+      ],
+      "west": 160.795965,
+      "north": -270.090117,
+      "source_height_m": 67.33894,
+      "source_ground_delta_m": 2.414437,
+      "visual": "gulch:log_stack",
+      "yaw": -2.35233895,
+      "scale": 2.6234375,
+      "radius": 6.03391,
+      "landmark": false
+    },
+    {
+      "source_id": 23487058,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        897.86882,
+        1638.40299,
+        372.61255
+      ],
+      "west": 187.255204,
+      "north": -285.68724,
+      "source_height_m": 66.396916,
+      "source_ground_delta_m": 1.901449,
+      "visual": "gulch:log_stack",
+      "yaw": -2.69542263,
+      "scale": 3.2234375,
+      "radius": 7.41391,
+      "landmark": false
+    },
+    {
+      "source_id": 23557666,
+      "file_data_id": 2431827,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log02.m2",
+      "source_xyz": [
+        974.14616,
+        1332.14323,
+        338.73517
+      ],
+      "west": -97.227816,
+      "north": -237.652636,
+      "source_height_m": 35.419439,
+      "source_ground_delta_m": 1.01075,
+      "visual": "gulch:log_stack",
+      "yaw": 2.78120393,
+      "scale": 0.43125,
+      "radius": 0.99187,
+      "landmark": false
+    },
+    {
+      "source_id": 23557697,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        974.8444,
+        1336.58561,
+        337.54926
+      ],
+      "west": -93.224966,
+      "north": -236.721899,
+      "source_height_m": 34.335043,
+      "source_ground_delta_m": 0.373953,
+      "visual": "gulch:log_stack",
+      "yaw": 2.9379003,
+      "scale": 0.471875,
+      "radius": 1.08531,
+      "landmark": false
+    },
+    {
+      "source_id": 23557700,
+      "file_data_id": 2431823,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log01.m2",
+      "source_xyz": [
+        964.94303,
+        1380.79753,
+        337.10568
+      ],
+      "west": -52.232817,
+      "north": -242.655106,
+      "source_height_m": 33.929434,
+      "source_ground_delta_m": 0.424903,
+      "visual": "gulch:log_stack",
+      "yaw": 1.46863983,
+      "scale": 0.6398438,
+      "radius": 1.47164,
+      "landmark": false
+    },
+    {
+      "source_id": 23574052,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1198.96745,
+        1334.49186,
+        316.14774
+      ],
+      "west": -110.490702,
+      "north": -34.743841,
+      "source_height_m": 14.765493,
+      "source_ground_delta_m": 0.438583,
+      "visual": "gulch:log_stack",
+      "yaw": 0.68003718,
+      "scale": 0.471875,
+      "radius": 1.08531,
+      "landmark": false
+    },
+    {
+      "source_id": 23574056,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1183.45182,
+        1346.23307,
+        314.01709
+      ],
+      "west": -98.721614,
+      "north": -47.940571,
+      "source_height_m": 12.817227,
+      "source_ground_delta_m": -0.654079,
+      "visual": "gulch:log_stack",
+      "yaw": 0.8281832,
+      "scale": 0.3679687,
+      "radius": 0.84633,
+      "landmark": false
+    },
+    {
+      "source_id": 23574057,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1163.44303,
+        1332.58268,
+        316.81241
+      ],
+      "west": -109.797465,
+      "north": -66.910058,
+      "source_height_m": 15.373268,
+      "source_ground_delta_m": 0.454283,
+      "visual": "gulch:log_stack",
+      "yaw": 2.55344823,
+      "scale": 0.3679687,
+      "radius": 0.84633,
+      "landmark": false
+    },
+    {
+      "source_id": 23574058,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1182.49577,
+        1339.89616,
+        316.44342
+      ],
+      "west": -104.434287,
+      "north": -49.232194,
+      "source_height_m": 15.035863,
+      "source_ground_delta_m": 1.607076,
+      "visual": "gulch:log_stack",
+      "yaw": 0.17443586,
+      "scale": 0.2953125,
+      "radius": 0.67922,
+      "landmark": false
+    },
+    {
+      "source_id": 23574059,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1181.81315,
+        1340.37174,
+        316.70856
+      ],
+      "west": -103.953867,
+      "north": -49.81557,
+      "source_height_m": 15.278307,
+      "source_ground_delta_m": 1.919289,
+      "visual": "gulch:log_stack",
+      "yaw": 0.59069537,
+      "scale": 0.2398438,
+      "radius": 0.55164,
+      "landmark": false
+    },
+    {
+      "source_id": 23574060,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1175.49186,
+        1343.99674,
+        315.20334
+      ],
+      "west": -100.21536,
+      "north": -55.270618,
+      "source_height_m": 13.901934,
+      "source_ground_delta_m": 0.192975,
+      "visual": "gulch:log_stack",
+      "yaw": -0.45094979,
+      "scale": 0.1914062,
+      "radius": 0.44023,
+      "landmark": false
+    },
+    {
+      "source_id": 23574062,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1210.97428,
+        1324.26628,
+        312.18671
+      ],
+      "west": -120.637375,
+      "north": -24.608728,
+      "source_height_m": 11.143528,
+      "source_ground_delta_m": -0.252365,
+      "visual": "gulch:log_stack",
+      "yaw": 0.81975783,
+      "scale": 0.359375,
+      "radius": 0.82656,
+      "landmark": false
+    },
+    {
+      "source_id": 23574079,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1142.49382,
+        1275.25553,
+        323.77676
+      ],
+      "west": -160.634627,
+      "north": -89.687478,
+      "source_height_m": 21.741469,
+      "source_ground_delta_m": 0.666835,
+      "visual": "gulch:log_stack",
+      "yaw": -0.18857812,
+      "scale": 0.3757813,
+      "radius": 0.8643,
+      "landmark": false
+    },
+    {
+      "source_id": 23574163,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        990.7526,
+        1327.96452,
+        337.74625
+      ],
+      "west": -102.175935,
+      "north": -222.959698,
+      "source_height_m": 34.515171,
+      "source_ground_delta_m": 0.730743,
+      "visual": "gulch:log_stack",
+      "yaw": -0.02935072,
+      "scale": 0.471875,
+      "radius": 1.08531,
+      "landmark": false
+    },
+    {
+      "source_id": 23574164,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        987.80924,
+        1334.86686,
+        336.83051
+      ],
+      "west": -95.680505,
+      "north": -225.146346,
+      "source_height_m": 33.677818,
+      "source_ground_delta_m": 0.371621,
+      "visual": "gulch:log_stack",
+      "yaw": 2.93857018,
+      "scale": 0.471875,
+      "radius": 1.08531,
+      "landmark": false
+    },
+    {
+      "source_id": 23574165,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        998.64323,
+        1326.87565,
+        339.29843
+      ],
+      "west": -103.709454,
+      "north": -215.917514,
+      "source_height_m": 35.934484,
+      "source_ground_delta_m": 1.443042,
+      "visual": "gulch:log_stack",
+      "yaw": 1.55588641,
+      "scale": 0.4632813,
+      "radius": 1.06555,
+      "landmark": false
+    },
+    {
+      "source_id": 23574166,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        988.53581,
+        1334.47428,
+        336.78711
+      ],
+      "west": -96.088255,
+      "north": -224.517711,
+      "source_height_m": 33.638133,
+      "source_ground_delta_m": 0.294812,
+      "visual": "gulch:log_stack",
+      "yaw": 3.13669424,
+      "scale": 0.3679687,
+      "radius": 0.84633,
+      "landmark": false
+    },
+    {
+      "source_id": 23574167,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        989.06999,
+        1326.25553,
+        339.29092
+      ],
+      "west": -103.618952,
+      "north": -224.592932,
+      "source_height_m": 35.927617,
+      "source_ground_delta_m": 2.143098,
+      "visual": "gulch:log_stack",
+      "yaw": -0.02928769,
+      "scale": 0.471875,
+      "radius": 1.08531,
+      "landmark": false
+    },
+    {
+      "source_id": 23574168,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        974.13737,
+        1361.43424,
+        337.75568
+      ],
+      "west": -70.518814,
+      "north": -235.675603,
+      "source_height_m": 34.523794,
+      "source_ground_delta_m": 0.633935,
+      "visual": "gulch:log_stack",
+      "yaw": -0.76864532,
+      "scale": 0.5039062,
+      "radius": 1.15898,
+      "landmark": false
+    },
+    {
+      "source_id": 23574169,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1183.65495,
+        1342.93327,
+        314.88132
+      ],
+      "west": -101.744386,
+      "north": -47.981001,
+      "source_height_m": 13.607479,
+      "source_ground_delta_m": 0.133246,
+      "visual": "gulch:log_stack",
+      "yaw": 0.72120772,
+      "scale": 0.3679687,
+      "radius": 0.84633,
+      "landmark": false
+    },
+    {
+      "source_id": 23574170,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1159.14616,
+        1325.76432,
+        317.87665
+      ],
+      "west": -115.72023,
+      "north": -71.247145,
+      "source_height_m": 16.346409,
+      "source_ground_delta_m": 1.049503,
+      "visual": "gulch:log_stack",
+      "yaw": -2.78385149,
+      "scale": 0.3757813,
+      "radius": 0.8643,
+      "landmark": false
+    },
+    {
+      "source_id": 23606566,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1072.52507,
+        1468.19889,
+        342.54163
+      ],
+      "west": 20.09093,
+      "north": -139.711931,
+      "source_height_m": 38.900066,
+      "source_ground_delta_m": -0.129817,
+      "visual": "gulch:log_stack",
+      "yaw": -1.91379819,
+      "scale": 0.1195313,
+      "radius": 0.27492,
+      "landmark": false
+    },
+    {
+      "source_id": 23606568,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1210.80632,
+        1545.63737,
+        307.72147
+      ],
+      "west": 81.226766,
+      "north": -9.758571,
+      "source_height_m": 7.060512,
+      "source_ground_delta_m": 1.834899,
+      "visual": "gulch:log_stack",
+      "yaw": -0.42683809,
+      "scale": 0.3515625,
+      "radius": 0.80859,
+      "landmark": false
+    },
+    {
+      "source_id": 23606572,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1214.40202,
+        1544.42253,
+        305.84473
+      ],
+      "west": 79.872667,
+      "north": -6.598202,
+      "source_height_m": 5.344421,
+      "source_ground_delta_m": 0.173946,
+      "visual": "gulch:log_stack",
+      "yaw": -0.30852166,
+      "scale": 0.3515625,
+      "radius": 0.80859,
+      "landmark": false
+    },
+    {
+      "source_id": 23606576,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1069.64128,
+        1466.3737,
+        342.89398
+      ],
+      "west": 18.624262,
+      "north": -142.436295,
+      "source_height_m": 39.222255,
+      "source_ground_delta_m": 0.120591,
+      "visual": "gulch:log_stack",
+      "yaw": -0.47108584,
+      "scale": 0.1195313,
+      "radius": 0.27492,
+      "landmark": false
+    },
+    {
+      "source_id": 23606579,
+      "file_data_id": 2431823,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log01.m2",
+      "source_xyz": [
+        949.04264,
+        1374.64811,
+        341.2388
+      ],
+      "west": -56.750566,
+      "north": -257.411215,
+      "source_height_m": 37.708759,
+      "source_ground_delta_m": -1.182594,
+      "visual": "gulch:log_stack",
+      "yaw": 1.74236907,
+      "scale": 0.6398438,
+      "radius": 1.47164,
+      "landmark": false
+    },
+    {
+      "source_id": 23606597,
+      "file_data_id": 1018414,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_storehouse_crane01.m2",
+      "source_xyz": [
+        1047.50456,
+        1234.02116,
+        387.89185
+      ],
+      "west": -191.724802,
+      "north": -178.145566,
+      "source_height_m": 80.368308,
+      "source_ground_delta_m": -4.108353,
+      "visual": "gulch:crane",
+      "yaw": -2.82342565,
+      "scale": 3.7076562,
+      "radius": 18.53828,
+      "landmark": true
+    },
+    {
+      "source_id": 23606598,
+      "file_data_id": 1018414,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_storehouse_crane01.m2",
+      "source_xyz": [
+        1045.39811,
+        1261.62956,
+        353.61163
+      ],
+      "west": -166.406324,
+      "north": -178.174282,
+      "source_height_m": 49.022474,
+      "source_ground_delta_m": -7.026314,
+      "visual": "gulch:crane",
+      "yaw": 2.35041005,
+      "scale": 3.7076562,
+      "radius": 18.53828,
+      "landmark": true
+    },
+    {
+      "source_id": 23637919,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1114.80924,
+        1540.19499,
+        307.3027
+      ],
+      "west": 82.841828,
+      "north": -96.700026,
+      "source_height_m": 6.677589,
+      "source_ground_delta_m": -0.179862,
+      "visual": "gulch:log_stack",
+      "yaw": -2.83570182,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637920,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1117.9987,
+        1538.12077,
+        306.96533
+      ],
+      "west": 80.731957,
+      "north": -93.964252,
+      "source_height_m": 6.369098,
+      "source_ground_delta_m": -0.14335,
+      "visual": "gulch:log_stack",
+      "yaw": -1.44028526,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637921,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1127.03678,
+        1346.05143,
+        314.46317
+      ],
+      "west": -95.02176,
+      "north": -98.829418,
+      "source_height_m": 13.225123,
+      "source_ground_delta_m": -0.241978,
+      "visual": "gulch:log_stack",
+      "yaw": -3.1052531,
+      "scale": 0.1273438,
+      "radius": 0.29289,
+      "landmark": false
+    },
+    {
+      "source_id": 23637922,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1066.88053,
+        1492.89323,
+        341.78265
+      ],
+      "west": 42.994707,
+      "north": -143.128865,
+      "source_height_m": 38.206055,
+      "source_ground_delta_m": -0.280218,
+      "visual": "gulch:log_stack",
+      "yaw": -1.44471158,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637923,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1063.69206,
+        1494.96745,
+        341.8544
+      ],
+      "west": 45.104511,
+      "north": -145.863746,
+      "source_height_m": 38.271663,
+      "source_ground_delta_m": -0.318577,
+      "visual": "gulch:log_stack",
+      "yaw": -2.82520259,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637924,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1038.26432,
+        1491.98991,
+        341.08334
+      ],
+      "west": 44.131776,
+      "north": -168.996916,
+      "source_height_m": 37.566606,
+      "source_ground_delta_m": -0.205063,
+      "visual": "gulch:log_stack",
+      "yaw": -2.17114674,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637925,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1036.12174,
+        1496.45866,
+        340.90225
+      ],
+      "west": 48.353319,
+      "north": -170.626317,
+      "source_height_m": 37.401017,
+      "source_ground_delta_m": -0.188504,
+      "visual": "gulch:log_stack",
+      "yaw": 2.99773025,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637928,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1154.22135,
+        1389.56803,
+        312.22592
+      ],
+      "west": -57.2047,
+      "north": -71.364688,
+      "source_height_m": 11.179381,
+      "source_ground_delta_m": -0.020647,
+      "visual": "gulch:log_stack",
+      "yaw": -2.96590121,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637931,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1126.74674,
+        1349.65299,
+        315.25064
+      ],
+      "west": -91.71788,
+      "north": -98.846917,
+      "source_height_m": 13.945185,
+      "source_ground_delta_m": 0.012655,
+      "visual": "gulch:log_stack",
+      "yaw": -2.93907284,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637932,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1156.00065,
+        1393.38053,
+        312.11108
+      ],
+      "west": -53.850266,
+      "north": -69.501708,
+      "source_height_m": 11.074372,
+      "source_ground_delta_m": -0.339078,
+      "visual": "gulch:log_stack",
+      "yaw": 1.94455351,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637933,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1120.73014,
+        1506.74186,
+        312.62048
+      ],
+      "west": 51.932594,
+      "north": -93.62742,
+      "source_height_m": 11.540167,
+      "source_ground_delta_m": -0.245626,
+      "visual": "gulch:log_stack",
+      "yaw": -1.98962106,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637934,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1123.88932,
+        1504.52507,
+        312.7908
+      ],
+      "west": 49.694798,
+      "north": -90.928615,
+      "source_height_m": 11.695908,
+      "source_ground_delta_m": -0.135514,
+      "visual": "gulch:log_stack",
+      "yaw": -2.46985433,
+      "scale": 0.14375,
+      "radius": 0.33062,
+      "landmark": false
+    },
+    {
+      "source_id": 23637981,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1214.3737,
+        1565.18424,
+        304.97134
+      ],
+      "west": 98.805742,
+      "north": -5.216786,
+      "source_height_m": 4.545793,
+      "source_ground_delta_m": -0.474171,
+      "visual": "gulch:log_stack",
+      "yaw": -0.01308537,
+      "scale": 0.3515625,
+      "radius": 0.80859,
+      "landmark": false
+    }
+  ],
+  "omitted": [
+    {
+      "source_id": 22310138,
+      "file_data_id": 198057,
+      "source_path": "world/generic/human/passive doodads/bottles/bottle01.m2",
+      "source_xyz": [
+        1233.52702,
+        1314.43424,
+        312.09299
+      ],
+      "west": -131.147799,
+      "north": -4.936372,
+      "source_height_m": 11.05783,
+      "source_ground_delta_m": -0.067858,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.96533962,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 22310194,
+      "file_data_id": 2264647,
+      "source_path": "world/expansion07/doodads/human/8hu_pvp_arathibg_logmachine02.m2",
+      "source_xyz": [
+        942.1237,
+        1383.05632,
+        343.66876
+      ],
+      "west": -48.609638,
+      "north": -263.081095,
+      "source_height_m": 39.930714,
+      "source_ground_delta_m": -1.191683,
+      "visual": "gulch:logging_machine",
+      "yaw": 2.76352607,
+      "scale": 1.4892578,
+      "radius": 4.021,
+      "landmark": true,
+      "reason": "represented-by-existing-source-fitted-lumber-shed"
+    },
+    {
+      "source_id": 22310203,
+      "file_data_id": 199904,
+      "source_path": "world/generic/passivedoodads/particleemitters/ashenvalewisps.m2",
+      "source_xyz": [
+        1493.80632,
+        1407.22819,
+        360.88013
+      ],
+      "west": -64.369529,
+      "north": 236.078567,
+      "source_height_m": 55.668791,
+      "source_ground_delta_m": 7.582415,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.06808781,
+      "scale": 1.7197266,
+      "radius": 0.68789,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 22310226,
+      "file_data_id": 850529,
+      "source_path": "world/expansion05/doodads/orcclans/6oc_orcclans_jar01.m2",
+      "source_xyz": [
+        1026.72135,
+        1507.75065,
+        341.11111
+      ],
+      "west": 59.293787,
+      "north": -178.338608,
+      "source_height_m": 37.591999,
+      "source_ground_delta_m": -0.092254,
+      "visual": "gulch:field_vessels",
+      "yaw": 3.10211488,
+      "scale": 0.6591797,
+      "radius": 0.40869,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 22310667,
+      "file_data_id": 199904,
+      "source_path": "world/generic/passivedoodads/particleemitters/ashenvalewisps.m2",
+      "source_xyz": [
+        1485.47135,
+        1415.42936,
+        353.35114
+      ],
+      "west": -56.320362,
+      "north": 229.117644,
+      "source_height_m": 48.784282,
+      "source_ground_delta_m": 9.192134,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.06755294,
+      "scale": 1.4091797,
+      "radius": 0.56367,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 22310747,
+      "file_data_id": 199180,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc02.m2",
+      "source_xyz": [
+        1190.52995,
+        1294.38639,
+        317.69119
+      ],
+      "west": -146.481916,
+      "north": -45.070819,
+      "source_height_m": 16.176824,
+      "source_ground_delta_m": -0.050301,
+      "visual": "gulch:field_vessels",
+      "yaw": -3.12342518,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 22310748,
+      "file_data_id": 199180,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc02.m2",
+      "source_xyz": [
+        1046.91081,
+        1379.57389,
+        328.48959
+      ],
+      "west": -58.964884,
+      "north": -168.817371,
+      "source_height_m": 26.050881,
+      "source_ground_delta_m": -0.050118,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.27125004,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 22310791,
+      "file_data_id": 198801,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery01.m2",
+      "source_xyz": [
+        1525.42057,
+        1438.9987,
+        371.58496
+      ],
+      "west": -37.566413,
+      "north": 266.742101,
+      "source_height_m": 65.457287,
+      "source_ground_delta_m": -0.152376,
+      "visual": "gulch:field_vessels",
+      "yaw": 1.08576632,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 22310824,
+      "file_data_id": 199182,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc04.m2",
+      "source_xyz": [
+        1034.60124,
+        1484.90007,
+        341.25577
+      ],
+      "west": 37.918041,
+      "north": -172.780832,
+      "source_height_m": 37.724276,
+      "source_ground_delta_m": -0.094119,
+      "visual": "gulch:field_vessels",
+      "yaw": -2.17807713,
+      "scale": 1.4296875,
+      "radius": 0.88641,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 22310825,
+      "file_data_id": 199182,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc04.m2",
+      "source_xyz": [
+        993.42057,
+        1406.14128,
+        344.36856
+      ],
+      "west": -31.074885,
+      "north": -215.255859,
+      "source_height_m": 40.570611,
+      "source_ground_delta_m": -3.7e-05,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.91743988,
+      "scale": 1.2685547,
+      "radius": 0.7865,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 22310935,
+      "file_data_id": 198802,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery02.m2",
+      "source_xyz": [
+        1482.17057,
+        1532.93327,
+        344.45264
+      ],
+      "west": 51.049303,
+      "north": 234.103788,
+      "source_height_m": 40.647494,
+      "source_ground_delta_m": -0.050804,
+      "visual": "gulch:field_vessels",
+      "yaw": -3.06887637,
+      "scale": 0.8085938,
+      "radius": 0.50133,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 22310937,
+      "file_data_id": 198802,
+      "source_path": "world/generic/nightelf/passive doodads/pottery/elvenpottery02.m2",
+      "source_xyz": [
+        1420.67253,
+        1407.44303,
+        346.27441
+      ],
+      "west": -59.162609,
+      "north": 170.139188,
+      "source_height_m": 42.313321,
+      "source_ground_delta_m": 0.01528,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.61950371,
+      "scale": 0.9599609,
+      "radius": 0.59518,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 23060559,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1200.76237,
+        1322.42741,
+        318.34598
+      ],
+      "west": -121.614405,
+      "north": -33.942706,
+      "source_height_m": 16.775564,
+      "source_ground_delta_m": 3.570257,
+      "visual": "gulch:log_stack",
+      "yaw": -3.10672818,
+      "scale": 2.4078125,
+      "radius": 5.53797,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23061274,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1085.34245,
+        1326.20378,
+        324.09079
+      ],
+      "west": -110.262592,
+      "north": -137.775453,
+      "source_height_m": 22.028618,
+      "source_ground_delta_m": 3.528203,
+      "visual": "gulch:log_stack",
+      "yaw": 2.05994017,
+      "scale": 1.3515625,
+      "radius": 3.10859,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23061275,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1051.77995,
+        1306.78874,
+        328.96741
+      ],
+      "west": -125.666138,
+      "north": -169.358677,
+      "source_height_m": 26.4878,
+      "source_ground_delta_m": 4.209541,
+      "visual": "gulch:log_stack",
+      "yaw": -0.56771441,
+      "scale": 1.8078125,
+      "radius": 4.15797,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23072299,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1021.94889,
+        1342.71452,
+        339.0809
+      ],
+      "west": -90.86398,
+      "north": -193.826518,
+      "source_height_m": 35.735575,
+      "source_ground_delta_m": 2.612624,
+      "visual": "gulch:log_stack",
+      "yaw": -2.24655283,
+      "scale": 2.14375,
+      "radius": 4.93063,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23073946,
+      "file_data_id": 1354398,
+      "source_path": "world/expansion06/doodads/nightelf/7ne_nightelf_wisp01.m2",
+      "source_xyz": [
+        1343.54948,
+        1475.06999,
+        330.23856
+      ],
+      "west": 7.785993,
+      "north": 105.170502,
+      "source_height_m": 27.650139,
+      "source_ground_delta_m": 5.338779,
+      "visual": "gulch:woodland_wisps",
+      "yaw": -1.25622335,
+      "scale": 1.0,
+      "radius": 0.4,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23245004,
+      "file_data_id": 850846,
+      "source_path": "world/expansion05/doodads/orcclans/6oc_orcclans_bowlstack02.m2",
+      "source_xyz": [
+        1190.22428,
+        1294.63639,
+        317.32614
+      ],
+      "west": -146.233015,
+      "north": -45.329538,
+      "source_height_m": 15.843022,
+      "source_ground_delta_m": -0.392241,
+      "visual": "gulch:field_vessels",
+      "yaw": 2.41411891,
+      "scale": 1.0,
+      "radius": 0.62,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 23245032,
+      "file_data_id": 987255,
+      "source_path": "world/expansion05/doodads/orc/doodads/6or_tradingpost_crate03.m2",
+      "source_xyz": [
+        1185.52702,
+        1291.47135,
+        321.38907
+      ],
+      "west": -148.797141,
+      "north": -49.780133,
+      "source_height_m": 19.558166,
+      "source_ground_delta_m": 2.513841,
+      "visual": "gulch:supply_crate",
+      "yaw": -2.3483238,
+      "scale": 1.0,
+      "radius": 0.76,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23274296,
+      "file_data_id": 1354398,
+      "source_path": "world/expansion06/doodads/nightelf/7ne_nightelf_wisp01.m2",
+      "source_xyz": [
+        1426.52116,
+        1494.8112,
+        358.84515
+      ],
+      "west": 20.101504,
+      "north": 181.334302,
+      "source_height_m": 53.808005,
+      "source_ground_delta_m": 8.810655,
+      "visual": "gulch:woodland_wisps",
+      "yaw": -0.90789481,
+      "scale": 1.0,
+      "radius": 0.4,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23274297,
+      "file_data_id": 1354398,
+      "source_path": "world/expansion06/doodads/nightelf/7ne_nightelf_wisp01.m2",
+      "source_xyz": [
+        1350.03678,
+        1401.02702,
+        330.00308
+      ],
+      "west": -60.173053,
+      "north": 106.003255,
+      "source_height_m": 27.434816,
+      "source_ground_delta_m": 4.135721,
+      "visual": "gulch:woodland_wisps",
+      "yaw": 3.01627243,
+      "scale": 0.75,
+      "radius": 0.3,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23274298,
+      "file_data_id": 1354398,
+      "source_path": "world/expansion06/doodads/nightelf/7ne_nightelf_wisp01.m2",
+      "source_xyz": [
+        1445.09928,
+        1585.58952,
+        359.70432
+      ],
+      "west": 101.602884,
+      "north": 204.240293,
+      "source_height_m": 54.59363,
+      "source_ground_delta_m": 11.946014,
+      "visual": "gulch:woodland_wisps",
+      "yaw": -0.34169469,
+      "scale": 1.0,
+      "radius": 0.4,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23462720,
+      "file_data_id": 199182,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc04.m2",
+      "source_xyz": [
+        1076.09049,
+        1472.82487,
+        341.99359
+      ],
+      "west": 24.064737,
+      "north": -136.183056,
+      "source_height_m": 38.398939,
+      "source_ground_delta_m": -0.052861,
+      "visual": "gulch:field_vessels",
+      "yaw": 0.48623193,
+      "scale": 1.4296875,
+      "radius": 0.88641,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 23462725,
+      "file_data_id": 199182,
+      "source_path": "world/generic/orc/passive doodads/jars/jarorc04.m2",
+      "source_xyz": [
+        1075.56999,
+        1490.52311,
+        340.88196
+      ],
+      "west": 40.238173,
+      "north": -135.453101,
+      "source_height_m": 37.382464,
+      "source_ground_delta_m": -0.000951,
+      "visual": "gulch:field_vessels",
+      "yaw": 1.31221962,
+      "scale": 1.4296875,
+      "radius": 0.88641,
+      "landmark": false,
+      "reason": "represented-by-nearby-vessel-cluster"
+    },
+    {
+      "source_id": 23487043,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        915.06803,
+        1615.05632,
+        376.78961
+      ],
+      "west": 164.788562,
+      "north": -271.75868,
+      "source_height_m": 70.216419,
+      "source_ground_delta_m": 5.767953,
+      "visual": "gulch:log_stack",
+      "yaw": 0.88419776,
+      "scale": 2.4445313,
+      "radius": 5.62242,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23487056,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        899.66569,
+        1628.17936,
+        373.59357
+      ],
+      "west": 177.80988,
+      "north": -284.7596,
+      "source_height_m": 67.29396,
+      "source_ground_delta_m": 2.842476,
+      "visual": "gulch:log_stack",
+      "yaw": -2.69432774,
+      "scale": 3.4601562,
+      "radius": 7.95836,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23487057,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        889.02799,
+        1639.25749,
+        378.83508
+      ],
+      "west": 188.640123,
+      "north": -293.602222,
+      "source_height_m": 72.086797,
+      "source_ground_delta_m": 7.508029,
+      "visual": "gulch:log_stack",
+      "yaw": 0.52268174,
+      "scale": 3.2234375,
+      "radius": 7.41391,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23487059,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        885.31315,
+        1648.95866,
+        373.66144
+      ],
+      "west": 197.740469,
+      "north": -296.294942,
+      "source_height_m": 67.356021,
+      "source_ground_delta_m": 3.347929,
+      "visual": "gulch:log_stack",
+      "yaw": -2.71301236,
+      "scale": 3.4601562,
+      "radius": 7.95836,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23574053,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1174.98503,
+        1333.91374,
+        320.46085
+      ],
+      "west": -109.374607,
+      "north": -56.410983,
+      "source_height_m": 18.709401,
+      "source_ground_delta_m": 4.898487,
+      "visual": "gulch:log_stack",
+      "yaw": 0.62089068,
+      "scale": 0.3757813,
+      "radius": 0.8643,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23574064,
+      "file_data_id": 2357608,
+      "source_path": "world/expansion07/doodads/orc/8or_pvp_warsongbg_storehouse_biglog02_bright.m2",
+      "source_xyz": [
+        1069.40299,
+        1311.56315,
+        341.80698
+      ],
+      "west": -122.520197,
+      "north": -153.142219,
+      "source_height_m": 38.228303,
+      "source_ground_delta_m": 16.268255,
+      "visual": "gulch:log_stack",
+      "yaw": 0.70544185,
+      "scale": 2.23125,
+      "radius": 5.13187,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23574065,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1195.36003,
+        1327.11198,
+        332.22623
+      ],
+      "west": -116.972717,
+      "north": -38.497217,
+      "source_height_m": 29.467665,
+      "source_ground_delta_m": 15.15063,
+      "visual": "gulch:log_stack",
+      "yaw": -0.46558682,
+      "scale": 0.6398438,
+      "radius": 1.47164,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23606599,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1059.45182,
+        1272.13053,
+        363.70676
+      ],
+      "west": -157.794173,
+      "north": -164.788666,
+      "source_height_m": 58.253461,
+      "source_ground_delta_m": 24.230923,
+      "visual": "gulch:log_stack",
+      "yaw": 2.34720591,
+      "scale": 0.5195313,
+      "radius": 1.19492,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23606600,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1040.65299,
+        1251.95182,
+        397.92444
+      ],
+      "west": -174.905642,
+      "north": -183.109384,
+      "source_height_m": 89.542108,
+      "source_ground_delta_m": 14.91893,
+      "visual": "gulch:log_stack",
+      "yaw": -2.70702309,
+      "scale": 0.6554687,
+      "radius": 1.50758,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    },
+    {
+      "source_id": 23606601,
+      "file_data_id": 2431829,
+      "source_path": "world/generic/pvp/warsonggulch/8wsg_orc_log03.m2",
+      "source_xyz": [
+        1041.42643,
+        1252.13932,
+        399.51385
+      ],
+      "west": -174.787669,
+      "north": -182.399169,
+      "source_height_m": 90.995464,
+      "source_ground_delta_m": 17.793081,
+      "visual": "gulch:log_stack",
+      "yaw": -2.57189843,
+      "scale": 0.6554687,
+      "radius": 1.50758,
+      "landmark": false,
+      "reason": "original-interior-or-elevated-placement"
+    }
+  ],
+  "qualification": "Exact fitted origins and source scales. Native ground owns footing; native route/structure clearance can omit an origin. Gazebo and tent proportions use retained WMO envelopes and footage. Missing M2 faces and asymmetric local headings remain estimates. Original interior stores are not transposed into adapted native rooms."
+}

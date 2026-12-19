@@ -1,0 +1,3821 @@
+[
+  {
+    "id": "photo.classic-panorama",
+    "title": "Classic panoramic overview",
+    "path": "media/images/classic-panorama.jpg",
+    "source_id": "archive-guide",
+    "url": "https://archivecraft.com/townhall/pvp/battlegrounds/arathi-basin/",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "original_media_url": "https://archivecraft.com/wp-content/uploads/images/index/townhall/pvp/arathi-panorama.jpg",
+    "note": "Large oblique valley panorama from the elevated southwest side.",
+    "bytes": 554513,
+    "sha256": "a90f4f91ef4a5bd89f8b1a7c87681075f134ea43191e0f25000b584034386d9c"
+  },
+  {
+    "id": "photo.classic-lumber-mill-official",
+    "title": "Classic Lumber Mill saw and log derrick",
+    "path": "media/images/classic-lumber-mill-official.jpg",
+    "source_id": "archive-guide",
+    "url": "https://archivecraft.com/townhall/pvp/battlegrounds/arathi-basin/",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "original_media_url": "https://archivecraft.com/wp-content/uploads/images/index/townhall/pvp/alliancest.jpg",
+    "note": "Host image filename uses Stables shorthand. The visible saw and crane locate the depicted mill.",
+    "bytes": 160826,
+    "sha256": "0cd7f42983119b30802b09f9f8a4e835bfd9809c663964558a1f1d3273e37dff"
+  },
+  {
+    "id": "photo.classic-blacksmith-official",
+    "title": "Classic Blacksmith facade and Horde banner",
+    "path": "media/images/classic-blacksmith-official.jpg",
+    "source_id": "archive-guide",
+    "url": "https://archivecraft.com/townhall/pvp/battlegrounds/arathi-basin/",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "original_media_url": "https://archivecraft.com/wp-content/uploads/images/index/townhall/pvp/hordebs.jpg",
+    "note": "Original forge profile, metal flues, door, threshold, and occupied red flag.",
+    "bytes": 165120,
+    "sha256": "64bd2237f214ce907fabae74fce412b0ed70905da268d7cec14b4ad96295104f"
+  },
+  {
+    "id": "photo.classic-pickup-berserking",
+    "title": "Classic Berserking pickup",
+    "path": "media/images/classic-pickup-berserking.jpg",
+    "source_id": "archive-guide",
+    "url": "https://archivecraft.com/townhall/pvp/battlegrounds/arathi-basin/",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "original_media_url": "https://archivecraft.com/wp-content/uploads/images/index/townhall/pvp/berserker.jpg",
+    "note": "Archival pickup icon and world effect visual.",
+    "bytes": 27382,
+    "sha256": "39e210718d58e264ad51bb7c714b6624e4616ed02e1e12e20e27da33d445fd66"
+  },
+  {
+    "id": "photo.classic-pickup-restoration",
+    "title": "Classic Restoration pickup",
+    "path": "media/images/classic-pickup-restoration.jpg",
+    "source_id": "archive-guide",
+    "url": "https://archivecraft.com/townhall/pvp/battlegrounds/arathi-basin/",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "original_media_url": "https://archivecraft.com/wp-content/uploads/images/index/townhall/pvp/restoration.jpg",
+    "note": "Archival pickup icon and world effect visual.",
+    "bytes": 26400,
+    "sha256": "971888f34d1a9257d431ec9133af282e0e047fb11a7ba1831974f834d7945041"
+  },
+  {
+    "id": "photo.classic-pickup-speed",
+    "title": "Classic Speed pickup",
+    "path": "media/images/classic-pickup-speed.jpg",
+    "source_id": "archive-guide",
+    "url": "https://archivecraft.com/townhall/pvp/battlegrounds/arathi-basin/",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "original_media_url": "https://archivecraft.com/wp-content/uploads/images/index/townhall/pvp/speed.jpg",
+    "note": "Archival pickup icon and world effect visual.",
+    "bytes": 51335,
+    "sha256": "d8ffe2131a0b57e96c5153a02398a0f45cad577ab39f558ee94f359b15b58f47"
+  },
+  {
+    "id": "photo.classic-blizzard-launch",
+    "title": "Classic Blizzard Gold Mine banner and portal",
+    "path": "media/images/classic-blizzard-launch.jpg",
+    "source_id": "blizzard-classic",
+    "url": "https://news.blizzard.com/en-us/article/23320961/wow-classic-arathi-basin-now-available",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "original_media_url": "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/0q/0QG3XJNGXEI11583543715658.jpg",
+    "note": "Official shot of the flag, rock and timber mouth.",
+    "bytes": 355412,
+    "sha256": "60ad0580b3907cd30b8ac833bb1eb5ba142543d31339255ebcfc10ea4dc64e2e"
+  },
+  {
+    "id": "frame.classic-trollbane-hall",
+    "title": "Trollbane Hall legacy overlook",
+    "path": "media/images/frames/classic-trollbane-hall.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=28s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 28,
+    "media_kind": "video-still",
+    "subject_id": "site.trollbane-hall",
+    "bytes": 258168,
+    "sha256": "1145d76b720eda20f548aa6a02550aa7889c0128bc8905b9e7e0a6a77d5e5193"
+  },
+  {
+    "id": "frame.remaster-trollbane-overlook",
+    "title": "Trollbane Hall remastered overlook",
+    "path": "media/images/frames/remaster-trollbane-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=31s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 31,
+    "media_kind": "video-still",
+    "subject_id": "site.trollbane-hall",
+    "bytes": 182127,
+    "sha256": "8fe7daf2fe8455fae7baf9eab32582aa2ffd68ba2786fddb651159c1eb2d6310"
+  },
+  {
+    "id": "frame.classic-stables-yard",
+    "title": "Legacy Stables paddock and shelter",
+    "path": "media/images/frames/classic-stables-yard.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=42s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 42,
+    "media_kind": "video-still",
+    "subject_id": "site.stables",
+    "bytes": 291266,
+    "sha256": "0e2e71a5ceb896cf41f7ec37812410437e407ac425ee01d085cabf87eb9a3028"
+  },
+  {
+    "id": "frame.remaster-stables-yard",
+    "title": "Remastered Stables paddock and shelter",
+    "path": "media/images/frames/remaster-stables-yard.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=45s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 45,
+    "media_kind": "video-still",
+    "subject_id": "site.stables",
+    "bytes": 182304,
+    "sha256": "0cda44e8c26476551eef976f2ad8f06be0105f7cfc0381ffbfabd96cc929f377"
+  },
+  {
+    "id": "frame.classic-gold-mine-overlook",
+    "title": "Legacy Gold Mine terrain cut and workings",
+    "path": "media/images/frames/classic-gold-mine-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=49s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 49,
+    "media_kind": "video-still",
+    "subject_id": "site.gold-mine",
+    "bytes": 251749,
+    "sha256": "f9cb1723f206516ad2d46219df90a08128bfc27699265a23ce250eeeae43f9a9"
+  },
+  {
+    "id": "frame.remaster-gold-mine-overlook",
+    "title": "Remastered Gold Mine overlook",
+    "path": "media/images/frames/remaster-gold-mine-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=52s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 52,
+    "media_kind": "video-still",
+    "subject_id": "site.gold-mine",
+    "bytes": 190276,
+    "sha256": "17f4149490b7cad886e106f161c808cb27d478980e16a8d65fb3780492d98a8f"
+  },
+  {
+    "id": "frame.classic-blacksmith-overlook",
+    "title": "Legacy Blacksmith island and forge",
+    "path": "media/images/frames/classic-blacksmith-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=56s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 56,
+    "media_kind": "video-still",
+    "subject_id": "site.blacksmith",
+    "bytes": 240524,
+    "sha256": "6e1b821ccf5d1ef3ffcb98447098d0e86bd8490ebb26f32cc3a0ce14e7e1bf62"
+  },
+  {
+    "id": "frame.remaster-blacksmith-compare",
+    "title": "Remastered forge exterior and courtyard",
+    "path": "media/images/frames/remaster-blacksmith-compare.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=60s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 60,
+    "media_kind": "video-still",
+    "subject_id": "site.blacksmith",
+    "bytes": 174471,
+    "sha256": "ff41746064bb85368395f9f9de49f4385e86eaed23d97716311686a094eed6a0"
+  },
+  {
+    "id": "frame.classic-lumber-mill-overlook",
+    "title": "Legacy Lumber Mill plateau",
+    "path": "media/images/frames/classic-lumber-mill-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=64s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 64,
+    "media_kind": "video-still",
+    "subject_id": "site.lumber-mill",
+    "bytes": 285788,
+    "sha256": "1c4f930b5fd9eefdc3966aec086141cb865ca91b4163b444e62a88d1bb2206b1"
+  },
+  {
+    "id": "frame.remaster-lumber-mill-overlook",
+    "title": "Remastered Lumber Mill plateau",
+    "path": "media/images/frames/remaster-lumber-mill-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=67s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 67,
+    "media_kind": "video-still",
+    "subject_id": "site.lumber-mill",
+    "bytes": 194213,
+    "sha256": "add58353a619351dcb8e125fbb4baaa218a347f8d436c127ae98936cadb954b3"
+  },
+  {
+    "id": "frame.classic-farm-overlook",
+    "title": "Legacy farm rows and buildings",
+    "path": "media/images/frames/classic-farm-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=71s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 71,
+    "media_kind": "video-still",
+    "subject_id": "site.farm",
+    "bytes": 259279,
+    "sha256": "228e020e148b8bee39591ee5cfd035786d3b5a46a349a7bc6ea2a702b0d27f0c"
+  },
+  {
+    "id": "frame.remaster-farm-overlook",
+    "title": "Remastered farm hamlet and waterway",
+    "path": "media/images/frames/remaster-farm-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=74s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 74,
+    "media_kind": "video-still",
+    "subject_id": "site.farm",
+    "bytes": 206771,
+    "sha256": "e2840a20ca791a2cf1ded24171f1d82ac3c3f6d67bbd6375d6d6d6d5358c1cac"
+  },
+  {
+    "id": "frame.classic-defilers-den",
+    "title": "Legacy Defiler's Den gates and hall",
+    "path": "media/images/frames/classic-defilers-den.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=78s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 78,
+    "media_kind": "video-still",
+    "subject_id": "site.defilers-den",
+    "bytes": 294665,
+    "sha256": "81ba15450227d52a38930adb3f37f3809f5081be5ae2f7793f3c22ec4906e18c"
+  },
+  {
+    "id": "frame.remaster-defilers-overlook",
+    "title": "Remastered Defiler's Den overlook",
+    "path": "media/images/frames/remaster-defilers-overlook.jpg",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=80s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 80,
+    "media_kind": "video-still",
+    "subject_id": "site.defilers-den",
+    "bytes": 245504,
+    "sha256": "ac7298d936872c81aff5421edcaba8213bd12b5aa6c4ccf8fcf4469bd96f3086"
+  },
+  {
+    "id": "frame.trollbane-hall-front",
+    "title": "Alliance connector, towers, windows and stairs",
+    "path": "media/images/frames/trollbane-hall-front.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=77s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 77,
+    "media_kind": "video-still",
+    "subject_id": "structure.trollbane-hall-main",
+    "bytes": 99219,
+    "sha256": "9bfa5f6edada1223340c852570ed56645811c8b376445e3e40d07705123333af"
+  },
+  {
+    "id": "frame.trollbane-hall-interior",
+    "title": "Trollbane Hall interior looking out through the stone arch",
+    "path": "media/images/frames/trollbane-hall-interior.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=83s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 83,
+    "media_kind": "video-still",
+    "subject_id": "structure.trollbane-hall-main",
+    "bytes": 62928,
+    "sha256": "c3ac222dc78b11abe42cecb8d8216673e6bc80fc3baf701f54e7b2848c019e6a"
+  },
+  {
+    "id": "frame.trollbane-hall-canopy",
+    "title": "Alliance courtyard supply canopy with seating and provisions",
+    "path": "media/images/frames/trollbane-hall-canopy.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=127s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 127,
+    "media_kind": "video-still",
+    "subject_id": "structure.trollbane-yard",
+    "bytes": 103812,
+    "sha256": "c452f9f63cb88ba753e774efbe63c8fe2d2db1195e9466c91badf317925828b8"
+  },
+  {
+    "id": "frame.trollbane-gate",
+    "title": "Alliance spawn barrier, frame and faction trim",
+    "path": "media/images/frames/trollbane-gate.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=155s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 155,
+    "media_kind": "video-still",
+    "subject_id": "structure.alliance-gate",
+    "bytes": 104209,
+    "sha256": "51d183b1271473923e30bf6fdcc7b1a89132a8a5068fa985bd5d32c1e32062bf"
+  },
+  {
+    "id": "frame.stables-paddock",
+    "title": "Stables fence line seen from the rise",
+    "path": "media/images/frames/stables-paddock.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=183s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 183,
+    "media_kind": "video-still",
+    "subject_id": "structure.stables-paddock",
+    "bytes": 128863,
+    "sha256": "8ff4646f75d2bce3d71364065351481120370133fe9e00a09c54cb6ba1623fe0"
+  },
+  {
+    "id": "frame.stables-shelter-side",
+    "title": "Stables main shell, side annex, rear yard",
+    "path": "media/images/frames/stables-shelter-side.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=218s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 218,
+    "media_kind": "video-still",
+    "subject_id": "structure.stables-house",
+    "bytes": 104020,
+    "sha256": "b9de6da0230b8e6e8c29a91eee5488216104cf74fb337d13bb101034890e620a"
+  },
+  {
+    "id": "frame.stables-doorway",
+    "title": "Stone jambs and opening seen close up",
+    "path": "media/images/frames/stables-doorway.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=226s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 226,
+    "media_kind": "video-still",
+    "subject_id": "structure.stables-house",
+    "bytes": 46819,
+    "sha256": "0c94c4d54b055622145ce9edceb24fc1f000a5bb1a25626a6cc60e0a91daaf59"
+  },
+  {
+    "id": "frame.west-bridge",
+    "title": "Railed arched perimeter crossing above water",
+    "path": "media/images/frames/west-bridge.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=235s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 235,
+    "media_kind": "video-still",
+    "subject_id": "structure.bridges",
+    "bytes": 146010,
+    "sha256": "8bccfc13964a24d204b176fb53eb4daaef1693f171ddf596a54838aad76da484"
+  },
+  {
+    "id": "frame.lumber-mill-saw",
+    "title": "Saw and steps at the mill's open work bay",
+    "path": "media/images/frames/lumber-mill-saw.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=263s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 263,
+    "media_kind": "video-still",
+    "subject_id": "structure.lumber-sawhouse",
+    "bytes": 70503,
+    "sha256": "dfc9063391e45a58716225d81132532f051ac1af96e4a822e209cc99d58b33f5"
+  },
+  {
+    "id": "frame.lumber-mill-log-hoist",
+    "title": "Mill deck side and cantilevered hoist",
+    "path": "media/images/frames/lumber-mill-log-hoist.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=275s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 275,
+    "media_kind": "video-still",
+    "subject_id": "structure.lumber-hoist",
+    "bytes": 97084,
+    "sha256": "ab8e558af287f4bd589e8cacd2ae4d66335abc9313ec3b59bed654fca462a766"
+  },
+  {
+    "id": "frame.lumber-mill-interior",
+    "title": "Mill interior under the roof with stone wall, beams and open bays",
+    "path": "media/images/frames/lumber-mill-interior.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=309s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 309,
+    "media_kind": "video-still",
+    "subject_id": "structure.lumber-sawhouse",
+    "bytes": 98020,
+    "sha256": "1eb4dc26bac2bbe2434fb72e246789fbed81943e912b63308b85d75aa6b3b6e9"
+  },
+  {
+    "id": "frame.blacksmith-forge-front",
+    "title": "Remastered forge roof group, chimney, yard and tool clutter",
+    "path": "media/images/frames/blacksmith-forge-front.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=323s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 323,
+    "media_kind": "video-still",
+    "subject_id": "structure.blacksmith-forge",
+    "bytes": 98164,
+    "sha256": "19d12b598c54f3ba8a38750ee394cfb9b5e7cb9bffedab8f950bbb0bf87fecca"
+  },
+  {
+    "id": "frame.blacksmith-forge-interior",
+    "title": "Smithy interior through arch with a window and warm light",
+    "path": "media/images/frames/blacksmith-forge-interior.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=331s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 331,
+    "media_kind": "video-still",
+    "subject_id": "structure.blacksmith-forge",
+    "bytes": 45227,
+    "sha256": "ac71aec98beb539e70afa57984dcd41e826e80883fe6cbe05b357a106c9e7ab7"
+  },
+  {
+    "id": "frame.blacksmith-forge-reverse",
+    "title": "Smithy from the opposite lawn and slope",
+    "path": "media/images/frames/blacksmith-forge-reverse.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=370s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 370,
+    "media_kind": "video-still",
+    "subject_id": "structure.blacksmith-forge",
+    "bytes": 149622,
+    "sha256": "fc5a61d9a63b690ff9e02c932404c1cc1a419c33cb5c7bb031a2ef0eeaa49106"
+  },
+  {
+    "id": "frame.gold-mine-terraces",
+    "title": "Mine approach above the cut with haul rails and platform",
+    "path": "media/images/frames/gold-mine-terraces.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=397s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 397,
+    "media_kind": "video-still",
+    "subject_id": "structure.mine-yard",
+    "bytes": 124899,
+    "sha256": "4dbf4155965c2c9c92a35d0b6d0f3a9ad6c4b697b3aec8e14f88d6b474fcb8d8"
+  },
+  {
+    "id": "frame.gold-mine-headworks",
+    "title": "Mine yard timbers, stone lip and equipment",
+    "path": "media/images/frames/gold-mine-headworks.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=414s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 414,
+    "media_kind": "video-still",
+    "subject_id": "structure.mine-yard",
+    "bytes": 119404,
+    "sha256": "91947b27e997fb838295e1b9174009f70a109a16c0f0b99871cd82ddc446b7bd"
+  },
+  {
+    "id": "frame.east-bridge-waterfall",
+    "title": "Remaster bridge above a waterfall and flanking rock",
+    "path": "media/images/frames/east-bridge-waterfall.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=445s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 445,
+    "media_kind": "video-still",
+    "subject_id": "structure.bridges",
+    "bytes": 162951,
+    "sha256": "f58460f51f2f8e838aeb55bc86891e8cbfda8226ed5253d9a6d946a185c2299e"
+  },
+  {
+    "id": "frame.farm-roofs-and-fields",
+    "title": "Farm overview, farmhouse with crops and tall structures",
+    "path": "media/images/frames/farm-roofs-and-fields.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=451s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 451,
+    "media_kind": "video-still",
+    "subject_id": "site.farm",
+    "bytes": 170739,
+    "sha256": "1b5692f952c9a57ce7e959684f258a511325230ff082f06ae5552999db6099cc"
+  },
+  {
+    "id": "frame.farm-crop-rows",
+    "title": "Farm towers and house seen across crop rows",
+    "path": "media/images/frames/farm-crop-rows.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=470s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 470,
+    "media_kind": "video-still",
+    "subject_id": "structure.farm-field",
+    "bytes": 164451,
+    "sha256": "da5f483708bfc524722cd9d9dab87499700eda6329dd5a67365f0fc0b66cabf9"
+  },
+  {
+    "id": "frame.farm-backyard",
+    "title": "Farmhouse, open ground and farm fixtures from the far side",
+    "path": "media/images/frames/farm-backyard.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=509s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 509,
+    "media_kind": "video-still",
+    "subject_id": "structure.farm-house",
+    "bytes": 118634,
+    "sha256": "6b9b704a9d27d01f42b76e1cfe5c487dff6de4ccd73eb1a306f9fe8059de7876"
+  },
+  {
+    "id": "frame.defilers-den-front",
+    "title": "Horde red banners, palisade and paired tower masses",
+    "path": "media/images/frames/defilers-den-front.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=537s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 537,
+    "media_kind": "video-still",
+    "subject_id": "structure.defilers-compound",
+    "bytes": 167572,
+    "sha256": "164dd1e8a52009e52340284d473a8e663996cddd9f7766f9f5da577561ff136e"
+  },
+  {
+    "id": "frame.defilers-den-yard",
+    "title": "Defiler's Den courtyard, steps and fortified towers",
+    "path": "media/images/frames/defilers-den-yard.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=556s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 556,
+    "media_kind": "video-still",
+    "subject_id": "structure.defilers-compound",
+    "bytes": 133687,
+    "sha256": "10c6774e090fe5a6e743ea310b81ab79bd92114239df08287ede0f0938864df4"
+  },
+  {
+    "id": "frame.defilers-den-supply-house",
+    "title": "Secondary Horde start building and lit supply yard",
+    "path": "media/images/frames/defilers-den-supply-house.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=568s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 568,
+    "media_kind": "video-still",
+    "subject_id": "structure.defilers-yard",
+    "bytes": 128136,
+    "sha256": "177165b5e7d77854d48c5e7a8899c8bda88cecf627a0d78b816921cf3adb9ecf"
+  },
+  {
+    "id": "frame.defilers-den-gate",
+    "title": "Timber palisade and departure gate seen from inside",
+    "path": "media/images/frames/defilers-den-gate.jpg",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=576s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 576,
+    "media_kind": "video-still",
+    "subject_id": "structure.horde-gate",
+    "bytes": 161373,
+    "sha256": "80e9ea539386453bb843b39b3c4ece9cf5c458a440e9ad69ab410950af22c587"
+  },
+  {
+    "id": "frame.hud-classic-map",
+    "title": "Classic parchment map in player view",
+    "path": "media/images/frames/hud-classic-map.jpg",
+    "source_id": "classic-match",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM&t=81s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 81,
+    "media_kind": "video-still",
+    "subject_id": "site.basin",
+    "bytes": 232114,
+    "sha256": "bbd5828ef6c154293a56bf531a0a202ed13f1282826824fe462fd8e826163c12"
+  },
+  {
+    "id": "frame.hud-classic-player",
+    "title": "Classic resource counts, 3 vs 1 scoring bases, faction heraldry",
+    "path": "media/images/frames/hud-classic-player.jpg",
+    "source_id": "classic-match",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM&t=125s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 125,
+    "media_kind": "video-still",
+    "subject_id": "site.basin",
+    "bytes": 165240,
+    "sha256": "7ae541d6b9b5a0d0303c2ecaf802c6acbe2ed614dc2756c7db18722bf5dfcc18"
+  },
+  {
+    "id": "frame.hud-classic-tournament",
+    "title": "Classic official spectator split screen and elapsed clock",
+    "path": "media/images/frames/hud-classic-tournament.jpg",
+    "source_id": "blizzard-tournament-finals",
+    "url": "https://www.youtube.com/watch?v=lb9gse3BGG8&t=3839s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 3839,
+    "media_kind": "video-still",
+    "subject_id": "site.basin",
+    "bytes": 37103,
+    "sha256": "da68938431334ec5e6bc38c279d5c37e7b49a18db77d193edd57a4ac63123f6c"
+  },
+  {
+    "id": "frame.hud-retail-map",
+    "title": "Retail parchment map and four charted dry bridge crossings",
+    "path": "media/images/frames/hud-retail-map.jpg",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=45s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 45,
+    "media_kind": "video-still",
+    "subject_id": "site.basin",
+    "bytes": 99409,
+    "sha256": "d787d8d390768219d8d8b19a1d5b022792ae76df3a80176c632c087a342bb390"
+  },
+  {
+    "id": "frame.hud-retail-player",
+    "title": "Retail paired score bars and objective icons",
+    "path": "media/images/frames/hud-retail-player.jpg",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=160s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 160,
+    "media_kind": "video-still",
+    "subject_id": "site.basin",
+    "bytes": 157117,
+    "sha256": "303c290f0dd51352f73941dc16203c5e1c5975e92abfded15015105aa243bfcf"
+  },
+  {
+    "id": "frame.hud-retail-results",
+    "title": "Retail victory and results table with 1500\u00e2\u20ac\u201c814 final",
+    "path": "media/images/frames/hud-retail-results.jpg",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=815s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 815,
+    "media_kind": "video-still",
+    "subject_id": "site.basin",
+    "bytes": 169993,
+    "sha256": "a72ae853403c370dd3c46dd2032beba7dea8b9be178a69c873e948c3736100df"
+  },
+  {
+    "id": "frame.hud-blitz-objectives",
+    "title": "Blitz Objectives tracker, faction-coded bars and capture messages",
+    "path": "media/images/frames/hud-blitz-objectives.jpg",
+    "source_id": "blitz-match",
+    "url": "https://www.youtube.com/watch?v=egT9FL738Ns&t=180s",
+    "editions": [
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 180,
+    "media_kind": "video-still",
+    "subject_id": "site.basin",
+    "bytes": 71235,
+    "sha256": "5781303a8ef51565fc7f9e4d3c197dd4d0ed738ca35cc561a4c721b8620ee42b"
+  },
+  {
+    "id": "frame.hud-comp-stomp-five",
+    "title": "BFA Comp Stomp five occupied icons and resurrection HUD",
+    "path": "media/images/frames/hud-comp-stomp-five.jpg",
+    "source_id": "bfa-comp-stomp-match",
+    "url": "https://www.youtube.com/watch?v=Nh2XtZUgjkU&t=420s",
+    "editions": [
+      "comp-stomp"
+    ],
+    "storage": "removable-drive",
+    "video_time_seconds": 420,
+    "media_kind": "video-still",
+    "subject_id": "site.basin",
+    "bytes": 586514,
+    "sha256": "96d076c18b884c340127497691044b881612352a604aab04344141c6ba487bdf"
+  },
+  {
+    "id": "frame.hud-comp-stomp-five-timeline",
+    "title": "BFA Comp Stomp score strip, 5-base cadence",
+    "path": "media/images/frames/hud-comp-stomp-five-timeline.jpg",
+    "source_id": "bfa-comp-stomp-match",
+    "url": "https://www.youtube.com/watch?v=Nh2XtZUgjkU&t=414s",
+    "editions": [
+      "comp-stomp"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 414,
+    "end_seconds": 444,
+    "media_kind": "timestamped-contact-sheet",
+    "bytes": 122455,
+    "sha256": "c28b0ebe867b9b58dfaf661baee4070a97a582ba43891034996138b7c55a4496"
+  },
+  {
+    "id": "clip.classic-1base-ticks",
+    "title": "Classic both teams with one established scoring node, including 12-second awards",
+    "path": "media/video/classic-1base-ticks.mp4",
+    "source_id": "classic-match",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM&t=84s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 84,
+    "end_seconds": 125,
+    "media_kind": "video-clip",
+    "bytes": 19859166,
+    "sha256": "92493e6ed8bf7cdbb42b9a583ffddaf4b1d1786fcb7c8c9dae5e7df78701d97d"
+  },
+  {
+    "id": "clip.classic-2v3-ticks",
+    "title": "Classic stable two versus three, including both 9-second and 6-second awards",
+    "path": "media/video/classic-2v3-ticks.mp4",
+    "source_id": "classic-match",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM&t=219s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 219,
+    "end_seconds": 266,
+    "media_kind": "video-clip",
+    "bytes": 20515113,
+    "sha256": "18fc97596f096eb946b9b3211b72a6e97b3146229d2b5f26e4283a5f91ed52dc"
+  },
+  {
+    "id": "clip.classic-4base-ticks",
+    "title": "Classic stable four-base +10 awards at 3-second intervals",
+    "path": "media/video/classic-4base-ticks.mp4",
+    "source_id": "classic-match",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM&t=862s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 862,
+    "end_seconds": 880,
+    "media_kind": "video-clip",
+    "bytes": 8187082,
+    "sha256": "84dfe3c9597026c754abfc1f9af63d6fac80ff02e388a9336b90a6216d4411ef"
+  },
+  {
+    "id": "clip.retail-1base-ticks",
+    "title": "Retail one-base Horde +2 awards, with contested icons",
+    "path": "media/video/retail-1base-ticks.mp4",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=108s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 108,
+    "end_seconds": 128,
+    "media_kind": "video-clip",
+    "bytes": 3898340,
+    "sha256": "cb558a9d56200d78dadbed67c67b09a920440084456fc569a629835c6455b7a9"
+  },
+  {
+    "id": "clip.retail-2v3-ticks",
+    "title": "Retail +3 and +4 awards in the same match",
+    "path": "media/video/retail-2v3-ticks.mp4",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=151s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 151,
+    "end_seconds": 170,
+    "media_kind": "video-clip",
+    "bytes": 3911968,
+    "sha256": "90b8ab736e4a9aad2a5cd564919ab145634b0a84160e1e3c5d544f2226794dcf"
+  },
+  {
+    "id": "clip.retail-4base-ticks",
+    "title": "Retail four-base +7 awards every two seconds",
+    "path": "media/video/retail-4base-ticks.mp4",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=248s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 248,
+    "end_seconds": 269,
+    "media_kind": "video-clip",
+    "bytes": 4601895,
+    "sha256": "2a5bc29fcce30834a7377918e71ef99bca317f8ad5d68de805e3031aa345a6ba"
+  },
+  {
+    "id": "clip.retail-end-match",
+    "title": "Retail final award and results, original sound mix",
+    "path": "media/video/retail-end-match.mp4",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=803s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 803,
+    "end_seconds": 825,
+    "media_kind": "video-clip",
+    "bytes": 1844206,
+    "sha256": "b88868db61f1fdfb317f26c347e80c57028a2900a9d0ddc65ed22a20426e6b68"
+  },
+  {
+    "id": "clip.blitz-1base-ticks",
+    "title": "Blitz +7 awards and initial objective locks",
+    "path": "media/video/blitz-1base-ticks.mp4",
+    "source_id": "blitz-match",
+    "url": "https://www.youtube.com/watch?v=egT9FL738Ns&t=165s",
+    "editions": [
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 165,
+    "end_seconds": 189,
+    "media_kind": "video-clip",
+    "bytes": 5384069,
+    "sha256": "cdd7c7fbd446c7a3923625afb6c794960945ca8902ab248838f64762ff0b9c2c"
+  },
+  {
+    "id": "clip.classic-2005-trailer",
+    "title": "Blizzard 2005 gameplay trailer",
+    "path": "media/video/classic-2005-trailer.mp4",
+    "source_id": "archive-trailer",
+    "url": "https://legacyofwarcraft.com/media-videos.html",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 0,
+    "end_seconds": 76.347,
+    "media_kind": "reference-video",
+    "original_media_url": "https://legacyofwarcraft.com/img/md/video/arathi-basin-trailer.mp4",
+    "bytes": 4750322,
+    "sha256": "754b46fc8fc74e9486d57ac82f377d635cd90f4accd6c4c1fa07917b90155fe0"
+  },
+  {
+    "id": "clip.classic-2020-fall-conquest-opening",
+    "title": "Classic Fall Conquest observer opening and first scores",
+    "path": "media/video/classic-2020-fall-conquest-opening.mp4",
+    "source_id": "blizzard-tournament-finals",
+    "url": "https://www.youtube.com/watch?v=lb9gse3BGG8&t=3646s",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 3646,
+    "end_seconds": 3860,
+    "media_kind": "reference-video",
+    "bytes": 14476430,
+    "sha256": "59639fdb58eb43c33a88439522e565fcee8b48473eb8426bd4849abc16362804"
+  },
+  {
+    "id": "clip.is4-studio-legacy-remaster-comparison",
+    "title": "IS4 Studio comparison of original and remastered sites",
+    "path": "media/video/is4-studio-legacy-remaster-comparison.mp4",
+    "source_id": "old-new-tour",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8&t=0s",
+    "editions": [
+      "classic",
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 0,
+    "end_seconds": 120,
+    "media_kind": "reference-video",
+    "bytes": 59490540,
+    "sha256": "7e1e2e06db444c85849834c2f6532fdd7a24e80513c77661080a1c953a867396"
+  },
+  {
+    "id": "clip.mrgm-remaster-exploration",
+    "title": "MrGM remaster exploration and building interiors",
+    "path": "media/video/mrgm-remaster-exploration.mp4",
+    "source_id": "remaster-tour",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg&t=0s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 0,
+    "end_seconds": 688,
+    "media_kind": "reference-video",
+    "bytes": 181430133,
+    "sha256": "270724c18c4d9f2956f19ebb1b4cce57d52b39b53aefcad25d2cb7e556cf6856"
+  },
+  {
+    "id": "clip.bfa-comp-stomp-5base-ticks",
+    "title": "BFA Comp Stomp five-node resource awards and terminal clamp",
+    "path": "media/video/bfa-comp-stomp-5base-ticks.mp4",
+    "source_id": "bfa-comp-stomp-match",
+    "url": "https://www.youtube.com/watch?v=Nh2XtZUgjkU&t=395s",
+    "editions": [
+      "comp-stomp"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 395,
+    "end_seconds": 450,
+    "media_kind": "reference-video",
+    "bytes": 30041238,
+    "sha256": "f9db10174c6fb5b93c065a576e221224750064e2258822617961d3659a57a25e"
+  },
+  {
+    "id": "audio.retail-open-gates",
+    "title": "Start gate period, original Retail audio mix",
+    "path": "media/audio/retail-open-gates.m4a",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=20s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 20,
+    "end_seconds": 32,
+    "media_kind": "mixed-game-audio",
+    "bytes": 195680,
+    "sha256": "2e0d9f4ea2bed0b9d622ce1d44a1c5ac5420dbf060601bcd70e90f1a24550376"
+  },
+  {
+    "id": "audio.retail-final-audio",
+    "title": "Retail result period, original audio mix",
+    "path": "media/audio/retail-final-audio.m4a",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=803s",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 803,
+    "end_seconds": 820,
+    "media_kind": "mixed-game-audio",
+    "bytes": 276555,
+    "sha256": "de3004e0653eca35415aae7c86daf2f3cab189a0f276d8049b0acc2e7600ef03"
+  },
+  {
+    "id": "audio.blitz-first-locks",
+    "title": "Blitz first claims resolving, original audio mix",
+    "path": "media/audio/blitz-first-locks.m4a",
+    "source_id": "blitz-match",
+    "url": "https://www.youtube.com/watch?v=egT9FL738Ns&t=165s",
+    "editions": [
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "start_seconds": 165,
+    "end_seconds": 176,
+    "media_kind": "mixed-game-audio",
+    "bytes": 179586,
+    "sha256": "3ea9d3296415a58a72d2780e78a9691c75a5e754d2b78982ea32fd8bdee53cfe"
+  },
+  {
+    "id": "document.classic-tournament-rules",
+    "title": "Official 2020 Classic Fall Conquest tournament rules",
+    "path": "documents/classic-2020-tournament-rules.pdf",
+    "source_id": "blizzard-tournament-rules",
+    "url": "https://bnetcmsus-a.akamaihd.net/cms/template_resource/2OYRK2FDRI6S1599689519696.pdf",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "section": "4.2(f)",
+    "bytes": 437641,
+    "sha256": "ecdd48736b261970e1267fc1381288b82dfd8635308eb58691b5d30726dcc924"
+  },
+  {
+    "id": "document.movement-thesis",
+    "title": "Distributed Virtual Environment Scalability and Security",
+    "path": "documents/distributed-virtual-environment-scalability-and-security.pdf",
+    "source_id": "movement-thesis",
+    "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/edaaa548-d49b-477d-a2d2-2e9e4cd87ef7/content",
+    "editions": [
+      "wrath"
+    ],
+    "storage": "removable-drive",
+    "section": "3.2.2",
+    "bytes": 1990001,
+    "sha256": "a5550e333f6b44c650a064fecd9824fb153cca91ed01d4a712977f902a3b3f20"
+  },
+  {
+    "id": "archive.implave-wmo",
+    "title": "Approved public WMO archive",
+    "path": "models/implave-815-1017-wmos.7z",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "7zip reference archive",
+    "authentication": "MEGA public-share MAC verified, SHA-256 confirmed by a separate on-disk read",
+    "bytes": 2743209753,
+    "sha256": "cdd8902f3b6df1defd2e7c725404979b7726e4685ffb151a6021b6e41d594685"
+  },
+  {
+    "id": "model-view.blacksmith01",
+    "title": "Blacksmith forge and interior reference sheet",
+    "path": "models/views/blacksmith01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.blacksmith01"
+    ],
+    "bytes": 240686,
+    "sha256": "576da50b756a0b0d42d28fe3f6a9cf28aa8712479860b2c30fd6b74048153bb2"
+  },
+  {
+    "id": "model-view.bridge01",
+    "title": "Smaller arched bridge model reference sheet",
+    "path": "models/views/bridge01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.bridge01"
+    ],
+    "bytes": 137556,
+    "sha256": "36af1afb0689c98b6d4c107409da2820c6b8e6427c2685a62a453f01adc7d2c4"
+  },
+  {
+    "id": "model-view.bridge02",
+    "title": "Larger arched bridge model reference sheet",
+    "path": "models/views/bridge02.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.bridge02"
+    ],
+    "bytes": 221354,
+    "sha256": "6b81aae23532d368067121c4497873c3395ba51f9a833bf1c8746568bbbb7a13"
+  },
+  {
+    "id": "model-view.collision",
+    "title": "Basin boundary collision model reference sheet",
+    "path": "models/views/collision.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.collision"
+    ],
+    "bytes": 51400,
+    "sha256": "cfbe88a801b32af7dcc74b267e7413549d815422f31dd391fae2072675231af1"
+  },
+  {
+    "id": "model-view.farm01",
+    "title": "Farmhouse shell and indoor group reference sheet",
+    "path": "models/views/farm01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.farm01"
+    ],
+    "bytes": 187899,
+    "sha256": "39359c62955691f79cc55d1f406aeb171ba2bc88e06aea0eadac908f2aa543d6"
+  },
+  {
+    "id": "model-view.lumbermill01",
+    "title": "Lumber Mill open work bay model reference sheet",
+    "path": "models/views/lumbermill01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.lumbermill01"
+    ],
+    "bytes": 183842,
+    "sha256": "e0764a79dcfbcaff8b8c06bfefb7258bcaefe42cf49a89bb231bbb4c43a74ab9"
+  },
+  {
+    "id": "model-view.mine01",
+    "title": "Gold Mine headworks and rock interior reference sheet",
+    "path": "models/views/mine01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.mine01"
+    ],
+    "bytes": 189847,
+    "sha256": "4d3ee62931a496afcd0a420d6c4d29c485a095ac9f279a197131e52b136c9d85"
+  },
+  {
+    "id": "model-view.shed01",
+    "title": "Farm-area utility shed model reference sheet",
+    "path": "models/views/shed01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.shed01"
+    ],
+    "bytes": 74329,
+    "sha256": "9f7e84bab1527df9ea6e43abcbdab05b9c750c08189fbe1710000874fc5c335f"
+  },
+  {
+    "id": "model-view.silo01",
+    "title": "Farm silo model reference sheet",
+    "path": "models/views/silo01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.silo01"
+    ],
+    "bytes": 126020,
+    "sha256": "cd337e8d26267ecf4acec06e3dc41d1f277dddca86e7b64a05c9715310dd4d64"
+  },
+  {
+    "id": "model-view.stables01",
+    "title": "Stables shell and room mesh reference sheet",
+    "path": "models/views/stables01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.stables01"
+    ],
+    "bytes": 164794,
+    "sha256": "55de066c40c371b51ac97c203e6f404301964c87dd1defaad7adcf0693c207c3"
+  },
+  {
+    "id": "model-view.townhall01",
+    "title": "Trollbane Hall model variant 01 reference sheet",
+    "path": "models/views/townhall01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.townhall01"
+    ],
+    "bytes": 262696,
+    "sha256": "9c93e66059b4a23755deb88df089aa7c1173f17eef289304c4ab4fe9c8c06478"
+  },
+  {
+    "id": "model-view.townhall02",
+    "title": "Trollbane Hall model variant 02 reference sheet",
+    "path": "models/views/townhall02.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.townhall02"
+    ],
+    "bytes": 283391,
+    "sha256": "0cacf6c380ee3997881ffcac3a8f23742d6c87bcd6ef5044d2db110e0ca0f3ce"
+  },
+  {
+    "id": "model-view.windmillbase01",
+    "title": "Farm windmill base model reference sheet",
+    "path": "models/views/windmillbase01.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.windmillbase01"
+    ],
+    "bytes": 124348,
+    "sha256": "3aa1713698530dfff914eaccb745080e46edd4a3d4261c086d821ae5568a58e4"
+  },
+  {
+    "id": "model-view.alliancefence",
+    "title": "Alliance start fence model reference sheet",
+    "path": "models/views/alliancefence.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.alliancefence"
+    ],
+    "bytes": 117530,
+    "sha256": "cd737616f2a6d752cf3f15af28ddc13e2a50d78f97249804624d3dceceb907ea"
+  },
+  {
+    "id": "model-view.hordefence",
+    "title": "Horde start fence model reference sheet",
+    "path": "models/views/hordefence.png",
+    "source_id": "wmo-archive",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "untextured-model-reference",
+    "model_ids": [
+      "model.hordefence"
+    ],
+    "bytes": 111232,
+    "sha256": "30942373eb63aaafb37f2c6e61e417cd96ee2ffa1f2429acdff8e17d611c5e2f"
+  },
+  {
+    "id": "frame.classic-1base-tick-strip",
+    "title": "Classic one-base score observations",
+    "source_id": "classic-match",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM&t=86s",
+    "editions": [
+      "classic"
+    ],
+    "start_seconds": 86,
+    "end_seconds": 128,
+    "path": "media/images/timing/classic-1base-tick-strip.jpg",
+    "media_kind": "timestamped-contact-sheet",
+    "storage": "removable-drive",
+    "bytes": 99665,
+    "sha256": "92034e6b23cab8b054ea6e6e7e8249c860716e46ccfcca4d9ccd72bbb26ae2a4"
+  },
+  {
+    "id": "frame.classic-2v3-tick-strip",
+    "title": "Classic two- and three-base score observations",
+    "source_id": "classic-match",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM&t=220s",
+    "editions": [
+      "classic"
+    ],
+    "start_seconds": 220,
+    "end_seconds": 268,
+    "path": "media/images/timing/classic-2v3-tick-strip.jpg",
+    "media_kind": "timestamped-contact-sheet",
+    "storage": "removable-drive",
+    "bytes": 114000,
+    "sha256": "599fde22e2e222465c09d5c64db6c682682e40be77556f98b3aa24e2f8dd7b2b"
+  },
+  {
+    "id": "frame.classic-4base-tick-strip",
+    "title": "Classic four-base score observations before the 15:04 edit",
+    "source_id": "classic-match",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM&t=863s",
+    "editions": [
+      "classic"
+    ],
+    "start_seconds": 863,
+    "end_seconds": 911,
+    "path": "media/images/timing/classic-4base-tick-strip.jpg",
+    "media_kind": "timestamped-contact-sheet",
+    "storage": "removable-drive",
+    "bytes": 120557,
+    "sha256": "1e34b80efda6bba2face0571456718cdbe6be8e2ac487d2d9a483544fdea9078"
+  },
+  {
+    "id": "frame.retail-1base-tick-strip",
+    "title": "Retail one-base and transition score observations",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=110s",
+    "editions": [
+      "retail"
+    ],
+    "start_seconds": 110,
+    "end_seconds": 152,
+    "path": "media/images/timing/retail-1base-tick-strip.jpg",
+    "media_kind": "timestamped-contact-sheet",
+    "storage": "removable-drive",
+    "bytes": 88380,
+    "sha256": "4342195cfbf922d414a3936ed51815b1998998018192567386eeb82606ddfdc8"
+  },
+  {
+    "id": "frame.retail-2v3-tick-strip",
+    "title": "Retail two- and three-base score observations",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=136s",
+    "editions": [
+      "retail"
+    ],
+    "start_seconds": 136,
+    "end_seconds": 184,
+    "path": "media/images/timing/retail-2v3-tick-strip.jpg",
+    "media_kind": "timestamped-contact-sheet",
+    "storage": "removable-drive",
+    "bytes": 90234,
+    "sha256": "a9034d3fa1d36ed579534a71e5e0176d4baa01310f57d5225689de5891c1cfce"
+  },
+  {
+    "id": "frame.retail-4base-tick-strip",
+    "title": "Retail four-base score observations",
+    "source_id": "retail-match",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI&t=250s",
+    "editions": [
+      "retail"
+    ],
+    "start_seconds": 250,
+    "end_seconds": 292,
+    "path": "media/images/timing/retail-4base-tick-strip.jpg",
+    "media_kind": "timestamped-contact-sheet",
+    "storage": "removable-drive",
+    "bytes": 93755,
+    "sha256": "ef7115be5a76ac3690f97fecb7c622d2fe7c75ec200350d75c8e158c81705b95"
+  },
+  {
+    "id": "frame.blitz-1base-tick-strip",
+    "title": "Blitz initial +7 every 2 seconds",
+    "source_id": "blitz-match",
+    "url": "https://www.youtube.com/watch?v=egT9FL738Ns&t=149s",
+    "editions": [
+      "blitz"
+    ],
+    "start_seconds": 149,
+    "end_seconds": 190,
+    "path": "media/images/timing/blitz-1base-tick-strip.jpg",
+    "media_kind": "timestamped-contact-sheet",
+    "storage": "removable-drive",
+    "bytes": 96241,
+    "sha256": "5e6e09dc8d7a161332bb4c36a3dcd0d9cb771bfa056a880b6565411f1c1ceb7a"
+  },
+  {
+    "id": "photo.frozen-arathi-blizzard",
+    "title": "Frozen Arathi Blizzard promotional image",
+    "source_id": "blizzard-frozen",
+    "url": "https://news.blizzard.com/en-us/article/20564524/jump-into-this-week-s-pvp-brawl",
+    "editions": [
+      "frozen"
+    ],
+    "path": "media/images/frozen-arathi-blizzard.jpg",
+    "media_kind": "promotional-image",
+    "original_media_url": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/c6/C6PLDUVBGZYR1491331213556.jpg",
+    "note": "Publisher image of snowy ground, cool fog, and warm torch by a legacy-style stone doorway.",
+    "storage": "removable-drive",
+    "bytes": 152263,
+    "sha256": "478476e99eefaddcd8c4e1ba31e614849f6615e67a0d3a53f7e1423ca1b90b4a"
+  },
+  {
+    "id": "survey-map.legacy-boundaries",
+    "title": "Legacy Arathi Basin boundary atlas",
+    "path": "media/images/surveys/legacy-boundary-atlas.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 605645,
+    "sha256": "0df594ce5dd7e5aa32af99d36dd89cb8a21450de7768750ddcdd2bc347cbdd1c",
+    "media_kind": "derived-terrain-map"
+  },
+  {
+    "id": "frame.classic-five-base-scores",
+    "title": "Classic five-base one-second awards, 2000 cap",
+    "path": "media/images/surveys/classic-five-base-scores.jpg",
+    "source_id": "classic-five-cap-match",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "bytes": 257382,
+    "sha256": "e93f207a43a1067a956e2f17556e6d59d67bdf5d3f5ca5cbfb5bc063b38ed7a7",
+    "media_kind": "score-strip",
+    "video_time_seconds": [
+      414,
+      424,
+      434,
+      444,
+      454,
+      464,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479
+    ]
+  },
+  {
+    "id": "clip.classic-five-base-scores",
+    "title": "Classic five-base scoring and final result",
+    "path": "media/video/classic-five-base-cap-462-481.mp4",
+    "source_id": "classic-five-cap-match",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "bytes": 13470016,
+    "sha256": "7938aede8bb9617571bca3aae6b05cfb791928539a91044bdf734259bbc6a43d",
+    "media_kind": "video-excerpt",
+    "start_seconds": 462,
+    "end_seconds": 481,
+    "url": "https://www.youtube.com/watch?v=x4nDqAV0Ny8&t=462s"
+  },
+  {
+    "id": "frame.shadowlands-rated-five-base-scores",
+    "title": "Shadowlands rated five-base two-second awards, 1500 cap",
+    "path": "media/images/surveys/shadowlands-rated-five-base-scores.jpg",
+    "source_id": "shadowlands-rated-five-cap",
+    "editions": [
+      "retail-rated",
+      "shadowlands-rated"
+    ],
+    "storage": "removable-drive",
+    "bytes": 433853,
+    "sha256": "74b482e50f56dbff75a3da185385b9030fd6702deed98b305a3524dc9aee22d1",
+    "media_kind": "score-strip",
+    "video_time_seconds": [
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347
+    ]
+  },
+  {
+    "id": "clip.shadowlands-rated-five-base-scores",
+    "title": "Shadowlands rated Alliance five-base scoring and final result",
+    "path": "media/video/shadowlands-rated-five-base-322-351.mp4",
+    "source_id": "shadowlands-rated-five-cap",
+    "editions": [
+      "retail-rated",
+      "shadowlands-rated"
+    ],
+    "storage": "removable-drive",
+    "bytes": 29227698,
+    "sha256": "aa07ee07e0a8560ed35f79a99ca9cc7036a2b28a80e9060fe629c9e585daf8b7",
+    "media_kind": "video-excerpt",
+    "start_seconds": 322,
+    "end_seconds": 351,
+    "url": "https://www.youtube.com/watch?v=_m60Zt6kN_U&t=322s"
+  },
+  {
+    "id": "survey-data.inputs",
+    "title": "survey receipt.json",
+    "path": "documents/tbc-anniversary-69546/survey-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 8340,
+    "sha256": "3fd69bc3cd9a2c730876dfa0e43a645e062043a9027c5a1a1df638dcd5b17d50",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.structures",
+    "title": "legacy structures.json",
+    "path": "documents/tbc-anniversary-69546/legacy-structures.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 776362,
+    "sha256": "17d2886ec913b96db97f05743875c8345c9e95edb566b4223b9898c73d1f6257",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.fixtures",
+    "title": "legacy fixtures.json",
+    "path": "documents/tbc-anniversary-69546/legacy-fixtures.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 7142,
+    "sha256": "d53f842c8812cea3a293eac5da182aeebe05050e3e6ca6ca13a91d2fc84c80b2",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.assets",
+    "title": "object placements.csv",
+    "path": "documents/tbc-anniversary-69546/object-placements.csv",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 557185,
+    "sha256": "1fcdf7ef9d313edd222a4586e4d45248bf33d4b96149fc706fb07ce2f9814de0",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.boundaries",
+    "title": "boundaries.json",
+    "path": "documents/tbc-anniversary-69546/boundaries.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 630084,
+    "sha256": "8afec79f8eb17c1e31b33bda98e128880fb94785d9bc41941ceb04eea6551905",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.client-tables",
+    "title": "client reference tables.json",
+    "path": "documents/tbc-anniversary-69546/client-reference-tables.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 71698,
+    "sha256": "1c10dc82b6d1461fd5a2b6f54eb09b4c846159e485ed277c6fffd712447b96c4",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.terrain-tiles",
+    "title": "terrain tiles.csv",
+    "path": "documents/tbc-anniversary-69546/terrain-tiles.csv",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 679,
+    "sha256": "5fec20991aa9aeb7f4c3ef6bf9156fdfe482a7d87db9b143686e5c7ce2dcafd3",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.terrain-chunks",
+    "title": "terrain chunks.csv",
+    "path": "documents/tbc-anniversary-69546/terrain-chunks.csv",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 376324,
+    "sha256": "63662cff7a2f315f7ba282826d8114762e198c63e58c5f3c6da83583e606ee9f",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.terrain-heights",
+    "title": "terrain height array.f32.gz",
+    "path": "documents/tbc-anniversary-69546/terrain-height-array.f32.gz",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 623015,
+    "sha256": "059f2387058a81f1c60015486703ae4f46a236931779a32deddd0979d1e300f3",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.liquid-layers",
+    "title": "liquid layers.csv",
+    "path": "documents/tbc-anniversary-69546/liquid-layers.csv",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 28715,
+    "sha256": "754abdb8b81a9602e3bb3198603febd12133214a7ca431e52f48f2ebfd920783",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.liquid-depth-samples",
+    "title": "river cell centers.csv",
+    "path": "documents/tbc-anniversary-69546/river-cell-centers.csv",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 205443,
+    "sha256": "104337d6b46c9f743f181638616f0f4e4dea75b9a14fcdc75a3668ff1261e5ec",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.terrain-anchors",
+    "title": "reference anchors.csv",
+    "path": "documents/tbc-anniversary-69546/reference-anchors.csv",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1625,
+    "sha256": "e3b2f77a52a1cda412508f1424ece585ee16bf1db87e067f73f5f50e3557d637",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.crossing-placements",
+    "title": "crossing placements.json",
+    "path": "documents/tbc-anniversary-69546/crossing-placements.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 3111,
+    "sha256": "3a573f8f3f64e20713bf57cfc75845ff5a23fbdb5403412cdcc108d91710fa3e",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.crossing-profiles",
+    "title": "bridge terrain transects.csv",
+    "path": "documents/tbc-anniversary-69546/bridge-terrain-transects.csv",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 9680,
+    "sha256": "5a1ba9fc6ef39dac2e17d907df5394a7073a81bccf3a269bf79584a5848cf7fe",
+    "media_kind": "data"
+  },
+  {
+    "id": "survey-data.audio-files",
+    "title": "audio files.json",
+    "path": "documents/tbc-anniversary-69546/audio-files.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 11855,
+    "sha256": "681a1797f20d86fc8d5e89e3b9720856a93d03eb649f5a0c7f0f6b88448fd012",
+    "media_kind": "data"
+  },
+  {
+    "id": "legacy-view.106732",
+    "title": "Legacy Blacksmith exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/106732.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 108606,
+    "sha256": "3128be03fee2567d28a5829ee92c040f1b890200722a09380af16cde41a168e2",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.106732"
+  },
+  {
+    "id": "legacy-view.106759",
+    "title": "Legacy Lumber Mill exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/106759.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 97935,
+    "sha256": "436655f26e08e28f29a941690421f9bf16f90dbb15d908fdbecf2d011909802e",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.106759"
+  },
+  {
+    "id": "legacy-view.106779",
+    "title": "Legacy Stables exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/106779.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 89211,
+    "sha256": "5b5ad8d8e82a6393af2de3cdc75d97d941e1b95113ba0649ed5c764ad0163ced",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.106779"
+  },
+  {
+    "id": "legacy-view.106787",
+    "title": "Legacy Defiler's Den exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/106787.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 85450,
+    "sha256": "c7cc1cf3b5961ac07d7b553b4d2212c2db966fadf3dc242a45457eaad749362b",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.106787"
+  },
+  {
+    "id": "legacy-view.107973",
+    "title": "Legacy Trollbane Hall exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/107973.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 86106,
+    "sha256": "7c95140c8f84669f012b995eafab53d788eb1052f1937fbd1321d7d8c98945e1",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.107973"
+  },
+  {
+    "id": "legacy-view.110594",
+    "title": "Legacy perimeter tunnel exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/110594.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 107869,
+    "sha256": "244dce9979fc6842b7754996ccae3df9c5a27d030e4c9683d35517f5427004da",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.110594"
+  },
+  {
+    "id": "legacy-view.110761",
+    "title": "Legacy Gold Mine exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/110761.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 144187,
+    "sha256": "791b2d90387a40e64fcaba322367f190106364eafc2d258635c53ab557034d3b",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.110761"
+  },
+  {
+    "id": "legacy-view.114547",
+    "title": "Legacy outer stone bridge 02 exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/114547.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 79386,
+    "sha256": "b2772715da052a456ef04f0ba3f7ec451fd3a86aed4c13f7fc4ffdf513ebe869",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.114547"
+  },
+  {
+    "id": "legacy-view.114549",
+    "title": "Legacy Blacksmith bridge 03 exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/114549.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 79009,
+    "sha256": "daecb84c330f58a205e62e2005f9d3ae424949f8d9f62b3afadf7344757dd694",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.114549"
+  },
+  {
+    "id": "legacy-view.116294",
+    "title": "Legacy Alliance fence exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/116294.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 77351,
+    "sha256": "ee0c218431161475046b559d9be4360753c4d5a71c7338b9846bd00969b68829",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.116294"
+  },
+  {
+    "id": "legacy-view.116296",
+    "title": "Legacy Horde fence exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/116296.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 69460,
+    "sha256": "091a6d947228f6e1a4cd881a0b63952cdcc1b879dfb09f8c9232d86aa4f07944",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.116296"
+  },
+  {
+    "id": "legacy-view.337761",
+    "title": "Legacy Farm exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/337761.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 75468,
+    "sha256": "848db995efbf93b893d705e3340f91b3e574d9c18e40d531a17ca5ff01e4f2f7",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.337761"
+  },
+  {
+    "id": "legacy-view.1719969",
+    "title": "Legacy WMO collision wall exterior, elevations and cutaway",
+    "path": "models/views/tbc-anniversary-69546/1719969.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 27308,
+    "sha256": "ca176345980f5fe92f5c62db70d0526d1e0139253308e91b3edc5cf422f4ed5d",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-wmo.1719969"
+  },
+  {
+    "id": "legacy-view.189480",
+    "title": "Legacy Duskwood gate scenery geometry sheet",
+    "path": "models/views/tbc-anniversary-69546/189480.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 43009,
+    "sha256": "939fb68dd1e52c4aef79f0b3a00cc39785bc14cb4fa256c93e0cdf3dadcddbec",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-asset.189480"
+  },
+  {
+    "id": "legacy-view.190508",
+    "title": "Legacy Farm grain silo geometry sheet",
+    "path": "models/views/tbc-anniversary-69546/190508.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 56545,
+    "sha256": "f824cc1dc1240aa0be27e66e37d1a79e04430bc345e67c026cd1eb25b23651d3",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-asset.190508"
+  },
+  {
+    "id": "legacy-view.190519",
+    "title": "Legacy Farm windmill geometry sheet",
+    "path": "models/views/tbc-anniversary-69546/190519.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 66884,
+    "sha256": "5d3c08a4a1dc5785dc1d227cdb463f4281f4f79b36a65bb98acffc2eb31d7c72",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-asset.190519"
+  },
+  {
+    "id": "legacy-view.190659",
+    "title": "Legacy split-rail fence section geometry sheet",
+    "path": "models/views/tbc-anniversary-69546/190659.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 42182,
+    "sha256": "9803a4081a595b505b1a218351b5c47af4cb6b217700804510be6dc78db69333",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-asset.190659"
+  },
+  {
+    "id": "legacy-view.199876",
+    "title": "Legacy Gold Mine cart geometry sheet",
+    "path": "models/views/tbc-anniversary-69546/199876.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 44256,
+    "sha256": "35623814980b06978894556119ef790e2fdc2be1815eb8baaea201abe186a534",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-asset.199876"
+  },
+  {
+    "id": "legacy-view.200285",
+    "title": "Legacy neutral battlefield flag post geometry sheet",
+    "path": "models/views/tbc-anniversary-69546/200285.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 38482,
+    "sha256": "d34eff3af2c5459787b8135f28cc95ebfc55a8d2a6bf1a67fea60361197fb6ba",
+    "media_kind": "derived-model-view",
+    "subject_id": "legacy-asset.200285"
+  },
+  {
+    "id": "audio.legacy-53230",
+    "title": "Battle06 outdoor music \u00e2\u20ac\u201d battle06.mp3",
+    "path": "media/audio/tbc-anniversary-69546/battle-theme-53230.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1250357,
+    "sha256": "385fe279a9f101093e0f4782be85aeb9c274c5a52718f95e0cd135b466d67a93",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53230",
+    "kit_ids": [
+      6350
+    ],
+    "file_data_id": 53230,
+    "seconds": 62.41295,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53240",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery01-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery01-zone-53240.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1216891,
+    "sha256": "142611cd02d3083177fcb36686691435b3791e781c0842e1e1d6b14e17f75aca",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53240",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53240,
+    "seconds": 60.79335,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53241",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery02-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery02-zone-53241.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1072695,
+    "sha256": "4bcb9020e1e5d5633edc1bec408e4e6b2f937ba4bd41f09850db6a29031c9728",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53241",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53241,
+    "seconds": 53.58355,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53242",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery03-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery03-zone-53242.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1219490,
+    "sha256": "2980e5aab715d3fd4d3069d7195f5fc148e74d9d19a3531e65914a5e3058b302",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53242",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53242,
+    "seconds": 60.8653,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53243",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery04-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery04-zone-53243.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1291194,
+    "sha256": "3c3260c01139ef5796898ea7fa5772c22dddb4d52c7fef116f4c553cc40721a7",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53243",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53243,
+    "seconds": 64.4505,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53244",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery05-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery05-zone-53244.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1309782,
+    "sha256": "e244e3d88fb6ec5a08535aff8cdb4792718b57d8d82b0964237e92ffd3a14910",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53244",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53244,
+    "seconds": 81.797375,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53245",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery06-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery06-zone-53245.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1048140,
+    "sha256": "d37c67f6b064730b1b9fcd72473f5033f8197d1282d22ca0b46bf2a7b584a9cd",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53245",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53245,
+    "seconds": 65.44475,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53246",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery07-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery07-zone-53246.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1333606,
+    "sha256": "9b6c5804a246e09901fedf4eecf05261d40b0fa21a4cacfefd77387584d30717",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53246",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53246,
+    "seconds": 83.286375,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53247",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery08-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery08-zone-53247.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1334442,
+    "sha256": "344a3a36f42ac429464b7118518df2d4d9ee0097e4a902a014a5e78705ab451d",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53247",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53247,
+    "seconds": 83.338625,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53248",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery09-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery09-zone-53248.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1313544,
+    "sha256": "fc0ae52dbae63ac3af32ebe8e8594570e677a6ea7c260eaded07230106c7b6aa",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53248",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53248,
+    "seconds": 82.0325,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53249",
+    "title": "Mystery zone music \u00e2\u20ac\u201d mystery10-zone.mp3",
+    "path": "media/audio/tbc-anniversary-69546/mystery10-zone-53249.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1000492,
+    "sha256": "35584c6916ab384c25b7703cc4743a3c498c5f3e0d070f558dc88c567bad7a90",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53249",
+    "kit_ids": [
+      6065
+    ],
+    "file_data_id": 53249,
+    "seconds": 62.46675,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53426",
+    "title": "Cursed Land mine music \u00e2\u20ac\u201d cursedland01.mp3",
+    "path": "media/audio/tbc-anniversary-69546/cursedland01-53426.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 877005,
+    "sha256": "0ddfdb41a771fdd771a361b92067ea7e4d2178fd8b35367fbfdaf79e9ec9b309",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53426",
+    "kit_ids": [
+      5455
+    ],
+    "file_data_id": 53426,
+    "seconds": 54.78675,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-53428",
+    "title": "Cursed Land mine music \u00e2\u20ac\u201d cursedland03.mp3",
+    "path": "media/audio/tbc-anniversary-69546/cursedland03-53428.mp3",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1029560,
+    "sha256": "e878220fa842ee080e33978d009cc8293f7371c3132cd446adf03dc4c28a1704",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.53428",
+    "kit_ids": [
+      5455
+    ],
+    "file_data_id": 53428,
+    "seconds": 64.321438,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "mp3"
+  },
+  {
+    "id": "audio.legacy-537383",
+    "title": "Large indoor room tone \u00e2\u20ac\u201d largeroomtonenew.ogg",
+    "path": "media/audio/tbc-anniversary-69546/largeroomtonenew-537383.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 389645,
+    "sha256": "226f5e8962e71220f375cd90699a139aab914b3943d2c5e902964f4714edfe24",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.537383",
+    "kit_ids": [
+      4214
+    ],
+    "file_data_id": 537383,
+    "seconds": 59.547211,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-537387",
+    "title": "Gold Mine ambience \u00e2\u20ac\u201d minestandarddungeon.ogg",
+    "path": "media/audio/tbc-anniversary-69546/minestandarddungeon-537387.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 370406,
+    "sha256": "1115caeebd750d21e9727c3c45bf75becaf1769ccd83b1ed6449b2d6daae3180",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.537387",
+    "kit_ids": [
+      4182
+    ],
+    "file_data_id": 537387,
+    "seconds": 56.946939,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-538966",
+    "title": "Underwater sound loop \u00e2\u20ac\u201d undwaterloop.ogg",
+    "path": "media/audio/tbc-anniversary-69546/undwaterloop-538966.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 29647,
+    "sha256": "84c79020a646fb21883380877e7c91fe21d956b112c7068f8a231a11d1b7ad79",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.538966",
+    "kit_ids": [
+      4209
+    ],
+    "file_data_id": 538966,
+    "seconds": 5.874649,
+    "channels": 1,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-539019",
+    "title": "Outdoor day ambience \u00e2\u20ac\u201d plaguelandsday.ogg",
+    "path": "media/audio/tbc-anniversary-69546/plaguelands-day-539019.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 376740,
+    "sha256": "97fe13890e5922597131336b2425c0290e06ac1dfea16ba310afc859af1a579e",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.539019",
+    "kit_ids": [
+      4187
+    ],
+    "file_data_id": 539019,
+    "seconds": 60.01161,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-539115",
+    "title": "Outdoor night ambience \u00e2\u20ac\u201d plaguelandsnight.ogg",
+    "path": "media/audio/tbc-anniversary-69546/plaguelands-night-539115.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 305909,
+    "sha256": "ba3563a14c177b2c013c5cfbd1ef5b9b350ea8f6957e17116d58aeec96518472",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.539115",
+    "kit_ids": [
+      4188
+    ],
+    "file_data_id": 539115,
+    "seconds": 60.01161,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-566726",
+    "title": "Start horn \u00e2\u20ac\u201d horngoober.ogg",
+    "path": "media/audio/tbc-anniversary-69546/start-horn-566726.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 39206,
+    "sha256": "c1ea8271c6ccc2aef32edd44f3db78e24501559a3ae865677bf3fa5bc98e7989",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.566726",
+    "kit_ids": [
+      3439
+    ],
+    "file_data_id": 566726,
+    "seconds": 8.01161,
+    "channels": 1,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-568165",
+    "title": "Alliance assault \u00e2\u20ac\u201d pvpflagtakenhorde.ogg",
+    "path": "media/audio/tbc-anniversary-69546/alliance-assault-568165.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 20993,
+    "sha256": "07851820347ccbfc1f2fc74cf853b15cf9347c6a2d164949f7fbc455fe80b339",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.568165",
+    "kit_ids": [
+      8212
+    ],
+    "file_data_id": 568165,
+    "seconds": 2.257959,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-568320",
+    "title": "Horde near victory \u00e2\u20ac\u201d pvpwarningalliance.ogg",
+    "path": "media/audio/tbc-anniversary-69546/horde-near-victory-568320.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 70223,
+    "sha256": "fe22a8f22a1b741e0ac724a42c3a496cd162c4b0d73d321bb326fdc9d9407582",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.568320",
+    "kit_ids": [
+      8456
+    ],
+    "file_data_id": 568320,
+    "seconds": 4.886349,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-568480",
+    "title": "Horde victory \u00e2\u20ac\u201d pvpvictoryhorde.ogg",
+    "path": "media/audio/tbc-anniversary-69546/horde-victory-568480.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 159466,
+    "sha256": "54870640a2e060b9953afabf2cab26085294932f4fa1f720f50e93da462eebb7",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.568480",
+    "kit_ids": [
+      8454
+    ],
+    "file_data_id": 568480,
+    "seconds": 12.004059,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-568959",
+    "title": "Horde captures \u00e2\u20ac\u201d pvpflagcapturedhorde.ogg",
+    "path": "media/audio/tbc-anniversary-69546/horde-capture-568959.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 23949,
+    "sha256": "1059162996f600904882a51f627450a9cd5a90f6b08cf61f5c07bdce37472f26",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.568959",
+    "kit_ids": [
+      8213
+    ],
+    "file_data_id": 568959,
+    "seconds": 2.52517,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-568992",
+    "title": "Neutral flag claim \u00e2\u20ac\u201d pvpflagreturned.ogg",
+    "path": "media/audio/tbc-anniversary-69546/neutral-claim-568992.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 26961,
+    "sha256": "a18a9641ae0e74f1681e2484b67187389897e3c57a397254659e6f10834cc718",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.568992",
+    "kit_ids": [
+      8192
+    ],
+    "file_data_id": 568992,
+    "seconds": 3.024263,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-569112",
+    "title": "Alliance near victory \u00e2\u20ac\u201d pvpwarninghorde.ogg",
+    "path": "media/audio/tbc-anniversary-69546/alliance-near-victory-569112.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 73535,
+    "sha256": "313dea38f40e9e30ce52348a1e7277cd19c0ce12e009202f10ca6459c5117736",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.569112",
+    "kit_ids": [
+      8457
+    ],
+    "file_data_id": 569112,
+    "seconds": 5.3539,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-569200",
+    "title": "Horde assault \u00e2\u20ac\u201d pvpflagtaken.ogg",
+    "path": "media/audio/tbc-anniversary-69546/horde-assault-569200.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 20054,
+    "sha256": "a05f7b67ceb06eed268d841405b366a1b7c906ca5a5a2e7ceb7330c52652eede",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.569200",
+    "kit_ids": [
+      8174
+    ],
+    "file_data_id": 569200,
+    "seconds": 2.04898,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-569543",
+    "title": "Alliance captures \u00e2\u20ac\u201d pvpflagcaptured.ogg",
+    "path": "media/audio/tbc-anniversary-69546/alliance-capture-569543.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 31530,
+    "sha256": "76e4e6e4c28edb3aa79f3436ea89c7e2ae1ead091eb57e071a4b604bb8a17503",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.569543",
+    "kit_ids": [
+      8173
+    ],
+    "file_data_id": 569543,
+    "seconds": 3.565941,
+    "channels": 2,
+    "sample_rate": 22050,
+    "codec": "vorbis"
+  },
+  {
+    "id": "audio.legacy-569678",
+    "title": "Alliance victory \u00e2\u20ac\u201d pvpvictoryalliance.ogg",
+    "path": "media/audio/tbc-anniversary-69546/alliance-victory-569678.ogg",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 137160,
+    "sha256": "b76ca5b8187f89f0f89a9175baae35b538fe4f6bb7c24e21f19213b638bccb8a",
+    "media_kind": "isolated-client-audio",
+    "subject_id": "legacy-sound.569678",
+    "kit_ids": [
+      8455
+    ],
+    "file_data_id": 569678,
+    "seconds": 10.144875,
+    "channels": 2,
+    "sample_rate": 44100,
+    "codec": "vorbis"
+  },
+  {
+    "id": "survey-data.area-triggers",
+    "title": "Arathi Basin client area trigger volumes",
+    "path": "documents/tbc-anniversary-69546/area-trigger-volumes.json",
+    "editions": [
+      "tbc-anniversary",
+      "legacy-retail"
+    ],
+    "storage": "removable-drive",
+    "source_id": "legacy-trigger-volume-table",
+    "source_ids": [
+      "retail-trigger-volume-table"
+    ],
+    "bytes": 12284,
+    "sha256": "c783b4b1f5999c394b3a3f4945309319c1313ccc1db74318b3cf2edd55b91381",
+    "media_kind": "data"
+  },
+  {
+    "id": "fidelity-data.additional-fixture-bounds",
+    "title": "Additional 51 static M2 family dimensions and content-key receipts",
+    "path": "documents/fidelity-20261118/additional-fixture-bounds.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 93218,
+    "sha256": "55c409c77214ed3d7983b0f1d6be144ab042200a190a6db1f714ff1b59298370",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.interior-fixture-bounds",
+    "title": "Active interior fixture static envelopes and content-key receipts",
+    "path": "documents/fidelity-20261118/interior-fixture-bounds.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 29059,
+    "sha256": "356eb1e58f54d47d202f8279f01b700672d2bc514a325d4ebdb32a2967ee9f05",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.active-attachments",
+    "title": "Placed legacy WMO active attachment sets, groups and portal graph",
+    "path": "documents/fidelity-20261118/active-attachments.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 174960,
+    "sha256": "3142e77a3fa910b07f7753cf6ffa8e33dc1acdc010c882484d89b37346aa4d27",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.terrain-source-probes",
+    "title": "Eighty original ADT fan samples for eight sectors and upper pool collars",
+    "path": "documents/fidelity-20261118/terrain-source-probes.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 26033,
+    "sha256": "6055c068ee92e8cec23dbad5c304707b61ff0c6fcb9642166c23f39e9ef93799",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.native-scenery-fit",
+    "title": "Native surveyed scenery dimensions, fit, origins and scale adaptations",
+    "path": "documents/fidelity-20261118/native-scenery-placement-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1441466,
+    "sha256": "328f7820d8b9b9abf77a7213b9631b998b94718f4d3e226de46e107abe4d3d67",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.native-interior-fit",
+    "title": "Active forge and mine fixture identities and compact native room fit",
+    "path": "documents/fidelity-20261118/native-interior-fit-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 39204,
+    "sha256": "9bb97e06710a37614b7e5e31f8957ade353ad30ebd76af29fe70833cc726f750",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.native-hall-fit",
+    "title": "Removed analogue furnishing and active six-light native hall receipt",
+    "path": "documents/fidelity-20261118/native-hall-active-set-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1119,
+    "sha256": "70e4663d8ccc8d8ca3b957c74d49ff81a21e73d12aaefd8be9a4ce60af690d0c",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.visible-wmo-bounds",
+    "title": "Visible WMO triangle envelopes excluding material-255 helper geometry",
+    "path": "documents/fidelity-20261118/visible-wmo-bounds.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 40035,
+    "sha256": "5aab49bb788ec71025d5a2e49318541cf8e4dc95dea7126216a0e134b02aa5e6",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.native-perimeter-fit",
+    "title": "Three-metre outer source fan survey, chart fit and runtime hash",
+    "path": "documents/fidelity-20261118/native-perimeter-fit-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1113,
+    "sha256": "669bf12d6808e0480cddbe6c49b6095bc7ceeece5b62ea119472f6bf39d4f108",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.native-exterior-fit",
+    "title": "Closed upper modules, retained native floors and base versus placed bridge widths",
+    "path": "documents/fidelity-20261118/native-exterior-fit-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 2620,
+    "sha256": "ddf71d0e4337f28652260eb05726f2b3678060a39ea6ccb53c70639f2b747183",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.native-terrain-residuals",
+    "title": "Native measured outer terrain improvement at eighty source probe locations",
+    "path": "documents/fidelity-20261118/native-terrain-before-after.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 577,
+    "sha256": "7224e7f42619291db33cd30c88baa6e74fababfc1f77094731cf262dc2fd5769",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.native-removal-coverage",
+    "title": "All current procedural visual IDs and source-removal coverage receipt",
+    "path": "documents/fidelity-20261118/native-removal-coverage.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 537,
+    "sha256": "f0d06cae9c7d8dbf57ea7230758515567c3184bd7fff4c22e8241ab466e37763",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.matching-build-tables",
+    "title": "Matching-build BattlemasterList and unavailable WorldSafeLocs receipt",
+    "path": "documents/fidelity-20261118/matching-build-tables.json",
+    "source_id": "legacy-worldsafelocs-unavailable",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 2038,
+    "sha256": "591802900f49f94e4cd40081230034cfdd23e3d95a123a246095d832f6558a9f",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.classic-header",
+    "title": "Pinned Classic server node and faction graveyard arrays",
+    "path": "documents/fidelity-20261118/classic-battleground-ab.h",
+    "source_id": "classic-core-header",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 10364,
+    "sha256": "f11d133856e2e8abdeeb3d6a9094b1ea9efcb980edbd119a2b92faf159d5ee5e",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.wrath-header",
+    "title": "Pinned Wrath server reconstruction anchors",
+    "path": "documents/fidelity-20261118/wrath-battleground-ab.h",
+    "source_id": "wrath-core-data",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 11442,
+    "sha256": "016a3dc206864fe5fa606784f8a2a3c11a834dcf13f9d94182dcc039fe8dc18e",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.adt-loader",
+    "title": "Independent pinned MODF field decoding",
+    "path": "documents/fidelity-20261118/ADTLoader.js",
+    "source_id": "wowexport-adt-reader",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 16129,
+    "sha256": "243dab4272b906bdefbbb86c9b07b9769ab66d7802e34ef9205fbfe224fd914a",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.adt-exporter",
+    "title": "Independent DefaultGlobal plus selected-set inclusion",
+    "path": "documents/fidelity-20261118/ADTExporter.js",
+    "source_id": "wowexport-adt-doodad-selection",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 55808,
+    "sha256": "931dd8cbe5a63600ceadd0d010733e10442d25198b56669c6fd9cfe538c03fa1",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.wmo-exporter",
+    "title": "Pinned selected WMO doodad index traversal",
+    "path": "documents/fidelity-20261118/WMOExporter.js",
+    "source_id": "wowexport-wmo-reader",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 43483,
+    "sha256": "a8e4c7b9e69a37a6a37302c1a30e997ed0399c58a1b0c47e10b3c5ece95fa104",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "fidelity-data.footage-metadata",
+    "title": "Additional Classic recordings publication and queue metadata",
+    "path": "documents/fidelity-20261118/additional-footage-metadata.json",
+    "source_id": "classic-horde-arugal-opening-20200312",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1557,
+    "sha256": "4ff14abeed9ed878424bfc89e8a347658e408720f825918e117ae5ef5b6648b4",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "diagram.numeric-source-atlas-20261118",
+    "title": "North-up pinned numeric source atlas with all seven named sites and static placements",
+    "path": "media/images/surveys/fidelity-20261118-numeric-source-atlas.png",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 365422,
+    "sha256": "4557536f0330199cfed7eda00d2d148bb5b504bfb5d4e2ea4488b91b78931fb6",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "note": "Programmatic research chart from original ADT fan heights, water-mask edges, named areas and static origins. Flags/gates use reconstruction anchors. Equal flat client X/Y scale; no source art pixels reused."
+  },
+  {
+    "id": "frame.birdfall-2007-map",
+    "title": "2007 paired Farm ground view and edited minimap ownership icons",
+    "path": "media/images/surveys/birdfall-20070425-annotated-map.png",
+    "source_id": "birdfall-period-20070425",
+    "editions": [
+      "tbc"
+    ],
+    "storage": "removable-drive",
+    "bytes": 813855,
+    "sha256": "3ca99b31e04f420a35aa9346a51866cff6048782d7fbd5e0f946457c4778f05e",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "published": "2007-04-25",
+    "build": null,
+    "note": "Period firsthand screenshot, exact patch unknown; not a full labeled cartographic map."
+  },
+  {
+    "id": "frame.birdfall-2007-farm-1",
+    "title": "2007 Farm ground view one",
+    "path": "media/images/surveys/birdfall-20070425-view-1.png",
+    "source_id": "birdfall-period-20070425",
+    "editions": [
+      "tbc"
+    ],
+    "storage": "removable-drive",
+    "bytes": 613392,
+    "sha256": "dce33bf6fdc28c2ad0a7374a1726aec36a1e9aa71b33d5b0b817442a6fb314d8",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "published": "2007-04-25",
+    "build": null,
+    "note": "Period firsthand screenshot, exact patch unknown; not a full labeled cartographic map."
+  },
+  {
+    "id": "frame.birdfall-2007-farm-2",
+    "title": "2007 Farm ground view two",
+    "path": "media/images/surveys/birdfall-20070425-view-2.png",
+    "source_id": "birdfall-period-20070425",
+    "editions": [
+      "tbc"
+    ],
+    "storage": "removable-drive",
+    "bytes": 508052,
+    "sha256": "5fc6c1f79e51f746ff721cac176754a7160b6503bda63e9088662e0934daca0b",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "published": "2007-04-25",
+    "build": null,
+    "note": "Period firsthand screenshot, exact patch unknown; not a full labeled cartographic map."
+  },
+  {
+    "id": "diagram.cynwise-initial-neutral",
+    "title": "Labeled legacy site and camp topology, initial resurrection vectors",
+    "path": "media/images/surveys/cynwise-arathi-basin-resurrection-vectors-initial-disruption-phase-1.jpg",
+    "source_id": "cynwise-resurrection-vectors-20120720",
+    "editions": [
+      "cataclysm"
+    ],
+    "storage": "removable-drive",
+    "bytes": 63589,
+    "sha256": "ffa3d3b796c47bb82c36c19241a755780b06ff018297e668bc88c015a7939a17",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "published": "2012-07-20",
+    "build": null,
+    "note": "Diagrams are topological illustrations: arrows are resurrection vectors, not walkable paths; ground image was reused from 2011."
+  },
+  {
+    "id": "diagram.cynwise-owned-vectors",
+    "title": "Labeled legacy site and camp topology, owned-base resurrection vectors",
+    "path": "media/images/surveys/cynwise-arathi-basin-resurrection-vectors-initial-disruption-phase-4.jpg",
+    "source_id": "cynwise-resurrection-vectors-20120720",
+    "editions": [
+      "cataclysm"
+    ],
+    "storage": "removable-drive",
+    "bytes": 55239,
+    "sha256": "8d8b2cb22ad1c27a1f3ec2c8db73fe8af7dd32fb899b1a36c5f1b2d4ca96fe5d",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "published": "2012-07-20",
+    "build": null,
+    "note": "Diagrams are topological illustrations: arrows are resurrection vectors, not walkable paths; ground image was reused from 2011."
+  },
+  {
+    "id": "frame.cynwise-forge-to-hall",
+    "title": "Legacy Blacksmith overlook toward Trollbane Hall",
+    "path": "media/images/surveys/cynwise-cynedra-arathi-basin-blacksmith-trollbane-hall.png",
+    "source_id": "cynwise-resurrection-vectors-20120720",
+    "editions": [
+      "cataclysm"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1053844,
+    "sha256": "8c29ab907406afad627c07d21c8bdeb39201f79c118df6f67a2529979d8104d8",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "published": "2012-07-20",
+    "build": null,
+    "note": "Diagrams are topological illustrations: arrows are resurrection vectors, not walkable paths; ground image was reused from 2011."
+  },
+  {
+    "id": "clip.classic-horde-opening-2020",
+    "title": "Classic Horde room, gate and Farm view",
+    "path": "media/video/fidelity-20261118-horde-opening.mp4",
+    "source_id": "classic-horde-arugal-opening-20200312",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "bytes": 5572687,
+    "sha256": "503678aaafb2f24e2d892bbf8059480560f2026f3c3b40d5b8757fcf5fee7185",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "start_seconds": 0,
+    "end_seconds": 24,
+    "source_offset_seconds": 0,
+    "build": null,
+    "queue": "Classic solo queue Horde Arugal, author-described"
+  },
+  {
+    "id": "clip.classic-alliance-stables-2020",
+    "title": "Classic Alliance Stables paddock and shoreline",
+    "path": "media/video/fidelity-20261118-alliance-route.mp4",
+    "source_id": "classic-alliance-wunzy-20200902",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "bytes": 7924818,
+    "sha256": "e074a74854cacccefec9d7aec749c8d3a75f416beda8d7bbf42663923f410ed1",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "start_seconds": 696,
+    "end_seconds": 718,
+    "source_offset_seconds": 696,
+    "build": null,
+    "queue": "Classic PUG Alliance, author-described"
+  },
+  {
+    "id": "frame.classic-horde-room-11",
+    "title": "Classic Defiler room floor with creator overlay",
+    "path": "media/images/surveys/classic-horde-start-11.jpg",
+    "source_id": "classic-horde-arugal-opening-20200312",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "bytes": 111570,
+    "sha256": "dacb490be556b8b5887298e7c423f4da177805acdb08d2d4d03c70f886bf667f",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "timestamp_seconds": 11,
+    "build": null
+  },
+  {
+    "id": "frame.classic-horde-gate-20",
+    "title": "Classic Defiler compound iron gate overlooking Farm",
+    "path": "media/images/surveys/classic-horde-compound-20.jpg",
+    "source_id": "classic-horde-arugal-opening-20200312",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "bytes": 191361,
+    "sha256": "405ea9f72647c300ff17ca3c2a4f79f03a6210dbef72029ca30c4e08f0cb3e96",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "timestamp_seconds": 20,
+    "build": null
+  },
+  {
+    "id": "frame.classic-alliance-stables-700",
+    "title": "Classic Stables roof, shed, horses, rails and shoreline",
+    "path": "media/images/surveys/classic-alliance-stables-700.jpg",
+    "source_id": "classic-alliance-wunzy-20200902",
+    "editions": [
+      "classic"
+    ],
+    "storage": "removable-drive",
+    "bytes": 190821,
+    "sha256": "52ce3c7211f0fd2d87a802331002c866e4948d19a008e02804056f1d6d71b608",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "timestamp_seconds": 700,
+    "build": null
+  },
+  {
+    "id": "local-data.dense-source-probes",
+    "title": "Independent dense original fan, shoreline, bank and perimeter probes",
+    "path": "documents/local-detail-20261118/dense-source-probes.csv",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 3351985,
+    "sha256": "841990dd6e192e2773c160fbc032aa21f3fd58dddae6bf976106f89198df2ad9",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:38.144190+00:00"
+  },
+  {
+    "id": "local-data.dense-source-derivation",
+    "title": "Independent original-cell reconstruction and source hashes",
+    "path": "documents/local-detail-20261118/dense-source-probes.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 4729,
+    "sha256": "8827cad2f1d15b0a0c213785a7612733a1c8a457acc8381f7c7ae5ea81fb2be6",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:38.332751+00:00"
+  },
+  {
+    "id": "local-data.bank-source",
+    "title": "Original ADT dry-bank fan derivation and runtime table hash",
+    "path": "documents/local-detail-20261118/bank-source-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1528,
+    "sha256": "101813ccfa420c29b5690da5573d9a8b4d36c20243f125d1cb886603d3f7d645",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:38.717304+00:00"
+  },
+  {
+    "id": "local-data.shoreline-diagnostics",
+    "title": "All 172 baseline liquid-edge errors associated with original zero-depth source contours",
+    "path": "documents/local-detail-20261118/liquid-edge-classification.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 47335,
+    "sha256": "26253ab6330c4ee111bfe4d35f0f0e0c7575f30cbb425314f92ad1be766dc54e",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:39.110504+00:00"
+  },
+  {
+    "id": "local-data.before-summary",
+    "title": "Independent native analytic and actual render-plane baseline comparison",
+    "path": "documents/local-detail-20261118/before-summary.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 37163,
+    "sha256": "75db2aa39b15f1a6e662db57c36f2c170f0741512f3503af1d5a3965ca1d769d",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:39.506614+00:00"
+  },
+  {
+    "id": "local-data.before-priorities",
+    "title": "Playable bank errors and source-wet render occlusion locations",
+    "path": "documents/local-detail-20261118/before-priorities.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 5352,
+    "sha256": "b658e9592dd67385a9c27f5575dd82c4e77450db8d25f3a786c2ae0bb61cce01",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:39.898651+00:00"
+  },
+  {
+    "id": "local-data.final-summary",
+    "title": "Independent final field, liquid and rendered-ground comparison",
+    "path": "documents/local-detail-20261118/final-summary.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 37014,
+    "sha256": "b36b43a6dee20d12cc44d6567ed5f23f51dc6206592e9e5ee2c661e6ba4403fc",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:40.287503+00:00"
+  },
+  {
+    "id": "local-data.observer-profiles",
+    "title": "Measured observer quality and ground-mesh cost profiles",
+    "path": "documents/local-detail-20261118/observer-profile-comparison.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 23192,
+    "sha256": "d60ed499d84ffc8b33a3e30aad9094bf5155cfc5f4335b79ac0fcaef0e4b3138",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:40.673442+00:00"
+  },
+  {
+    "id": "local-data.observer-production",
+    "title": "Production observer output is byte-identical to the selected seam trial",
+    "path": "documents/local-detail-20261118/observer-production-confirmation.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 309,
+    "sha256": "e0a48d237ab8767f89f45449897236db22c6e0ad0810da85d0d311abac6b7ead",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:41.057621+00:00"
+  },
+  {
+    "id": "local-data.bank-stage-attribution",
+    "title": "Exact native grading-stage attribution for all dry-bank probes",
+    "path": "documents/local-detail-20261118/final-grade-attribution.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 20757,
+    "sha256": "207f1cf63294b985972e568f62e272178ab46f727d0feba5336e5763590da014",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:41.448848+00:00"
+  },
+  {
+    "id": "local-data.placed-building-envelopes",
+    "title": "Full placed visible WMO envelopes and portals in the retained native physical frames",
+    "path": "documents/local-detail-20261118/placed-building-envelopes.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 39563,
+    "sha256": "1a9470c660ac80abdbea86f4de0e53ebf550f83519c48d3f7d61cd26cf6f145c",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:41.449526+00:00"
+  },
+  {
+    "id": "local-data.building-detail-fit",
+    "title": "Procedural compact Hall and Mill detail changes with retained structural hashes",
+    "path": "documents/local-detail-20261118/building-detail-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 2554,
+    "sha256": "9eccb8952113293b25744761a63ba2b244f8f8c6223a25e8dbc59f400ac62cfa",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:41.840171+00:00"
+  },
+  {
+    "id": "local-data.fixture-fit",
+    "title": "Active Forge and Mine fixture fit with source-backed Mine handedness",
+    "path": "documents/local-detail-20261118/interior-fit-receipt.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 39206,
+    "sha256": "4f1ce8d25cedd1570be5ef888388c5b1225e5c6d6bb6e8e0a9c6b40848d952bd",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:42.234171+00:00"
+  },
+  {
+    "id": "local-data.fixture-identities",
+    "title": "Independent identity comparison for all 63 active non-particle fixtures",
+    "path": "documents/local-detail-20261118/fixture-identity-comparison.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 3877,
+    "sha256": "17a66e5c81e5cee82c11d3596e5ed44b1db4c7c8e386561646e7d27bfcf84131",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:42.629904+00:00"
+  },
+  {
+    "id": "local-data.native-building-comparison",
+    "title": "Final same-frame source and procedural native composite dimensions and residuals",
+    "path": "documents/local-detail-20261118/native-building-comparison.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 3839,
+    "sha256": "3500f61d50dbded62b40f1aad3f18f183a853461ba73e04a5f27f65b80207b43",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:42.829981+00:00"
+  },
+  {
+    "id": "local-data.falls-before-after",
+    "title": "Matched before and final fall views classify retained dry bands and changed bank exposure",
+    "path": "documents/local-detail-20261118/falls-before-after-review.json",
+    "source_id": "tbc-anniversary-client-69546",
+    "editions": [
+      "tbc-anniversary"
+    ],
+    "storage": "removable-drive",
+    "bytes": 1979,
+    "sha256": "e2f4de0fab535023e9ff98bffce210c2051fe6e8aadfc87b9a92a60fa00292ee",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "build": "2.5.6.69546",
+    "derived_utc": "2026-11-18T18:17:43.024472+00:00"
+  },
+  {
+    "id": "local-format.noggit-WMOInstance",
+    "title": "Pinned external format source: noggit-WMOInstance.cpp",
+    "path": "documents/local-detail-20261118/noggit-WMOInstance.cpp",
+    "source_id": "local-format.noggit-wmo-placement",
+    "storage": "removable-drive",
+    "bytes": 8938,
+    "sha256": "f1dd9a6b3923704a13661f0ff3985f6c28f7297daaea504dd291beb4eda72e43",
+    "revision": "59e58add868608339fe292970196985d4ce050ff",
+    "source_url": "https://raw.githubusercontent.com/wowdev/noggit3/59e58add868608339fe292970196985d4ce050ff/src/noggit/WMOInstance.cpp",
+    "retrieved_utc": "2026-11-18T17:54:53.544726+00:00",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "exclusion": "Research only. No runtime import or source-code transplant; retain original notices on the reference snapshot."
+  },
+  {
+    "id": "local-format.noggit-matrix_4x4",
+    "title": "Pinned external format source: noggit-matrix_4x4.cpp",
+    "path": "documents/local-detail-20261118/noggit-matrix_4x4.cpp",
+    "source_id": "local-format.noggit-wmo-placement",
+    "storage": "removable-drive",
+    "bytes": 8109,
+    "sha256": "8e35cb7f5e5b4083257770b723dbe8458f855057f0a4471a46a9985489360081",
+    "revision": "59e58add868608339fe292970196985d4ce050ff",
+    "source_url": "https://raw.githubusercontent.com/wowdev/noggit3/59e58add868608339fe292970196985d4ce050ff/src/math/matrix_4x4.cpp",
+    "retrieved_utc": "2026-11-18T17:54:53.544726+00:00",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "exclusion": "Research only. No runtime import or source-code transplant; retain original notices on the reference snapshot."
+  },
+  {
+    "id": "local-format.client-internals-models",
+    "title": "Pinned external format source: client-internals-models.md",
+    "path": "documents/local-detail-20261118/client-internals-models.md",
+    "source_id": "local-format.client-internals-placement",
+    "storage": "removable-drive",
+    "bytes": 21477,
+    "sha256": "50f4f9649aab07957cb8c9f564a854ded7043cb9a916209ef409869e3b397bff",
+    "revision": "e0b58261a1f19adcb9a3cf492bd90fb10cc9324a",
+    "source_url": "https://raw.githubusercontent.com/samwhosung/wow-1121-client-internals/e0b58261a1f19adcb9a3cf492bd90fb10cc9324a/docs/models.md",
+    "retrieved_utc": "2026-11-18T17:54:53.544726+00:00",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "exclusion": "Research only. No runtime import or source-code transplant; retain original notices on the reference snapshot."
+  },
+  {
+    "id": "local-data.placement-format-sources",
+    "title": "Pinned placement-format source revisions and hashes",
+    "path": "documents/local-detail-20261118/placement-format-sources.json",
+    "source_id": "local-format.noggit-wmo-placement",
+    "storage": "removable-drive",
+    "bytes": 1843,
+    "sha256": "81750b6a95de407647d963a8f1520fc74e74f1c2a7587e1e5acc386f3dbe5350",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "artist.shem-dawson-02",
+    "title": "Trollbane exterior",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image02.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdna.artstation.com/p/assets/images/images/016/507/876/large/shem-dawson-ab-image02.jpg?1552420192",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 578228,
+    "sha256": "3f863e751c289789228a86263d816490e2eae16a7aa42586dd7a1fe82ac5b1c7",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.trollbane-hall"
+  },
+  {
+    "id": "artist.shem-dawson-01",
+    "title": "Trollbane exterior",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image01.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdnb.artstation.com/p/assets/images/images/016/507/873/large/shem-dawson-ab-image01.jpg?1552420190",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 575681,
+    "sha256": "d6add9b6cfc5c007b3578fdd6d04530d2263ead55e65051c97157ba07e6cce44",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.trollbane-hall"
+  },
+  {
+    "id": "artist.shem-dawson-03",
+    "title": "Trollbane detail",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image03.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdnb.artstation.com/p/assets/images/images/016/507/881/large/shem-dawson-ab-image03.jpg?1552420195",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 637697,
+    "sha256": "330b7bb07571c71880ff158e2240ed3e1fb0b8c6a6e9636b20719b471132bcae",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.trollbane-hall"
+  },
+  {
+    "id": "artist.shem-dawson-04",
+    "title": "Bridge view",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image04.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdnb.artstation.com/p/assets/images/images/016/507/885/large/shem-dawson-ab-image04.jpg?1552420197",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 745847,
+    "sha256": "67940811b9fda089940a6729a432dec9c58a37498207f0c21dd430f157bce3da",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision."
+  },
+  {
+    "id": "artist.shem-dawson-05",
+    "title": "Stable-style building exterior, captioned Farm Area",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image05.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdna.artstation.com/p/assets/images/images/016/507/888/large/shem-dawson-ab-image05.jpg?1552420200",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 591977,
+    "sha256": "f013a6ce98b26e413b2ccb44118aa2497c7df734d94a6693e3e018b3e310f75c",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.farm"
+  },
+  {
+    "id": "artist.shem-dawson-07",
+    "title": "Stable-style building rear and roof, captioned Farm Area",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image07.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdna.artstation.com/p/assets/images/images/016/507/872/large/shem-dawson-ab-image07.jpg?1552420190",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 647684,
+    "sha256": "144d59d4421af8ca1979e8520ceb6368d87b7547534b854d2350c940bbfe8d1e",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.farm"
+  },
+  {
+    "id": "artist.shem-dawson-06",
+    "title": "Stable-style building interior with upper storage and hanging cargo, captioned Farm Area",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image06.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdnb.artstation.com/p/assets/images/images/016/507/195/large/shem-dawson-ab-image06.jpg?1552418317",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 286560,
+    "sha256": "4c35563d9522886503602aafff622a20164a6e780a902dfe26264fbbd8950419",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.farm"
+  },
+  {
+    "id": "artist.shem-dawson-09",
+    "title": "Forge rear and service yard",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image09.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdna.artstation.com/p/assets/images/images/016/507/880/large/shem-dawson-ab-image09.jpg?1552420195",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 489278,
+    "sha256": "2523cbfc7c17a41341a0e3502276d754cbd8cb9b8c759ab3c92814fd3b38a16f",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.blacksmith"
+  },
+  {
+    "id": "artist.shem-dawson-08",
+    "title": "Forge entrance and furnace",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image08.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdnb.artstation.com/p/assets/images/images/016/507/875/large/shem-dawson-ab-image08.jpg?1552420192",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 707917,
+    "sha256": "177577b64d642dd2094470df7bc2d236d0656e10d79e67a3a6559ea70dae88c6",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.blacksmith"
+  },
+  {
+    "id": "artist.shem-dawson-10",
+    "title": "Forge roof and rear entrance",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image10.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdna.artstation.com/p/assets/images/images/016/507/884/large/shem-dawson-ab-image10.jpg?1552420197",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 708895,
+    "sha256": "5b2298518b05f39a907d9be0c477bb6078b163030d0396fbb195147aabf8bcac",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.blacksmith"
+  },
+  {
+    "id": "artist.shem-dawson-11",
+    "title": "Forge interior, hearth, furnace and overhead beams",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image11.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdnb.artstation.com/p/assets/images/images/016/507/887/large/shem-dawson-ab-image11.jpg?1552420200",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 316719,
+    "sha256": "a498bbe5b0588c29daaf8756c0fbdf165b14d179c82af74f2ab41e98d72de625",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.blacksmith"
+  },
+  {
+    "id": "artist.shem-dawson-12",
+    "title": "Forge interior in opposite direction",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image12.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdnb.artstation.com/p/assets/images/images/016/507/871/large/shem-dawson-ab-image12.jpg?1552420189",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 308417,
+    "sha256": "2a99bb028ec5f5f8a2f94a8dd60ad2942c00625565fa944ded77ea5c9f5e5219",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.blacksmith"
+  },
+  {
+    "id": "artist.shem-dawson-13",
+    "title": "Sawmill exterior and saw",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image13.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdna.artstation.com/p/assets/images/images/016/507/874/large/shem-dawson-ab-image13.jpg?1552420192",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 749211,
+    "sha256": "80de5b65c2fad92442f758b57db1eb8c077187d9c3b5a672f04fcc07fdebf628",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.lumber-mill"
+  },
+  {
+    "id": "artist.shem-dawson-15",
+    "title": "Sawmill exterior and open bays",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image15.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdna.artstation.com/p/assets/images/images/016/507/882/large/shem-dawson-ab-image15.jpg?1552420197",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 566896,
+    "sha256": "bbc7d502ca3c001a43243cf0776915ed47da6c1139e8d3a31177d794339ef898",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.lumber-mill"
+  },
+  {
+    "id": "artist.shem-dawson-14",
+    "title": "Sawmill interior, beams, suspended hoists and log stock",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image14.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdnb.artstation.com/p/assets/images/images/016/507/879/large/shem-dawson-ab-image14.jpg?1552420194",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 472951,
+    "sha256": "b2fea051602050b4f13d4e3c1ac5b46aa2681991bb9933d4427919582d160128",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.lumber-mill"
+  },
+  {
+    "id": "artist.shem-dawson-16",
+    "title": "Forge metal material and ornament study",
+    "path": "media/images/artist-shem-dawson-20261120/shem-dawson-ab-image16.jpg",
+    "source_id": "shem-dawson-arathi-remake",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "original_media_url": "https://cdna.artstation.com/p/assets/images/images/016/507/192/large/shem-dawson-ab-image16.jpg?1552418315",
+    "editions": [
+      "retail"
+    ],
+    "storage": "removable-drive",
+    "media_kind": "artist-portfolio-image",
+    "bytes": 194466,
+    "sha256": "c78fdf6d60de628246ac6a8eba275a6c9d48e22e79d719c3d6eac136eada70eb",
+    "note": "Reference only; 2019 Retail remake, not proof of legacy furnishings or collision.",
+    "subject_id": "site.blacksmith"
+  }
+]

@@ -1,0 +1,20 @@
+body { position: absolute; width: 100%; height: 100%; margin: 0dp; padding: 0dp; overflow: hidden; font-family: Lato; font-size: 18dp; color: #26352e; background-color: #e7e5d9; }
+* { box-sizing: border-box; }
+div, p, h1, h2 { display: block; }
+.ribbon { height: 50dp; padding: 15dp 22dp; background-color: #254c42; color: #fff7db; font-weight: bold; letter-spacing: 2dp; }
+.ribbon span { float: right; font-size: 13dp; letter-spacing: 0dp; }
+.workspace { position: absolute; top: 50dp; bottom: 0dp; width: 100%; display: flex; }
+.rail { width: 215dp; padding: 28dp 20dp; background-color: #d2d7c9; border-right: 2dp #9ba996; }
+.seal { width: 70dp; height: 70dp; padding-top: 22dp; text-align: center; border: 2dp #54705d; border-radius: 35dp; font-weight: bold; }
+.rail p { letter-spacing: 1dp; line-height: 1.5; margin: 25dp 0dp; }
+.rail .small { font-size: 13dp; letter-spacing: 0dp; color: #536554; }
+#content { flex: 1; min-width: 0dp; padding: 35dp; overflow: auto; }
+h1 { font-size: 38dp; margin: 0dp 0dp 12dp; color: #254c42; }
+h2 { font-size: 23dp; margin: 0dp 0dp 14dp; }
+p { line-height: 1.5; margin: 10dp 0dp 24dp; }
+button { display: block; width: 100%; font-family: Lato; font-size: 17dp; tab-index: auto; cursor: pointer; padding: 13dp; margin: 8dp 0dp; color: #254c42; background-color: #f7f4e7; border: 1dp #8e9e87; text-align: left; }
+button:focus, button:hover { border-color: #254c42; background-color: #bbcdb8; }
+.card { display: inline-block; vertical-align: top; width: 45%; padding: 22dp; margin: 0dp 3% 22dp 0dp; background-color: #f7f4e7; border-top: 5dp #a46b45; }
+.card .number { font-size: 38dp; font-weight: bold; color: #a46b45; }
+#response { color: #254c42; margin-top: 18dp; }
+@media (max-width: 700dp) { .rail { width: 150dp; padding: 18dp 12dp; } #content { padding: 22dp; } .card { width: 100%; } .ribbon span { display: none; } h1 { font-size: 29dp; } }

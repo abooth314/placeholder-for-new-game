@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field • Paired archer training</title>
+<style>__STYLE__</style></head>
+<body><main>
+<div class="over" id="badge">Field lab · Frozen pilots</div>
+<h1>Does Grokfast help the archer?</h1>
+<p class="sub" id="subtitle"></p>
+<noscript>Open the CSV alongside this page to view the full data without JavaScript.</noscript>
+<div class="cards" id="cards"></div>
+<section>
+<div class="top"><h2>Learning curves</h2><div class="legend"><b class="a">AdamW</b><b class="b">AdamW + Grokfast</b></div></div>
+<div class="controls">
+<label>Measure<select id="metric"></select></label>
+<label>Lane<select id="lane"></select></label>
+<label>Start<select id="seed"></select></label>
+</div>
+<div class="scroll"><svg id="chart" role="img" aria-label="Learning curves" viewBox="0 0 1040 270"></svg></div>
+<p id="caption" class="guide"></p>
+<details><summary>Read all checkpoints for this view</summary><div class="scroll" id="points"></div></details>
+</section>
+<section><h2>Matched outcomes</h2>
+<p>Each difference compares the same starting archer with and without Grokfast. Positive numbers mean a larger value with Grokfast. All lanes and starts are included in the tables below.</p>
+<div class="scroll" id="outcomes"></div><p class="mini guide" id="band"></p></section>
+<section id="duels" hidden><h2>Against scripted opponents</h2>
+<p id="duel_method"></p>
+<div class="scroll" id="rivals"></div>
+<p class="mini guide">Each score lists wins, draws and losses for the neural archer. A draw includes any fight that reached the cutoff with both fighters alive. The difference measures Grokfast’s change in win percentage points, with a 95% interval resampling whole initialization pairs.</p>
+</section>
+<section id="skill_check" hidden><h2>Why did the later archer wait?</h2>
+<p>Swap only the module that picks special skills between two checkpoints of the same archer. Each comparison keeps the original facing, opponent and geometry. The other weights stay fixed. This follow-up isolates the skill module as a whole. It can change several abilities besides repositioning.</p>
+<div class="scroll" id="switches"></div>
+<p class="mini guide">Times show the first damage dealt by the archer in fights where it dealt damage. The reposition column counts decisions to move under cover per fight. Each arrow in the table goes from the original checkpoint to the result after the swap. The wins column counts every fight, including those with zero damage.</p>
+</section>
+<section id="lesson_check" hidden><h2>Can the archers learn a better opening?</h2>
+<p id="lesson_summary"></p>
+<div class="scroll" id="new_lesson"></div>
+<p class="mini guide">Each row compares a method against itself. The last column counts starting weights with more wins, the same number and fewer wins after retraining. First damage excludes fights with no damage dealt. These exploratory runs reuse the same opponents and starting positions.</p>
+</section>
+<section><h2>What the network learned from examples</h2>
+<p>Same held-out examples for every archer at the final checkpoint. Lower is better for each measure. The game checks above include the effects of movement, weapon timing and skill choices.</p>
+<div class="scroll" id="losses"></div></section>
+<section id="clock" hidden><h2>Full training time</h2><p id="timing"></p>
+<details><summary>Read standalone timings</summary><div class="scroll" id="individual"></div></details></section>
+<section><h2>Where the hits landed</h2><p>Every lane at full training. Accuracy uses resolved arrows. Hits per round includes silent rounds.</p>
+<div class="scroll" id="lanes"></div></section>
+<section><h2>Each pair</h2><p>Full-budget hits, firing volume and numerical checks for each initialization.</p><div class="scroll" id="seeds"></div></section>
+<section><h2>Checks and limits</h2><div id="method"></div><details><summary>Numerical flags and starting fingerprints</summary><div id="flags" class="mini"></div></details></section>
+<footer class="over">Asterhallow Games · Field lab · Local experiment</footer>
+</main>
+<script type="application/json" id="data">__STUDY__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),data=JSON.parse($("data").textContent),s=data.stats,
+p=data.protocol,runs=data.runs,arms=p.arms,F=p.fractions,n=runs.length,design=data.design;
+const labels={"foundation":"Stationary target","contacts-broad":"Crowded start","marks-strafe":"Crossing","marks-sprint":"Sprint","marks-perch-mid":"Fixed line · 25–31 m","marks-perch-level":"Fixed line · 32–39 m","marks-drift-post":"Sidestep input","marks-evade":"Rapid reversals"};
+const f=(v,d=2)=>Number.isFinite(v)?v.toFixed(d):"—",sg=(v,d=2)=>(v>0?"+":"")+f(v,d),pct=v=>f(v*100,1)+"%";
+const sum=x=>x.reduce((a,b)=>a+b,0),mean=x=>x.length?sum(x)/x.length:null;
+const table=(header,rows)=>'<table><thead><tr>'+header.map(k=>'<th>'+k+'</th>').join('')+'</tr></thead><tbody>'+
+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const options=(id,list)=>{for(const [k,v] of Object.entries(list))$(id).add(new Option(v,k))};
+const cell=(r,a,t)=>r.checks[a+"-"+t],tot=(r,a)=>cell(r,a,100).total;
+const N=2*n*F.length*p.lanes.length*p.starts;
+$("badge").textContent="Field lab  /  "+(data.partial?"Interim · ":"Completed · ")+n+" paired initializations  /  "+N.toLocaleString()+" physical rounds";
+$("subtitle").textContent="Fresh weights for each pair. The same lessons, game starts and update budget within each pair. No teacher actions during play.";
+function card(label,value,desc){return '<div class="stat"><small>'+label+'</small><strong>'+value+'</strong><small>'+desc+'</small></div>'}
+const d=s.hits.difference;
+$("cards").innerHTML=card("AdamW · hits per round",f(s.hits.regular),"At full training")+
+card("With Grokfast · hits per round",f(s.hits.grokfast),"At full training")+
+card("Paired change",sg(d.mean),sg(d.mean/s.hits.regular*100,1)+"% of baseline")+
+card("Grokfast ahead",d.ahead+" of "+n,d.behind+" behind · "+(n-d.ahead-d.behind)+" level");
+const defs={
+ hits:["Hits / round","hits","rounds"],attempts:["Arrows / round","attempts","rounds"],
+ accuracy:["Accuracy (%)","hits","resolved",100],any:["Rounds with a hit (%)","any_hit","rounds",100],
+ dry:["Silent rounds (%)","dry","rounds",100],damage:["Damage / round","damage","rounds"],
+ yaw:["Near-aim yaw error (rad/s)"],pitch:["Near-aim pitch error (rad/s)"],draw_recall:["Draw recall (%)"],
+ release_recall:["Release recall (%)"],release_precision:["Release precision (%)"],track_loss:["Tracking loss"],fight_loss:["Fighting loss"],history_loss:["Memory loss"]};
+options("metric",Object.fromEntries(Object.entries(defs).map(([k,v])=>[k,v[0]])));
+options("lane",{all:"All eight lanes",...labels});$("seed").add(new Option("All pairs","all"));
+runs.forEach(r=>$("seed").add(new Option(String(r.seed),String(r.seed))));
+function render(){
+ const key=$("metric").value,def=defs[key],lane=$("lane").value,seed=$("seed").value;
+ const selected=runs.filter(r=>seed==="all"||String(r.seed)===seed);
+ $("lane").disabled=def.length===1;
+ const values=arms.map(a=>F.map(t=>{
+  const points=selected.map(r=>{
+   const z=cell(r,a,t);
+   if(def.length===1){const v=z.training[key];return v==null?null:v*(key.includes("_recall")||key.includes("_precision")?100:1)}
+   const b=lane==="all"?z.total:z.lanes[lane];
+   return b[def[2]]?b[def[1]]/b[def[2]]*(def[3]||1):null;
+  });
+  return mean(points.filter(Number.isFinite))
+ }));
+ const max=Math.max(.00001,...values.flat().filter(Number.isFinite)),scale=10**Math.floor(Math.log10(max/4)),
+ step=Math.ceil(max/4/scale)*scale,top=4*step;
+ const X=t=>62+942*Math.log1p(t)/Math.log(101),Y=v=>223-197*v/top;
+ const text=(x,y,v,anchor="middle",color="#adc1c6")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+color+'" font-family="system-ui" font-size="13">'+v+'</text>';
+ let parts=[];
+ for(let i=0;i<=4;i++){
+  const y=Y(i*step);
+  parts.push('<path d="M62 '+y+' H1004" stroke="#38515c"/>',text(50,y+5,+(i*step).toPrecision(4),"end"))
+ }
+ F.forEach(t=>parts.push(text(X(t),246,t+"%")));
+ parts.push(text(532,266,"Training budget · expanded early steps"));
+ values.forEach((v,j)=>{
+  const color=j?"#ffb569":"#67d6d1";let path="",active=false;
+  v.forEach((y,i)=>{if(!Number.isFinite(y)){active=false;return}path+=(active?"L":"M")+X(F[i])+" "+Y(y)+" ";active=true});
+  parts.push('<path fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="'+path+'" stroke="'+color+'"/>');
+  v.forEach((y,i)=>{if(!Number.isFinite(y))return;
+   const x=X(F[i]),cy=Y(y);
+   parts.push('<g transform="translate('+x+','+cy+')" stroke="#14212a" stroke-width="1.5" fill="'+color+'"><title>'+
+   F[i]+'% · '+(j?"Grokfast":"AdamW")+' · '+f(y,4)+'</title>'+(j?'<path d="M0 -7 L7 0 0 7 -7 0Z"/>':'<circle r="5.5"/>')+'</g>')})
+ });
+ $("chart").innerHTML=parts.join("");
+ const aa=values[0].at(-1),bb=values[1].at(-1),precision=def.length===1&&max<10?5:2;
+ $("caption").textContent=def[0]+" at full training · AdamW "+f(aa,precision)+" · Grokfast "+f(bb,precision)+
+ ". "+(def.length===1?"Held-out synthetic examples. Lower error and loss are better.":"Means give each starting model equal weight.")+
+ " Empty denominators are omitted from rates.";
+ $("points").innerHTML=table(["Budget","AdamW","With Grokfast","Difference"],F.map((t,i)=>{
+   let a=values[0][i],b=values[1][i];
+   return [t+"%",f(a,precision),f(b,precision),a==null||b==null?"—":sg(b-a,precision)]
+ }))
+}
+["metric","seed","lane"].forEach(id=>$(id).addEventListener("change",render));render();
+const titles={hits:"Hits per round",auc:"Hits over learning curve",damage:"Damage per round",fired:"Arrows fired per round",rounds:"Hit rounds (%)",accuracy:"Accuracy (%)",update_seconds:"Update work (s, estimated)"};
+$("outcomes").innerHTML=table(["Metric","AdamW","With Grokfast","Change","95% paired interval","Higher / lower"],Object.entries(titles).filter(([k])=>s[k]).map(([k,label])=>{
+ const item=s[k],scale=["accuracy","rounds"].includes(k)?100:1,x=item.difference;
+ return [label,f(item.regular*scale),f(item.grokfast*scale),sg(x.mean*scale),x.bootstrap95?x.bootstrap95.map(t=>sg(t*scale)).join(" to "):"—",x.ahead+" / "+x.behind]
+}));
+$("band").textContent="Intervals resample whole initialization pairs 20,000 times. Every pair shares one set of lessons and game starts. The learning-curve score integrates checkpoint hits per round over the original budget scale. Update time extrapolates sampled median GPU timings for each module. It excludes data preparation, validation and startup.";
+$("lanes").innerHTML=table(["Lane","AdamW hits / round","Grokfast hits / round","AdamW accuracy","Grokfast accuracy","Hits gained"],p.lanes.map(k=>{
+ const pair=arms.map(a=>runs.map(r=>cell(r,a,100).lanes[k]));
+ const h=pair.map(v=>sum(v.map(b=>b.hits))),m=pair.map(v=>sum(v.map(b=>b.resolved)));
+ return [labels[k]||k,...h.map(v=>f(v/(n*p.starts))),...m.map((x,i)=>x?pct(h[i]/x):"—"),sg(h[1]-h[0],0)]
+}));
+$("seeds").innerHTML=table(["Seed","AdamW hits","Grokfast hits","Difference","AdamW fired","Grokfast fired","Checks passed"],runs.map(r=>{
+ const a=tot(r,"regular"),b=tot(r,"grokfast"),list=Object.values(r.checks);
+ return [r.seed,a.hits,b.hits,sg(b.hits-a.hits,0),a.attempts,b.attempts,list.filter(v=>v.verified).length+" / "+list.length];
+}));
+const flags=runs.flatMap(r=>Object.entries(r.checks).filter(([k,x])=>!x.verified).map(([k,x])=>[r.seed,k,x.parity]));
+const badFinal=flags.filter(([s,k])=>k.endsWith("-100")).length;
+const motion=runs.flatMap(r=>Object.entries(r.checks)).filter(([t,v])=>v.total.insufficient_motion>0);
+const fewer=motion.reduce((n,[k,x])=>n+x.total.insufficient_motion,0);
+const lessFinal=motion.filter(([k])=>k.endsWith("-100")).reduce((n,[k,x])=>n+x.total.insufficient_motion,0);
+const steps=sum(Object.values(design.modules));
+if(data.duels){
+ const duels=data.duels;
+ const nFights=sum(duels.plan.fractions.map(t=>duels.stats[t+"-all"].regular.fights*2));
+ $("duels").hidden=false;
+ $("duel_method").textContent="Exploratory follow-up · "+nFights.toLocaleString()+" one-on-one fights on fresh starts. Each archer fights an opposing archer and a balanced rotation of all six classes from both directions. Both checkpoints were chosen after looking at the range results. The same trained weights went into these fights, with no further updates.";
+ const line=t=>[t.wins,t.draws,t.losses].join(" / ");
+ $("rivals").innerHTML=table(["Training","Opponent","AdamW","Grokfast","Win rate change","95% interval"],
+ duels.plan.fractions.flatMap(t=>[["all","All fights"],["duel","Archer"],["cross","Six classes"]].map(([k,title])=>{
+   const row=duels.stats[t+"-"+k],d=row.paired_win_rate;
+   return [t+"%",title,line(row.regular),line(row.grokfast),sg(100*d.mean,1)+" pp",
+           d.bootstrap95?d.bootstrap95.map(x=>sg(100*x,1)).join(" to "):"—"]
+ })))
+}
+if(data.lesson){
+ const outcome=data.lesson;
+ $("lesson_check").hidden=false;
+ $("lesson_summary").textContent="Training reproduced all "+(2*n*F.length)+" original skill checkpoints byte for byte. We then changed only how each archer practiced choosing special abilities. The new lesson includes distant targets and gives a safe opening shot priority over hiding again.";
+ const seconds=(study,key,a)=>{const hits=study.stats[key+"-all"][a].hits;
+  return hits?f(study.behavior[key+"-"+a].first_hit_ticks/(30*hits),2):"—"};
+ $("new_lesson").innerHTML=table(["Optimizer","Budget","Wins before → after","Win rate change","First damage (s)","Better / tied / worse"],
+ outcome.plan.fractions.flatMap(t=>arms.map(a=>{
+  const entry=data.lesson_comparison[t+"-"+a],r=entry.rate,s=outcome.stats[t+"-all"][a];
+  return [a==="regular"?"AdamW":"Grokfast",t+"%",entry.before+" → "+entry.after+" of "+s.fights,
+   sg(100*r.mean,1)+" pp",seconds(data.duels,t,a)+" → "+seconds(outcome,t,a),
+   [r.ahead,r.n-r.ahead-r.behind,r.behind].join(" / ")]
+ })))
+}
+const finalCount=2*n*p.starts*p.lanes.length;
+const supervised={yaw:"Horizontal aim rate error · rad/s",pitch:"Vertical aim rate error · rad/s",
+draw_errors:"Draw errors",release_errors:"Release errors",rank_loss:"Contact ranking loss",skill_loss:"Skill selection loss",history_loss:"History loss"};
+$("losses").innerHTML=table(["Measure","AdamW","With Grokfast","Change","Lower with Grokfast"],Object.entries(supervised).map(([k,name])=>{
+ const [a,b]=arms.map(arm=>runs.map(r=>cell(r,arm,100).training[k])),digits=k.endsWith("errors")?1:5;
+ return [name,f(mean(a),digits),f(mean(b),digits),sg((mean(b)/mean(a)-1)*100,1)+"%",a.filter((v,i)=>v>b[i]).length+" / "+n]
+}));
+if(data.standalone.length){
+ const t=data.standalone,[a,b]=arms.map(arm=>mean(t.filter(x=>x.arm===arm).map(x=>x.seconds)));
+ $("clock").hidden=false;
+ $("timing").textContent="AdamW averaged "+f(a)+" s, and Grokfast averaged "+f(b)+" s ("+sg(100*(b/a-1),1)+"%). These "+t.length+" separate fits on "+t[0].device+" include startup, training, validation and export. Every final model matched the paired run byte for byte. The sample is small and other workloads were active.";
+ $("individual").innerHTML=table(["Order","Seed","Method","Module loops (s)","Wall clock (s)"],t.map((x,i)=>[i+1,x.seed,x.arm==="regular"?"AdamW":"AdamW + Grokfast",f(x.modules),f(x.seconds)]))
+}
+if(data.skills){
+ $("skill_check").hidden=false;
+ const score=(source,t,arm)=>{
+   const s=source.stats[t+"-all"][arm],b=source.behavior[t+"-"+arm];
+   return [s.wins,f(b.first_hit_ticks/(30*s.hits)),f(b.reposition/s.fights,1),f(b.releases/s.fights,1)];
+ };
+ $("switches").innerHTML=table(["Optimizer","Body","Skill donor","Wins","First damage (s)","Reposition","Releases"],
+ arms.flatMap(a=>[25,100].map(t=>{
+   const orig=score(data.duels,t,a),after=score(data.skills,t,a);
+   return [a==="regular"?"AdamW":"Grokfast",t+"%",(125-t)+"%",...orig.map((v,i)=>v+" → "+after[i])]
+ })))
+}
+$("method").innerHTML="<p>"+F.length+" checkpoints per arm · "+steps.toLocaleString()+" updates across "+Object.keys(design.modules).length+" modules per completed archer · "+finalCount.toLocaleString()+" full-budget rounds. All weights start from the regular initializer, including the zero residual layers. Training used one shared stream of examples. Every optimizer had fresh state. The EMA starts with the first gradient, retains "+pct(design.ema.decay)+" per step and adds "+design.ema.gain+" times its value before clipping the norm to 1.</p>"+
+"<p>Native play uses the same physical starts and actor slots for both arms. Hits count physical projectile contacts, including secondary enemies. This is a fresh archer study. It does not test the additional match-based training used by the playtest squad.</p>"+
+"<p>"+fewer+" sidestep trials fell below the motion requirement, including "+lessFinal+" at full training. They stay in the totals. Each lane used "+p.starts+" starts per arm and checkpoint.</p>"+
+"<p class='hi'>"+flags.length+" of "+(n*F.length*2)+" native comparisons exceeded a numerical tolerance, including "+badFinal+" at full training. The numerical checks counted "+sum(runs.flatMap(r=>Object.values(r.checks).map(v=>v.parity.decision_changes)))+" changed decisions. All measured play remains visible. A flagged checkpoint is ineligible for playtest promotion.</p>"+
+(data.strict_final?"<p>Among the "+data.strict_final.n+" pairs where both final checkpoints passed, the change with Grokfast averaged "+sg(data.strict_final.mean)+" hits per round. This sensitivity check excludes whole pairs based on the numerical check.</p>":"");
+$("flags").innerHTML=table(["Seed","Arm and budget","Peak scaled error","Peak absolute error","Decisions changed"],flags.map(([i,k,z])=>[i,k,z.max_scaled_error.toExponential(3),Math.max(...Object.values(z.max_abs)).toExponential(3),z.decision_changes]))+
+runs.map(r=>'<p>'+r.seed+' · <code>'+r.initial+'</code></p>').join("");
+</script></body></html>

@@ -1,0 +1,1236 @@
+{
+  "schema": 1,
+  "source_build": "12.1.5.70783",
+  "source_evidence_id": "evidence.client-retail-70783-liquid",
+  "source_sha256": "a2264afa66afea4297bc202e09fbbdb864cff178bed74bfc8c9043e13483521b",
+  "all_active_cells": 2200,
+  "records": [
+    {
+      "source_col": 3772,
+      "source_row": 3795,
+      "west": -101.88899514203938,
+      "north": 14.067188824796037,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3771,
+      "source_row": 3796,
+      "west": -97.80421256061416,
+      "north": 10.591943396876655,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3772,
+      "source_row": 3796,
+      "west": -101.60350106392039,
+      "north": 10.309581405927737,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3773,
+      "source_row": 3796,
+      "west": -105.40278956722659,
+      "north": 10.027219414978818,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3771,
+      "source_row": 3797,
+      "west": -97.51871848249517,
+      "north": 6.834335978008359,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3772,
+      "source_row": 3797,
+      "west": -101.31800698580139,
+      "north": 6.551973987059441,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3773,
+      "source_row": 3797,
+      "west": -105.1172954891076,
+      "north": 6.2696119961105214,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3774,
+      "source_row": 3797,
+      "west": -108.91658399241547,
+      "north": 5.9872500051614805,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3798,
+      "west": 77.53404674773627,
+      "north": 16.065380142790627,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3798,
+      "west": 73.7347582444284,
+      "north": 15.783018151841583,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3798,
+      "west": 69.93546974112219,
+      "north": 15.500656160892666,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3728,
+      "source_row": 3798,
+      "west": 66.13618123781596,
+      "north": 15.218294169943748,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3770,
+      "source_row": 3798,
+      "west": -93.4339359010682,
+      "north": 3.3590905500874606,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3771,
+      "source_row": 3798,
+      "west": -97.23322440437606,
+      "north": 3.0767285591384193,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3772,
+      "source_row": 3798,
+      "west": -101.03251290768227,
+      "north": 2.7943665681895014,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3773,
+      "source_row": 3798,
+      "west": -104.83180141098849,
+      "north": 2.512004577240582,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3774,
+      "source_row": 3798,
+      "west": -108.63108991429637,
+      "north": 2.229642586291541,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3775,
+      "source_row": 3798,
+      "west": -112.43037841760257,
+      "north": 1.9472805953426238,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3776,
+      "source_row": 3798,
+      "west": -116.22966692090878,
+      "north": 1.6649186043937048,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3777,
+      "source_row": 3798,
+      "west": -120.02895542421665,
+      "north": 1.3825566134446639,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3778,
+      "source_row": 3798,
+      "west": -123.82824392752288,
+      "north": 1.1001946224957464,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3779,
+      "source_row": 3798,
+      "west": -127.62753243082909,
+      "north": 0.8178326315468275,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3780,
+      "source_row": 3798,
+      "west": -131.42682093413697,
+      "north": 0.5354706405977864,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3722,
+      "source_row": 3799,
+      "west": 89.21740633577555,
+      "north": 13.154858696769203,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3723,
+      "source_row": 3799,
+      "west": 85.41811783246767,
+      "north": 12.872496705820163,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3724,
+      "source_row": 3799,
+      "west": 81.61882932916146,
+      "north": 12.590134714871244,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3799,
+      "west": 77.81954082585526,
+      "north": 12.307772723922326,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3799,
+      "west": 74.02025232254738,
+      "north": 12.025410732973285,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3799,
+      "west": 70.22096381924116,
+      "north": 11.743048742024367,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3728,
+      "source_row": 3799,
+      "west": 66.42167531593495,
+      "north": 11.46068675107545,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3769,
+      "source_row": 3799,
+      "west": -89.349153319643,
+      "north": -0.11615487783191955,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3770,
+      "source_row": 3799,
+      "west": -93.14844182294921,
+      "north": -0.3985168687808377,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3771,
+      "source_row": 3799,
+      "west": -96.94773032625707,
+      "north": -0.6808788597298788,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3772,
+      "source_row": 3799,
+      "west": -100.7470188295633,
+      "north": -0.963240850678797,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3773,
+      "source_row": 3799,
+      "west": -104.5463073328695,
+      "north": -1.2456028416277158,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3774,
+      "source_row": 3799,
+      "west": -108.34559583617738,
+      "north": -1.527964832576757,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3775,
+      "source_row": 3799,
+      "west": -112.1448843394836,
+      "north": -1.8103268235256744,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3776,
+      "source_row": 3799,
+      "west": -115.9441728427898,
+      "north": -2.0926888144745934,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3777,
+      "source_row": 3799,
+      "west": -119.74346134609766,
+      "north": -2.3750508054236343,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3778,
+      "source_row": 3799,
+      "west": -123.5427498494039,
+      "north": -2.657412796372552,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3779,
+      "source_row": 3799,
+      "west": -127.3420383527101,
+      "north": -2.9397747873214706,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3780,
+      "source_row": 3799,
+      "west": -131.14132685601797,
+      "north": -3.222136778270512,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3721,
+      "source_row": 3800,
+      "west": 93.30218891720075,
+      "north": 9.679613268849826,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3722,
+      "source_row": 3800,
+      "west": 89.50290041389454,
+      "north": 9.397251277900907,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3723,
+      "source_row": 3800,
+      "west": 85.70361191058667,
+      "north": 9.114889286951865,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3724,
+      "source_row": 3800,
+      "west": 81.90432340728046,
+      "north": 8.832527296002946,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3800,
+      "west": 78.10503490397424,
+      "north": 8.550165305054028,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3800,
+      "west": 74.30574640066638,
+      "north": 8.267803314104988,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3800,
+      "west": 70.50645789736016,
+      "north": 7.985441323156069,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3728,
+      "source_row": 3800,
+      "west": 66.70716939405393,
+      "north": 7.70307933220715,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3766,
+      "source_row": 3800,
+      "west": -77.6657937316037,
+      "north": -3.0266763238533403,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3767,
+      "source_row": 3800,
+      "west": -81.46508223490991,
+      "north": -3.3090383148022586,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3768,
+      "source_row": 3800,
+      "west": -85.26437073821779,
+      "north": -3.5914003057512995,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3769,
+      "source_row": 3800,
+      "west": -89.063659241524,
+      "north": -3.873762296700218,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3770,
+      "source_row": 3800,
+      "west": -92.86294774483022,
+      "north": -4.156124287649136,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3771,
+      "source_row": 3800,
+      "west": -96.66223624813809,
+      "north": -4.438486278598177,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3772,
+      "source_row": 3800,
+      "west": -100.4615247514443,
+      "north": -4.720848269547095,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3773,
+      "source_row": 3800,
+      "west": -104.26081325475052,
+      "north": -5.003210260496014,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3774,
+      "source_row": 3800,
+      "west": -108.0601017580584,
+      "north": -5.285572251445055,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3775,
+      "source_row": 3800,
+      "west": -111.8593902613646,
+      "north": -5.567934242393973,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3776,
+      "source_row": 3800,
+      "west": -115.65867876467081,
+      "north": -5.850296233342892,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3777,
+      "source_row": 3800,
+      "west": -119.45796726797869,
+      "north": -6.132658224291933,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3778,
+      "source_row": 3800,
+      "west": -123.25725577128492,
+      "north": -6.41502021524085,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3779,
+      "source_row": 3800,
+      "west": -127.05654427459113,
+      "north": -6.6973822061897685,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3780,
+      "source_row": 3800,
+      "west": -130.855832777899,
+      "north": -6.97974419713881,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3720,
+      "source_row": 3801,
+      "west": 97.38697149862607,
+      "north": 6.2043678409288034,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3721,
+      "source_row": 3801,
+      "west": 93.58768299531987,
+      "north": 5.922005849979885,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3722,
+      "source_row": 3801,
+      "west": 89.78839449201365,
+      "north": 5.639643859030967,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3723,
+      "source_row": 3801,
+      "west": 85.98910598870577,
+      "north": 5.357281868081925,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3724,
+      "source_row": 3801,
+      "west": 82.18981748539957,
+      "north": 5.0749198771330075,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3801,
+      "west": 78.39052898209336,
+      "north": 4.792557886184089,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3801,
+      "west": 74.59124047878548,
+      "north": 4.510195895235048,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3801,
+      "west": 70.79195197547928,
+      "north": 4.22783390428613,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3728,
+      "source_row": 3801,
+      "west": 66.99266347217305,
+      "north": 3.9454719133372116,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3766,
+      "source_row": 3801,
+      "west": -77.3802996534846,
+      "north": -6.78428374272328,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3767,
+      "source_row": 3801,
+      "west": -81.1795881567908,
+      "north": -7.066645733672198,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3768,
+      "source_row": 3801,
+      "west": -84.97887666009868,
+      "north": -7.34900772462124,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3769,
+      "source_row": 3801,
+      "west": -88.77816516340489,
+      "north": -7.631369715570157,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3770,
+      "source_row": 3801,
+      "west": -92.57745366671111,
+      "north": -7.913731706519075,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3771,
+      "source_row": 3801,
+      "west": -96.37674217001897,
+      "north": -8.196093697468116,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3772,
+      "source_row": 3801,
+      "west": -100.17603067332519,
+      "north": -8.478455688417034,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3777,
+      "source_row": 3801,
+      "west": -119.17247318985957,
+      "north": -9.890265643161872,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3778,
+      "source_row": 3801,
+      "west": -122.9717616931658,
+      "north": -10.172627634110789,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3779,
+      "source_row": 3801,
+      "west": -126.77105019647202,
+      "north": -10.454989625059708,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3780,
+      "source_row": 3801,
+      "west": -130.57033869977988,
+      "north": -10.737351616008748,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3781,
+      "source_row": 3801,
+      "west": -134.3696272030861,
+      "north": -11.019713606957668,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3719,
+      "source_row": 3802,
+      "west": 101.47175408005295,
+      "north": 2.7291224130095464,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3720,
+      "source_row": 3802,
+      "west": 97.67246557674507,
+      "north": 2.4467604220605055,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3721,
+      "source_row": 3802,
+      "west": 93.87317707343885,
+      "north": 2.164398431111587,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3722,
+      "source_row": 3802,
+      "west": 90.07388857013265,
+      "north": 1.882036440162669,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3723,
+      "source_row": 3802,
+      "west": 86.27460006682477,
+      "north": 1.5996744492136272,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3724,
+      "source_row": 3802,
+      "west": 82.47531156351856,
+      "north": 1.317312458264709,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3802,
+      "west": 78.67602306021236,
+      "north": 1.0349504673157908,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3802,
+      "west": 74.87673455690448,
+      "north": 0.7525884763667497,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3802,
+      "west": 71.07744605359827,
+      "north": 0.47022648541783163,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3728,
+      "source_row": 3802,
+      "west": 67.27815755029205,
+      "north": 0.18786449446891346,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3767,
+      "source_row": 3802,
+      "west": -80.89409407867181,
+      "north": -10.824253152540496,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3768,
+      "source_row": 3802,
+      "west": -84.69338258197968,
+      "north": -11.106615143489536,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3769,
+      "source_row": 3802,
+      "west": -88.49267108528589,
+      "north": -11.388977134438456,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3770,
+      "source_row": 3802,
+      "west": -92.29195958859212,
+      "north": -11.671339125387373,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3778,
+      "source_row": 3802,
+      "west": -122.6862676150468,
+      "north": -13.930235052979087,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3779,
+      "source_row": 3802,
+      "west": -126.485556118353,
+      "north": -14.212597043928005,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3780,
+      "source_row": 3802,
+      "west": -130.28484462166088,
+      "north": -14.494959034877049,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3781,
+      "source_row": 3802,
+      "west": -134.08413312496708,
+      "north": -14.777321025825966,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3719,
+      "source_row": 3803,
+      "west": 101.75724815817192,
+      "north": -1.0284850058587518,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3720,
+      "source_row": 3803,
+      "west": 97.95795965486406,
+      "north": -1.3108469968077927,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3721,
+      "source_row": 3803,
+      "west": 94.15867115155784,
+      "north": -1.593208987756711,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3722,
+      "source_row": 3803,
+      "west": 90.35938264825162,
+      "north": -1.8755709787056292,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3723,
+      "source_row": 3803,
+      "west": 86.56009414494376,
+      "north": -2.157932969654671,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3724,
+      "source_row": 3803,
+      "west": 82.76080564163755,
+      "north": -2.4402949606035893,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3803,
+      "west": 78.96151713833133,
+      "north": -2.722656951552507,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3803,
+      "west": 75.16222863502347,
+      "north": -3.0050189425015486,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3803,
+      "west": 71.36294013171725,
+      "north": -3.2873809334504664,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3768,
+      "source_row": 3803,
+      "west": -84.4078885038607,
+      "north": -14.864222562357835,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3769,
+      "source_row": 3803,
+      "west": -88.2071770071669,
+      "north": -15.146584553306752,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3777,
+      "source_row": 3803,
+      "west": -118.60148503362159,
+      "north": -17.40548048089847,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3778,
+      "source_row": 3803,
+      "west": -122.40077353692782,
+      "north": -17.687842471847386,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3779,
+      "source_row": 3803,
+      "west": -126.20006204023403,
+      "north": -17.970204462796303,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3780,
+      "source_row": 3803,
+      "west": -129.9993505435419,
+      "north": -18.252566453745345,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3781,
+      "source_row": 3803,
+      "west": -133.7986390468481,
+      "north": -18.534928444694266,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3782,
+      "source_row": 3803,
+      "west": -137.5979275501543,
+      "north": -18.81729043564318,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3719,
+      "source_row": 3804,
+      "west": 102.04274223629103,
+      "north": -4.786092424728691,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3720,
+      "source_row": 3804,
+      "west": 98.24345373298316,
+      "north": -5.068454415677732,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3721,
+      "source_row": 3804,
+      "west": 94.44416522967695,
+      "north": -5.350816406626651,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3722,
+      "source_row": 3804,
+      "west": 90.64487672637074,
+      "north": -5.633178397575568,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3724,
+      "source_row": 3804,
+      "west": 83.04629971975666,
+      "north": -6.197902379473528,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3804,
+      "west": 79.24701121645045,
+      "north": -6.4802643704224465,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3804,
+      "west": 75.44772271314257,
+      "north": -6.762626361371487,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3804,
+      "west": 71.64843420983637,
+      "north": -7.044988352320406,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3769,
+      "source_row": 3804,
+      "west": -87.9216829290478,
+      "north": -18.904191972176694,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3770,
+      "source_row": 3804,
+      "west": -91.72097143235402,
+      "north": -19.18655396312561,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3777,
+      "source_row": 3804,
+      "west": -118.31599095550247,
+      "north": -21.163087899768406,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3778,
+      "source_row": 3804,
+      "west": -122.1152794588087,
+      "north": -21.445449890717324,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3779,
+      "source_row": 3804,
+      "west": -125.91456796211492,
+      "north": -21.727811881666245,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3781,
+      "source_row": 3804,
+      "west": -133.513144968729,
+      "north": -22.2925358635642,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3782,
+      "source_row": 3804,
+      "west": -137.31243347203522,
+      "north": -22.574897854513118,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3719,
+      "source_row": 3805,
+      "west": 102.32823631441003,
+      "north": -8.54369984359699,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3720,
+      "source_row": 3805,
+      "west": 98.52894781110216,
+      "north": -8.826061834546032,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3721,
+      "source_row": 3805,
+      "west": 94.72965930779594,
+      "north": -9.10842382549495,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3724,
+      "source_row": 3805,
+      "west": 83.33179379787565,
+      "north": -9.955509798341827,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3805,
+      "west": 79.53250529456945,
+      "north": -10.237871789290745,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3805,
+      "west": 75.73321679126157,
+      "north": -10.520233780239787,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3805,
+      "west": 71.93392828795535,
+      "north": -10.802595771188704,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3770,
+      "source_row": 3805,
+      "west": -91.43547735423503,
+      "north": -22.944161381993908,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3778,
+      "source_row": 3805,
+      "west": -121.82978538068973,
+      "north": -25.203057309585624,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3779,
+      "source_row": 3805,
+      "west": -125.62907388399593,
+      "north": -25.48541930053454,
+      "level_m": 10.882749888000005,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3719,
+      "source_row": 3806,
+      "west": 102.613730392529,
+      "north": -12.301307262465288,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3720,
+      "source_row": 3806,
+      "west": 98.81444188922114,
+      "north": -12.58366925341433,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3721,
+      "source_row": 3806,
+      "west": 95.01515338591493,
+      "north": -12.86603124436325,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3724,
+      "source_row": 3806,
+      "west": 83.61728787599463,
+      "north": -13.713117217210126,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3725,
+      "source_row": 3806,
+      "west": 79.81799937268842,
+      "north": -13.995479208159043,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3726,
+      "source_row": 3806,
+      "west": 76.01871086938056,
+      "north": -14.277841199108087,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    },
+    {
+      "source_col": 3727,
+      "source_row": 3806,
+      "west": 72.21942236607434,
+      "north": -14.560203190057004,
+      "level_m": 5.183212392000001,
+      "source_liquid_type": 941
+    }
+  ],
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "qualification": "These are liquid declarations, not an invented river or lake. Native adapted ground can conceal a source cell. Runtime retains only shallow exposed intersections, up to .65m; existing native roads and all underground volumes retain their independently authored ground. Decorative waterwheel geometry is separate and unavailable."
+}

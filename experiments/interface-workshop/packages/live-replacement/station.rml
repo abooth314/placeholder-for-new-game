@@ -1,0 +1,1 @@
+<h1>Operations station</h1><p id="native-session"></p><div class="card"><h2>Native preferences</h2><p id="native-volume"></p><button id="attenuate" data-action="attenuate">Set master volume to 25%</button></div><div id="response"></div>

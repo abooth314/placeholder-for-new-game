@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/landform.hpp",
+  "source_bytes": 4908,
+  "source_sha256": "c3f03245ba44519a30a54468a98ffb7013f6a7ce8c9b83c4e78bfe2191234fdd",
+  "attachment_bytes": 398,
+  "attachment_sha256": "f6b1b7bfee2df966a704ddc7151da03db301fe004e9d4e52ad11a3fe692b135e",
+  "tables": [
+    {
+      "id": "cinderlock/controls-landform-hpp/historical_facing_degrees",
+      "element": "double",
+      "rows": 2,
+      "scalar": 6,
+      "payload_bytes": 16,
+      "payload_sha256": "9061de51132afd326349fe0427e632866e697406b903b8968f994a808b1acf03"
+    },
+    {
+      "id": "cinderlock/controls-landform-hpp/gates_yaw",
+      "element": "double",
+      "rows": 2,
+      "scalar": 6,
+      "payload_bytes": 16,
+      "payload_sha256": "b84b20ea95250a9ad4a5be8b92417497337992177624f93ed51b347b73bc2a31"
+    },
+    {
+      "id": "cinderlock/controls-landform-hpp/covered_routes",
+      "element": "CoveredRoute",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 175,
+      "payload_sha256": "6c60c465e4b2c7c376bb037a91609ec8068a02430a764547cd6cb4d4884864a7"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 10,
+      "note": "namespace survey"
+    },
+    {
+      "line": 11,
+      "note": "Fermi parameters, not physical displacement."
+    },
+    {
+      "line": 17,
+      "note": "Source north is negative native chart-v, preserving full XYZ chirality"
+    },
+    {
+      "line": 18,
+      "note": "in the engine's east/up/chart-v spatial basis."
+    },
+    {
+      "line": 24,
+      "note": "Current UiMapAssignment 42359 (+ ten matching WMO rows), UI projection only."
+    },
+    {
+      "line": 25,
+      "note": "Source north points toward negative chart-v; these are signed coordinates."
+    },
+    {
+      "line": 55,
+      "note": "Eight reference-framing anchors. They do not define a fabricated octagonal boundary."
+    },
+    {
+      "line": 82,
+      "note": "Convert source X-north/Y-west bearing into the physical local native frame."
+    },
+    {
+      "line": 87,
+      "note": "namespace curved::cinderlock"
+    }
+  ],
+  "start_drop_authoring": "src/modes/cinderlock/start_drops.json; lower-level source ray measurements"
+}

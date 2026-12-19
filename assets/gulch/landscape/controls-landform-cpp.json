@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "source": "src/modes/gulch/landform.cpp",
+  "source_bytes": 32257,
+  "source_sha256": "6e3c43106c3d8232ec995368c0cb53ead9e912ed9f36916ed0de9d02d5611df6",
+  "attachment_bytes": 1201,
+  "attachment_sha256": "b2b57999876a19b01da2ac30cfaeabc43d25616ba0605eb6d046c506776cd3fb",
+  "tables": [
+    {
+      "id": "gulch/controls-landform-cpp/north_tunnel",
+      "element": "Site",
+      "rows": 7,
+      "scalar": 0,
+      "payload_bytes": 105,
+      "payload_sha256": "8e64034c7c9d9933f92a90d18684fed4314b558b15f27e3cf8df98165e6c1188"
+    },
+    {
+      "id": "gulch/controls-landform-cpp/south_tunnel",
+      "element": "Site",
+      "rows": 8,
+      "scalar": 0,
+      "payload_bytes": 132,
+      "payload_sha256": "05e96500d2003b7be264156ff4ac391a078542eb7c37013ff8d864b33cec412a"
+    },
+    {
+      "id": "gulch/controls-landform-cpp/tunnel_thresholds",
+      "element": "Site",
+      "rows": 2,
+      "scalar": 0,
+      "payload_bytes": 38,
+      "payload_sha256": "e2c66ac148a4cd28816e983273b8f3c24935cc4ff8e8eefad3bf3b1205115987"
+    },
+    {
+      "id": "gulch/controls-landform-cpp/north_forecourt",
+      "element": "Site",
+      "rows": 6,
+      "scalar": 0,
+      "payload_bytes": 113,
+      "payload_sha256": "b1e51b26e4fc36bd6078beeff4dd178a8a8aadab66c0737e501ebaa58f059ff5"
+    },
+    {
+      "id": "gulch/controls-landform-cpp/south_forecourt",
+      "element": "Site",
+      "rows": 6,
+      "scalar": 0,
+      "payload_bytes": 126,
+      "payload_sha256": "97f0f3cecfaa1da9f7b4f20646b7709b3d55b2eb21aef76d6b35da78aab05b7c"
+    },
+    {
+      "id": "gulch/controls-landform-cpp/shoulders",
+      "element": "Shoulder",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 144,
+      "payload_sha256": "ff2e5d8f0b54a175bf6bb37c2b943763d05f941d1159d541528fa0e38582e96b"
+    },
+    {
+      "id": "gulch/controls-landform-cpp/camp_pads",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 166,
+      "payload_sha256": "045514d74a7b993e862bb29824ffe2bcd745649f6adc1089306c4fc3475c46fd"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 10,
+      "note": "Numeric Retail controls. Walked grades reconstruct the native routes hidden"
+    },
+    {
+      "line": 11,
+      "note": "beneath structures and hills; source terrain samples do not own those floors."
+    },
+    {
+      "line": 38,
+      "note": "The tunnel side exits lead around the rock shoulder to the side of each"
+    },
+    {
+      "line": 39,
+      "note": "roof. These paths are independent of the lobby and its upper connector."
+    },
+    {
+      "line": 60,
+      "note": "Match the Moonwood gate and the turn at its foot in the tunnel mouth's local frame."
+    },
+    {
+      "line": 101,
+      "note": "Accepted source-fitted camp centres, at their pre-pass native ground heights."
+    },
+    {
+      "line": 102,
+      "note": "These small native adaptations do not include the omitted ramp-side tent."
+    },
+    {
+      "line": 185,
+      "note": "The separate surveyed gazebo stands on the high eastern woodland shelf."
+    },
+    {
+      "line": 186,
+      "note": "Its open floor is a local footing, never a second base or graveyard."
+    },
+    {
+      "line": 202,
+      "note": "A flat foundation keeps the courtyard, lower rooms and roof"
+    },
+    {
+      "line": 203,
+      "note": "supports clear of the hillside. The covered tunnel drops away."
+    },
+    {
+      "line": 223,
+      "note": "Round the downhill shoulder at the graveyard shelf. Wave"
+    },
+    {
+      "line": 224,
+      "note": "traffic needs more than a single walkable line at this bend."
+    },
+    {
+      "line": 245,
+      "note": "Open the valley floor in front of the mouth. Let the bank rise"
+    },
+    {
+      "line": 246,
+      "note": "immediately behind the facade and keep the ramp on its own grade."
+    },
+    {
+      "line": 256,
+      "note": "This is the native upper surface. The excavation leaves a separate"
+    },
+    {
+      "line": 257,
+      "note": "walkable tunnel floor below the continuous shoulder."
+    },
+    {
+      "line": 267,
+      "note": "Keep the lower tunnel open beneath the upper landing."
+    },
+    {
+      "line": 279,
+      "note": "Give the two high-road landings a continuous grade at the deck ends."
+    },
+    {
+      "line": 285,
+      "note": "Cut the chamber under the crossing, including the terrain cells"
+    },
+    {
+      "line": 286,
+      "note": "outside its wall meshes, while retaining support at both deck ends."
+    },
+    {
+      "line": 301,
+      "note": "Native adaptations at the five accepted surveyed camps. Keep each"
+    },
+    {
+      "line": 302,
+      "note": "source-fitted origin at its existing centre height, while smoothing the"
+    },
+    {
+      "line": 303,
+      "note": "small entry/interior footprint independently of the surrounding bank."
+    },
+    {
+      "line": 304,
+      "note": "The omitted tent beside the main ramp receives no terrain alteration."
+    },
+    {
+      "line": 322,
+      "note": "The lower route is a native support inside excavated air. The height"
+    },
+    {
+      "line": 323,
+      "note": "recipe describes the separate, continuous earth surface above it."
+    },
+    {
+      "line": 328,
+      "note": "Only the side exit opens to the sky. Keep its outside path at its"
+    },
+    {
+      "line": 329,
+      "note": "original grade while retaining the earth over the central bore."
+    },
+    {
+      "line": 339,
+      "note": "Settle the earth below the existing upper paving in its actual"
+    },
+    {
+      "line": 340,
+      "note": "native plane. A constant chart-height cap lets a triangular bank"
+    },
+    {
+      "line": 341,
+      "note": "protrude through the curved world's flat local deck."
+    },
+    {
+      "line": 358,
+      "note": "The deck passes through its origin: dot(up, lift(base, height))=0."
+    },
+    {
+      "line": 414,
+      "note": "namespace"
+    },
+    {
+      "line": 452,
+      "note": "Keep the existing clipped mouths first, so their lining and aperture"
+    },
+    {
+      "line": 453,
+      "note": "continue to share the exact entrance footprint."
+    },
+    {
+      "line": 501,
+      "note": "Midway between the sill and the back wall, on the chamber floor."
+    },
+    {
+      "line": 521,
+      "note": "The return branch ends at the yard, independently of how many field"
+    },
+    {
+      "line": 522,
+      "note": "checkpoints follow it. Counting the remaining route sent guards toward"
+    },
+    {
+      "line": 523,
+      "note": "two downfield points before they could turn home."
+    },
+    {
+      "line": 583,
+      "note": "namespace curved::gulch"
+    }
+  ]
+}

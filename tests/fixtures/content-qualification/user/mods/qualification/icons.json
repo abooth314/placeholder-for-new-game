@@ -1,0 +1,11 @@
+{
+  "schema":1,"view_box":[0,0,100,100],
+  "icons":[
+    {"category":"ability","subject":"qualification:regrowth","palette":["#102e2a","#176b56","#e3cc77"],"layers":[
+      {"type":"path","d":"M 50 18 L 50 80 M 50 50 Q 22 43 22 25 Q 49 27 50 50 M 50 65 Q 78 58 77 36 Q 51 42 50 65","fill":"none","stroke":"#e5f5b5","stroke_width":6,"opacity":1}
+    ]},
+    {"category":"ability","subject":"qualification:pace","palette":["#183047","#205875","#e6bd72"],"layers":[
+      {"type":"path","d":"M 30 20 L 62 20 L 50 44 L 74 44 L 30 83 L 43 54 L 22 54 Z","fill":"#e6d083","stroke":"#fff0b9","stroke_width":2,"opacity":1}
+    ]}
+  ]
+}

@@ -1,0 +1,949 @@
+{
+  "schema": 1,
+  "id": "coppermere:water_survey",
+  "source_build": "2.5.6.69546",
+  "class": "project-authored-recreation",
+  "rights": "Compiled survey geometry derived from offline World of Warcraft references. No public redistribution permission is documented here. Owner review applies before publication.",
+  "paths": [
+    "src/modes/coppermere/water_survey.inc",
+    "src/modes/coppermere/water_survey.json"
+  ],
+  "consumers": [
+    "src/modes/coppermere/hydrology.cpp"
+  ],
+  "reference_index": [
+    "docs/arathi-basin/survey.json",
+    "docs/arathi-basin/media.json",
+    "docs/arathi-basin/sources.json"
+  ],
+  "source_root": "D:/Battleground Research/Arathi Basin/documents/tbc-anniversary-69546",
+  "source_sha256": {
+    "liquid-layers.csv": "754abdb8b81a9602e3bb3198603febd12133214a7ca431e52f48f2ebfd920783",
+    "river-cell-centers.csv": "104337d6b46c9f743f181638616f0f4e4dea75b9a14fcdc75a3668ff1261e5ec",
+    "terrain-height-array.f32.gz": "059f2387058a81f1c60015486703ae4f46a236931779a32deddd0979d1e300f3",
+    "boundaries.json": "8afec79f8eb17c1e31b33bda98e128880fb94785d9bc41941ceb04eea6551905",
+    "terrain-chunks.csv": "63662cff7a2f315f7ba282826d8114762e198c63e58c5f3c6da83583e606ee9f"
+  },
+  "fit_source": "out/coppermere/terrain-review/survey.py",
+  "fit_sha256": "e0723efc42b462d7232d3eab274bbfc8d15010ed62e8278c95ccc056a43c80ab",
+  "fit_height": "native_y=2.18+0.9144*(source_z+64.5)",
+  "fit_horizontal": "author(source_north,source_west), defined by fit_source",
+  "source_cell_corner": "north=17066.666666666668-row*(25/6); west=17066.666666666668-col*(25/6)",
+  "source_cell_indices": "col=(tile_col*16+chunk_col)*8+col_offset+local_col; row=(tile_row*16+chunk_row)*8+row_offset+local_row",
+  "source_mask_bit": "local_row*width+local_col",
+  "bed_order": [
+    "TL",
+    "TR",
+    "BR",
+    "BL",
+    "centre"
+  ],
+  "terrain_topology": "Four centre-fan triangles. Chunk offset i=(row%8)*17+col%8; samples i,i+1,i+18,i+17,i+9.",
+  "quantization": {
+    "unit": "native millimetre",
+    "max_absolute_error": 0.0004999615999974338,
+    "checked_limit": 0.000501
+  },
+  "grid": {
+    "first_col": 3718,
+    "first_row": 3785,
+    "columns": 277,
+    "rows": 134,
+    "records": 5333,
+    "wet_mask_records": 3868,
+    "dry_ring_records": 1465
+  },
+  "dry_ring": "Eight-neighbor one-cell expansion. near_body chooses nearest mask neighbor, then smallest body ID for a tie. corner_mask marks vertices adjacent to any freshwater mask cell; wet mask records use15.",
+  "surface_layers": "All276 exported MH2O rows have equal lower and upper surface elevations; the149 type5 rows use17 levels and19 equal-level components.",
+  "background": {
+    "liquid_type": 2,
+    "source_layers": 127,
+    "source_mask_cells": 1023,
+    "surface": 0,
+    "reason": "South/east domain edge strip with terrain and surface identically zero. Inventoried outside the playable freshwater dataset; no positive depth is measured."
+  },
+  "body_index": "survey_bodies[body-1], with body IDs1..19 in receipt component order. Cell body0 denotes the dry ring.",
+  "bodies": [
+    {
+      "body": 1,
+      "id": "type5.z-104.07533.component1",
+      "name": "Deep eastern pool (-104.07533)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -104.07533,
+      "native_surface": -34.007681751999996,
+      "maximum_depth": 26.000252596800017,
+      "deep_probe": [
+        188.8143488934042,
+        6.450255791928225
+      ],
+      "probe_source_cell": [
+        3908,
+        3853
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          987.5,
+          1079.16667
+        ],
+        "west": [
+          750.0,
+          812.5
+        ]
+      },
+      "native_bounds": [
+        163.0636721160916,
+        211.91941126494837,
+        -9.674217833671483,
+        62.45981513868663
+      ],
+      "exposed": true,
+      "mask_cells": 193,
+      "fully_buried_cells": 1,
+      "positive_depth_cells": 192,
+      "exposed_source_area": 2705.9172
+    },
+    {
+      "body": 2,
+      "id": "type5.z-66.98064.component1",
+      "name": "Eastern connecting stream (-66.98064)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -66.98064,
+      "native_surface": -0.08829721599999418,
+      "maximum_depth": 4.769622048240006,
+      "deep_probe": [
+        210.4211627600265,
+        -17.308206516650504
+      ],
+      "probe_source_cell": [
+        3915,
+        3861
+      ],
+      "probe_source_uv": [
+        0.5,
+        0.5
+      ],
+      "source_bounds": {
+        "north": [
+          933.33333,
+          983.33333
+        ],
+        "west": [
+          737.5,
+          783.33333
+        ]
+      },
+      "native_bounds": [
+        185.5673069859796,
+        221.99720218951114,
+        -51.16180898321507,
+        -12.476335259058176
+      ],
+      "exposed": true,
+      "mask_cells": 109,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 109,
+      "exposed_source_area": 1459.9278
+    },
+    {
+      "body": 3,
+      "id": "type5.z-66.88999.component1",
+      "name": "Main lake (-66.88999)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -66.88999,
+      "native_surface": -0.005406855999997351,
+      "maximum_depth": 12.5515842948,
+      "deep_probe": [
+        -56.93140021784289,
+        99.99247896852587
+      ],
+      "probe_source_cell": [
+        3840,
+        3827
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          854.16667,
+          1150.0
+        ],
+        "west": [
+          804.16667,
+          1191.66667
+        ]
+      },
+      "native_bounds": [
+        -171.79554697829647,
+        174.90175564952335,
+        -123.09184730142681,
+        127.03853947646385
+      ],
+      "exposed": true,
+      "mask_cells": 2097,
+      "fully_buried_cells": 44,
+      "positive_depth_cells": 2053,
+      "exposed_source_area": 30377.5916
+    },
+    {
+      "body": 4,
+      "id": "type5.z-66.88999.component2",
+      "name": "Buried lake island remnant (-66.88999)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -66.88999,
+      "native_surface": -0.005406855999997351,
+      "maximum_depth": 0.0,
+      "deep_probe": [
+        -139.5538504071217,
+        25.440071750063442
+      ],
+      "probe_source_cell": [
+        3817,
+        3848
+      ],
+      "probe_source_uv": [
+        0.5,
+        0.5
+      ],
+      "source_bounds": {
+        "north": [
+          1029.16667,
+          1037.5
+        ],
+        "west": [
+          1154.16667,
+          1162.5
+        ]
+      },
+      "native_bounds": [
+        -141.45325902686,
+        -134.2473422285693,
+        23.70734960226663,
+        30.666885489747454
+      ],
+      "exposed": false,
+      "mask_cells": 4,
+      "fully_buried_cells": 4,
+      "positive_depth_cells": 0,
+      "exposed_source_area": 0
+    },
+    {
+      "body": 5,
+      "id": "type5.z-59.55587.component1",
+      "name": "Northwestern cascade pool (-59.55587)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -59.55587,
+      "native_surface": 6.700912472000001,
+      "maximum_depth": 3.534269202719999,
+      "deep_probe": [
+        -236.55242987610526,
+        93.73001150243053
+      ],
+      "probe_source_cell": [
+        3790,
+        3824
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          1104.16667,
+          1162.5
+        ],
+        "west": [
+          1195.83333,
+          1295.83333
+        ]
+      },
+      "native_bounds": [
+        -261.2108135171621,
+        -172.97282152036968,
+        79.97881113006311,
+        116.51484338062308
+      ],
+      "exposed": true,
+      "mask_cells": 155,
+      "fully_buried_cells": 2,
+      "positive_depth_cells": 153,
+      "exposed_source_area": 1982.6438
+    },
+    {
+      "body": 6,
+      "id": "type5.z-54.26435.component1",
+      "name": "Southeastern pond (-54.26435)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -54.26435,
+      "native_surface": 11.539478359999999,
+      "maximum_depth": 9.651367550159994,
+      "deep_probe": [
+        291.8929279054526,
+        -152.37510992190593
+      ],
+      "probe_source_cell": [
+        3931,
+        3910
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          741.66667,
+          925.0
+        ],
+        "west": [
+          608.33333,
+          800.0
+        ]
+      },
+      "native_bounds": [
+        176.10117591917574,
+        344.752547335836,
+        -168.58664502909394,
+        -55.373102690239755
+      ],
+      "exposed": true,
+      "mask_cells": 553,
+      "fully_buried_cells": 14,
+      "positive_depth_cells": 539,
+      "exposed_source_area": 7487.3307
+    },
+    {
+      "body": 7,
+      "id": "type5.z-45.33934.component1",
+      "name": "Northwestern cascade pool (-45.33934)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -45.33934,
+      "native_surface": 19.700507504,
+      "maximum_depth": 5.283068438159998,
+      "deep_probe": [
+        -283.0590029671848,
+        156.5286715587374
+      ],
+      "probe_source_cell": [
+        3782,
+        3799
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          1170.83333,
+          1250.0
+        ],
+        "west": [
+          1270.83333,
+          1345.83333
+        ]
+      },
+      "native_bounds": [
+        -318.8970041096189,
+        -243.02092717728686,
+        118.42428653860779,
+        164.93866874570168
+      ],
+      "exposed": true,
+      "mask_cells": 167,
+      "fully_buried_cells": 3,
+      "positive_depth_cells": 164,
+      "exposed_source_area": 2114.74
+    },
+    {
+      "body": 8,
+      "id": "type5.z-22.89945.component1",
+      "name": "Northwestern cascade pool (-22.89945)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -22.89945,
+      "native_surface": 40.219542919999995,
+      "maximum_depth": 4.732708451759999,
+      "deep_probe": [
+        -327.04876833143453,
+        153.92195650902352
+      ],
+      "probe_source_cell": [
+        3769,
+        3797
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          1220.83333,
+          1291.66667
+        ],
+        "west": [
+          1354.16667,
+          1450.0
+        ]
+      },
+      "native_bounds": [
+        -404.48152153163676,
+        -318.1504602902253,
+        141.64426702674226,
+        175.94642653752382
+      ],
+      "exposed": true,
+      "mask_cells": 198,
+      "fully_buried_cells": 4,
+      "positive_depth_cells": 194,
+      "exposed_source_area": 2499.6792
+    },
+    {
+      "body": 9,
+      "id": "type5.z-5.73157.component1",
+      "name": "Southeastern cascade pool (-5.73157)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": -5.73157,
+      "native_surface": 55.917852392,
+      "maximum_depth": 3.336186388320001,
+      "deep_probe": [
+        346.39464190437013,
+        -136.54526276202805
+      ],
+      "probe_source_cell": [
+        3951,
+        3907
+      ],
+      "probe_source_uv": [
+        5e-05,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          783.33333,
+          800.0
+        ],
+        "west": [
+          591.66667,
+          604.16667
+        ]
+      },
+      "native_bounds": [
+        341.79184066990734,
+        354.75080126887224,
+        -136.54539454395848,
+        -126.34452616008726
+      ],
+      "exposed": true,
+      "mask_cells": 12,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 12,
+      "exposed_source_area": 119.1184
+    },
+    {
+      "body": 10,
+      "id": "type5.z27.20782.component1",
+      "name": "Northwestern cascade pool (27.20782)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 27.20782,
+      "native_surface": 86.037630608,
+      "maximum_depth": 2.2881514003200003,
+      "deep_probe": [
+        -409.7520307917535,
+        164.4339562623011
+      ],
+      "probe_source_cell": [
+        3745,
+        3787
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          1270.83333,
+          1287.5
+        ],
+        "west": [
+          1454.16667,
+          1466.66667
+        ]
+      },
+      "native_bounds": [
+        -414.91767715599764,
+        -402.3289344196362,
+        158.2444305918092,
+        166.58092025475426
+      ],
+      "exposed": true,
+      "mask_cells": 11,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 11,
+      "exposed_source_area": 96.1056
+    },
+    {
+      "body": 11,
+      "id": "type5.z37.48711.component1",
+      "name": "Southeastern cascade pool (37.48711)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 37.48711,
+      "native_surface": 95.43701338400001,
+      "maximum_depth": 1.8105045019200006,
+      "deep_probe": [
+        356.27224009066924,
+        -132.909747360827
+      ],
+      "probe_source_cell": [
+        3955,
+        3906
+      ],
+      "probe_source_uv": [
+        5e-05,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          783.33333,
+          812.5
+        ],
+        "west": [
+          570.83333,
+          587.5
+        ]
+      },
+      "native_bounds": [
+        350.4981015413144,
+        363.3109071266364,
+        -135.1624201828179,
+        -117.95015394927697
+      ],
+      "exposed": true,
+      "mask_cells": 20,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 20,
+      "exposed_source_area": 174.5281
+    },
+    {
+      "body": 12,
+      "id": "type5.z50.40404.component1",
+      "name": "Southeastern cascade pool (50.40404)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 50.40404,
+      "native_surface": 107.24825417600002,
+      "maximum_depth": 0.21868900128000474,
+      "deep_probe": [
+        365.55450982842336,
+        -134.22443201200778
+      ],
+      "probe_source_cell": [
+        3958,
+        3907
+      ],
+      "probe_source_uv": [
+        5e-05,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          779.16667,
+          795.83333
+        ],
+        "west": [
+          570.83333,
+          575.0
+        ]
+      },
+      "native_bounds": [
+        361.88733404205107,
+        369.46619585998076,
+        -136.43883113875677,
+        -127.19208592850201
+      ],
+      "exposed": true,
+      "mask_cells": 4,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 4,
+      "exposed_source_area": 0.396
+    },
+    {
+      "body": 13,
+      "id": "type5.z70.59290.component1",
+      "name": "Southeastern cascade pool (70.59290)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 70.5929,
+      "native_surface": 125.70894775999999,
+      "maximum_depth": 1.4782650343200032,
+      "deep_probe": [
+        367.2589836266323,
+        -122.10532609195714
+      ],
+      "probe_source_cell": [
+        3960,
+        3902
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          779.16667,
+          808.33333
+        ],
+        "west": [
+          533.33333,
+          566.66667
+        ]
+      },
+      "native_bounds": [
+        363.5592465671919,
+        389.4615540289087,
+        -135.84917541373207,
+        -118.52964095209559
+      ],
+      "exposed": true,
+      "mask_cells": 39,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 39,
+      "exposed_source_area": 351.3285
+    },
+    {
+      "body": 14,
+      "id": "type5.z80.87790.component1",
+      "name": "Northwestern cascade pool (80.87790)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 80.8779,
+      "native_surface": 135.11355176,
+      "maximum_depth": 2.216070162719998,
+      "deep_probe": [
+        -430.42528361104996,
+        160.41129849567983
+      ],
+      "probe_source_cell": [
+        3736,
+        3788
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          1258.33333,
+          1287.5
+        ],
+        "west": [
+          1470.83333,
+          1512.5
+        ]
+      },
+      "native_bounds": [
+        -439.6227550419573,
+        -410.92080613654133,
+        150.3789905432834,
+        165.41657244815195
+      ],
+      "exposed": true,
+      "mask_cells": 50,
+      "fully_buried_cells": 1,
+      "positive_depth_cells": 49,
+      "exposed_source_area": 537.5936
+    },
+    {
+      "body": 15,
+      "id": "type5.z104.83821.component1",
+      "name": "Northwestern cascade pool (104.83821)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 104.83821,
+      "native_surface": 157.022859224,
+      "maximum_depth": 2.820650137199997,
+      "deep_probe": [
+        -440.9751560046349,
+        139.87360652917977
+      ],
+      "probe_source_cell": [
+        3723,
+        3798
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          1233.33333,
+          1279.16667
+        ],
+        "west": [
+          1516.66667,
+          1554.16667
+        ]
+      },
+      "native_bounds": [
+        -453.22339048940495,
+        -433.20914213890774,
+        137.83408779154072,
+        159.6219989296154
+      ],
+      "exposed": true,
+      "mask_cells": 53,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 53,
+      "exposed_source_area": 464.6453
+    },
+    {
+      "body": 16,
+      "id": "type5.z113.07281.component1",
+      "name": "Southeastern cascade pool (113.07281)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 113.07281,
+      "native_surface": 164.552577464,
+      "maximum_depth": 1.639325621519998,
+      "deep_probe": [
+        396.6790761631691,
+        -117.43575122201169
+      ],
+      "probe_source_cell": [
+        3973,
+        3901
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          779.16667,
+          812.5
+        ],
+        "west": [
+          500.0,
+          529.16667
+        ]
+      },
+      "native_bounds": [
+        385.4567020849502,
+        406.27046553815336,
+        -133.48111585943002,
+        -114.93669347341546
+      ],
+      "exposed": true,
+      "mask_cells": 45,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 45,
+      "exposed_source_area": 475.1362
+    },
+    {
+      "body": 17,
+      "id": "type5.z126.57144.component1",
+      "name": "Northwestern cascade pool (126.57144)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 126.57144,
+      "native_surface": 176.895724736,
+      "maximum_depth": 1.7984375308799934,
+      "deep_probe": [
+        -441.3404008523323,
+        135.78651270508342
+      ],
+      "probe_source_cell": [
+        3721,
+        3801
+      ],
+      "probe_source_uv": [
+        0.99995,
+        5e-05
+      ],
+      "source_bounds": {
+        "north": [
+          1170.83333,
+          1229.16667
+        ],
+        "west": [
+          1541.66667,
+          1570.83333
+        ]
+      },
+      "native_bounds": [
+        -444.84127831381693,
+        -419.38122054495295,
+        105.1193573481437,
+        135.85676464083795
+      ],
+      "exposed": true,
+      "mask_cells": 62,
+      "fully_buried_cells": 1,
+      "positive_depth_cells": 61,
+      "exposed_source_area": 621.5896
+    },
+    {
+      "body": 18,
+      "id": "type5.z127.14720.component1",
+      "name": "Southeastern cascade pool (127.14720)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 127.1472,
+      "native_surface": 177.42219968,
+      "maximum_depth": 3.909178597679994,
+      "deep_probe": [
+        403.4002253624761,
+        -110.09096398811488
+      ],
+      "probe_source_cell": [
+        3978,
+        3898
+      ],
+      "probe_source_uv": [
+        0.99995,
+        0.99995
+      ],
+      "source_bounds": {
+        "north": [
+          795.83333,
+          858.33333
+        ],
+        "west": [
+          445.83333,
+          495.83333
+        ]
+      },
+      "native_bounds": [
+        398.1325613858426,
+        419.38122054495363,
+        -123.76560877019278,
+        -88.48860031566461
+      ],
+      "exposed": true,
+      "mask_cells": 95,
+      "fully_buried_cells": 3,
+      "positive_depth_cells": 92,
+      "exposed_source_area": 1211.3045
+    },
+    {
+      "body": 19,
+      "id": "type5.z127.14720.component2",
+      "name": "Southeastern cascade pool isolated rim fragment (127.14720)",
+      "reference_ids": [
+        "boundary.water",
+        "survey-data.liquid-layers",
+        "survey-data.liquid-depth-samples"
+      ],
+      "source_surface": 127.1472,
+      "native_surface": 177.42219968,
+      "maximum_depth": 5.765116435199995,
+      "deep_probe": [
+        416.91105370457547,
+        -83.72397260667721
+      ],
+      "probe_source_cell": [
+        3993,
+        3888
+      ],
+      "probe_source_uv": [
+        0.99995,
+        5e-05
+      ],
+      "source_bounds": {
+        "north": [
+          862.5,
+          866.66667
+        ],
+        "west": [
+          425.0,
+          429.16667
+        ]
+      },
+      "native_bounds": [
+        415.44015208394245,
+        417.9575046526345,
+        -86.17600337110363,
+        -83.68761504860097
+      ],
+      "exposed": true,
+      "mask_cells": 1,
+      "fully_buried_cells": 0,
+      "positive_depth_cells": 1,
+      "exposed_source_area": 1.7968
+    }
+  ],
+  "removal": "Remove water_survey.inc and water_survey.json with Coppermere, and replace their constants/queries in hydrology.cpp together. Preserve shared terrain/water query APIs. Offline reference archive remains separately owned.",
+  "limitations": [
+    "Depths describe source terrain and layer geometry. WMO surfaces and live client collision are separate.",
+    "The audit retains masked water below terrain and classifies positive depth from the same terrain triangles.",
+    "Bounds are extrema over cell corners/centres under the nonlinear fit; retain a rendering margin.",
+    "Raw per-vertex MH2O auxiliary attributes are absent from the CSV export."
+  ]
+}

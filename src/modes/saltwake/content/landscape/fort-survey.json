@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/fort-survey.hpp",
+  "source_bytes": 2943,
+  "source_sha256": "e2523e3d8ba6cd5a82a745ed0835cabc4a7a5769c243ea0ec845d77e9005a9ad",
+  "attachment_bytes": 2387,
+  "attachment_sha256": "c46e6a434c76aae561138355ae0f45063ec6cdcbb3429ad14f468ca0d13dab20",
+  "tables": [
+    {
+      "id": "saltwake/fort-survey/forts",
+      "element": "FortPiece",
+      "rows": 40,
+      "scalar": 0,
+      "payload_bytes": 2341,
+      "payload_sha256": "8973e147ed253de17cb4ffb8a75e4b2e443af8f2334617d90ed2a3cdcef5e425"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numeric source anchors only. Native shapes are authored independently."
+    }
+  ]
+}

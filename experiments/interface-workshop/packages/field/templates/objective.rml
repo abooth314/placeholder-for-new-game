@@ -1,0 +1,1 @@
+<div class="data-row"><span class="name">{{label}}</span><span class="value">{{state}}</span></div>

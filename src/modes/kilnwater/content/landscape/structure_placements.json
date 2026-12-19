@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/kilnwater/structure_placements.inc",
+  "source_bytes": 49965,
+  "source_sha256": "08cbad835bafe1c2de8b51ae30ec655245488796cc44976cf8802b6da41e443c",
+  "attachment_bytes": 44420,
+  "attachment_sha256": "7beb942793a41f22f0e290e0cf8c29b9d154e7fd26d91337cf4808b710aa27b3",
+  "tables": [
+    {
+      "id": "kilnwater/structure_placements/surveyed_structures",
+      "element": "StructureSite",
+      "rows": 286,
+      "scalar": 0,
+      "payload_bytes": 44350,
+      "payload_sha256": "5529daf7b01e14d87eeb2940f493b519cbedac6368594a643f860536ecc003bc"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated editable native controls. See survey/structures.json."
+    }
+  ]
+}

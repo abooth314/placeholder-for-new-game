@@ -1,0 +1,488 @@
+{
+  "schema": 1,
+  "abilities": [
+    {
+      "id": "core:shield_bash",
+      "operations": [
+        {
+          "op": "damage",
+          "select": "target",
+          "amount": "$amount",
+          "scale": "damage"
+        },
+        {
+          "op": "interrupt",
+          "select": "target",
+          "duration": "$duration",
+          "only_preparing": true,
+          "impact": false
+        }
+      ],
+      "requires": [
+        "move",
+        "shield"
+      ],
+      "gates": [
+        "guard-intact"
+      ],
+      "while_guarding": true,
+      "target": {
+        "relation": "hostile",
+        "self": false
+      },
+      "bot": {
+        "rule": "windup"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:intervene",
+      "operations": [
+        {
+          "op": "move-supported",
+          "select": "self",
+          "motion": "ally-front",
+          "range": "$range",
+          "link": true
+        },
+        {
+          "op": "raise-guard",
+          "select": "self",
+          "duration": "$duration"
+        }
+      ],
+      "requires": [
+        "move",
+        "shield"
+      ],
+      "gates": [
+        "guard-intact"
+      ],
+      "target": {
+        "relation": "ally",
+        "self": false,
+        "bot_health": 0.84
+      },
+      "bot": {
+        "rule": "support"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:rallying_cry",
+      "operations": [
+        {
+          "op": "restore",
+          "select": "allies",
+          "value": "stamina.current",
+          "amount": "$amount",
+          "radius": "$radius",
+          "impact_at_source": true,
+          "impact_once": true
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "while_guarding": true,
+      "bot": {
+        "rule": "stamina",
+        "max": 8
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:concussive_shot",
+      "operations": [
+        {
+          "op": "prime-arrow",
+          "select": "self",
+          "duration": "$cooldown"
+        }
+      ],
+      "requires": [
+        "move",
+        "projectile"
+      ],
+      "gates": [
+        "arrow-unprimed"
+      ],
+      "contact": [
+        {
+          "op": "status",
+          "select": "target",
+          "status": "core:concussive_shot",
+          "duration": "$duration",
+          "factor": "$factor"
+        }
+      ],
+      "bot": {
+        "rule": "ranged",
+        "min": 3
+      },
+      "resource": "ability",
+      "weapon": "physical-projectile"
+    },
+    {
+      "id": "core:disengage",
+      "operations": [
+        {
+          "op": "leap",
+          "select": "self",
+          "range": "$range",
+          "vertical_speed": 4.3
+        }
+      ],
+      "requires": [
+        "move",
+        "jump"
+      ],
+      "gates": [
+        "mobile"
+      ],
+      "bot": {
+        "rule": "retreat",
+        "max": 3.3
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:camouflage",
+      "operations": [
+        {
+          "op": "conceal",
+          "select": "self",
+          "duration": "$duration"
+        }
+      ],
+      "requires": [
+        "move",
+        "projectile"
+      ],
+      "gates": [
+        "quiet"
+      ],
+      "subtle": true,
+      "cooldown_after_conceal": true,
+      "bot": {
+        "rule": "conceal",
+        "min": 10,
+        "max": 27
+      },
+      "resource": "ability",
+      "weapon": "physical-projectile"
+    },
+    {
+      "id": "core:wound_poison",
+      "operations": [
+        {
+          "op": "prime-melee",
+          "select": "self",
+          "duration": "$cooldown"
+        }
+      ],
+      "requires": [
+        "move",
+        "melee"
+      ],
+      "gates": [
+        "melee-unprimed"
+      ],
+      "subtle_when_sneaking": true,
+      "contact": [
+        {
+          "op": "status",
+          "select": "target",
+          "status": "core:healing_absorb",
+          "duration": "$duration",
+          "amount": "$amount"
+        }
+      ],
+      "bot": {
+        "rule": "wounded"
+      },
+      "resource": "ability",
+      "weapon": "melee"
+    },
+    {
+      "id": "core:shadowstep",
+      "operations": [
+        {
+          "op": "move-supported",
+          "select": "self",
+          "motion": "target-flank",
+          "range": "$range",
+          "link": true
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "gates": [
+        "revealed",
+        "mobile"
+      ],
+      "target": {
+        "relation": "hostile",
+        "self": false
+      },
+      "bot": {
+        "rule": "close",
+        "min": 2.45
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:sap",
+      "operations": [
+        {
+          "op": "status",
+          "select": "target",
+          "status": "core:sap",
+          "duration": "$duration"
+        }
+      ],
+      "requires": [
+        "move",
+        "sneak"
+      ],
+      "gates": [
+        "sneaking"
+      ],
+      "subtle": true,
+      "target": {
+        "relation": "hostile",
+        "self": false,
+        "unaware": true
+      },
+      "bot": {
+        "rule": "close"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:consecration",
+      "operations": [
+        {
+          "op": "field",
+          "select": "self",
+          "duration": "$duration",
+          "radius": "$radius",
+          "amount": "$amount",
+          "scale": "damage",
+          "damage_type": "arcane",
+          "period": 1,
+          "first_pulse": 0.5
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "bot": {
+        "rule": "area"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:blessing_of_sacrifice",
+      "operations": [
+        {
+          "op": "status",
+          "select": "target",
+          "status": "core:sacrifice",
+          "duration": "$duration",
+          "amount": "$amount",
+          "factor": "$factor",
+          "link": true
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "target": {
+        "relation": "ally",
+        "self": false,
+        "bot_health": 0.84
+      },
+      "bot": {
+        "rule": "support"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:word_of_glory",
+      "operations": [
+        {
+          "op": "heal",
+          "select": "target",
+          "amount": "$amount",
+          "scale": "healing"
+        },
+        {
+          "op": "clear-status",
+          "select": "self",
+          "status": "core:glory"
+        }
+      ],
+      "requires": [
+        "move",
+        "judgment"
+      ],
+      "gates": [
+        "charge"
+      ],
+      "charge_status": "core:glory",
+      "target": {
+        "relation": "ally",
+        "healable": true,
+        "injured": true,
+        "bot_health": 0.84
+      },
+      "bot": {
+        "rule": "support"
+      },
+      "resource": "ability",
+      "charge_on_judged_contact": true
+    },
+    {
+      "id": "core:renew",
+      "operations": [
+        {
+          "op": "status",
+          "select": "target",
+          "status": "core:renew",
+          "duration": "$duration",
+          "amount": "$amount",
+          "scale": "healing",
+          "link": true
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "target": {
+        "relation": "ally",
+        "healable": true,
+        "injured": true,
+        "bot_health": 0.84
+      },
+      "script": "combat/renew.lua",
+      "bot": {
+        "rule": "support"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:prayer_of_mending",
+      "operations": [
+        {
+          "op": "status",
+          "select": "target",
+          "status": "core:mending",
+          "duration": "$duration",
+          "amount": "$amount",
+          "radius": "$radius",
+          "charges": "$charges",
+          "scale": "healing",
+          "link": true
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "target": {
+        "relation": "ally",
+        "healable": true,
+        "bot_health": 0.84
+      },
+      "bot": {
+        "rule": "support"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:purify",
+      "operations": [
+        {
+          "op": "dispel",
+          "select": "target",
+          "link": true
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "target": {
+        "relation": "ally",
+        "dispellable": true
+      },
+      "bot": {
+        "rule": "support"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:frost_nova",
+      "operations": [
+        {
+          "op": "status",
+          "select": "hostiles",
+          "status": "core:frost_nova",
+          "duration": "$duration",
+          "radius": "$radius",
+          "impact_at_source": true,
+          "impact_once": true
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "bot": {
+        "rule": "area"
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:blink",
+      "operations": [
+        {
+          "op": "move-supported",
+          "select": "self",
+          "motion": "forward",
+          "range": "$range",
+          "link": true
+        }
+      ],
+      "requires": [
+        "move"
+      ],
+      "gates": [
+        "mobile"
+      ],
+      "bot": {
+        "rule": "retreat",
+        "max": 3.3
+      },
+      "resource": "ability"
+    },
+    {
+      "id": "core:detonate_rune",
+      "operations": [
+        {
+          "op": "detonate",
+          "select": "self",
+          "range": "$range",
+          "link": true
+        }
+      ],
+      "requires": [
+        "move",
+        "rune"
+      ],
+      "bot": {
+        "rule": "rune"
+      },
+      "resource": "ability"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "source": "src/modes/valley/landform.cpp",
+  "source_bytes": 22089,
+  "source_sha256": "6697919a8b4010eff3c29a5c1737598f77889fb07f585bf90101eafa6d9251f7",
+  "attachment_bytes": 415,
+  "attachment_sha256": "2395b68d117cb4fdf57856c0ec323fc0e090cadec2079b3d651edb66467802c8",
+  "tables": [
+    {
+      "id": "valley/controls-landform-cpp/districts",
+      "element": "std::array<double, 2>",
+      "rows": 8,
+      "scalar": 6,
+      "payload_bytes": 128,
+      "payload_sha256": "0b421be1dd0f3925fd289e2bf9085ae59df1970a2c7feb8f94c2f19d4d034f84"
+    },
+    {
+      "id": "valley/controls-landform-cpp/road",
+      "element": "std::array<double, 2>",
+      "rows": 11,
+      "scalar": 6,
+      "payload_bytes": 176,
+      "payload_sha256": "2e4dc5aedeb3d0eacf05d74f754b164ff0e724da6589d2fcaf179fdc8244daa6"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 8,
+      "note": "Streets and building footprints keep their local metre scale. The three"
+    },
+    {
+      "line": 9,
+      "note": "open stretches between districts supply the distance between settlements."
+    },
+    {
+      "line": 33,
+      "note": "Convert the east-axis difference to a local transverse distance. The"
+    },
+    {
+      "line": 34,
+      "note": "Fermi north scale grows away from the reference geodesic."
+    },
+    {
+      "line": 48,
+      "note": "Round the toe and crest while keeping most of the run at one grade."
+    },
+    {
+      "line": 62,
+      "note": "Keep the bridge abutments on the raised shelf. Beyond their outer"
+    },
+    {
+      "line": 63,
+      "note": "rails, widen the banks into gravel fords and continue into the ravine"
+    },
+    {
+      "line": 64,
+      "note": "and Mirror Tarn. The inner bend carries the stream under the causeway."
+    },
+    {
+      "line": 90,
+      "note": "The shoulder is at least 49 - 10 - 6 metres from the road."
+    },
+    {
+      "line": 98,
+      "note": "Fracture lines give the exposed shoulders smaller ribs and hollows."
+    },
+    {
+      "line": 120,
+      "note": "The western ford meets the mine apron. Blend them along the"
+    },
+    {
+      "line": 121,
+      "note": "approach rather than superimposing a second steep bank edge."
+    },
+    {
+      "line": 130,
+      "note": "The junctions share the road's height. Keep the road and immediate"
+    },
+    {
+      "line": 131,
+      "note": "flag approaches intact while the cuts open into the hills."
+    },
+    {
+      "line": 153,
+      "note": "Open an inlet through the Tarn's western rim where Frostbrook joins it."
+    },
+    {
+      "line": 161,
+      "note": "Each outwork and graveyard has a dry shelf that blends into the slope."
+    },
+    {
+      "line": 197,
+      "note": "This distance only blends the painted trail into the snow."
+    },
+    {
+      "line": 245,
+      "note": "namespace"
+    },
+    {
+      "line": 293,
+      "note": "The south approach goes between the chapel and the mine's porch."
+    },
+    {
+      "line": 297,
+      "note": "Follow the gravel bank before turning into the east ford."
+    },
+    {
+      "line": 327,
+      "note": "Only the ends borrow the main road. The intervening knots are absolute"
+    },
+    {
+      "line": 328,
+      "note": "Fermi coordinates, so these routes can cut across a bend or pass behind"
+    },
+    {
+      "line": 329,
+      "note": "a ridge instead of following the road at a fixed distance."
+    },
+    {
+      "line": 405,
+      "note": "namespace curved::valley"
+    }
+  ]
+}

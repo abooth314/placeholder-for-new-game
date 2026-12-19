@@ -1,0 +1,2 @@
+<div class="muted">Combat policy choices apply through the session owner.</div><div id="teams" class="actions"></div>
+<div class="actions"><button id="open-models" data-action="navigate" data-value="models">Combat model library</button><button data-action="navigate" data-value="deployment">Character and team</button></div>

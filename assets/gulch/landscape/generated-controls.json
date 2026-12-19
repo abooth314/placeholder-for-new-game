@@ -1,0 +1,92 @@
+{
+  "attachment_bytes": 4319,
+  "native_generated": true,
+  "schema": 1,
+  "tables": [
+    {
+      "bytes": 886,
+      "id": "gulch/authored/battlefield/field_landmarks",
+      "rows": 15
+    },
+    {
+      "bytes": 24,
+      "id": "gulch/authored/battlefield/inside_depths",
+      "rows": 2
+    },
+    {
+      "bytes": 109,
+      "id": "gulch/authored/landform-cpp/east_track",
+      "rows": 6
+    },
+    {
+      "bytes": 357,
+      "id": "gulch/authored/landform-cpp/north_ramp",
+      "rows": 19
+    },
+    {
+      "bytes": 180,
+      "id": "gulch/authored/landform-cpp/north_roof",
+      "rows": 9
+    },
+    {
+      "bytes": 222,
+      "id": "gulch/authored/landform-cpp/north_yard",
+      "rows": 12
+    },
+    {
+      "bytes": 393,
+      "id": "gulch/authored/landform-cpp/south_ramp",
+      "rows": 20
+    },
+    {
+      "bytes": 180,
+      "id": "gulch/authored/landform-cpp/south_roof",
+      "rows": 9
+    },
+    {
+      "bytes": 207,
+      "id": "gulch/authored/landform-cpp/south_yard",
+      "rows": 10
+    },
+    {
+      "bytes": 102,
+      "id": "gulch/authored/landform-cpp/west_track",
+      "rows": 6
+    },
+    {
+      "bytes": 181,
+      "id": "gulch/authored/landform-hpp/bases",
+      "rows": 2
+    },
+    {
+      "bytes": 38,
+      "id": "gulch/authored/landform-hpp/ramp_crossings",
+      "rows": 2
+    },
+    {
+      "bytes": 41,
+      "id": "gulch/authored/landform-hpp/speed_room_entries",
+      "rows": 2
+    },
+    {
+      "bytes": 173,
+      "id": "gulch/authored/landform-hpp/supplies",
+      "rows": 6
+    },
+    {
+      "bytes": 156,
+      "id": "gulch/authored/midfield",
+      "rows": 9
+    },
+    {
+      "bytes": 111,
+      "id": "gulch/authored/north_entrance_fork",
+      "rows": 6
+    },
+    {
+      "bytes": 113,
+      "id": "gulch/authored/south_entrance_fork",
+      "rows": 6
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "scenes": [
+    {
+      "id": "siege-pass",
+      "title": "Siege stone passes left to right",
+      "description": "A catapult loads on the left. The stone rushes past and strikes packed dirt on the right.",
+      "seconds": 7.2,
+      "tracks": [
+        {"cue":"wind-ridge","at":0,"seconds":7.2,"gain":0.2,"path":[[0,0,3]],"fades":[0.12,0.38]},
+        {"cue":"siege-wheels-road","at":0.13,"seconds":1.36,"gain":0.52,"path":[[0,-0.83,13],[1.36,-0.7,9]],"fades":[0.17,0.15]},
+        {"cue":"siege-frame-settles","at":1.27,"seconds":0.96,"gain":0.62,"path":[[0,-0.71,9]]},
+        {"cue":"siege-load-seat","at":1.64,"seconds":0.75,"gain":0.76,"path":[[0,-0.72,9]]},
+        {"cue":"siege-rope-tension","at":1.99,"seconds":0.78,"gain":0.64,"path":[[0,-0.7,9]]},
+        {"cue":"siege-ratchet","at":2.39,"seconds":0.44,"gain":0.71,"path":[[0,-0.7,9]]},
+        {"cue":"siege-arm-stop","at":2.74,"seconds":1.16,"gain":0.91,"path":[[0,-0.74,9]]},
+        {"cue":"siege-flight","at":2.84,"seconds":1.44,"gain":0.83,"path":[[0,-0.86,17],[0.52,-0.77,6],[0.84,0.26,1.7],[1.12,0.9,4.6],[1.44,0.91,9]],"fades":[0.14,0.095]},
+        {"cue":"siege-overhead","at":3.15,"seconds":1.13,"gain":1.02,"path":[[0,-0.96,12],[0.29,-0.72,4.1],[0.51,0.14,1.55],[0.67,0.83,4.3],[1.13,0.95,13]]},
+        {"cue":"siege-stone-dirt","at":4.25,"seconds":1.05,"gain":1.2,"path":[[0,0.79,7.2]],"fades":[0.001,0.025]},
+        {"cue":"siege-fragments","at":4.32,"seconds":1.65,"gain":0.61,"path":[[0,0.78,7.2],[1.65,0.9,9.2]]},
+        {"cue":"siege-distant-report","at":4.61,"seconds":2.59,"gain":0.57,"path":[[0,0.38,30]],"fades":[0.055,0.39],"muffle":0.32}
+      ]
+    },
+    {
+      "id": "moor-into-crypt",
+      "title": "Hollow Moor into the crypt",
+      "description": "Footsteps leave the moor and descend into stone passages. A torch is on the left and a drip answers on the right.",
+      "seconds": 13.4,
+      "tracks": [
+        {"cue":"moor-dead-branches","at":0,"seconds":6.3,"gain":0.4,"path":[[0,-0.09,4]],"fades":[0.13,2.75]},
+        {"cue":"bat-wingbeats","at":0.59,"seconds":1.07,"gain":0.55,"path":[[0,0.81,5.8],[0.5,0.09,2.8],[1.07,-0.83,5.6]]},
+        {"cue":"bat-chirps","at":0.75,"seconds":0.92,"gain":0.53,"path":[[0,0.79,5.1],[0.92,-0.78,5.7]]},
+        {"cue":"step-grass","at":0.8,"seconds":0.32,"gain":0.7,"path":[[0,-0.12,1.1]],"fades":[0.002,0.024]},
+        {"cue":"step-grass","at":1.47,"seconds":0.32,"gain":0.57,"path":[[0,0.1,1.2]],"fades":[0.002,0.024]},
+        {"cue":"step-rubble","at":2.14,"seconds":0.48,"gain":0.52,"path":[[0,-0.14,1.15]],"fades":[0.002,0.025]},
+        {"cue":"torch-flicker","at":1.1,"seconds":5.1,"gain":0.96,"path":[[0,-0.75,9.2],[1.3,-0.87,3],[2.23,-0.92,0.9],[3.1,-0.97,3.1],[5.1,-0.8,13]],"fades":[0.6,0.65]},
+        {"cue":"torch-ember","at":3.39,"seconds":0.24,"gain":0.77,"path":[[0,-0.88,1.15]],"fades":[0.002,0.03]},
+        {"cue":"crypt-entrance-draft","at":2.49,"seconds":8.7,"gain":0.64,"path":[[0,0.43,9],[2,0.23,2.5],[3.5,-0.08,4.7],[8.7,-0.32,11]],"fades":[0.59,1.12],"muffle":0.12},
+        {"cue":"step-stairs","at":3.04,"seconds":0.51,"gain":0.68,"path":[[0,0.13,1.17]],"fades":[0.002,0.03]},
+        {"cue":"step-stairs","at":3.69,"seconds":0.51,"gain":0.62,"path":[[0,-0.11,1.23]],"fades":[0.002,0.03]},
+        {"cue":"step-stairs","at":4.35,"seconds":0.51,"gain":0.57,"path":[[0,0.1,1.27]],"fades":[0.002,0.03]},
+        {"cue":"lantern-hardware","at":4.77,"seconds":0.74,"gain":0.47,"path":[[0,-0.62,2.1]]},
+        {"cue":"step-crypt","at":5.06,"seconds":0.52,"gain":0.65,"path":[[0,-0.12,1.15]],"fades":[0.002,0.03]},
+        {"cue":"step-crypt","at":5.76,"seconds":0.52,"gain":0.57,"path":[[0,0.12,1.2]],"fades":[0.002,0.03]},
+        {"cue":"step-crypt","at":6.39,"seconds":0.52,"gain":0.51,"path":[[0,-0.1,1.25]],"fades":[0.002,0.03]},
+        {"cue":"crypt-water-seep","at":5.43,"seconds":7.97,"gain":0.63,"path":[[0,0.79,7],[2.8,0.66,3],[7.97,0.82,3.8]],"fades":[0.78,0.68]},
+        {"cue":"crypt-drip-stone","at":6.95,"seconds":0.56,"gain":0.94,"path":[[0,0.72,2.7]],"fades":[0.002,0.03]},
+        {"cue":"crypt-lantern","at":7.07,"seconds":6.33,"gain":0.48,"path":[[0,-0.6,4],[3,-0.54,2.2],[6.33,-0.58,3]],"fades":[0.62,0.7]},
+        {"cue":"spider-skitter","at":7.55,"seconds":0.74,"gain":0.44,"path":[[0,-0.51,1.5],[0.74,-0.93,2.6]]},
+        {"cue":"crypt-drip-pool","at":8.19,"seconds":0.77,"gain":0.78,"path":[[0,0.81,2.6]],"fades":[0.002,0.032]},
+        {"cue":"mausoleum-bell-below","at":8.57,"seconds":4.83,"gain":0.91,"path":[[0,-0.25,8.5]],"fades":[0.03,0.45],"muffle":0.23},
+        {"cue":"crypt-drip-stone","at":11.45,"seconds":0.56,"gain":0.54,"path":[[0,0.61,3.1]],"fades":[0.002,0.03]}
+      ]
+    },
+    {
+      "id": "close-skirmish",
+      "title": "Courtyard skirmish",
+      "description": "Boots and armor close in, a shield catches an arrow, and a cleric sends a healing pulse across the courtyard.",
+      "seconds": 9,
+      "tracks": [
+        {"cue":"wind-grove","at":0,"seconds":9,"gain":0.2,"path":[[0,0,5]],"fades":[0.15,0.49]},
+        {"cue":"battle-distant-melee","at":0,"seconds":9,"gain":0.49,"path":[[0,0.27,15]],"fades":[0.2,0.53],"muffle":0.25},
+        {"cue":"step-courtyard","at":0.31,"seconds":0.35,"gain":0.69,"path":[[0,-0.16,1.2]],"fades":[0.002,0.022]},
+        {"cue":"step-courtyard","at":0.79,"seconds":0.35,"gain":0.59,"path":[[0,0.14,1.27]],"fades":[0.002,0.022]},
+        {"cue":"gear-plate","at":0.82,"seconds":0.53,"gain":0.55,"path":[[0,-0.21,1.6]]},
+        {"cue":"arrow-nock","at":0.85,"seconds":0.22,"gain":0.66,"path":[[0,0.68,4.2]]},
+        {"cue":"bow-draw-limbs","at":0.99,"seconds":0.74,"gain":0.74,"path":[[0,0.73,4.1]]},
+        {"cue":"shield-raise","at":1.4,"seconds":0.43,"gain":0.77,"path":[[0,-0.71,2.3]]},
+        {"cue":"bowstring-tail","at":1.61,"seconds":0.56,"gain":0.83,"path":[[0,0.76,4.1]],"fades":[0.002,0.03]},
+        {"cue":"arrow-flight","at":1.65,"seconds":0.64,"gain":0.65,"path":[[0,0.75,4.1],[0.32,0.36,1.5],[0.64,-0.69,2.6]]},
+        {"cue":"arrow-ear-pass","at":1.88,"seconds":0.3,"gain":0.8,"path":[[0,0.67,2.1],[0.15,-0.1,0.9],[0.3,-0.74,2.4]]},
+        {"cue":"arrow-hit-shield","at":2.15,"seconds":0.48,"gain":0.92,"path":[[0,-0.72,2.4]],"fades":[0.001,0.024]},
+        {"cue":"step-courtyard","at":2.65,"seconds":0.35,"gain":0.66,"path":[[0,0.28,1.35]],"fades":[0.002,0.024]},
+        {"cue":"sword-windup","at":2.91,"seconds":0.31,"gain":0.77,"path":[[0,0.6,1.9]]},
+        {"cue":"sword-backhand","at":3.13,"seconds":0.3,"gain":0.91,"path":[[0,0.6,1.9],[0.3,0.31,1.3]]},
+        {"cue":"sword-hit-mail","at":3.35,"seconds":0.55,"gain":0.91,"path":[[0,0.3,1.25]],"fades":[0.001,0.025]},
+        {"cue":"injury-heavy","at":3.38,"seconds":0.65,"gain":0.71,"path":[[0,0.18,1.35]]},
+        {"cue":"arcane-charge","at":4.16,"seconds":0.61,"gain":0.7,"path":[[0,0.76,4.7]]},
+        {"cue":"arcane-flight","at":4.56,"seconds":0.67,"gain":0.71,"path":[[0,0.75,4.7],[0.38,0.11,2.3],[0.67,-0.78,4.9]]},
+        {"cue":"arcane-hit-stone","at":5.2,"seconds":0.72,"gain":0.9,"path":[[0,-0.79,4.8]],"fades":[0.001,0.03]},
+        {"cue":"heal-start","at":5.92,"seconds":0.74,"gain":0.74,"path":[[0,-0.6,3.6]]},
+        {"cue":"heal-travel","at":6.35,"seconds":0.98,"gain":0.74,"path":[[0,-0.6,3.5],[0.72,0.23,1.45],[0.98,0.29,1.26]]},
+        {"cue":"heal-arrival","at":7.1,"seconds":1.24,"gain":0.94,"path":[[0,0.27,1.24]]},
+        {"cue":"breathing-recovery","at":7.26,"seconds":1.51,"gain":0.41,"path":[[0,0.18,1.37]]}
+      ]
+    }
+  ]
+}

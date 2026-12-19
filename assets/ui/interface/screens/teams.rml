@@ -1,0 +1,8 @@
+<h3>Adaptive combat teams</h3><label for="default-model-picker">Default bot model</label><select id="default-model-picker" data-action="model-select"></select>
+<div class="team-controls team-head"><span class="team-faction">Faction</span><span class="team-mode">Bot mode</span><span class="team-model">Bot model</span><span class="team-classes">Spawn classes</span></div>
+<div id="teams" class="actions"></div>
+<div id="team-roster" class="panel"><h2 id="team-heading"></h2><h3>Spawn classes</h3>
+<div class="actions"><button data-action="team-all">All classes (scenario default)</button><button data-action="team-none">No spawning classes</button><button id="team-pause" data-action="team-pause"></button></div>
+<div id="team-classes" class="actions"></div><button data-action="team-close">Done</button></div>
+<div id="session-options" class="panel"><h3>Session options</h3><div id="parameter-numbers"></div><div id="parameter-bools" class="actions"></div><button id="parameter-apply" data-action="parameter-apply">Apply edited option</button><p class="muted">Reinforcements: -1 means unlimited. Edit and apply numeric options individually. Options apply through the match owner.</p></div>
+<div class="actions"><button id="open-models" data-action="navigate" data-value="models">Default combat model</button><button data-action="navigate" data-value="deployment">Character and team</button></div>

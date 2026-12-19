@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "abilities": [
+    {
+      "id": "visual-proof:aurora",
+      "presentation_id": "visual-proof:aurora",
+      "definition": {
+        "name": "Aurora Solace",
+        "description": "Independent content ID with its own art.",
+        "cost": 3,
+        "cooldown": 1,
+        "range": 15,
+        "amount": 7
+      },
+      "target": {
+        "relation": "ally",
+        "self": true,
+        "healable": true,
+        "injured": true
+      },
+      "requires": [
+        "move"
+      ],
+      "operations": [
+        {
+          "op": "heal",
+          "select": "target",
+          "amount": 7,
+          "scale": "healing",
+          "link": true
+        }
+      ]
+    }
+  ]
+}

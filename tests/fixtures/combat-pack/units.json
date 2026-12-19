@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "units": [
+    {
+      "id": "combatprobe:healer",
+      "mount": "",
+      "name": "Pack Healer",
+      "extra_abilities": {
+        "right_bumper": "combatprobe:second_wind",
+        "left_bumper": "combatprobe:script_failure",
+        "both_bumpers": "combatprobe:capacity_test"
+      },
+      "armor": "light",
+      "attack": "core:mend",
+      "appearance": "core:cleric",
+      "health": 78,
+      "speed": 3.3,
+      "capabilities": [
+        "move",
+        "heal",
+        "jump"
+      ],
+      "formation_depth": -9,
+      "weight": 2,
+      "radius": 0.58,
+      "mana": 85,
+      "mana_regen": 0,
+      "rigged": true,
+      "pose_art": "core:cleric_pose",
+      "staff_cast": true,
+      "behavior": "",
+      "health_regen": 0
+    }
+  ]
+}

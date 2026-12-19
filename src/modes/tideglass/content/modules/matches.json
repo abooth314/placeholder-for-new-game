@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "definitions": [
+    {
+      "id": "tideglass:reach",
+      "name": "Tideglass Reach",
+      "capabilities": [
+        "control",
+        "respawn"
+      ],
+      "numbers": {
+        "wave_ticks": 750,
+        "preparation_ticks": 300,
+        "channel_drift": 0.42,
+        "orders_ticks": 30,
+        "goal_spread": 2.8,
+        "objective_leash": 19,
+        "objective_contact": 16
+      },
+      "labels": {
+        "score": "Resources",
+        "site_0": "Lighthouse",
+        "site_1": "Waterworks",
+        "site_2": "Mines"
+      },
+      "tables": {
+        "starting_roles": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5,
+          1,
+          2
+        ],
+        "opening_0": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "opening_1": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        "pickup_cooldowns": [
+          2250,
+          1950,
+          3000
+        ]
+      },
+      "preparation_ticks": 300,
+      "wave_ticks": 750,
+      "control": {
+        "teams": 2,
+        "sites": 3,
+        "cap": 1500,
+        "channel_ticks": 120,
+        "claim_ticks": 900,
+        "income_period_ticks": 30,
+        "limit_ticks": 27000,
+        "award_order": "capture_then_income",
+        "income_clock": "periodic",
+        "lock_due_capture": true,
+        "income": [
+          0,
+          2,
+          5,
+          30
+        ]
+      },
+      "pickups": [
+        {
+          "id": "swiftness",
+          "duration_ticks": 300,
+          "modifiers": [
+            {
+              "source": "tideglass:swiftness",
+              "value": "movement.max_speed",
+              "multiplier": 1.6
+            }
+          ]
+        },
+        {
+          "id": "renewal",
+          "duration_ticks": 240,
+          "period_ticks": 30,
+          "first_ticks": 30,
+          "interrupt_on_damage": true,
+          "restore_fraction": [
+            0.1,
+            0.1,
+            0
+          ]
+        },
+        {
+          "id": "fury",
+          "duration_ticks": 750,
+          "modifiers": [
+            {
+              "source": "tideglass:fury",
+              "value": "combat.damage_multiplier",
+              "multiplier": 1.25
+            },
+            {
+              "source": "tideglass:fury",
+              "value": "combat.damage_taken_multiplier",
+              "multiplier": 1.1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

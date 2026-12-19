@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "effects": [
+    {
+      "id": "visual-proof:cast",
+      "operations": [
+        {
+          "op": "ring",
+          "radius": ".4+.3*t",
+          "y": 0.3,
+          "sides": 12,
+          "color": [
+            1,
+            0.15,
+            0.55
+          ],
+          "width": 1.2
+        },
+        {
+          "op": "cross",
+          "y": 1.2,
+          "size": 0.35,
+          "color": [
+            1,
+            0.6,
+            0.8
+          ],
+          "width": 1.1,
+          "facing": true
+        }
+      ]
+    },
+    {
+      "id": "visual-proof:impact",
+      "operations": [
+        {
+          "op": "particle",
+          "repeat": 8,
+          "a": [
+            ".65*cos(i*pi/4+age*3)",
+            ".6+i*.12",
+            ".65*sin(i*pi/4+age*3)"
+          ],
+          "size": 0.22,
+          "color": [
+            0.15,
+            1,
+            0.85
+          ]
+        },
+        {
+          "op": "ring",
+          "radius": 0.7,
+          "y": 1.2,
+          "color": [
+            0.2,
+            1,
+            0.9
+          ],
+          "width": 0.8
+        }
+      ]
+    }
+  ],
+  "gestures": [
+    {
+      "id": "visual-proof:gesture",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.2,
+            0.12,
+            -0.1
+          ],
+          "rotation": [
+            -0.2,
+            0.1,
+            0
+          ]
+        },
+        "torso": [
+          0.12,
+          -0.04,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.18,
+            0.5,
+            0.3
+          ],
+          "rotation": [
+            -0.2,
+            0.1,
+            0
+          ]
+        },
+        "torso": [
+          0.12,
+          -0.04,
+          0
+        ]
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "id": "visual-proof:weaver",
+      "icon": "core:cleric"
+    },
+    {
+      "id": "visual-proof:aurora",
+      "cast": "visual-proof:cast",
+      "impact": "visual-proof:impact",
+      "gesture": "visual-proof:gesture",
+      "icon": "visual-proof:icon",
+      "rune": "visual-proof:glyph",
+      "projection": "visual-proof:projection"
+    }
+  ],
+  "runes": [
+    {
+      "id": "visual-proof:glyph",
+      "blast_radius": 4,
+      "trigger_radius": 3,
+      "operations": [
+        {
+          "op": "ring",
+          "radius": "blast",
+          "sides": 32,
+          "rim": true
+        },
+        {
+          "op": "stroke",
+          "repeat": 5,
+          "a": [
+            "blast*.7*cos(i*2*pi/5)",
+            0,
+            "blast*.7*sin(i*2*pi/5)"
+          ],
+          "b": [
+            "blast*.7*cos((i+2)*2*pi/5)",
+            0,
+            "blast*.7*sin((i+2)*2*pi/5)"
+          ]
+        }
+      ]
+    }
+  ],
+  "projections": [
+    {
+      "id": "visual-proof:projection",
+      "anchor_height": 2.4,
+      "strokes": [
+        {
+          "points": [
+            [
+              0,
+              -9
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              -9,
+              0
+            ]
+          ],
+          "color": [
+            0.27450980392156865,
+            1.0,
+            0.8235294117647058,
+            1.0
+          ],
+          "width": 2,
+          "closed": true
+        }
+      ]
+    }
+  ]
+}

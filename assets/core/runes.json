@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "visuals": [
+    {
+      "id": "core:rune_stroke",
+      "parts": [
+        {"primitive": "box", "center": [0, 0, 0], "size": [0.043, 0.012, 1.013], "color": [0.92, 0.92, 1], "tint": 0.88},
+        {"primitive": "box", "center": [0, -0.002, 0], "size": [0.13, 0.009, 1.027], "color": [0.43, 0.27, 0.88], "tint": 0.42, "opacity": 0.42}
+      ]
+    }
+  ],
+  "sounds": [
+    {"id": "core:rune_cast", "duration": 0.43, "frequency": 340, "end_frequency": 790, "noise": 0.21, "tone": 0.76, "gain": 0.32, "priority": 3, "brightness": 0.22, "damping": 8},
+    {"id": "core:rune_burst", "duration": 0.54, "frequency": 245, "end_frequency": 56, "noise": 0.63, "tone": 0.71, "gain": 0.67, "priority": 6, "brightness": -0.21, "damping": 7}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "title": "Cinderlock field signals",
+      "cues": [
+        {"n": 1, "id": "cinderlock:signal-gate", "title": "Signal gate", "seconds": 7.9, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.83, "gain": 0.65},
+           {"patch": "long-horn", "at": 0.08, "speed": 0.79, "gain": 1},
+           {"patch": "long-horn", "at": 1.76, "speed": 0.97, "gain": 0.89},
+           {"patch": "long-horn", "at": 3.06, "speed": 0.78, "gain": 0.62},
+           {"patch": "long-horn", "at": 4.27, "speed": 0.78, "gain": 0.12}
+         ]},
+        {"n": 2, "id": "cinderlock:signal-gate-low", "title": "Signal gate low", "seconds": 7.9, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.83, "gain": 0.65},
+           {"patch": "long-horn", "at": 0.08, "speed": 0.6241, "gain": 1},
+           {"patch": "long-horn", "at": 1.76, "speed": 0.7663, "gain": 0.89},
+           {"patch": "long-horn", "at": 3.06, "speed": 0.6162, "gain": 0.62},
+           {"patch": "long-horn", "at": 4.27, "speed": 0.6162, "gain": 0.12}
+         ]},
+        {"n": 3, "id": "cinderlock:signal-dial", "title": "Signal dial", "seconds": 1.54, "peak": 0.62, "placement": "point", "loop": false,
+         "layers": [
+           {"patch": "hardware", "at": 0, "speed": 1, "gain": 1},
+           {"patch": "hardware", "at": 0.12, "speed": 1.61, "gain": 0.51},
+           {"patch": "field-call", "at": 0.2, "speed": 1.34, "gain": 0.38}
+         ]},
+        {"n": 4, "id": "cinderlock:signal-warning", "title": "Signal warning", "seconds": 4.99, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.8, "gain": 0.75},
+           {"patch": "signal-flare", "at": 0.04, "speed": 1, "gain": 0.54},
+           {"patch": "field-call", "at": 0.56, "speed": 1, "gain": 0.83},
+           {"patch": "signal-flare", "at": 1.14, "speed": 1, "gain": 0.62},
+           {"patch": "long-horn", "at": 1.66, "speed": 0.83, "gain": 0.72}
+         ]},
+        {"n": 5, "id": "cinderlock:signal-warning-low", "title": "Signal warning low", "seconds": 4.99, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.8, "gain": 0.75},
+           {"patch": "signal-flare", "at": 0.04, "speed": 0.79, "gain": 0.54},
+           {"patch": "field-call", "at": 0.56, "speed": 0.79, "gain": 0.83},
+           {"patch": "signal-flare", "at": 1.14, "speed": 0.79, "gain": 0.62},
+           {"patch": "long-horn", "at": 1.66, "speed": 0.6557, "gain": 0.72}
+         ]},
+        {"n": 6, "id": "cinderlock:signal-victory", "title": "Signal victory", "seconds": 9.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0, "speed": 1, "gain": 0.82},
+           {"patch": "field-call", "at": 0.48, "speed": 1.33, "gain": 0.82},
+           {"patch": "field-call", "at": 1.1, "speed": 1.19, "gain": 0.82},
+           {"patch": "long-horn", "at": 2.04, "speed": 1.5, "gain": 0.94},
+           {"patch": "long-horn", "at": 3.65, "speed": 1.33, "gain": 0.94},
+           {"patch": "drum", "at": 0, "speed": 0.8, "gain": 0.49},
+           {"patch": "drum", "at": 0.83, "speed": 0.88, "gain": 0.49},
+           {"patch": "drum", "at": 1.69, "speed": 0.96, "gain": 0.49},
+           {"patch": "drum", "at": 2.76, "speed": 0.8, "gain": 0.49},
+           {"patch": "drum", "at": 3.86, "speed": 0.88, "gain": 0.49},
+           {"patch": "long-horn", "at": 4.76, "speed": 0.9975, "gain": 0.42},
+           {"patch": "long-horn", "at": 6.06, "speed": 1.33, "gain": 0.12}
+         ]},
+        {"n": 7, "id": "cinderlock:signal-victory-low", "title": "Signal victory low", "seconds": 9.65, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0, "speed": 0.84, "gain": 0.82},
+           {"patch": "field-call", "at": 0.28, "speed": 0.95, "gain": 0.82},
+           {"patch": "field-call", "at": 0.88, "speed": 0.75, "gain": 0.82},
+           {"patch": "long-horn", "at": 1.76, "speed": 1.12, "gain": 0.94},
+           {"patch": "long-horn", "at": 3.89, "speed": 0.84, "gain": 0.94},
+           {"patch": "drum", "at": 0, "speed": 0.8, "gain": 0.77},
+           {"patch": "drum", "at": 0.83, "speed": 0.88, "gain": 0.77},
+           {"patch": "drum", "at": 1.69, "speed": 0.96, "gain": 0.77},
+           {"patch": "drum", "at": 2.76, "speed": 0.8, "gain": 0.77},
+           {"patch": "drum", "at": 3.86, "speed": 0.88, "gain": 0.77},
+           {"patch": "long-horn", "at": 4.76, "speed": 0.63, "gain": 0.42},
+           {"patch": "long-horn", "at": 6.06, "speed": 0.84, "gain": 0.12}
+         ]}
+      ]
+    }
+  ]
+}

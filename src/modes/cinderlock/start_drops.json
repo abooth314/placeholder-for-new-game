@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "source": "Retail 12.1.5.70961 spawn01/spawn02 upward-floor ray survey",
+  "coordinates": "WoW source X north, Y west, Z up; source units nominally yards",
+  "qualification": "The entrance and exit values sample the lower passages. The source rays retain both the upper gate shelf and the lower corridor; individual lip positions are interpolated between samples and live-server collision is unverified.",
+  "routes": [
+    {"team": 0, "gate": 0, "entrance": [850.0, 165.0, 319.60], "exit": [842.0, 183.0, 320.60]},
+    {"team": 0, "gate": 1, "entrance": [826.0, 146.8, 319.65], "exit": [805.0, 155.0, 320.77]},
+    {"team": 1, "gate": 0, "entrance": [639.0, 204.2, 319.53], "exit": [657.0, 190.0, 320.28]},
+    {"team": 1, "gate": 1, "entrance": [660.0, 227.6, 319.72], "exit": [677.0, 227.0, 320.14]}
+  ]
+}

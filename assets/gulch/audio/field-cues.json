@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "title": "Gulch field signals",
+      "cues": [
+        {"n": 1, "id": "gulch:signal-gate", "title": "Signal gate", "seconds": 7.9, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.83, "gain": 0.65},
+           {"patch": "long-horn", "at": 0.08, "speed": 0.79, "gain": 1},
+           {"patch": "long-horn", "at": 1.76, "speed": 0.97, "gain": 0.89},
+           {"patch": "long-horn", "at": 3.06, "speed": 0.78, "gain": 0.62},
+           {"patch": "long-horn", "at": 4.27, "speed": 0.78, "gain": 0.12}
+         ]},
+        {"n": 2, "id": "gulch:signal-lift", "title": "Signal lift", "seconds": 2.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "brush", "at": 0, "speed": 0.94, "gain": 0.26},
+           {"patch": "signal-flare", "at": 0.05, "speed": 1, "gain": 1},
+           {"patch": "signal-flare", "at": 0.42, "speed": 1.19, "gain": 0.85},
+           {"patch": "field-call", "at": 0.71, "speed": 1.65, "gain": 0.24},
+           {"patch": "signal-flare", "at": 1.04, "speed": 1.17, "gain": 0.13}
+         ]},
+        {"n": 3, "id": "gulch:signal-lift-low", "title": "Signal lift low", "seconds": 2.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "brush", "at": 0, "speed": 0.94, "gain": 0.26},
+           {"patch": "signal-flare", "at": 0.05, "speed": 0.79, "gain": 1},
+           {"patch": "signal-flare", "at": 0.42, "speed": 0.7426, "gain": 0.85},
+           {"patch": "field-call", "at": 0.71, "speed": 1.3035, "gain": 0.24},
+           {"patch": "signal-flare", "at": 1.04, "speed": 0.9243, "gain": 0.13}
+         ]},
+        {"n": 4, "id": "gulch:signal-return", "title": "Signal return", "seconds": 3.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "brush", "at": 0, "speed": 0.82, "gain": 0.13},
+           {"patch": "low-resonance", "at": 0.03, "speed": 0.85, "gain": 1},
+           {"patch": "drum", "at": 0.3, "speed": 0.78, "gain": 0.52}
+         ]},
+        {"n": 5, "id": "gulch:signal-drop", "title": "Signal drop", "seconds": 1.54, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "hardware", "at": 0, "speed": 0.72, "gain": 1},
+           {"patch": "drum", "at": 0.15, "speed": 1.2, "gain": 0.44}
+         ]},
+        {"n": 6, "id": "gulch:signal-capture", "title": "Signal capture", "seconds": 3.58, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 1.06, "gain": 0.69},
+           {"patch": "drum", "at": 0.31, "speed": 1.145, "gain": 0.86},
+           {"patch": "drum", "at": 0.82, "speed": 1.23, "gain": 1},
+           {"patch": "low-resonance", "at": 0.82, "speed": 1.06, "gain": 0.77},
+           {"patch": "field-call", "at": 0.31, "speed": 1.32, "gain": 0.3}
+         ]},
+        {"n": 7, "id": "gulch:signal-capture-low", "title": "Signal capture low", "seconds": 2.95, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.78, "gain": 0.69},
+           {"patch": "drum", "at": 0.31, "speed": 0.865, "gain": 0.86},
+           {"patch": "drum", "at": 0.82, "speed": 0.95, "gain": 1},
+           {"patch": "low-resonance", "at": 0.82, "speed": 0.93, "gain": 0.77},
+           {"patch": "field-call", "at": 0.31, "speed": 1.0428, "gain": 0.13}
+         ]},
+        {"n": 8, "id": "gulch:signal-ready", "title": "Signal ready", "seconds": 1.62, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "hardware", "at": 0, "speed": 1, "gain": 0.54},
+           {"patch": "field-call", "at": 0.13, "speed": 1.25, "gain": 1},
+           {"patch": "field-call", "at": 0.56, "speed": 1.5, "gain": 0.74}
+         ]},
+        {"n": 9, "id": "gulch:signal-victory", "title": "Signal victory", "seconds": 9.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0, "speed": 1, "gain": 0.82},
+           {"patch": "field-call", "at": 0.48, "speed": 1.33, "gain": 0.82},
+           {"patch": "field-call", "at": 1.1, "speed": 1.19, "gain": 0.82},
+           {"patch": "long-horn", "at": 2.04, "speed": 1.5, "gain": 0.94},
+           {"patch": "long-horn", "at": 3.65, "speed": 1.33, "gain": 0.94},
+           {"patch": "drum", "at": 0, "speed": 0.8, "gain": 0.49},
+           {"patch": "drum", "at": 0.83, "speed": 0.88, "gain": 0.49},
+           {"patch": "drum", "at": 1.69, "speed": 0.96, "gain": 0.49},
+           {"patch": "drum", "at": 2.76, "speed": 0.8, "gain": 0.49},
+           {"patch": "drum", "at": 3.86, "speed": 0.88, "gain": 0.49},
+           {"patch": "long-horn", "at": 4.76, "speed": 0.9975, "gain": 0.42},
+           {"patch": "long-horn", "at": 6.06, "speed": 1.33, "gain": 0.12}
+         ]},
+        {"n": 10, "id": "gulch:signal-victory-low", "title": "Signal victory low", "seconds": 9.65, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0, "speed": 0.84, "gain": 0.82},
+           {"patch": "field-call", "at": 0.28, "speed": 0.95, "gain": 0.82},
+           {"patch": "field-call", "at": 0.88, "speed": 0.75, "gain": 0.82},
+           {"patch": "long-horn", "at": 1.76, "speed": 1.12, "gain": 0.94},
+           {"patch": "long-horn", "at": 3.89, "speed": 0.84, "gain": 0.94},
+           {"patch": "drum", "at": 0, "speed": 0.8, "gain": 0.77},
+           {"patch": "drum", "at": 0.83, "speed": 0.88, "gain": 0.77},
+           {"patch": "drum", "at": 1.69, "speed": 0.96, "gain": 0.77},
+           {"patch": "drum", "at": 2.76, "speed": 0.8, "gain": 0.77},
+           {"patch": "drum", "at": 3.86, "speed": 0.88, "gain": 0.77},
+           {"patch": "long-horn", "at": 4.76, "speed": 0.63, "gain": 0.42},
+           {"patch": "long-horn", "at": 6.06, "speed": 0.84, "gain": 0.12}
+         ]},
+        {"n": 11, "id": "gulch:signal-draw", "title": "Signal draw", "seconds": 4.52, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0, "speed": 0.9, "gain": 0.65},
+           {"patch": "low-resonance", "at": 0.16, "speed": 0.79, "gain": 1},
+           {"patch": "long-horn", "at": 0.76, "speed": 0.73, "gain": 0.75},
+           {"patch": "drum", "at": 1.63, "speed": 0.73, "gain": 0.49}
+         ]},
+        {"n": 12, "id": "gulch:dry-grass", "title": "Dry grass", "seconds": 8.31, "peak": 0.29, "placement": "area", "loop": true,
+         "layers": [
+           {"patch": "dry-grass", "at": 0, "speed": 1, "gain": 1}
+         ]}
+      ]
+    }
+  ]
+}

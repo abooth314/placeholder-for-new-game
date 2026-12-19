@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "source": "src/modes/gulch/relief.inc",
+  "source_bytes": 22060,
+  "source_sha256": "18d8b8691f008be82030683ac6156a4a171b861abf502eb1c41af11df8d54c3b",
+  "attachment_bytes": 18763,
+  "attachment_sha256": "4052a7e28f8e63643dc214cca91ce706870e0781d39c0047719e4bf9662e7479",
+  "tables": [
+    {
+      "id": "gulch/relief/relief",
+      "element": "std::array<double,relief_width>",
+      "rows": 60,
+      "scalar": 6,
+      "payload_bytes": 18720,
+      "payload_sha256": "17347ea964906734b239a3383aad476eb7c7d96de888cf6ce724d9aec462b50b"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated numeric Retail relief fit; tools/gulch/author_terrain.py."
+    },
+    {
+      "line": 2,
+      "note": "Source build 12.1.5.70783; native routes and supports override local grades."
+    }
+  ]
+}

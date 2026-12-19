@@ -1,0 +1,6 @@
+{
+  "schema":1, "protocol":"asterhallow.interface/1", "name":"Signal desk replacement",
+  "entry":"desk", "shell":"layout.rml", "style":"paper.rcss", "presenter":"desk.lua",
+  "documents":{"desk":{"file":"desk.rml"},"telemetry":{"file":"telemetry.rml"}},
+  "templates":{"card":"card.rml"}, "shortcuts":{}
+}

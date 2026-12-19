@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "source": "src/modes/gulch/scenery_placements.inc",
+  "source_bytes": 22698,
+  "source_sha256": "1f39d54e7af45237424546c9ffe1f53b756348237bde742516f7b5f942db6f4b",
+  "attachment_bytes": 19045,
+  "attachment_sha256": "cc75164ec807dac4b1453e1bdf83fd77ca5a6bc830d5787c68a3d478ec9db725",
+  "tables": [
+    {
+      "id": "gulch/scenery_placements/records",
+      "element": "Record",
+      "rows": 211,
+      "scalar": 0,
+      "payload_bytes": 18993,
+      "payload_sha256": "b3eb56780ca0296a22dd99f2fc9df88470b1f6f7aeadf85173b409eed9f1d0be"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated numeric scenery origins; tools/gulch/author_scenery_layout.py."
+    },
+    {
+      "line": 2,
+      "note": "Retail 12.1.5.70783. Procedural M2 shape dimensions remain estimates."
+    }
+  ]
+}

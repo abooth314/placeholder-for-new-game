@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "bindings": [
+    {
+      "id": "cinderlock:notice:0",
+      "cue": "cinderlock:signal-gate",
+      "gain": 0.77,
+      "audience": "listener",
+      "range": 32,
+      "priority": 8,
+      "alternate": "cinderlock:signal-gate-low",
+      "phase": "battle"
+    },
+    {
+      "id": "cinderlock:notice:1",
+      "cue": "cinderlock:depart",
+      "gain": 0.77,
+      "audience": "automatic",
+      "range": 32,
+      "priority": 5
+    },
+    {
+      "id": "cinderlock:notice:2",
+      "cue": "cinderlock:signal-dial",
+      "gain": 0.77,
+      "audience": "automatic",
+      "range": 32,
+      "priority": 6
+    },
+    {
+      "id": "cinderlock:notice:3",
+      "cue": "cinderlock:depot-open",
+      "gain": 0.77,
+      "audience": "automatic",
+      "range": 32,
+      "priority": 5
+    },
+    {
+      "id": "cinderlock:notice:4",
+      "cue": "cinderlock:depot-close",
+      "gain": 0.77,
+      "audience": "automatic",
+      "range": 32,
+      "priority": 5
+    },
+    {
+      "id": "cinderlock:notice:5",
+      "cue": "cinderlock:points-open",
+      "gain": 0.77,
+      "audience": "automatic",
+      "range": 32,
+      "priority": 5
+    },
+    {
+      "id": "cinderlock:notice:6",
+      "cue": "cinderlock:points-close",
+      "gain": 0.77,
+      "audience": "automatic",
+      "range": 32,
+      "priority": 5
+    },
+    {
+      "id": "cinderlock:notice:7",
+      "cue": "cinderlock:points-cancel",
+      "gain": 0.77,
+      "audience": "automatic",
+      "range": 32,
+      "priority": 5
+    },
+    {
+      "id": "cinderlock:notice:8",
+      "cue": "cinderlock:supply",
+      "gain": 0.77,
+      "audience": "automatic",
+      "range": 32,
+      "priority": 5
+    },
+    {
+      "id": "cinderlock:notice:9",
+      "cue": "cinderlock:signal-warning",
+      "gain": 0.77,
+      "audience": "listener",
+      "range": 32,
+      "priority": 8,
+      "alternate": "cinderlock:signal-warning-low"
+    },
+    {
+      "id": "cinderlock:notice:10",
+      "cue": "cinderlock:signal-victory",
+      "gain": 0.77,
+      "audience": "listener",
+      "range": 32,
+      "priority": 9,
+      "alternate": "cinderlock:signal-victory-low",
+      "phase": "complete"
+    },
+    {
+      "id": "cinderlock:draw",
+      "cue": "cinderlock:draw",
+      "gain": 0.77,
+      "range": 32,
+      "priority": 5,
+      "audience": "listener",
+      "phase": "complete"
+    },
+    {
+      "id": "cinderlock:cavern",
+      "cue": "cinderlock:cavern",
+      "gain": 0.91,
+      "range": 135,
+      "priority": 3,
+      "ambience": true
+    },
+    {
+      "id": "cinderlock:sluice",
+      "cue": "cinderlock:sluice",
+      "gain": 0.99,
+      "range": 65,
+      "priority": 3,
+      "ambience": true
+    },
+    {
+      "id": "cinderlock:slag",
+      "cue": "cinderlock:slag",
+      "gain": 0.89,
+      "range": 90,
+      "priority": 3,
+      "ambience": true
+    },
+    {
+      "id": "cinderlock:points-idle",
+      "cue": "cinderlock:points-idle",
+      "gain": 0.32,
+      "range": 9,
+      "priority": 3,
+      "ambience": true
+    },
+    {
+      "id": "cinderlock:cart-idle",
+      "cue": "cinderlock:cart-idle",
+      "gain": 0.39,
+      "range": 13,
+      "priority": 3,
+      "ambience": true
+    },
+    {
+      "id": "cinderlock:cart-walk",
+      "cue": "cinderlock:cart-walk",
+      "gain": 0.78,
+      "range": 22,
+      "priority": 3,
+      "ambience": false
+    }
+  ]
+}

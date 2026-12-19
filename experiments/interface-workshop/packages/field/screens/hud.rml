@@ -1,0 +1,11 @@
+<div><button id="hud-pause" data-action="navigate" data-value="pause">Menu</button><button data-action="navigate" data-value="scoreboard">Scoreboard</button><button data-action="navigate" data-value="tactical">Tactical map</button><button data-action="navigate" data-value="chat">Team chat</button></div>
+<div class="columns"><div class="column">
+  <div class="panel"><h2 id="character-name"></h2><div id="character-role" class="muted"></div>
+    <div id="health-label" class="pool-label"></div><div class="meter"><div id="health-fill" class="fill"></div></div>
+    <div id="mana-label" class="pool-label"></div><div class="meter mana"><div id="mana-fill" class="fill"></div></div>
+    <div id="stamina-label" class="pool-label"></div><div class="meter stamina"><div id="stamina-fill" class="fill"></div></div>
+  </div><div id="abilities"></div><div class="panel"><div class="muted">Target</div><h2 id="target-name"></h2><button data-action="navigate" data-value="inspector">Inspect character</button></div>
+</div><div class="column">
+  <div class="panel"><h2 id="match-clock"></h2><div id="objectives"></div></div>
+  <div class="muted">Fixture observations · the preview does not run a battle.</div>
+</div></div>

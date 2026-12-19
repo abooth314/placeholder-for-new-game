@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "protocol": "asterhallow.interface/1",
+  "name": "Field interface",
+  "entry": "title",
+  "shell": "shell.rml",
+  "style": "theme.rcss",
+  "presenter": "presenter.lua",
+  "documents": {
+    "title": {"file":"screens/title.rml","title":"Battle sandbox","back":"title"},
+    "battlefields": {"file":"screens/battlefields.rml","title":"Battlefields","back":"title"},
+    "deployment": {"file":"screens/deployment.rml","title":"Character and team","back":"battlefields"},
+    "pause": {"file":"screens/pause.rml","title":"Paused","back":"hud"},
+    "settings": {"file":"screens/settings.rml","title":"Settings","back":"title"},
+    "graphics": {"file":"screens/settings-detail.rml","title":"Graphics","back":"settings","category":"graphics"},
+    "audio": {"file":"screens/settings-detail.rml","title":"Audio","back":"settings","category":"audio"},
+    "interface": {"file":"screens/settings-detail.rml","title":"Interface","back":"settings","category":"interface"},
+    "controls": {"file":"screens/controls.rml","title":"Controls","back":"settings","category":"controls"},
+    "hud": {"file":"screens/hud.rml","title":"Timberline Gulch","back":"pause"},
+    "scoreboard": {"file":"screens/scoreboard.rml","title":"Scoreboard","back":"hud"},
+    "teams": {"file":"screens/teams.rml","title":"Team settings","back":"pause"},
+    "models": {"file":"screens/models.rml","title":"Combat models","back":"teams"},
+    "training": {"file":"screens/training.rml","title":"Autonomous training","back":"title"},
+    "lobby": {"file":"screens/lobby.rml","title":"LAN Lobby","back":"title"},
+    "console": {"file":"screens/console.rml","title":"Developer console","back":"hud"},
+    "chat": {"file":"screens/chat.rml","title":"Team chat","back":"hud"},
+    "feedback": {"file":"screens/feedback.rml","title":"Send feedback","back":"title"},
+    "help": {"file":"screens/help.rml","title":"Field guide","back":"title"},
+    "inspector": {"file":"screens/inspector.rml","title":"Character inspector","back":"hud"},
+    "tactical": {"file":"screens/tactical.rml","title":"Tactical overview","back":"hud"},
+    "confirmation": {"file":"screens/confirmation.rml","title":"Return to title?","back":"pause"}
+  },
+  "templates": {
+    "session":"templates/session.rml", "actor":"templates/actor.rml",
+    "setting-number":"templates/setting-number.rml", "setting-choice":"templates/setting-choice.rml",
+    "binding":"templates/binding.rml", "score":"templates/score.rml", "team":"templates/team.rml",
+    "model":"templates/model.rml", "training":"templates/training.rml", "line":"templates/line.rml",
+    "stat":"templates/stat.rml", "ability":"templates/ability.rml", "objective":"templates/objective.rml"
+  },
+  "shortcuts": {"F10":"feedback", "F1":"help", "F4":"pause", "F3":"scoreboard", "Grave":"console"},
+  "global_shortcuts": ["F10"],
+  "copy": {"brand":"ASTERHALLOW GAMES", "preview":"ISOLATED INTERFACE PREVIEW", "back":"Back", "apply":"Apply changes", "discard":"Discard changes"}
+}

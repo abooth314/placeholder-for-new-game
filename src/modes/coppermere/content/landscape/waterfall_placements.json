@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/coppermere/waterfall_placements.inc",
+  "source_bytes": 2965,
+  "source_sha256": "f004d117987627f0bfdb6207522e18f4315c3c82ddef86923bc9ad4783b487fd",
+  "attachment_bytes": 2307,
+  "attachment_sha256": "f67a9c04c2f7cec8eff7f820fd7b87407b61f9066ab1e1d38861ecf26df02685",
+  "tables": [
+    {
+      "id": "coppermere/waterfall_placements/cascades",
+      "element": "Cascade",
+      "rows": 16,
+      "scalar": 0,
+      "payload_bytes": 2247,
+      "payload_sha256": "8a8486da180e96af0ac3dfa7fa8a40970f7b63cf93915f9a00c090e10e33afab"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Offline source-fitted native cascade placements. See reference-audit/waterfalls-receipt.json."
+    }
+  ]
+}

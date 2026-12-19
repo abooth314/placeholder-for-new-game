@@ -1,0 +1,23 @@
+target_sources(curved_domain PRIVATE
+  src/content/match_sessions.cpp src/content/matches_content.cpp
+  src/modes/match_rules.cpp src/modes/match_program.cpp src/modes/control_program.cpp src/modes/policy_bridge.cpp src/modes/match_pickups.cpp src/modes/pack_match.cpp)
+if(TARGET curved_presentation)
+  target_sources(curved_presentation PRIVATE src/ui/match_hud.cpp)
+endif()
+add_executable(curved_content_matches_tests src/modes/match_content_tests.cpp)
+target_link_libraries(curved_content_matches_tests PRIVATE curved_domain)
+if(TARGET curved_coppermere_domain AND TARGET curved_tideglass_domain)
+  target_link_libraries(curved_content_matches_tests PRIVATE curved_coppermere_domain curved_tideglass_domain)
+  target_compile_definitions(curved_content_matches_tests PRIVATE CURVED_TEST_RESOURCE_ADAPTERS=1)
+endif()
+add_test(NAME content_matches COMMAND curved_content_matches_tests "${CMAKE_SOURCE_DIR}")
+set_tests_properties(content_matches PROPERTIES TIMEOUT 90)
+if(TARGET curved_stormglass_domain AND TARGET curved_kilnwater_domain AND TARGET curved_cinderlock_domain AND TARGET curved_saltwake_domain)
+  add_executable(curved_match_family_tests src/modes/family_policy_tests.cpp)
+  target_link_libraries(curved_match_family_tests PRIVATE curved_gulch_domain curved_stormglass_domain
+    curved_kilnwater_domain curved_cinderlock_domain curved_valley_domain curved_saltwake_domain nlohmann_json::nlohmann_json)
+  foreach(family gulch stormglass kilnwater cinderlock valley saltwake)
+    add_test(NAME content_match_family_${family} COMMAND curved_match_family_tests "${CMAKE_SOURCE_DIR}" ${family})
+    set_tests_properties(content_match_family_${family} PROPERTIES TIMEOUT 150)
+  endforeach()
+endif()

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "combatprobe",
+  "dependencies": [
+    "core"
+  ],
+  "replace": false,
+  "files": [
+    "units.json"
+  ]
+}

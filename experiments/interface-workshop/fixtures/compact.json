@@ -1,0 +1,8 @@
+{"steps":[
+  {"event":{"type":"preview","document":"title"},"capture":"title"},
+  {"event":{"type":"preview","document":"battlefields"},"capture":"battlefields"},
+  {"event":{"type":"preview","document":"controls"},"capture":"controls"},
+  {"event":{"type":"preview","document":"hud"},"capture":"hud"},
+  {"event":{"type":"preview","document":"training"},"capture":"training"},
+  {"event":{"type":"preview","document":"feedback"},"capture":"feedback"}
+]}

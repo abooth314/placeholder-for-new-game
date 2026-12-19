@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "attachment_bytes": 11473,
+  "attachment_sha256": "33e9adfbf667a3bfbc3d384bdefa23fb3d09953ce2d0553bcf37a444b29c8a43",
+  "tables": [
+    {
+      "id": "saltwake/docks-relief/heights",
+      "element": "float",
+      "rows": 2856,
+      "scalar": 5,
+      "payload_bytes": 11424,
+      "payload_sha256": "6f9b26a1cd53e22fc238ba4f0505c7ec514dd538db5d5f2822487e23b4cbba3e"
+    }
+  ]
+}

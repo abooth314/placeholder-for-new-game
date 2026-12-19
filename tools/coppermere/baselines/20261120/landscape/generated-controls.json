@@ -1,0 +1,42 @@
+{
+  "attachment_bytes": 9118,
+  "native_generated": true,
+  "schema": 1,
+  "tables": [
+    {
+      "bytes": 338,
+      "id": "coppermere/authored/landform-cpp/yards",
+      "rows": 9
+    },
+    {
+      "bytes": 213,
+      "id": "coppermere/authored/landform-hpp/camp_halls",
+      "rows": 2
+    },
+    {
+      "bytes": 230,
+      "id": "coppermere/authored/landform-hpp/camps",
+      "rows": 2
+    },
+    {
+      "bytes": 332,
+      "id": "coppermere/authored/landform-hpp/crossings",
+      "rows": 4
+    },
+    {
+      "bytes": 196,
+      "id": "coppermere/authored/landform-hpp/farm_outbuildings",
+      "rows": 2
+    },
+    {
+      "bytes": 489,
+      "id": "coppermere/authored/landform-hpp/worksites",
+      "rows": 5
+    },
+    {
+      "bytes": 6950,
+      "id": "coppermere/authored/roads",
+      "rows": 157
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "factions": [
+    {
+      "id": "saltwake:alliance",
+      "name": "Alliance",
+      "short": "Alliance",
+      "color": [
+        0.18,
+        0.46,
+        0.94
+      ]
+    },
+    {
+      "id": "saltwake:horde",
+      "name": "Horde",
+      "short": "Horde",
+      "color": [
+        0.84,
+        0.16,
+        0.12
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "saltwake:strait",
+      "factions": [
+        "saltwake:alliance",
+        "saltwake:horde"
+      ],
+      "starting_per_faction": 0,
+      "relations": [
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    }
+  ]
+}

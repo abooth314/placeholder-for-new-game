@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "purpose": "Research anchors for fit analysis; not runtime placement declarations.",
+  "axes": "source X north, Y west, Z up",
+  "source_unit_to_native_m": 1.0,
+  "fermi": {
+    "radius_m": 1024.0,
+    "source_origin_x": -324.235,
+    "source_origin_y": -250.0,
+    "height_datum_z": 0
+  },
+  "sources": [
+    "D:/Battleground Research/Alterac Valley/data/sites.json",
+    "D:/Battleground Research/Alterac Valley/data/cave-layout-audit.json",
+    "D:/Battleground Research/Alterac Valley/docs/coordinates.md"
+  ],
+  "anchors": [
+    {
+      "id": "site.stormpike-aid-station",
+      "name": "Stormpike Aid Station",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1348",
+      "xyz": [
+        640.26098632813,
+        -18.66609954834,
+        51.6987991333
+      ]
+    },
+    {
+      "id": "site.stormpike-graveyard",
+      "name": "Stormpike Graveyard",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1208",
+      "xyz": [
+        666.92700195313,
+        -305.54400634766,
+        30.29089927673
+      ]
+    },
+    {
+      "id": "site.stonehearth-graveyard",
+      "name": "Stonehearth Graveyard",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1350",
+      "xyz": [
+        65.98249816895,
+        -415.57299804688,
+        49.32780075073
+      ]
+    },
+    {
+      "id": "site.snowfall-graveyard",
+      "name": "Snowfall Graveyard",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1209",
+      "xyz": [
+        -202.69500732422,
+        -112.56900024414,
+        78.49040222168
+      ]
+    },
+    {
+      "id": "site.iceblood-graveyard",
+      "name": "Iceblood Graveyard",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1349",
+      "xyz": [
+        -531.31597900391,
+        -405.58401489258,
+        30.74939918518
+      ]
+    },
+    {
+      "id": "site.frostwolf-graveyard",
+      "name": "Frostwolf Graveyard",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1210",
+      "xyz": [
+        -1083.3100585938,
+        -307.40200805664,
+        57.79199981689
+      ]
+    },
+    {
+      "id": "site.frostwolf-relief-hut",
+      "name": "Frostwolf Relief Hut",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1351",
+      "xyz": [
+        -1415.0500488281,
+        -305.98599243164,
+        93.22660064697
+      ]
+    },
+    {
+      "id": "site.dun-baldar-south-bunker",
+      "name": "Dun Baldar South Bunker",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1249",
+      "xyz": [
+        571.53497314453,
+        -80.54299926758,
+        37.91130065918
+      ]
+    },
+    {
+      "id": "site.dun-baldar-north-bunker",
+      "name": "Dun Baldar North Bunker",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1250",
+      "xyz": [
+        668.03997802734,
+        -128.17599487305,
+        49.64820098877
+      ]
+    },
+    {
+      "id": "site.icewing-bunker",
+      "name": "Icewing Bunker",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1251",
+      "xyz": [
+        217.42500305176,
+        -359.76400756836,
+        42.38230133057
+      ]
+    },
+    {
+      "id": "site.stonehearth-bunker",
+      "name": "Stonehearth Bunker",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1347",
+      "xyz": [
+        -160.16999816895,
+        -454.10699462891,
+        50.42359924316
+      ]
+    },
+    {
+      "id": "site.iceblood-tower",
+      "name": "Iceblood Tower",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1252",
+      "xyz": [
+        -562.17199707031,
+        -273.5539855957,
+        52.32849884033
+      ]
+    },
+    {
+      "id": "site.tower-point",
+      "name": "Tower Point",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1254",
+      "xyz": [
+        -760.66400146484,
+        -347.32598876953,
+        68.0353012085
+      ]
+    },
+    {
+      "id": "site.east-frostwolf-tower",
+      "name": "East Frostwolf Tower",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1255",
+      "xyz": [
+        -1312.6500244141,
+        -315.88598632813,
+        91.09870147705
+      ]
+    },
+    {
+      "id": "site.west-frostwolf-tower",
+      "name": "West Frostwolf Tower",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1527",
+      "xyz": [
+        -1288.9000244141,
+        -256.6130065918,
+        127.77899932861
+      ]
+    },
+    {
+      "id": "site.irondeep-mine",
+      "name": "Irondeep Mine",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1099",
+      "xyz": [
+        793.7509765625,
+        -330.1969909668,
+        63.02600097656
+      ]
+    },
+    {
+      "id": "site.coldtooth-mine",
+      "name": "Coldtooth Mine",
+      "role": "client AreaPOI map marker",
+      "edition": "Retail 12.1.5.70783 AreaPOI; map 30",
+      "reference_id": "AreaPOI.1102",
+      "xyz": [
+        -946.91198730469,
+        -195.45399475098,
+        76.95970153809
+      ]
+    },
+    {
+      "id": "npc.11948",
+      "name": "Vanndar Stormpike",
+      "role": "community reconstructed general spawn",
+      "edition": "Wrath reconstruction",
+      "reference_id": "position.trinitycore.BG_AV_StaticCreaturePos.60",
+      "xyz": [
+        722.43,
+        -10.9982,
+        50.7046
+      ]
+    },
+    {
+      "id": "npc.11946",
+      "name": "Drek'Thar",
+      "role": "community reconstructed general spawn",
+      "edition": "Wrath reconstruction",
+      "reference_id": "position.trinitycore.BG_AV_CreaturePos.320",
+      "xyz": [
+        -1370.9,
+        -219.793,
+        98.4258
+      ]
+    },
+    {
+      "id": "cave.alliance",
+      "name": "Alliance cave",
+      "role": "authored WMO pivot; not spawn or gate",
+      "edition": "TBC 2.5.6.69546 map 30",
+      "reference_id": "placement.2.5.6.69546.map30.wmo.574321",
+      "xyz": [
+        789.36491,
+        -496.83724,
+        97.74503
+      ]
+    },
+    {
+      "id": "cave.horde",
+      "name": "Horde cave",
+      "role": "authored WMO pivot; not spawn or gate",
+      "edition": "TBC 2.5.6.69546 map 30",
+      "reference_id": "placement.2.5.6.69546.map30.wmo.575085",
+      "xyz": [
+        -1383.94661,
+        -542.31185,
+        53.10131
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "attachment_bytes": 2925,
+  "native_generated": true,
+  "schema": 1,
+  "tables": [
+    {
+      "bytes": 302,
+      "id": "stormglass/authored/landform-hpp/annex_plans",
+      "rows": 3
+    },
+    {
+      "bytes": 260,
+      "id": "stormglass/authored/landform-hpp/caches",
+      "rows": 4
+    },
+    {
+      "bytes": 854,
+      "id": "stormglass/authored/landform-hpp/landmarks",
+      "rows": 4
+    },
+    {
+      "bytes": 118,
+      "id": "stormglass/authored/landform-hpp/launch_landings",
+      "rows": 2
+    },
+    {
+      "bytes": 120,
+      "id": "stormglass/authored/landform-hpp/launches",
+      "rows": 2
+    },
+    {
+      "bytes": 192,
+      "id": "stormglass/authored/landform-hpp/neck_north",
+      "rows": 4
+    },
+    {
+      "bytes": 193,
+      "id": "stormglass/authored/landform-hpp/neck_south",
+      "rows": 4
+    },
+    {
+      "bytes": 305,
+      "id": "stormglass/authored/landform-hpp/spans",
+      "rows": 2
+    },
+    {
+      "bytes": 93,
+      "id": "stormglass/authored/painted-widths",
+      "rows": 23
+    }
+  ]
+}

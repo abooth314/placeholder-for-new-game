@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "modules": [
+    {"id": "tideglass:objectives", "source": "bots/objectives.lua"}
+  ],
+  "policies": [
+    {
+      "id": "tideglass:scripted",
+      "label": "Tideglass tactics",
+      "source": "bots/tactical.lua",
+      "parameters": {
+        "retreat_health": 0.28,
+        "resume_health": 0.65,
+        "retreat_strength_ratio": 0.58,
+        "finish_bonus": 0.8,
+        "target_memory_bonus": 0.2,
+        "preferred_range_fraction": 0.72,
+        "patient_threshold": 0.96,
+        "mount_distance": 24,
+        "mount_health": 0.5,
+        "secondary_range": 10,
+        "patrol_radius": 12
+      }
+    }
+  ],
+  "bindings": {
+    "factions": {
+      "tideglass:keelward": "tideglass:scripted",
+      "tideglass:kilnward": "tideglass:scripted"
+    }
+  }
+}

@@ -1,0 +1,649 @@
+{
+  "schema": 1,
+  "protocol": "asterhallow.interface/1",
+  "name": "Original field interface",
+  "entry": "title",
+  "shell": "shell.rml",
+  "style": "theme.rcss",
+  "presenter": "presenter.lua",
+  "documents": {
+    "title": {
+      "file": "screens/title.rml",
+      "title": "Curved-world prototype",
+      "back": "title"
+    },
+    "battlefields": {
+      "file": "screens/battlefields.rml",
+      "title": "Battlefields",
+      "back": "title"
+    },
+    "deployment": {
+      "file": "screens/deployment.rml",
+      "title": "Character and team",
+      "back": "battlefields"
+    },
+    "pause": {
+      "file": "screens/pause.rml",
+      "title": "Paused",
+      "back": "hud"
+    },
+    "settings": {
+      "file": "screens/settings.rml",
+      "title": "Settings",
+      "back": "title"
+    },
+    "graphics": {
+      "file": "screens/settings-detail.rml",
+      "title": "Graphics",
+      "back": "settings",
+      "category": "graphics"
+    },
+    "audio": {
+      "file": "screens/settings-detail.rml",
+      "title": "Audio",
+      "back": "settings",
+      "category": "audio"
+    },
+    "interface": {
+      "file": "screens/settings-detail.rml",
+      "title": "Interface",
+      "back": "settings",
+      "category": "interface"
+    },
+    "controls": {
+      "file": "screens/controls.rml",
+      "title": "Controls",
+      "back": "settings",
+      "category": "controls"
+    },
+    "hud": {
+      "file": "screens/hud.rml",
+      "title": "Timberline Gulch",
+      "back": "pause"
+    },
+    "scoreboard": {
+      "file": "screens/scoreboard.rml",
+      "title": "Scoreboard",
+      "back": "hud"
+    },
+    "teams": {
+      "file": "screens/teams.rml",
+      "title": "Team settings",
+      "back": "pause"
+    },
+    "models": {
+      "file": "screens/models.rml",
+      "title": "Combat models",
+      "back": "teams"
+    },
+    "training": {
+      "file": "screens/training.rml",
+      "title": "Autonomous training",
+      "back": "title"
+    },
+    "lobby": {
+      "file": "screens/lobby.rml",
+      "title": "LAN Lobby",
+      "back": "title"
+    },
+    "console": {
+      "file": "screens/console.rml",
+      "title": "Developer console",
+      "back": "hud"
+    },
+    "chat": {
+      "file": "screens/chat.rml",
+      "title": "Team chat",
+      "back": "hud"
+    },
+    "feedback": {
+      "file": "screens/feedback.rml",
+      "title": "Send feedback",
+      "back": "title"
+    },
+    "help": {
+      "file": "screens/help.rml",
+      "title": "Field guide",
+      "back": "title"
+    },
+    "inspector": {
+      "file": "screens/inspector.rml",
+      "title": "Character inspector",
+      "back": "hud"
+    },
+    "tactical": {
+      "file": "screens/tactical.rml",
+      "title": "Tactical overview",
+      "back": "hud"
+    },
+    "confirmation": {
+      "file": "screens/confirmation.rml",
+      "title": "Return to title?",
+      "back": "pause"
+    },
+    "gameplay": {
+      "file": "screens/settings-detail.rml",
+      "title": "Bot behavior",
+      "back": "settings",
+      "category": "gameplay"
+    },
+    "maps": {
+      "file": "screens/maps.rml",
+      "title": "Choose a battlefield",
+      "back": "battlefields"
+    },
+    "arena": {
+      "file": "screens/arena.rml",
+      "title": "Arena",
+      "back": "battlefields"
+    },
+    "loading": {
+      "file": "screens/loading.rml",
+      "title": "Entering battlefield",
+      "back": "title"
+    }
+  },
+  "templates": {
+    "session": "templates/session.rml",
+    "actor": "templates/actor.rml",
+    "setting-number": "templates/setting-number.rml",
+    "setting-choice": "templates/setting-choice.rml",
+    "binding": "templates/binding.rml",
+    "score": "templates/score.rml",
+    "team": "templates/team.rml",
+    "model": "templates/model.rml",
+    "training": "templates/training.rml",
+    "line": "templates/line.rml",
+    "stat": "templates/stat.rml",
+    "ability": "templates/ability.rml",
+    "objective": "templates/objective.rml",
+    "map": "templates/map.rml",
+    "arena-rule": "templates/arena-rule.rml",
+    "arena-mode": "templates/arena-mode.rml",
+    "deployment-role": "templates/deployment-role.rml",
+    "deployment-team": "templates/deployment-team.rml",
+    "deployment-site": "templates/deployment-site.rml",
+    "team-model": "templates/team-model.rml",
+    "team-class": "templates/team-class.rml",
+    "parameter-number": "templates/parameter-number.rml",
+    "parameter-bool": "templates/parameter-bool.rml",
+    "lobby-session": "templates/lobby-session.rml",
+    "pool": "templates/pool.rml",
+    "deployment-faction": "templates/deployment-faction.rml",
+    "select-option": "templates/select-option.rml"
+  },
+  "shortcuts": {},
+  "global_shortcuts": [],
+  "copy": {
+    "brand": "ASTERHALLOW GAMES",
+    "preview": "ISOLATED INTERFACE PREVIEW",
+    "back": "Back",
+    "apply": "Apply changes",
+    "discard": "Discard changes"
+  },
+  "entrypoints": {
+    "frontend": "title",
+    "session": "pause",
+    "console": "console",
+    "hud": "hud",
+    "loading": "loading",
+    "training": "training"
+  },
+  "intents": {
+    "sessions": "battlefields",
+    "settings": "settings",
+    "graphics": "graphics",
+    "audio": "audio",
+    "interface": "interface",
+    "controls": "controls",
+    "lobby": "lobby",
+    "models": "models",
+    "help": "help",
+    "deployment": "deployment"
+  },
+  "labels": {
+    "display": "Display mode",
+    "preset": "Quality preset",
+    "resolution": "Scene resolution (%)",
+    "scenery": "Scenery detail",
+    "actors": "Actor detail",
+    "effects": "Effects detail",
+    "camera": "Character camera",
+    "frame_rate": "Frame rate",
+    "show_fps": "Show FPS",
+    "master": "Master volume",
+    "sound_effects": "Effects",
+    "ambience": "Ambience",
+    "music": "Music",
+    "mute": "Mute audio",
+    "ui_scale": "Interface size",
+    "resource_bars": "Overhead resource bars",
+    "nameplates": "Overhead names",
+    "mouse_aim": "Mouse look / aim sensitivity",
+    "controller_aim": "Controller look / aim sensitivity",
+    "combat_mode": "Combat policy mode",
+    "battle_speed": "Battle speed"
+  },
+  "arena_fields": [
+    {
+      "id": "fighters_per_team",
+      "label": "Fighters per team",
+      "min": 1,
+      "max": 64
+    },
+    {
+      "id": "round_seconds",
+      "label": "Round time (seconds; -1 unlimited)",
+      "min": -1,
+      "max": 3600
+    },
+    {
+      "id": "lives_per_fighter",
+      "label": "Lives per fighter (-1 unlimited)",
+      "min": -1,
+      "max": 99
+    },
+    {
+      "id": "round_limit",
+      "label": "Rounds (-1 unlimited)",
+      "min": -1,
+      "max": 99
+    },
+    {
+      "id": "respawn_seconds",
+      "label": "Respawn delay (seconds)",
+      "min": 0,
+      "max": 60
+    },
+    {
+      "id": "score_limit",
+      "label": "Score to win (-1 unlimited)",
+      "min": -1,
+      "max": 10000
+    },
+    {
+      "id": "kill_points",
+      "label": "Points per kill",
+      "min": -100,
+      "max": 100
+    },
+    {
+      "id": "death_points",
+      "label": "Points per death",
+      "min": -100,
+      "max": 100
+    },
+    {
+      "id": "control_points",
+      "label": "Points per held post",
+      "min": 0,
+      "max": 100
+    }
+  ],
+  "parameter_labels": {
+    "bonus-weekend": "Bonus weekend rewards",
+    "field-supplies": "Field supply variant"
+  },
+  "pool_labels": {
+    "health": "Health",
+    "stamina": "Stamina",
+    "resource": "Resource",
+    "breath": "Breath"
+  },
+  "choice_labels": {
+    "combat_mode": {
+      "Off": "Scripted",
+      "Learn": "Learn",
+      "Frozen": "Frozen"
+    }
+  },
+  "vectors": {
+    "backdrop": "backdrop.svg",
+    "ward": "ward.svg"
+  },
+  "widget_prelude": "widgets/gui.lua",
+  "immediate": {
+    "command-editor": "widgets/console.lua",
+    "team-messages": "widgets/chat.lua",
+    "training-dashboard": "widgets/training.lua",
+    "battle-score": "widgets/score.lua",
+    "pack-objectives": "widgets/objectives.lua",
+    "test-cell": "widgets/test-cell.lua",
+    "native-inspector": "widgets/native-inspector.lua",
+    "diplomacy": "widgets/diplomacy.lua",
+    "field-guide": "widgets/field-guide.lua",
+    "war-council": "widgets/council.lua",
+    "arena-results": "widgets/arena-results.lua",
+    "actor-view": "widgets/spectator.lua",
+    "sandbox-controls": "widgets/sandbox.lua",
+    "copper-field": "widgets/coppermere.lua",
+    "gulch-field": "widgets/gulch.lua",
+    "world-annotations": "widgets/world-labels.lua",
+    "saltwake-field": "widgets/saltwake.lua",
+    "tideglass-field": "widgets/tideglass.lua",
+    "cinderlock-field": "widgets/cinderlock.lua",
+    "kilnwater": "widgets/kilnwater.lua",
+    "stormglass-field": "widgets/stormglass.lua",
+    "valley-field": "widgets/valley.lua",
+    "neural-inspection": "widgets/combat-inspector.lua",
+    "frame-performance": "widgets/performance.lua",
+    "combat-captions": "widgets/aim-captions.lua"
+  },
+  "immediate_entrypoints": {
+    "console": "command-editor",
+    "chat": "team-messages",
+    "training": "training-dashboard",
+    "score": "battle-score",
+    "objectives": "pack-objectives",
+    "test-cell": "test-cell",
+    "native-inspector": "native-inspector",
+    "diplomacy": "diplomacy",
+    "field-guide": "field-guide",
+    "council": "war-council",
+    "arena-results": "arena-results",
+    "spectator": "actor-view",
+    "sandbox": "sandbox-controls",
+    "coppermere": "copper-field",
+    "gulch": "gulch-field",
+    "world-labels": "world-annotations",
+    "saltwake": "saltwake-field",
+    "tideglass": "tideglass-field",
+    "cinderlock": "cinderlock-field",
+    "kilnwater": "kilnwater",
+    "stormglass": "stormglass-field",
+    "valley": "valley-field",
+    "combat-inspector": "neural-inspection",
+    "performance": "frame-performance",
+    "aim-captions": "combat-captions"
+  },
+  "widget_theme": {
+    "colors": {
+      "text": [
+        0.94,
+        0.92,
+        0.84,
+        1
+      ],
+      "text_disabled": [
+        0.68,
+        0.74,
+        0.66,
+        1
+      ],
+      "window_bg": [
+        0.055,
+        0.105,
+        0.085,
+        0.97
+      ],
+      "popup_bg": [
+        0.055,
+        0.105,
+        0.085,
+        1
+      ],
+      "border": [
+        0.6,
+        0.54,
+        0.32,
+        0.6
+      ],
+      "child_bg": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "title_bg": [
+        0.08,
+        0.15,
+        0.1,
+        1
+      ],
+      "title_bg_active": [
+        0.18,
+        0.25,
+        0.15,
+        1
+      ],
+      "title_bg_collapsed": [
+        0.08,
+        0.15,
+        0.1,
+        1
+      ],
+      "button": [
+        0.16,
+        0.23,
+        0.16,
+        1
+      ],
+      "button_hovered": [
+        0.3,
+        0.36,
+        0.21,
+        1
+      ],
+      "button_active": [
+        0.46,
+        0.43,
+        0.25,
+        1
+      ],
+      "frame_bg": [
+        0.12,
+        0.19,
+        0.14,
+        1
+      ],
+      "frame_bg_hovered": [
+        0.22,
+        0.3,
+        0.19,
+        1
+      ],
+      "frame_bg_active": [
+        0.29,
+        0.36,
+        0.21,
+        1
+      ],
+      "header": [
+        0.22,
+        0.31,
+        0.2,
+        1
+      ],
+      "header_hovered": [
+        0.33,
+        0.38,
+        0.25,
+        1
+      ],
+      "header_active": [
+        0.38,
+        0.42,
+        0.25,
+        1
+      ],
+      "check_mark": [
+        0.88,
+        0.78,
+        0.48,
+        1
+      ],
+      "slider_grab": [
+        0.85,
+        0.74,
+        0.47,
+        1
+      ],
+      "tab": [
+        0.13,
+        0.21,
+        0.15,
+        1
+      ],
+      "tab_hovered": [
+        0.3,
+        0.36,
+        0.21,
+        1
+      ],
+      "tab_selected": [
+        0.25,
+        0.32,
+        0.19,
+        1
+      ],
+      "tab_selected_overline": [
+        0.8,
+        0.7,
+        0.43,
+        1
+      ],
+      "tab_dimmed": [
+        0.1,
+        0.16,
+        0.12,
+        1
+      ],
+      "tab_dimmed_selected": [
+        0.2,
+        0.27,
+        0.17,
+        1
+      ],
+      "tab_dimmed_selected_overline": [
+        0.6,
+        0.54,
+        0.32,
+        1
+      ],
+      "table_header_bg": [
+        0.15,
+        0.22,
+        0.16,
+        1
+      ],
+      "table_border_strong": [
+        0.44,
+        0.45,
+        0.29,
+        1
+      ],
+      "table_border_light": [
+        0.28,
+        0.34,
+        0.24,
+        1
+      ],
+      "table_row_bg": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "table_row_bg_alt": [
+        0.36,
+        0.43,
+        0.3,
+        0.08
+      ],
+      "separator": [
+        0.4,
+        0.44,
+        0.28,
+        0.7
+      ],
+      "separator_hovered": [
+        0.65,
+        0.62,
+        0.36,
+        1
+      ],
+      "separator_active": [
+        0.8,
+        0.7,
+        0.43,
+        1
+      ],
+      "scrollbar_bg": [
+        0.04,
+        0.085,
+        0.065,
+        1
+      ],
+      "scrollbar_grab": [
+        0.18,
+        0.27,
+        0.19,
+        1
+      ],
+      "scrollbar_grab_hovered": [
+        0.28,
+        0.37,
+        0.24,
+        1
+      ],
+      "scrollbar_grab_active": [
+        0.41,
+        0.44,
+        0.27,
+        1
+      ],
+      "nav_cursor": [
+        0.95,
+        0.81,
+        0.46,
+        1
+      ],
+      "plot_histogram": [
+        0.62,
+        0.74,
+        0.43,
+        1
+      ],
+      "text_selected_bg": [
+        0.56,
+        0.56,
+        0.31,
+        0.65
+      ],
+      "slider_grab_active": [
+        0.95,
+        0.81,
+        0.46,
+        1
+      ],
+      "resize_grip": [
+        0.44,
+        0.45,
+        0.28,
+        0.25
+      ],
+      "resize_grip_hovered": [
+        0.65,
+        0.62,
+        0.36,
+        0.65
+      ],
+      "resize_grip_active": [
+        0.8,
+        0.7,
+        0.43,
+        0.95
+      ]
+    }
+  },
+  "report": {
+    "document": "report/feedback.rml",
+    "styles": [
+      "report/palette.rcss",
+      "report/feedback-theme.rcss",
+      "report/feedback.rcss"
+    ],
+    "presenter": "report.lua",
+    "bindings": "report/bindings.json"
+  }
+}

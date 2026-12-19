@@ -1,0 +1,6207 @@
+[
+  {
+    "id": "placement.9853966",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 89.5
+  },
+  {
+    "id": "placement.9853967",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 89.5
+  },
+  {
+    "id": "placement.9853968",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 269.0
+  },
+  {
+    "id": "placement.9853969",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 269.0
+  },
+  {
+    "id": "placement.9853970",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 89.5
+  },
+  {
+    "id": "placement.9853971",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 89.5
+  },
+  {
+    "id": "placement.9853972",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 314.0
+  },
+  {
+    "id": "placement.9853973",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 314.0
+  },
+  {
+    "id": "placement.9853974",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 314.0
+  },
+  {
+    "id": "placement.9853975",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 45.0
+  },
+  {
+    "id": "placement.9853976",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 89.5
+  },
+  {
+    "id": "placement.9853977",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9853978",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 90.5
+  },
+  {
+    "id": "placement.9853979",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9854067",
+    "target_height": 4.547745074209296,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9854068",
+    "target_height": 3.975926425744319,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9854070",
+    "target_height": 4.080164238325324,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9854092",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 270.5
+  },
+  {
+    "id": "placement.9854093",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 270.0
+  },
+  {
+    "id": "placement.9854094",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.5
+  },
+  {
+    "id": "placement.9854095",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 359.0
+  },
+  {
+    "id": "placement.9854096",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 90.0
+  },
+  {
+    "id": "placement.9854097",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 1.5
+  },
+  {
+    "id": "placement.9854098",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 89.5
+  },
+  {
+    "id": "placement.9854099",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9854100",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9854101",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 91.0
+  },
+  {
+    "id": "placement.9854104",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 47.5
+  },
+  {
+    "id": "placement.9854105",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9854106",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 37.5
+  },
+  {
+    "id": "placement.9854107",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 322.5
+  },
+  {
+    "id": "placement.9854108",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 320.0
+  },
+  {
+    "id": "placement.9854109",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9854110",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 314.5
+  },
+  {
+    "id": "placement.9854111",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 44.0
+  },
+  {
+    "id": "placement.9854112",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9854113",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 89.5
+  },
+  {
+    "id": "placement.9854114",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 75.0
+  },
+  {
+    "id": "placement.9854115",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 305.0
+  },
+  {
+    "id": "placement.9854120",
+    "target_height": 32.90202148003943,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854121",
+    "target_height": 34.04976340883193,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854122",
+    "target_height": 33.51415207578309,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854125",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854126",
+    "target_height": 36.306995470341136,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854128",
+    "target_height": 36.306995470341136,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854130",
+    "target_height": 37.79906624598868,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854137",
+    "target_height": 41.051009546172374,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854138",
+    "target_height": 36.57480505450137,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854140",
+    "target_height": 47.669671122946184,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854143",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854149",
+    "target_height": 34.04976340883193,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9854798",
+    "target_height": 79.79783641423369,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9854799",
+    "target_height": 133.167448282496,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9855123",
+    "target_height": 108.92019837872064,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9855124",
+    "target_height": 83.00513660906878,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9855659",
+    "target_height": 37.0856028104866,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855661",
+    "target_height": 49.00085052847863,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855662",
+    "target_height": 44.02420164668002,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855663",
+    "target_height": 43.44997537959194,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855664",
+    "target_height": 40.2917137603098,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855665",
+    "target_height": 43.35426691833971,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855667",
+    "target_height": 42.58862862883223,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855668",
+    "target_height": 53.929645179651125,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855669",
+    "target_height": 45.22051331156735,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855670",
+    "target_height": 37.75553753882691,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855671",
+    "target_height": 35.697884023264926,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855672",
+    "target_height": 49.00085052847863,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855673",
+    "target_height": 38.186210914206754,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855674",
+    "target_height": 43.784940293719565,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855675",
+    "target_height": 45.31621687273452,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855676",
+    "target_height": 38.85614564254707,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855677",
+    "target_height": 49.00085052847863,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855678",
+    "target_height": 44.31131723026658,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855681",
+    "target_height": 41.153060511069505,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855682",
+    "target_height": 49.00085052847863,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855683",
+    "target_height": 57.13575612947432,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855684",
+    "target_height": 37.85124109999408,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855751",
+    "target_height": 38.85615438378376,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855752",
+    "target_height": 42.23853610157967,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9855753",
+    "target_height": 42.23853610157967,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856187",
+    "target_height": 51.203930580616,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856188",
+    "target_height": 35.80275089586163,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856192",
+    "target_height": 37.30286220929582,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856194",
+    "target_height": 46.00353138102219,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856196",
+    "target_height": 75.25577879888479,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856198",
+    "target_height": 40.403101473767315,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856199",
+    "target_height": 34.302634462034376,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856200",
+    "target_height": 43.00330363376075,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856201",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856350",
+    "target_height": 66.8855019338429,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856353",
+    "target_height": 67.51888574735577,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856356",
+    "target_height": 69.79907655621567,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856357",
+    "target_height": 65.61873430681719,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856358",
+    "target_height": 71.12918515893939,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856360",
+    "target_height": 66.06210167910281,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856361",
+    "target_height": 66.75882646831371,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856364",
+    "target_height": 66.18877714463203,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856368",
+    "target_height": 69.10235176700476,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856369",
+    "target_height": 70.5591358352577,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856445",
+    "target_height": 34.530765609629455,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856448",
+    "target_height": 35.385489718748005,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856452",
+    "target_height": 37.60776452533901,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856453",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856454",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856458",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856462",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856463",
+    "target_height": 32.82132176756859,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9856480",
+    "target_height": 120.08162670359017,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856481",
+    "target_height": 132.01281233007424,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856482",
+    "target_height": 139.96694046010865,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856483",
+    "target_height": 104.42996496881628,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856484",
+    "target_height": 135.4767070502043,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856485",
+    "target_height": 132.01281233007424,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856486",
+    "target_height": 133.808908321463,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856487",
+    "target_height": 142.91765926678397,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856488",
+    "target_height": 120.33820809174995,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856489",
+    "target_height": 129.44697217420614,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856490",
+    "target_height": 128.1640389591369,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856491",
+    "target_height": 120.59480261704493,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856492",
+    "target_height": 133.42402967065576,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856494",
+    "target_height": 122.39088547129849,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856495",
+    "target_height": 131.4996495537547,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856496",
+    "target_height": 143.43083518023874,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856497",
+    "target_height": 129.0620935233989,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856498",
+    "target_height": 132.65427236904122,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856499",
+    "target_height": 120.85138400520468,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856500",
+    "target_height": 130.21671633868544,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856501",
+    "target_height": 121.10796539336445,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856502",
+    "target_height": 137.52938442975284,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856503",
+    "target_height": 132.01281233007424,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856504",
+    "target_height": 123.80210281188002,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856505",
+    "target_height": 77.23198312123039,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856506",
+    "target_height": 139.32548042114163,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9856507",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 38.200623
+  },
+  {
+    "id": "placement.9856795",
+    "target_height": 22.12783378974983,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9856796",
+    "target_height": 10.854108640179723,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9856797",
+    "target_height": 10.854108640179723,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9857165",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 48.0
+  },
+  {
+    "id": "placement.9857198",
+    "target_height": 35.39872311862431,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857259",
+    "target_height": 64.78072815760972,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857355",
+    "target_height": 65.74540977234639,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857356",
+    "target_height": 66.18877714463203,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857358",
+    "target_height": 65.36537688989193,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857363",
+    "target_height": 70.11576846297208,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857368",
+    "target_height": 70.11576846297208,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857370",
+    "target_height": 67.64556769875182,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857374",
+    "target_height": 71.25586062446861,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857375",
+    "target_height": 66.37879358585924,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857377",
+    "target_height": 70.5591358352577,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857379",
+    "target_height": 66.18877714463203,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857380",
+    "target_height": 69.22902723253398,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857396",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 225.0
+  },
+  {
+    "id": "placement.9857397",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 89.5
+  },
+  {
+    "id": "placement.9857398",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.5
+  },
+  {
+    "id": "placement.9857399",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 36.5
+  },
+  {
+    "id": "placement.9857400",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 37.5
+  },
+  {
+    "id": "placement.9857401",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 207.0
+  },
+  {
+    "id": "placement.9857402",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 206.0
+  },
+  {
+    "id": "placement.9857572",
+    "target_height": 32.535296472950044,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857573",
+    "target_height": 41.66801113565093,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857575",
+    "target_height": 41.66801113565093,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857577",
+    "target_height": 34.11449529358113,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857581",
+    "target_height": 34.11449529358113,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857591",
+    "target_height": 32.725560874678195,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857597",
+    "target_height": 32.89680000522101,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857602",
+    "target_height": 49.6522917509079,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857603",
+    "target_height": 34.96025806548106,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857604",
+    "target_height": 34.96025806548106,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857605",
+    "target_height": 34.96025806548106,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857606",
+    "target_height": 34.96025806548106,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857607",
+    "target_height": 34.96025806548106,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857612",
+    "target_height": 37.72410323350359,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857614",
+    "target_height": 42.13656337498987,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857729",
+    "target_height": 33.63330813956953,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857731",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857732",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857737",
+    "target_height": 36.282947188807924,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857738",
+    "target_height": 35.000863213218224,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857741",
+    "target_height": 35.17180540933619,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857742",
+    "target_height": 42.992513721874786,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9857759",
+    "target_height": 67.51888574735577,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857760",
+    "target_height": 68.53230244332308,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857761",
+    "target_height": 69.98909299744288,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857764",
+    "target_height": 72.7126511785884,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857766",
+    "target_height": 74.86616003605225,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857769",
+    "target_height": 69.92575202174486,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857770",
+    "target_height": 67.39221028182656,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857809",
+    "target_height": 68.78565986024834,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857811",
+    "target_height": 64.9220095176063,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9857812",
+    "target_height": 69.98909299744288,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9858156",
+    "target_height": 34.11449529358113,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858158",
+    "target_height": 34.11449529358113,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858230",
+    "target_height": 52.7790791706512,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858233",
+    "target_height": 42.693358314403994,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858234",
+    "target_height": 57.565521928421624,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858236",
+    "target_height": 32.864059504686196,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858301",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 87.5
+  },
+  {
+    "id": "placement.9858302",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 91.0
+  },
+  {
+    "id": "placement.9858303",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 90.5
+  },
+  {
+    "id": "placement.9858304",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 90.5
+  },
+  {
+    "id": "placement.9858305",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 90.5
+  },
+  {
+    "id": "placement.9858306",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 87.5
+  },
+  {
+    "id": "placement.9858307",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 87.5
+  },
+  {
+    "id": "placement.9858308",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 91.0
+  },
+  {
+    "id": "placement.9858309",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 222.0
+  },
+  {
+    "id": "placement.9858310",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 222.0
+  },
+  {
+    "id": "placement.9858311",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 217.0
+  },
+  {
+    "id": "placement.9858312",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 206.0
+  },
+  {
+    "id": "placement.9858313",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 267.5
+  },
+  {
+    "id": "placement.9858367",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 17.479797
+  },
+  {
+    "id": "placement.9858368",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 135.037079
+  },
+  {
+    "id": "placement.9858369",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 51.747192
+  },
+  {
+    "id": "placement.9858370",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 288.026367
+  },
+  {
+    "id": "placement.9858371",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 164.602173
+  },
+  {
+    "id": "placement.9858372",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 349.66156
+  },
+  {
+    "id": "placement.9858373",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 3.383911
+  },
+  {
+    "id": "placement.9858374",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 49.83551
+  },
+  {
+    "id": "placement.9858375",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 36.915192
+  },
+  {
+    "id": "placement.9858376",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 211.647095
+  },
+  {
+    "id": "placement.9858377",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 2.285217
+  },
+  {
+    "id": "placement.9858378",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 108.72403
+  },
+  {
+    "id": "placement.9858396",
+    "target_height": 14.682785443903413,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9858397",
+    "target_height": 14.682785443903413,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9858403",
+    "target_height": 16.75179710208418,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9858404",
+    "target_height": 19.523962473059278,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9858405",
+    "target_height": 19.523962473059278,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9858506",
+    "target_height": 35.13077842057634,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858508",
+    "target_height": 34.32693822915863,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858511",
+    "target_height": 34.713971830834396,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858558",
+    "target_height": 32.79849477551174,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9858645",
+    "target_height": 65.41107893369924,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9858848",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 182.0
+  },
+  {
+    "id": "placement.9858849",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.5
+  },
+  {
+    "id": "placement.9858850",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 359.5
+  },
+  {
+    "id": "placement.9858851",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9858854",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 226.0
+  },
+  {
+    "id": "placement.9858918",
+    "target_height": 67.07551837507013,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9858919",
+    "target_height": 65.1753604486647,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9858920",
+    "target_height": 64.9220095176063,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9858921",
+    "target_height": 71.12918515893939,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9858925",
+    "target_height": 66.8855019338429,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9859085",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 46.460083
+  },
+  {
+    "id": "placement.9859086",
+    "target_height": 34.10523951893443,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859089",
+    "target_height": 32.22231369598999,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859095",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 269.0
+  },
+  {
+    "id": "placement.9859141",
+    "target_height": 34.48885844474412,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859181",
+    "target_height": 42.052318514697255,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859219",
+    "target_height": 51.203930580616,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859220",
+    "target_height": 52.154004151360155,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859221",
+    "target_height": 51.203930580616,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859940",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859942",
+    "target_height": 48.29178744417535,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859944",
+    "target_height": 36.58209822010249,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859945",
+    "target_height": 32.4366952620388,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859989",
+    "target_height": 42.137789612756244,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859990",
+    "target_height": 37.35134685498582,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859994",
+    "target_height": 41.75316748340269,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859995",
+    "target_height": 37.26587575692684,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9859996",
+    "target_height": 37.90691555663357,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9860000",
+    "target_height": 42.23853610157967,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9860001",
+    "target_height": 42.23853610157967,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9860002",
+    "target_height": 42.23853610157967,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9860085",
+    "target_height": 11.456105258475505,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9860088",
+    "target_height": 11.456105258475505,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9860093",
+    "target_height": 5.846152743557468,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9860106",
+    "target_height": 65.93542621357362,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860233",
+    "target_height": 69.98909299744288,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860237",
+    "target_height": 65.74540977234639,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860248",
+    "target_height": 65.74540977234639,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860249",
+    "target_height": 66.75882646831371,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860251",
+    "target_height": 66.94884290954093,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860255",
+    "target_height": 66.94884290954093,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860256",
+    "target_height": 69.98909299744288,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860777",
+    "target_height": 67.32886930612854,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860781",
+    "target_height": 65.0486849831355,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860782",
+    "target_height": 69.10235176700476,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860785",
+    "target_height": 67.07551837507013,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860786",
+    "target_height": 67.20219384059934,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860788",
+    "target_height": 69.4190436737612,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860789",
+    "target_height": 70.68581778665377,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860790",
+    "target_height": 70.11576846297208,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860791",
+    "target_height": 67.51888574735577,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860792",
+    "target_height": 67.07551837507013,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860794",
+    "target_height": 70.43246036972852,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860796",
+    "target_height": 66.94884290954093,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860797",
+    "target_height": 65.1753604486647,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860798",
+    "target_height": 69.35570269806317,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860799",
+    "target_height": 73.47271045763047,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860801",
+    "target_height": 71.25586062446861,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860803",
+    "target_height": 68.08893507103744,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860805",
+    "target_height": 65.61873430681719,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860809",
+    "target_height": 67.64556769875182,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860812",
+    "target_height": 76.3229441043052,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860814",
+    "target_height": 68.34228600209586,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9860996",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9860999",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9861001",
+    "target_height": 35.385489718748005,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9861075",
+    "target_height": 2.5743473243433983,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861076",
+    "target_height": 2.5743473243433983,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861182",
+    "target_height": 9.147927211426408,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861611",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 321.0
+  },
+  {
+    "id": "placement.9861612",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 318.5
+  },
+  {
+    "id": "placement.9861613",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 323.0
+  },
+  {
+    "id": "placement.9861614",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 229.0
+  },
+  {
+    "id": "placement.9861759",
+    "target_height": 19.262134241558638,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861760",
+    "target_height": 18.2957440323115,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861831",
+    "target_height": 3.835950100119226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861832",
+    "target_height": 5.02723895108793,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861833",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861834",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861836",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861837",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861839",
+    "target_height": 4.377986603552473,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861841",
+    "target_height": 4.196315091900988,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861844",
+    "target_height": 3.022895344969356,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861845",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861847",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861848",
+    "target_height": 4.377986603552473,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861850",
+    "target_height": 4.336291417526081,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861852",
+    "target_height": 2.835267465305515,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861854",
+    "target_height": 4.4732897116299695,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861856",
+    "target_height": 2.811441688286141,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9861867",
+    "target_height": 2.593620671011063,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861868",
+    "target_height": 2.763898350824958,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861871",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 269.5
+  },
+  {
+    "id": "placement.9861872",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9861873",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 33.0
+  },
+  {
+    "id": "placement.9861880",
+    "target_height": 4.785834407806397,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861881",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 354.5
+  },
+  {
+    "id": "placement.9861882",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 1.0
+  },
+  {
+    "id": "placement.9861885",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 140.0
+  },
+  {
+    "id": "placement.9861886",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 88.0
+  },
+  {
+    "id": "placement.9861887",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 7.5
+  },
+  {
+    "id": "placement.9861888",
+    "target_height": 14.761457258269013,
+    "height": 6.8
+  },
+  {
+    "id": "placement.9861889",
+    "target_height": 9.281734713710092,
+    "height": 6.8
+  },
+  {
+    "id": "placement.9861890",
+    "target_height": 9.218390434980392,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861891",
+    "target_height": 9.218390434980392,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861892",
+    "target_height": 6.912778964266182,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861893",
+    "target_height": 6.912778964266182,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861894",
+    "target_height": 6.912778964266182,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861906",
+    "target_height": 2.4415007859468463,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9861910",
+    "target_height": 4.723764951783233,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9862041",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 104.5
+  },
+  {
+    "id": "placement.9862042",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 301.5
+  },
+  {
+    "id": "placement.9862043",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 136.924896
+  },
+  {
+    "id": "placement.9862238",
+    "target_height": 3.0377867224551673,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862239",
+    "target_height": 3.5411060713832287,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862240",
+    "target_height": 4.482224416133477,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862241",
+    "target_height": 2.8144200247772924,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862249",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862251",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862252",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862253",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862254",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862256",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862257",
+    "target_height": 4.377986603552473,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862258",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862260",
+    "target_height": 3.5411060713832287,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862261",
+    "target_height": 4.366073562557813,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862262",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862265",
+    "target_height": 3.290935565164774,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862266",
+    "target_height": 3.1330898305326635,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862359",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 212.987305
+  },
+  {
+    "id": "placement.9862360",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 341.338562
+  },
+  {
+    "id": "placement.9862483",
+    "target_height": 3.8997982248663905,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9862484",
+    "target_height": 3.8997982248663905,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9862485",
+    "target_height": 3.8997982248663905,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9862486",
+    "target_height": 3.8997982248663905,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9862487",
+    "target_height": 3.8997982248663905,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9862499",
+    "target_height": 2.9137381860520692,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9862500",
+    "target_height": 9.77785849571228,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9862522",
+    "target_height": 3.922318503693214,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862532",
+    "target_height": 3.9640136897196045,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862534",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862535",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862536",
+    "target_height": 3.9491226172037397,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862538",
+    "target_height": 4.482224416133477,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862539",
+    "target_height": 2.8144200247772924,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862540",
+    "target_height": 3.835950100119226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862541",
+    "target_height": 3.3981514092669842,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862543",
+    "target_height": 3.3981514092669842,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862545",
+    "target_height": 3.3981514092669842,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862546",
+    "target_height": 3.9491226172037397,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862547",
+    "target_height": 3.835950100119226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862548",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862629",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862631",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862634",
+    "target_height": 2.835267465305515,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862635",
+    "target_height": 4.208227827925703,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862636",
+    "target_height": 3.550040775886737,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862637",
+    "target_height": 3.070546899008104,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862638",
+    "target_height": 3.460694035821598,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862640",
+    "target_height": 4.407768748584203,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862641",
+    "target_height": 4.339269754017233,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862802",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862803",
+    "target_height": 4.482224416133477,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862804",
+    "target_height": 2.8144200247772924,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862805",
+    "target_height": 3.5411060713832287,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862807",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862808",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862809",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862811",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862812",
+    "target_height": 4.377986603552473,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862815",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862817",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862818",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862819",
+    "target_height": 65.30203591419391,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9862823",
+    "target_height": 68.65898439471913,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9862824",
+    "target_height": 67.51888574735577,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9862825",
+    "target_height": 70.81249325218297,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9862827",
+    "target_height": 2.8144200247772924,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862828",
+    "target_height": 3.9640136897196045,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862831",
+    "target_height": 3.636409179460725,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862833",
+    "target_height": 3.5768448893972624,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862834",
+    "target_height": 4.288639863487333,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862835",
+    "target_height": 3.8002115870751374,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862836",
+    "target_height": 4.431594525603578,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862837",
+    "target_height": 3.9491226172037397,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862838",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862839",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862842",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862844",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862846",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862847",
+    "target_height": 3.8002115870751374,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862848",
+    "target_height": 4.288639863487333,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862849",
+    "target_height": 4.431594525603578,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862850",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862851",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862853",
+    "target_height": 3.2015888250996345,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862854",
+    "target_height": 3.2343493066225175,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862855",
+    "target_height": 3.853819509126243,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862856",
+    "target_height": 3.588757625421977,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862858",
+    "target_height": 4.425638157591221,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862859",
+    "target_height": 3.3981514092669842,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862876",
+    "target_height": 4.482224416133477,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862877",
+    "target_height": 3.835950100119226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862878",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9862879",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863088",
+    "target_height": 65.61873430681719,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9863089",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 314.0
+  },
+  {
+    "id": "placement.9863090",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 313.5
+  },
+  {
+    "id": "placement.9863091",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 180.5
+  },
+  {
+    "id": "placement.9863092",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 180.0
+  },
+  {
+    "id": "placement.9863093",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 317.5
+  },
+  {
+    "id": "placement.9863094",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 315.5
+  },
+  {
+    "id": "placement.9863095",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 315.0
+  },
+  {
+    "id": "placement.9863096",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 315.0
+  },
+  {
+    "id": "placement.9863097",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 314.0
+  },
+  {
+    "id": "placement.9863116",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863117",
+    "target_height": 3.9491226172037397,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863118",
+    "target_height": 3.5411060713832287,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863119",
+    "target_height": 3.8002115870751374,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863120",
+    "target_height": 4.288639863487333,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863121",
+    "target_height": 4.431594525603578,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863123",
+    "target_height": 2.8144200247772924,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863125",
+    "target_height": 4.482224416133477,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863126",
+    "target_height": 3.222436265627857,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863128",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863129",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863130",
+    "target_height": 3.5411060713832287,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863641",
+    "target_height": 3.0496994584798816,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863642",
+    "target_height": 4.243966645939737,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863643",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863645",
+    "target_height": 4.562636451695108,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863646",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863649",
+    "target_height": 4.282683495474976,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863650",
+    "target_height": 3.4666507088039005,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863653",
+    "target_height": 3.0496994584798816,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863655",
+    "target_height": 3.9699700577319623,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863659",
+    "target_height": 2.915679500867146,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9863681",
+    "target_height": 7.014500312925476,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9863682",
+    "target_height": 6.850609870884023,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9863684",
+    "target_height": 6.850609870884023,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9863685",
+    "target_height": 6.640830427292189,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9864008",
+    "target_height": 4.196315091900988,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864009",
+    "target_height": 2.853136874312532,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864010",
+    "target_height": 3.085438276493915,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864014",
+    "target_height": 3.975926425744319,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864015",
+    "target_height": 3.0496994584798816,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864016",
+    "target_height": 4.243966645939737,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864017",
+    "target_height": 3.8002115870751374,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864019",
+    "target_height": 3.25519674715074,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864021",
+    "target_height": 3.0496994584798816,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864023",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864036",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 329.490021
+  },
+  {
+    "id": "placement.9864107",
+    "target_height": 37.05219582369126,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864108",
+    "target_height": 59.91600557018922,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864110",
+    "target_height": 33.120472798863155,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864113",
+    "target_height": 37.05219582369126,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864139",
+    "target_height": 58.16382836718699,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864207",
+    "target_height": 8.500430807098747,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9864208",
+    "target_height": 32.417879265074745,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864310",
+    "target_height": 34.11449529358113,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864426",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 201.56134
+  },
+  {
+    "id": "placement.9864427",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 134.597595
+  },
+  {
+    "id": "placement.9864428",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 18.193909
+  },
+  {
+    "id": "placement.9864429",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 96.814484
+  },
+  {
+    "id": "placement.9864430",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 51.879028
+  },
+  {
+    "id": "placement.9864431",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 357.69281
+  },
+  {
+    "id": "placement.9864432",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 166.195251
+  },
+  {
+    "id": "placement.9864433",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 243.991821
+  },
+  {
+    "id": "placement.9864434",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 11.865601
+  },
+  {
+    "id": "placement.9864435",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 119.80957
+  },
+  {
+    "id": "placement.9864436",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 97.583557
+  },
+  {
+    "id": "placement.9864437",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 319.151581
+  },
+  {
+    "id": "placement.9864438",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 212.35022
+  },
+  {
+    "id": "placement.9864439",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 258.043762
+  },
+  {
+    "id": "placement.9864440",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 315.43808
+  },
+  {
+    "id": "placement.9864441",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 34.333313
+  },
+  {
+    "id": "placement.9864442",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 283.829468
+  },
+  {
+    "id": "placement.9864443",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 161.481995
+  },
+  {
+    "id": "placement.9864444",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 241.585754
+  },
+  {
+    "id": "placement.9864445",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 164.382446
+  },
+  {
+    "id": "placement.9864446",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 309.362457
+  },
+  {
+    "id": "placement.9864447",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 15.480225
+  },
+  {
+    "id": "placement.9864448",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 44.100464
+  },
+  {
+    "id": "placement.9864449",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 315.471039
+  },
+  {
+    "id": "placement.9864450",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 341.278687
+  },
+  {
+    "id": "placement.9864451",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 316.635651
+  },
+  {
+    "id": "placement.9864452",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 286.499207
+  },
+  {
+    "id": "placement.9864453",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 249.155548
+  },
+  {
+    "id": "placement.9864454",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 279.096497
+  },
+  {
+    "id": "placement.9864521",
+    "target_height": 39.40267946545886,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864522",
+    "target_height": 33.41962820633395,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864523",
+    "target_height": 41.36854097787291,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864524",
+    "target_height": 36.453889384925894,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864525",
+    "target_height": 35.30001424451279,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864526",
+    "target_height": 43.76176235675812,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864533",
+    "target_height": 37.7359733605156,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864535",
+    "target_height": 42.7360960515216,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864545",
+    "target_height": 41.6249586482261,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864549",
+    "target_height": 58.16382836718699,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864550",
+    "target_height": 67.35208737719805,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864552",
+    "target_height": 37.05219582369126,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864598",
+    "target_height": 34.02937427549836,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864607",
+    "target_height": 46.17755872340917,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864779",
+    "target_height": 2.942483614377671,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864780",
+    "target_height": 3.3504998552282363,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864781",
+    "target_height": 4.509028224674057,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864783",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864784",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864786",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864787",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864788",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9864801",
+    "target_height": 36.625990851667645,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864802",
+    "target_height": 34.11449529358113,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9864804",
+    "target_height": 34.11449529358113,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9865173",
+    "target_height": 4.759380197525025,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865183",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 162.031311
+  },
+  {
+    "id": "placement.9865184",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 68.271118
+  },
+  {
+    "id": "placement.9865185",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 101.76947
+  },
+  {
+    "id": "placement.9865264",
+    "target_height": 3.6407382011413576,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865265",
+    "target_height": 3.8682843387126926,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865266",
+    "target_height": 2.758996918052435,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865267",
+    "target_height": 3.562519125332756,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865268",
+    "target_height": 3.6407382011413576,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865273",
+    "target_height": 3.6407382011413576,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865274",
+    "target_height": 3.6407382011413576,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865275",
+    "target_height": 3.6407382011413576,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865276",
+    "target_height": 8.139632973074914,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865277",
+    "target_height": 8.139632973074914,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865282",
+    "target_height": 4.587765729578678,
+    "height": 4.0
+  },
+  {
+    "id": "placement.9865586",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 42.5
+  },
+  {
+    "id": "placement.9865587",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 142.453064
+  },
+  {
+    "id": "placement.9865840",
+    "target_height": 4.4302247941493995,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865841",
+    "target_height": 5.226280811848119,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865842",
+    "target_height": 4.4302247941493995,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865843",
+    "target_height": 4.4302247941493995,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865844",
+    "target_height": 6.597746830440388,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865845",
+    "target_height": 4.4302247941493995,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865846",
+    "target_height": 10.097797639607863,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865851",
+    "target_height": 38.67730283442691,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9865946",
+    "target_height": 3.1241907339720965,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865947",
+    "target_height": 3.487966240881199,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865948",
+    "target_height": 2.748187318470608,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865949",
+    "target_height": 2.5953404957637156,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865950",
+    "target_height": 2.552543285236041,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865951",
+    "target_height": 2.8184967755278603,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865952",
+    "target_height": 3.6408130635880904,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865953",
+    "target_height": 2.861293986055535,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865954",
+    "target_height": 3.1455891827207076,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865955",
+    "target_height": 3.677496476334798,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865956",
+    "target_height": 3.732521282424407,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865957",
+    "target_height": 2.7634719694382515,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865958",
+    "target_height": 3.3962580220448824,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865959",
+    "target_height": 2.8674077838365015,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865960",
+    "target_height": 2.8735218946479217,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865961",
+    "target_height": 2.3782977007500854,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865962",
+    "target_height": 3.0630518170710683,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865963",
+    "target_height": 3.4543398835402006,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9865964",
+    "target_height": 2.92854670073753,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866026",
+    "target_height": 2.9224329029565634,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866027",
+    "target_height": 3.857855858601721,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866028",
+    "target_height": 2.7420735206896407,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866029",
+    "target_height": 3.6071870192775455,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866030",
+    "target_height": 2.5861696425770386,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866031",
+    "target_height": 3.2648099611170545,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866032",
+    "target_height": 2.482233828178789,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866033",
+    "target_height": 3.5307634514088733,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866034",
+    "target_height": 3.090564376631099,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866101",
+    "target_height": 12.707600045141481,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866102",
+    "target_height": 11.989479763805868,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866103",
+    "target_height": 7.992986509203911,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866104",
+    "target_height": 7.992986509203911,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866105",
+    "target_height": 7.992986509203911,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866106",
+    "target_height": 11.02938460468252,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866107",
+    "target_height": 6.850008416175843,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866108",
+    "target_height": 10.676380647399489,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866109",
+    "target_height": 6.850008416175843,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866110",
+    "target_height": 24.864727729731932,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866111",
+    "target_height": 7.271372425556184,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866112",
+    "target_height": 6.6109842004554435,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866113",
+    "target_height": 9.124720189224735,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866114",
+    "target_height": 7.271372425556184,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866115",
+    "target_height": 7.0832012915362865,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866119",
+    "target_height": 7.807219066882202,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866120",
+    "target_height": 9.38019595728256,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9866121",
+    "target_height": 39.22868684984402,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866122",
+    "target_height": 19.324162006378174,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866189",
+    "target_height": 2.5886323197046295,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866190",
+    "target_height": 2.5886323197046295,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866191",
+    "target_height": 2.5886323197046295,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866192",
+    "target_height": 3.0595515552547394,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866193",
+    "target_height": 2.8056364704822414,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866194",
+    "target_height": 2.5743473243433983,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866234",
+    "target_height": 18.930396842956544,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866235",
+    "target_height": 18.930396842956544,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866237",
+    "target_height": 4.850985145568848,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866238",
+    "target_height": 4.850985145568848,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866246",
+    "target_height": 37.108617115020756,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866247",
+    "target_height": 37.108617115020756,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866249",
+    "target_height": 23.47425277249573,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866250",
+    "target_height": 23.046629476547242,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866251",
+    "target_height": 22.610702276229862,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866252",
+    "target_height": 8.928633388504387,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866253",
+    "target_height": 10.735374711453915,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866261",
+    "target_height": 2.57115783020854,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866262",
+    "target_height": 2.57115783020854,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866264",
+    "target_height": 2.57115783020854,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866265",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 344.621521
+  },
+  {
+    "id": "placement.9866266",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 10.112976
+  },
+  {
+    "id": "placement.9866267",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 21.0
+  },
+  {
+    "id": "placement.9866268",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9866269",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9866270",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 309.0
+  },
+  {
+    "id": "placement.9866271",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 77.5
+  },
+  {
+    "id": "placement.9866272",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 358.0
+  },
+  {
+    "id": "placement.9866273",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 21.5
+  },
+  {
+    "id": "placement.9866274",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9866275",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9866276",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 314.0
+  },
+  {
+    "id": "placement.9866277",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9866315",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866375",
+    "target_height": 5.18767296098626,
+    "height": 4.0
+  },
+  {
+    "id": "placement.9866431",
+    "target_height": 8.139632973074914,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866542",
+    "target_height": 7.543444234505296,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9866543",
+    "target_height": 6.705283764004708,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9866570",
+    "target_height": 34.96025806548106,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866572",
+    "target_height": 37.239218813180926,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866573",
+    "target_height": 35.73607512408899,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866574",
+    "target_height": 34.96025806548106,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866575",
+    "target_height": 33.263157629122546,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866576",
+    "target_height": 33.74804204944521,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866577",
+    "target_height": 35.73607512408899,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866578",
+    "target_height": 39.71213630814737,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866635",
+    "target_height": 2.57115783020854,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866636",
+    "target_height": 2.57115783020854,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866637",
+    "target_height": 3.0496994584798816,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866639",
+    "target_height": 3.6453438839642334,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866640",
+    "target_height": 3.603648697937842,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866641",
+    "target_height": 3.2432840111260255,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866644",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866646",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866648",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866649",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866651",
+    "target_height": 3.0496994584798816,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866653",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866657",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866658",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866663",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866713",
+    "target_height": 66.96271314106714,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9866814",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 313.0
+  },
+  {
+    "id": "placement.9866830",
+    "target_height": 18.930396842956544,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866849",
+    "target_height": 7.752984352130444,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9866851",
+    "target_height": 6.783861643378326,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9866854",
+    "target_height": 6.967208911036142,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9866856",
+    "target_height": 7.772628821973848,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9866865",
+    "target_height": 5.26357688754797,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866868",
+    "target_height": 3.7818004518747332,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9866901",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866902",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866906",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866907",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866908",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866911",
+    "target_height": 4.092077279319984,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866915",
+    "target_height": 3.609605370920145,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866921",
+    "target_height": 45.41243906143697,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866922",
+    "target_height": 45.41243906143697,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866928",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866929",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866932",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866933",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866938",
+    "target_height": 44.72379312063431,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866939",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866940",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866941",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866942",
+    "target_height": 32.90202148003943,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9866947",
+    "target_height": 3.835950100119226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866948",
+    "target_height": 3.672147997474759,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866949",
+    "target_height": 4.17546734640282,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866950",
+    "target_height": 3.9014710631649914,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866951",
+    "target_height": 3.3773039687387616,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866952",
+    "target_height": 4.705591113811352,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866953",
+    "target_height": 4.431594525603578,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866954",
+    "target_height": 3.5291933353585145,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866955",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866958",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866959",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9866966",
+    "target_height": 39.176358127594,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9867136",
+    "target_height": 8.73973589286289,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9867137",
+    "target_height": 8.73973589286289,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9867225",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 88.5
+  },
+  {
+    "id": "placement.9867358",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 106.306953
+  },
+  {
+    "id": "placement.9867359",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 330.204163
+  },
+  {
+    "id": "placement.9867360",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 341.564392
+  },
+  {
+    "id": "placement.9867361",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 221.337341
+  },
+  {
+    "id": "placement.9867536",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 358.80249
+  },
+  {
+    "id": "placement.9867537",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 262.866913
+  },
+  {
+    "id": "placement.9867538",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 42.023987
+  },
+  {
+    "id": "placement.9867539",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 317.514587
+  },
+  {
+    "id": "placement.9867540",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 125.819267
+  },
+  {
+    "id": "placement.9867680",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 293.343903
+  },
+  {
+    "id": "placement.9867681",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 230.027771
+  },
+  {
+    "id": "placement.9867682",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 225.852844
+  },
+  {
+    "id": "placement.9867780",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 331.257996
+  },
+  {
+    "id": "placement.9867781",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 28.483704
+  },
+  {
+    "id": "placement.9867783",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 193.61377
+  },
+  {
+    "id": "placement.9867784",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 343.5
+  },
+  {
+    "id": "placement.9867923",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9867924",
+    "target_height": 3.392195041254627,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9867925",
+    "target_height": 4.529875970172226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9867926",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9867927",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868011",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868012",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868013",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868015",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868016",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868020",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868067",
+    "target_height": 18.96953796744347,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9868068",
+    "target_height": 16.487195610746596,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9868069",
+    "target_height": 12.277536284923555,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9868070",
+    "target_height": 13.02327491939068,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9868191",
+    "target_height": 70.21144788339735,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9868193",
+    "target_height": 67.49608802050354,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9868217",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 50.5
+  },
+  {
+    "id": "placement.9868218",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 237.5
+  },
+  {
+    "id": "placement.9868219",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 243.5
+  },
+  {
+    "id": "placement.9868220",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 76.0
+  },
+  {
+    "id": "placement.9868221",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 228.0
+  },
+  {
+    "id": "placement.9868222",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 53.5
+  },
+  {
+    "id": "placement.9868223",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 45.5
+  },
+  {
+    "id": "placement.9868224",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 218.0
+  },
+  {
+    "id": "placement.9868225",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 236.5
+  },
+  {
+    "id": "placement.9868226",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 46.5
+  },
+  {
+    "id": "placement.9868227",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 235.0
+  },
+  {
+    "id": "placement.9868228",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 36.0
+  },
+  {
+    "id": "placement.9868229",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 223.0
+  },
+  {
+    "id": "placement.9868230",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 105.5
+  },
+  {
+    "id": "placement.9868231",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 275.5
+  },
+  {
+    "id": "placement.9868232",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 124.0
+  },
+  {
+    "id": "placement.9868327",
+    "target_height": 4.366073562557813,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868329",
+    "target_height": 3.5470624393955856,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868330",
+    "target_height": 2.9633310549058938,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868331",
+    "target_height": 3.460694035821598,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868334",
+    "target_height": 2.957374686893537,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868371",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868373",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868374",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868376",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868377",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868379",
+    "target_height": 4.377986603552473,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868380",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868395",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868399",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868400",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868402",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868403",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868405",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868407",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868408",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868409",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868411",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868412",
+    "target_height": 3.827015395615718,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868413",
+    "target_height": 3.9789047622354703,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868414",
+    "target_height": 3.264131451654248,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868416",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 24.0
+  },
+  {
+    "id": "placement.9868417",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 324.0
+  },
+  {
+    "id": "placement.9868418",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.710876
+  },
+  {
+    "id": "placement.9868419",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 112.710823
+  },
+  {
+    "id": "placement.9868420",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 321.443176
+  },
+  {
+    "id": "placement.9868421",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 117.643311
+  },
+  {
+    "id": "placement.9868422",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 24.0
+  },
+  {
+    "id": "placement.9868423",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 104.049873
+  },
+  {
+    "id": "placement.9868424",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 347.867798
+  },
+  {
+    "id": "placement.9868425",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 277.0
+  },
+  {
+    "id": "placement.9868426",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 266.382996
+  },
+  {
+    "id": "placement.9868427",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 225.786072
+  },
+  {
+    "id": "placement.9868428",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 15.634216
+  },
+  {
+    "id": "placement.9868430",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 18.5
+  },
+  {
+    "id": "placement.9868431",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 321.5
+  },
+  {
+    "id": "placement.9868432",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 347.974426
+  },
+  {
+    "id": "placement.9868433",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 181.848877
+  },
+  {
+    "id": "placement.9868434",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 295.5
+  },
+  {
+    "id": "placement.9868435",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9868436",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 336.0
+  },
+  {
+    "id": "placement.9868437",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 220.941803
+  },
+  {
+    "id": "placement.9868438",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 275.264526
+  },
+  {
+    "id": "placement.9868439",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 295.919525
+  },
+  {
+    "id": "placement.9868440",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 229.455994
+  },
+  {
+    "id": "placement.9868441",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 32.503082
+  },
+  {
+    "id": "placement.9868442",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 212.467468
+  },
+  {
+    "id": "placement.9868443",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 329.451019
+  },
+  {
+    "id": "placement.9868444",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 179.00647
+  },
+  {
+    "id": "placement.9868445",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 142.525635
+  },
+  {
+    "id": "placement.9868446",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 237.34491
+  },
+  {
+    "id": "placement.9868447",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 203.125977
+  },
+  {
+    "id": "placement.9868511",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868512",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868515",
+    "target_height": 4.288639863487333,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868516",
+    "target_height": 3.8002115870751374,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868517",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868519",
+    "target_height": 4.482224416133477,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868520",
+    "target_height": 2.8144200247772924,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868521",
+    "target_height": 3.9640136897196045,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868522",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868523",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9868765",
+    "target_height": 5.492059294879437,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9868766",
+    "target_height": 5.492059294879437,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9868767",
+    "target_height": 5.492059294879437,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9868771",
+    "target_height": 5.492059294879437,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869075",
+    "target_height": 4.254599764943123,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869076",
+    "target_height": 4.254599764943123,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869077",
+    "target_height": 3.130923715927446,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869078",
+    "target_height": 7.3663669094443325,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869299",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 304.5
+  },
+  {
+    "id": "placement.9869300",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 359.0
+  },
+  {
+    "id": "placement.9869301",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9869302",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9869303",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9869304",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 138.494324
+  },
+  {
+    "id": "placement.9869305",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 115.994324
+  },
+  {
+    "id": "placement.9869306",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 76.994324
+  },
+  {
+    "id": "placement.9869307",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 233.406616
+  },
+  {
+    "id": "placement.9869308",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 319.987793
+  },
+  {
+    "id": "placement.9869309",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 15.680908
+  },
+  {
+    "id": "placement.9869310",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 77.90921
+  },
+  {
+    "id": "placement.9869311",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 336.739746
+  },
+  {
+    "id": "placement.9869312",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 340.52063
+  },
+  {
+    "id": "placement.9869313",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 108.965729
+  },
+  {
+    "id": "placement.9869314",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 112.734161
+  },
+  {
+    "id": "placement.9869317",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869318",
+    "target_height": 3.2820008606612654,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869322",
+    "target_height": 3.853819509126243,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869323",
+    "target_height": 2.8680279468283976,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869324",
+    "target_height": 3.835950100119226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869386",
+    "target_height": 7.464446592330933,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9869497",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869499",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869501",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869502",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869503",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869504",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869505",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869510",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869511",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869514",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869516",
+    "target_height": 4.026556316274219,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869518",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869519",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869522",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869523",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869525",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869526",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869527",
+    "target_height": 3.922318503693214,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869529",
+    "target_height": 3.0377867224551673,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869534",
+    "target_height": 3.835950100119226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869535",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869538",
+    "target_height": 4.509028224674057,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869540",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 335.239746
+  },
+  {
+    "id": "placement.9869541",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 255.739777
+  },
+  {
+    "id": "placement.9869608",
+    "target_height": 6.944354677805677,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9869611",
+    "target_height": 4.454210199415684,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869612",
+    "target_height": 4.454210199415684,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869613",
+    "target_height": 4.454210199415684,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869614",
+    "target_height": 4.454210199415684,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869719",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869721",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869723",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869724",
+    "target_height": 3.487498149332123,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869796",
+    "target_height": 4.282683495474976,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869798",
+    "target_height": 2.9692874229182507,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869799",
+    "target_height": 4.419681789578863,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869801",
+    "target_height": 3.3564562232405932,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869803",
+    "target_height": 3.835950100119226,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869804",
+    "target_height": 4.261835749976808,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869806",
+    "target_height": 3.0020479044411332,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869807",
+    "target_height": 4.053360429784744,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869808",
+    "target_height": 3.2164798976155002,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869809",
+    "target_height": 4.550723410700448,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869811",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869812",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869814",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869815",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869849",
+    "target_height": 3.105849027598743,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869850",
+    "target_height": 2.6778778614133554,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869851",
+    "target_height": 2.8184967755278603,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869884",
+    "target_height": 4.997798374295235,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869885",
+    "target_height": 4.997798374295235,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869886",
+    "target_height": 4.997798374295235,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869887",
+    "target_height": 4.997798374295235,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869888",
+    "target_height": 5.090531023790771,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869889",
+    "target_height": 4.997798374295235,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869890",
+    "target_height": 5.046604874099253,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869892",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869893",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869899",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869900",
+    "target_height": 3.8478631411138857,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869901",
+    "target_height": 4.074207870312967,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869902",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869905",
+    "target_height": 4.488180784145834,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869906",
+    "target_height": 4.494137152158192,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869907",
+    "target_height": 2.9960915364287763,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869908",
+    "target_height": 4.41372511659656,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869909",
+    "target_height": 4.377986603552473,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869911",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869912",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869913",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869915",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869918",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869919",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869920",
+    "target_height": 4.41372511659656,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869921",
+    "target_height": 2.975243790930608,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869923",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9869978",
+    "target_height": 2.7420735206896407,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869979",
+    "target_height": 2.6167389445123264,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869980",
+    "target_height": 3.090564376631099,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869981",
+    "target_height": 3.7600338419844377,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869982",
+    "target_height": 2.726788869721997,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9869983",
+    "target_height": 3.732521282424407,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870128",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.9870138",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870301",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870302",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870303",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870304",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870305",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870306",
+    "target_height": 6.274216790497303,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870307",
+    "target_height": 4.254599764943123,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870308",
+    "target_height": 4.254599764943123,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870462",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870463",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870465",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870466",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870467",
+    "target_height": 3.9104057676685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870469",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870470",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870472",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870473",
+    "target_height": 2.9365269413953685,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870475",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870476",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870477",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870480",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870483",
+    "target_height": 3.520258630855006,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870487",
+    "target_height": 2.9097231328547886,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870488",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870489",
+    "target_height": 3.678104365487116,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870490",
+    "target_height": 3.704908478997641,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870491",
+    "target_height": 4.509028224674057,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870493",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870494",
+    "target_height": 4.377986603552473,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870495",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870496",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870498",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870500",
+    "target_height": 3.192654120596126,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870501",
+    "target_height": 3.4130424817828495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870502",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870503",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870510",
+    "target_height": 3.552161900157484,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870511",
+    "target_height": 3.13947538493974,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870512",
+    "target_height": 2.3507854542205076,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870513",
+    "target_height": 3.6713826785538313,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870514",
+    "target_height": 3.536877249189841,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870515",
+    "target_height": 3.536877249189841,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870516",
+    "target_height": 3.83034329904169,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870517",
+    "target_height": 2.4975184791464327,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870518",
+    "target_height": 2.846009335087891,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870519",
+    "target_height": 3.487966240881199,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870520",
+    "target_height": 3.4176567838239467,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870521",
+    "target_height": 3.341233215955274,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870522",
+    "target_height": 2.482233828178789,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870523",
+    "target_height": 3.6622118253671547,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870524",
+    "target_height": 3.7264074846434396,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870525",
+    "target_height": 3.426827637010623,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870526",
+    "target_height": 2.9224329029565634,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870527",
+    "target_height": 3.200613988810316,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870528",
+    "target_height": 2.5464294874550744,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870554",
+    "target_height": 4.1069683518358495,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870556",
+    "target_height": 2.8054853202737835,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870558",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870560",
+    "target_height": 2.882919019344263,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870562",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870563",
+    "target_height": 4.377986603552473,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9870565",
+    "target_height": 40.426680368185046,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9870570",
+    "target_height": 33.59678272537791,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9870571",
+    "target_height": 40.426680368185046,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9870598",
+    "target_height": 6.203865198791028,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870599",
+    "target_height": 6.203865198791028,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870600",
+    "target_height": 6.203865198791028,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870601",
+    "target_height": 6.203865198791028,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870602",
+    "target_height": 6.203865198791028,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870603",
+    "target_height": 6.203865198791028,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870604",
+    "target_height": 6.203865198791028,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870605",
+    "target_height": 6.203865198791028,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870672",
+    "target_height": 2.3477283988147977,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870673",
+    "target_height": 2.7543011162515745,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870674",
+    "target_height": 3.411542986042979,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870675",
+    "target_height": 2.8949203433965325,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870676",
+    "target_height": 2.965229800453785,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870677",
+    "target_height": 2.482233828178789,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870678",
+    "target_height": 3.3198347672066633,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870679",
+    "target_height": 2.6442515040723573,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870680",
+    "target_height": 3.1241907339720965,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870681",
+    "target_height": 2.42109491127776,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870994",
+    "target_height": 4.997960692504421,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9870995",
+    "target_height": 4.997960692504421,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871105",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 321.0
+  },
+  {
+    "id": "placement.9871121",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 107.052979
+  },
+  {
+    "id": "placement.9871132",
+    "target_height": 2.5743473243433983,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871154",
+    "target_height": 39.191110556674694,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9871158",
+    "target_height": 39.31720836739987,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9871163",
+    "target_height": 33.28924461760331,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9871168",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 245.5
+  },
+  {
+    "id": "placement.9871170",
+    "target_height": 15.00269339652297,
+    "height": 10.0
+  },
+  {
+    "id": "placement.9871215",
+    "target_height": 3.6407382011413576,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871263",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 67.909058
+  },
+  {
+    "id": "placement.9871273",
+    "target_height": 3.3748595732962716,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871274",
+    "target_height": 2.5097460747083664,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871301",
+    "target_height": 3.8997982248663905,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871307",
+    "target_height": 4.386921308055981,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9871311",
+    "target_height": 38.33467757903752,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9871312",
+    "target_height": 3.609605370920145,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9871315",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9871322",
+    "target_height": 6.783861643378326,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9871332",
+    "target_height": 2.8739843148407545,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9871336",
+    "target_height": 24.864727729731932,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9871337",
+    "target_height": 8.210062849521638,
+    "height": 6.4
+  },
+  {
+    "id": "placement.9871338",
+    "target_height": 4.017621611770711,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9871346",
+    "target_height": 4.20889600334815,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871365",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 315.5
+  },
+  {
+    "id": "placement.9871366",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 269.5
+  },
+  {
+    "id": "placement.9871376",
+    "target_height": 66.75882646831371,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9871394",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 233.543518
+  },
+  {
+    "id": "placement.9871434",
+    "target_height": 49.00085052847863,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9871444",
+    "target_height": 34.96025806548106,
+    "height": 32.0
+  },
+  {
+    "id": "placement.9871447",
+    "target_height": 3.6989518060153386,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9871461",
+    "target_height": 7.2487785279109795,
+    "height": 6.0
+  },
+  {
+    "id": "placement.9871473",
+    "target_height": 3.6407382011413576,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871474",
+    "target_height": 2.5886323197046295,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871475",
+    "target_height": 2.5743473243433983,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871476",
+    "target_height": 2.5743473243433983,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871477",
+    "target_height": 2.5743473243433983,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871491",
+    "target_height": 8.139632973074914,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871510",
+    "target_height": 2.956058947267108,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871520",
+    "target_height": 2.42109491127776,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871522",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 142.716919
+  },
+  {
+    "id": "placement.9871536",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 62.5
+  },
+  {
+    "id": "placement.9871565",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 97.0625
+  },
+  {
+    "id": "placement.9871578",
+    "target_height": 2.57115783020854,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871579",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 253.406616
+  },
+  {
+    "id": "placement.9871632",
+    "target_height": 71.0025096934102,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9871754",
+    "target_height": 65.30203591419391,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9871763",
+    "target_height": 4.997798374295235,
+    "height": 2.0
+  },
+  {
+    "id": "placement.9871790",
+    "target_height": 3.603648697937842,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9871793",
+    "target_height": 4.431594525603578,
+    "height": 2.6
+  },
+  {
+    "id": "placement.9871797",
+    "target_height": 108.02214381445864,
+    "height": 64.0
+  },
+  {
+    "id": "placement.9871798",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 236.776123
+  },
+  {
+    "id": "placement.9871833",
+    "target_height": 6.71294219493866,
+    "height": 6.0
+  },
+  {
+    "id": "placement.10268830",
+    "target_height": 5.921126427291893,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10268944",
+    "target_height": 3.261069947412094,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10268975",
+    "target_height": 6.064221392851324,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269125",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 265.466003
+  },
+  {
+    "id": "placement.10269132",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 292.5
+  },
+  {
+    "id": "placement.10269133",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 207.5
+  },
+  {
+    "id": "placement.10269134",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 311.0
+  },
+  {
+    "id": "placement.10269135",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.10269136",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 0.0
+  },
+  {
+    "id": "placement.10269151",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 262.5
+  },
+  {
+    "id": "placement.10269152",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 213.5
+  },
+  {
+    "id": "placement.10269153",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 110.0
+  },
+  {
+    "id": "placement.10269154",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 195.0
+  },
+  {
+    "id": "placement.10269155",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 124.88501
+  },
+  {
+    "id": "placement.10269156",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 94.257019
+  },
+  {
+    "id": "placement.10269157",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 22.841309
+  },
+  {
+    "id": "placement.10269158",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 3.000366
+  },
+  {
+    "id": "placement.10269159",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 347.5
+  },
+  {
+    "id": "placement.10269160",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 152.5
+  },
+  {
+    "id": "placement.10269161",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 336.0
+  },
+  {
+    "id": "placement.10269162",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 164.0
+  },
+  {
+    "id": "placement.10269163",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 157.0
+  },
+  {
+    "id": "placement.10269164",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 337.5
+  },
+  {
+    "id": "placement.10269165",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 146.0
+  },
+  {
+    "id": "placement.10269166",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 313.5
+  },
+  {
+    "id": "placement.10269167",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 330.0
+  },
+  {
+    "id": "placement.10269168",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 145.0
+  },
+  {
+    "id": "placement.10269169",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 340.0
+  },
+  {
+    "id": "placement.10269170",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 326.0
+  },
+  {
+    "id": "placement.10269171",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 319.0
+  },
+  {
+    "id": "placement.10269172",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 150.0
+  },
+  {
+    "id": "placement.10269173",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 61.5
+  },
+  {
+    "id": "placement.10269174",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 18.0
+  },
+  {
+    "id": "placement.10269177",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 321.0
+  },
+  {
+    "id": "placement.10269178",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 292.5
+  },
+  {
+    "id": "placement.10269179",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 161.0
+  },
+  {
+    "id": "placement.10269180",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 262.5
+  },
+  {
+    "id": "placement.10269181",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 214.828979
+  },
+  {
+    "id": "placement.10269182",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 111.041992
+  },
+  {
+    "id": "placement.10269183",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 342.311035
+  },
+  {
+    "id": "placement.10269184",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 92.206604
+  },
+  {
+    "id": "placement.10269185",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 85.927307
+  },
+  {
+    "id": "placement.10269186",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 137.427002
+  },
+  {
+    "id": "placement.10269187",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 185.632019
+  },
+  {
+    "id": "placement.10269188",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 326.731995
+  },
+  {
+    "id": "placement.10269189",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 101.037987
+  },
+  {
+    "id": "placement.10269190",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 344.528992
+  },
+  {
+    "id": "placement.10269191",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 61.2836
+  },
+  {
+    "id": "placement.10269192",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 31.070312
+  },
+  {
+    "id": "placement.10269193",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 42.346405
+  },
+  {
+    "id": "placement.10269194",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 230.411987
+  },
+  {
+    "id": "placement.10269195",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 105.757019
+  },
+  {
+    "id": "placement.10269223",
+    "target_height": 3.7975900793003623,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269228",
+    "target_height": 8.123763034896017,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269229",
+    "target_height": 17.01129963512814,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269266",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 36.5
+  },
+  {
+    "id": "placement.10269457",
+    "target_height": 2.57115783020854,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269486",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 35.640686
+  },
+  {
+    "id": "placement.10269548",
+    "target_height": 3.7818004518747332,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269556",
+    "target_height": 16.69884939841038,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269557",
+    "target_height": 17.01129963512814,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269558",
+    "target_height": 6.242015517831106,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269559",
+    "target_height": 5.107102589633061,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269560",
+    "target_height": 4.015841791871936,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269561",
+    "target_height": 5.587258145213128,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269562",
+    "target_height": 4.910676942279948,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269563",
+    "target_height": 6.460267230402679,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269564",
+    "target_height": 4.692422994805116,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269565",
+    "target_height": 4.212269674128306,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269566",
+    "target_height": 4.212269674128306,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269567",
+    "target_height": 8.249935296315444,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269568",
+    "target_height": 4.692422994805116,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269569",
+    "target_height": 7.355102380810691,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269570",
+    "target_height": 5.805509857784701,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269571",
+    "target_height": 2.9027549288923504,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269572",
+    "target_height": 3.3174345237202947,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269573",
+    "target_height": 3.5575123015103287,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269574",
+    "target_height": 5.587258145213128,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269575",
+    "target_height": 18.816582284557608,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269576",
+    "target_height": 12.081496843447862,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269577",
+    "target_height": 8.50564981756407,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269578",
+    "target_height": 19.858091368650975,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269579",
+    "target_height": 13.123002372526585,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269580",
+    "target_height": 19.163750794250518,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269581",
+    "target_height": 16.69884939841038,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269582",
+    "target_height": 15.969794106049417,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269583",
+    "target_height": 14.928285021956057,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269584",
+    "target_height": 11.352437996072263,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269585",
+    "target_height": 29.856570043912114,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269586",
+    "target_height": 20.96903344367999,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269587",
+    "target_height": 7.811312798178255,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269588",
+    "target_height": 15.969794106049417,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269589",
+    "target_height": 13.504889155194642,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269590",
+    "target_height": 21.663370463065803,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269591",
+    "target_height": 10.970554768418847,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269592",
+    "target_height": 17.01129963512814,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269601",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 347.0
+  },
+  {
+    "id": "placement.10269602",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 156.5
+  },
+  {
+    "id": "placement.10269609",
+    "target_height": 34.71580383181573,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269610",
+    "target_height": 43.9371915390287,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269611",
+    "target_height": 33.31451661085294,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269612",
+    "target_height": 43.9371915390287,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269613",
+    "target_height": 28.658618151883584,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269614",
+    "target_height": 27.7093584694541,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269615",
+    "target_height": 33.31451661085294,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269667",
+    "target_height": 7.355104392867833,
+    "height": 6.4
+  },
+  {
+    "id": "placement.10269683",
+    "target_height": 6.868987232347496,
+    "height": 6.0
+  },
+  {
+    "id": "placement.10269684",
+    "target_height": 7.5499926146292236,
+    "height": 6.0
+  },
+  {
+    "id": "placement.10269745",
+    "target_height": 9.878128790855408,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269778",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 304.615997
+  },
+  {
+    "id": "placement.10269791",
+    "target_height": 2.7729246219212658,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269792",
+    "target_height": 3.5717651072596133,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269793",
+    "target_height": 2.7729246219212658,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269799",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 246.5
+  },
+  {
+    "id": "placement.10269800",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 256.5
+  },
+  {
+    "id": "placement.10269801",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 44.0
+  },
+  {
+    "id": "placement.10269802",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 35.5
+  },
+  {
+    "id": "placement.10269803",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 34.5
+  },
+  {
+    "id": "placement.10269804",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 303.0
+  },
+  {
+    "id": "placement.10269805",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 122.0
+  },
+  {
+    "id": "placement.10269806",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 33.0
+  },
+  {
+    "id": "placement.10269807",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 29.5
+  },
+  {
+    "id": "placement.10269808",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 293.0
+  },
+  {
+    "id": "placement.10269809",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 112.5
+  },
+  {
+    "id": "placement.10269810",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 242.002991
+  },
+  {
+    "id": "placement.10269811",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 326.5
+  },
+  {
+    "id": "placement.10269812",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 333.5
+  },
+  {
+    "id": "placement.10269813",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 140.5
+  },
+  {
+    "id": "placement.10269814",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 157.0
+  },
+  {
+    "id": "placement.10269815",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 332.0
+  },
+  {
+    "id": "placement.10269816",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 167.0
+  },
+  {
+    "id": "placement.10269817",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 153.0
+  },
+  {
+    "id": "placement.10269879",
+    "target_height": 2.9027549288923504,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269880",
+    "target_height": 7.7916058059538384,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269881",
+    "target_height": 5.587258145213128,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269882",
+    "target_height": 8.249935296315444,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269883",
+    "target_height": 4.692422994805116,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269884",
+    "target_height": 6.001937740041072,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269885",
+    "target_height": 24.951984004117552,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269886",
+    "target_height": 29.562677857724037,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269887",
+    "target_height": 9.221387707212974,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269888",
+    "target_height": 28.206590613350276,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269918",
+    "target_height": 19.545637576918573,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269919",
+    "target_height": 5.276974856387824,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269920",
+    "target_height": 10.276214194018394,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269921",
+    "target_height": 20.96903344367999,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269922",
+    "target_height": 7.464140733470709,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269923",
+    "target_height": 15.969794106049417,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10269928",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 293.799011
+  },
+  {
+    "id": "placement.10269929",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 50.5
+  },
+  {
+    "id": "placement.10269930",
+    "native_family_axis_turn_degrees": 90.0,
+    "source_yaw_preserved_before_family_axis_conversion": 355.0
+  },
+  {
+    "id": "placement.10293424",
+    "target_height": 3.6407382011413576,
+    "height": 2.0
+  },
+  {
+    "id": "placement.10567577",
+    "target_height": 122.18335616476834,
+    "height": 120.0
+  }
+]

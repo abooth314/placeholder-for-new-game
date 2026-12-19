@@ -1,0 +1,1 @@
+<button id="site-{{key}}" class="session {{selected}}" data-action="deployment-site" data-value="{{id}}">{{label}}</button>

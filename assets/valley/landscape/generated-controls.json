@@ -1,0 +1,107 @@
+{
+  "attachment_bytes": 11875,
+  "native_generated": true,
+  "schema": 1,
+  "tables": [
+    {
+      "bytes": 51,
+      "id": "valley/authored/battlefield/posts",
+      "rows": 4
+    },
+    {
+      "bytes": 86,
+      "id": "valley/authored/battlefield/towers",
+      "rows": 3
+    },
+    {
+      "bytes": 212,
+      "id": "valley/authored/passage/camp",
+      "rows": 9
+    },
+    {
+      "bytes": 239,
+      "id": "valley/authored/passage/grotto",
+      "rows": 10
+    },
+    {
+      "bytes": 142,
+      "id": "valley/authored/passage/postern",
+      "rows": 6
+    },
+    {
+      "bytes": 205,
+      "id": "valley/authored/passage/ruins",
+      "rows": 9
+    },
+    {
+      "bytes": 233,
+      "id": "valley/authored/passage/tarn",
+      "rows": 10
+    },
+    {
+      "bytes": 140,
+      "id": "valley/authored/passage/watergate",
+      "rows": 6
+    },
+    {
+      "bytes": 192,
+      "id": "valley/authored/scenery-hpp/districts",
+      "rows": 7
+    },
+    {
+      "bytes": 731,
+      "id": "valley/authored/scenery-hpp/footprints",
+      "rows": 23
+    },
+    {
+      "bytes": 199,
+      "id": "valley/authored/scenery-hpp/groves",
+      "rows": 14
+    },
+    {
+      "bytes": 119,
+      "id": "valley/authored/scenery-hpp/rock_bed",
+      "rows": 7
+    },
+    {
+      "bytes": 1509,
+      "id": "valley/authored/scenery-hpp/runs",
+      "rows": 19
+    },
+    {
+      "bytes": 3107,
+      "id": "valley/authored/scenery-hpp/sites",
+      "rows": 16
+    },
+    {
+      "bytes": 768,
+      "id": "valley/authored/woodland/camp",
+      "rows": 10
+    },
+    {
+      "bytes": 762,
+      "id": "valley/authored/woodland/forestry",
+      "rows": 10
+    },
+    {
+      "bytes": 335,
+      "id": "valley/authored/woodland/open_cover",
+      "rows": 7
+    },
+    {
+      "bytes": 776,
+      "id": "valley/authored/woodland/quarry",
+      "rows": 10
+    },
+    {
+      "bytes": 352,
+      "id": "valley/authored/woodland/sheltered_cover",
+      "rows": 7
+    },
+    {
+      "bytes": 819,
+      "id": "valley/authored/work-sites",
+      "rows": 17
+    }
+  ]
+}

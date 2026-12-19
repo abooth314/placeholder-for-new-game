@@ -1,0 +1,1 @@
+<button id="parameter-{{id}}" data-action="parameter-toggle" data-value="{{id}}">{{label}} · {{state}}</button>

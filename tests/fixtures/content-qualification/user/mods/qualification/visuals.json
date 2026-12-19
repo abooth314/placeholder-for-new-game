@@ -1,0 +1,23 @@
+{
+  "schema":1,
+  "effects":[
+    {"id":"qualification:cast","operations":[
+      {"op":"ring","radius":".5+t*.6","y":0.12,"color":[0.12,0.95,0.73],"width":2,"sides":24},
+      {"op":"particle","repeat":8,"a":["cos(i*.7854)*(.3+t*.3)",".3+t*.8","sin(i*.7854)*(.3+t*.3)"],"color":[0.18,0.92,0.74],"size":0.12}
+    ]},
+    {"id":"qualification:impact","operations":[
+      {"op":"ring","radius":".7+t*.5","y":0.1,"color":[1,0.64,0.10],"width":2,"sides":24},
+      {"op":"cross","a":[0,1.2,0],"size":0.3,"color":[1,0.76,0.20],"width":3},
+      {"op":"rays","radius":1.1,"y":0.2,"inner":0.6,"outer":1.1,"spokes":8,"color":[1,0.72,0.12],"width":2}
+    ]}
+  ],
+  "gestures":[
+    {"id":"qualification:gesture","allow_staff_recovery":true,
+     "preparation":{"right":{"offset":[0.05,0.05,-0.08],"rotation":[0.12,0.20,-0.10]},"left":{"offset":[-0.10,0.20,0.20],"rotation":[-0.20,0,0.15]},"torso":[0.10,-0.05,0]},
+     "release":{"right":{"offset":[0.08,0.06,0.12],"rotation":[-0.12,-0.10,0]},"left":{"offset":[-0.05,0.12,0.35],"rotation":[-0.10,0,-0.10]},"torso":[-0.05,0.04,0]}}
+  ],
+  "bindings":[
+    {"id":"qualification:regrowth","cast":"qualification:cast","impact":"qualification:impact","gesture":"qualification:gesture","icon":"qualification:regrowth"},
+    {"id":"qualification:pace","cast":"qualification:cast","impact":"qualification:impact","gesture":"qualification:gesture","icon":"qualification:pace"}
+  ]
+}

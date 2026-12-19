@@ -1,0 +1,5666 @@
+{
+  "schema": 1,
+  "effects": [
+    {
+      "id": "core:vfx_shield_bash",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "radius": "if(impact,.42+.72*t,.25+.25*t)",
+          "y": 1.05,
+          "width": 1.2,
+          "rotation": 0,
+          "sides": 8
+        },
+        {
+          "op": "rays",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "sides": "if(impact,8,4)",
+          "inner": "(if(impact,.42+.72*t,.25+.25*t))*.85",
+          "outer": "(if(impact,.42+.72*t,.25+.25*t))*1.35",
+          "y": 1.05,
+          "width": 0.8,
+          "rotation": 0.22,
+          "b": [
+            0,
+            ".08*(i%2)",
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_intervene",
+      "operations": [
+        {
+          "op": "link",
+          "color": [
+            0.43,
+            0.76,
+            1
+          ],
+          "y": 1,
+          "width": 0.95,
+          "sides": 4
+        },
+        {
+          "op": "ring",
+          "color": [
+            0.84,
+            0.91,
+            1
+          ],
+          "radius": ".45+.25*t",
+          "y": 0.32,
+          "width": 0.85,
+          "rotation": "t"
+        },
+        {
+          "op": "rays",
+          "color": [
+            0.43,
+            0.76,
+            1
+          ],
+          "sides": 4,
+          "inner": 0.25,
+          "outer": 0.8,
+          "y": 0.8,
+          "width": 0.7,
+          "rotation": 0.4,
+          "b": [
+            0,
+            ".08*(i%2)",
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_rallying_cry",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "radius": "if(radius,min(radius,6),2.1)*(.25+.75*min(1,t*2))",
+          "y": 0.2,
+          "width": 1,
+          "rotation": 0
+        },
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "radius": "(if(radius,min(radius,6),2.1)*(.25+.75*min(1,t*2)))*.72",
+          "y": 0.34,
+          "width": 0.55,
+          "rotation": 0.12
+        },
+        {
+          "op": "rays",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "sides": 4,
+          "inner": "(if(radius,min(radius,6),2.1)*(.25+.75*min(1,t*2)))*.55",
+          "outer": "(if(radius,min(radius,6),2.1)*(.25+.75*min(1,t*2)))*.84",
+          "y": 0.4,
+          "width": 0.7,
+          "rotation": 0,
+          "b": [
+            0,
+            ".08*(i%2)",
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_camouflage",
+      "operations": [
+        {
+          "op": "particle",
+          "color": [
+            0.4,
+            0.62,
+            0.39
+          ],
+          "repeat": 6,
+          "a": [
+            "(0.32)*cos(i*2*pi/6+age*2)",
+            ".34+i*.22+.14*t",
+            "(0.32)*sin(i*2*pi/6+age*2)"
+          ],
+          "size": 0.18
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_concussive_shot_cast",
+      "operations": [
+        {
+          "op": "rays",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "sides": 4,
+          "inner": 0.1,
+          "outer": ".35+.25*t",
+          "y": 1.25,
+          "width": 0.65,
+          "rotation": 0,
+          "b": [
+            0,
+            ".08*(i%2)",
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_concussive_shot_impact",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "radius": ".26+.67*t",
+          "y": 1,
+          "width": 1.15,
+          "rotation": 0
+        },
+        {
+          "op": "rays",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "sides": 6,
+          "inner": 0.18,
+          "outer": ".57+.45*t",
+          "y": 1,
+          "width": 0.9,
+          "rotation": 0.2,
+          "b": [
+            0,
+            ".08*(i%2)",
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_disengage",
+      "operations": [
+        {
+          "op": "link",
+          "color": [
+            0.84,
+            0.91,
+            1
+          ],
+          "y": 1,
+          "width": 0.6,
+          "sides": 4
+        },
+        {
+          "op": "particle",
+          "color": [
+            0.65,
+            0.6,
+            0.48
+          ],
+          "repeat": 5,
+          "a": [
+            "(.3+.5*t)*cos(i*2*pi/5)",
+            ".12+.45*t",
+            "(.3+.5*t)*sin(i*2*pi/5)"
+          ],
+          "size": ".23*(1-.55*t)"
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_sap",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "radius": 0.31,
+          "y": "1.90+.12*t",
+          "width": 0.7,
+          "rotation": "age*2",
+          "sides": 8
+        },
+        {
+          "op": "particle",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "repeat": 3,
+          "a": [
+            "(0.38)*cos(i*2*pi/3+age*3)",
+            "1.95+.08*i",
+            "(0.38)*sin(i*2*pi/3+age*3)"
+          ],
+          "size": 0.17
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_wound_poison",
+      "operations": [
+        {
+          "op": "particle",
+          "color": [
+            0.39,
+            0.94,
+            0.5
+          ],
+          "repeat": 5,
+          "a": [
+            "(0.35)*cos(i*2*pi/5+age*1.8)",
+            ".50+.23*i+.5*t",
+            "(0.35)*sin(i*2*pi/5+age*1.8)"
+          ],
+          "size": 0.18
+        },
+        {
+          "op": "cross",
+          "color": [
+            0.39,
+            0.94,
+            0.5
+          ],
+          "y": 1.18,
+          "size": 0.22,
+          "width": 0.75,
+          "facing": true
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_shadowstep",
+      "operations": [
+        {
+          "op": "link",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "y": 1,
+          "width": 0.8,
+          "sides": 4
+        },
+        {
+          "op": "ring",
+          "color": [
+            0.42,
+            0.38,
+            0.58
+          ],
+          "radius": ".30+.24*t",
+          "y": 0.12,
+          "width": 0.8,
+          "rotation": "age*2"
+        },
+        {
+          "op": "particle",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "repeat": 4,
+          "a": [
+            "(0.35)*cos(i*2*pi/4+age*3)",
+            ".45+i*.32",
+            "(0.35)*sin(i*2*pi/4+age*3)"
+          ],
+          "size": 0.23
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_consecration_cast",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "radius": ".45+.35*t",
+          "y": 0.16,
+          "width": 1,
+          "rotation": 0
+        },
+        {
+          "op": "cross",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "y": 1,
+          "size": 0.27,
+          "width": 0.9,
+          "facing": true
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_consecration_impact",
+      "operations": [
+        {
+          "op": "surface",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "radius": "if(radius,min(radius,12),2.5)",
+          "sides": "if(low,12,24)",
+          "width": 1.05,
+          "spokes": 4,
+          "spark_rise": ".16+.10*sin(age*3+i)",
+          "spark_color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "spark_rim": false
+        }
+      ],
+      "field": true
+    },
+    {
+      "id": "core:vfx_blessing_of_sacrifice",
+      "operations": [
+        {
+          "op": "link",
+          "color": [
+            1,
+            0.42,
+            0.35
+          ],
+          "y": 1,
+          "width": 0.75,
+          "sides": 4
+        },
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "radius": 0.65,
+          "y": 1,
+          "width": 0.8,
+          "rotation": "age"
+        },
+        {
+          "op": "cross",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "y": 1.1,
+          "size": 0.3,
+          "width": 1,
+          "facing": true
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_word_of_glory",
+      "operations": [
+        {
+          "op": "cross",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "y": 1.15,
+          "size": ".42+.10*t",
+          "width": 1.3,
+          "facing": true
+        },
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "radius": ".60+.20*t",
+          "y": ".28+.9*t",
+          "width": 0.8,
+          "rotation": "age"
+        },
+        {
+          "op": "stroke",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "repeat": 4,
+          "a": [
+            ".44*cos(i*2*pi/4)",
+            0.35,
+            ".44*sin(i*2*pi/4)"
+          ],
+          "b": [
+            ".44*cos(i*2*pi/4)",
+            "1.55+.4*t",
+            ".44*sin(i*2*pi/4)"
+          ],
+          "width": 0.55
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_renew",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            0.39,
+            0.94,
+            0.5
+          ],
+          "radius": 0.5,
+          "y": ".30+1.15*t",
+          "width": 0.75,
+          "rotation": "age*2"
+        },
+        {
+          "op": "particle",
+          "color": [
+            0.39,
+            0.94,
+            0.5
+          ],
+          "repeat": 6,
+          "a": [
+            "(0.47)*cos(i*2*pi/6+age*4)",
+            ".30+i*.19+.55*t",
+            "(0.47)*sin(i*2*pi/6+age*4)"
+          ],
+          "size": 0.16
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_prayer_of_mending",
+      "operations": [
+        {
+          "op": "link",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "y": 1,
+          "width": 0.55,
+          "sides": 4
+        },
+        {
+          "op": "particle",
+          "color": [
+            "if(i%2,1,1)",
+            "if(i%2,.96,.78)",
+            "if(i%2,.71,.27)"
+          ],
+          "repeat": 6,
+          "a": [
+            "(0.62)*cos(i*2*pi/6+age*2.2)",
+            "1.05+.30*sin((i*2*pi/6+age*2.2)*2)",
+            "(0.62)*sin(i*2*pi/6+age*2.2)"
+          ],
+          "size": 0.24
+        },
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "radius": 0.63,
+          "y": 1.05,
+          "width": 0.5,
+          "rotation": "age",
+          "sides": 8
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_purify",
+      "operations": [
+        {
+          "op": "cross",
+          "color": [
+            0.61,
+            0.92,
+            1
+          ],
+          "y": 1.15,
+          "size": 0.4,
+          "width": 1.2,
+          "facing": true
+        },
+        {
+          "op": "rays",
+          "color": [
+            0.84,
+            0.91,
+            1
+          ],
+          "sides": 8,
+          "inner": 0.4,
+          "outer": ".65+.36*t",
+          "y": 1.15,
+          "width": 0.65,
+          "rotation": 0.2,
+          "b": [
+            0,
+            ".08*(i%2)",
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_blink",
+      "operations": [
+        {
+          "op": "link",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "y": 1,
+          "width": 0.55,
+          "sides": 4
+        },
+        {
+          "op": "ring",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "radius": ".42+.38*t",
+          "y": 0.16,
+          "width": 0.95,
+          "rotation": "age"
+        },
+        {
+          "op": "cross",
+          "color": [
+            0.43,
+            0.76,
+            1
+          ],
+          "y": 1.15,
+          "size": ".30+.13*t",
+          "width": 0.9,
+          "facing": true
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_frost_nova",
+      "operations": [
+        {
+          "op": "surface",
+          "color": [
+            0.61,
+            0.92,
+            1
+          ],
+          "radius": "if(radius,min(radius,10),3)*min(1,.2+t*1.8)",
+          "sides": "if(low,12,24)",
+          "width": 1.05,
+          "spokes": 6,
+          "spark_rise": ".12+.60*t",
+          "spark_color": [
+            0.61,
+            0.92,
+            1
+          ],
+          "spark_rim": true
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_detonate_rune",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "radius": ".35+1.2*t",
+          "y": ".38+.45*t",
+          "width": 1.3,
+          "rotation": "age"
+        },
+        {
+          "op": "rays",
+          "color": [
+            0.43,
+            0.76,
+            1
+          ],
+          "sides": 8,
+          "inner": ".22+.3*t",
+          "outer": ".7+1.2*t",
+          "y": 0.55,
+          "width": 0.85,
+          "rotation": 0.2,
+          "b": [
+            0,
+            ".08*(i%2)",
+            0
+          ]
+        },
+        {
+          "op": "particle",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "repeat": 6,
+          "a": [
+            "(.35+t)*cos(i*2*pi/6)",
+            ".55+.8*t",
+            "(.35+t)*sin(i*2*pi/6)"
+          ],
+          "size": 0.25
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_sneak",
+      "operations": [
+        {
+          "op": "particle",
+          "color": [
+            0.42,
+            0.38,
+            0.58
+          ],
+          "repeat": 4,
+          "a": [
+            "(.30+.22*t)*cos(i*2*pi/7+age*1.5)",
+            ".24+.19*i+.3*t",
+            "(.30+.22*t)*sin(i*2*pi/7+age*1.5)"
+          ],
+          "size": ".20*(1-.5*t)"
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_vanish",
+      "operations": [
+        {
+          "op": "particle",
+          "color": [
+            0.42,
+            0.38,
+            0.58
+          ],
+          "repeat": 7,
+          "a": [
+            "(.30+.22*t)*cos(i*2*pi/7+age*1.5)",
+            ".24+.19*i+.3*t",
+            "(.30+.22*t)*sin(i*2*pi/7+age*1.5)"
+          ],
+          "size": ".20*(1-.5*t)"
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_ward",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "radius": 0.85,
+          "y": 1,
+          "width": 1,
+          "rotation": "age"
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_judgment",
+      "operations": [
+        {
+          "op": "link",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "y": 1,
+          "width": 0.9,
+          "sides": 4
+        },
+        {
+          "op": "cross",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "y": 1,
+          "size": 0.35,
+          "width": 1,
+          "facing": true
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_rune_place",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            0.76,
+            0.48,
+            1
+          ],
+          "radius": 0.6,
+          "y": 0.15,
+          "width": 1,
+          "rotation": "age"
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_radiance",
+      "operations": [
+        {
+          "op": "ring",
+          "color": [
+            1,
+            0.78,
+            0.27
+          ],
+          "radius": ".45+.35*t",
+          "y": 1,
+          "width": 0.9,
+          "rotation": 0
+        },
+        {
+          "op": "rays",
+          "color": [
+            1,
+            0.96,
+            0.71
+          ],
+          "sides": 6,
+          "inner": 0.3,
+          "outer": ".75+.3*t",
+          "y": 1,
+          "width": 0.7,
+          "rotation": 0,
+          "b": [
+            0,
+            ".08*(i%2)",
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_judgment_burst",
+      "operations": [
+        {
+          "op": "link",
+          "color": [
+            1,
+            0.69,
+            0.25
+          ],
+          "width": "(1-ease(t/.55))*.8",
+          "visual": "core:healing_wisp",
+          "sides": 5,
+          "y": 0
+        },
+        {
+          "op": "link",
+          "color": [
+            1,
+            0.93,
+            0.68
+          ],
+          "width": ".28*(1-ease(t/.55))",
+          "sides": 5,
+          "y": 0
+        },
+        {
+          "op": "particle",
+          "color": [
+            1,
+            0.93,
+            0.68
+          ],
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "size": ".58*(1-ease(t/.55))"
+        },
+        {
+          "op": "stroke",
+          "color": [
+            1,
+            0.93,
+            0.68
+          ],
+          "a": [
+            "-(.35+.55*t)",
+            0,
+            0
+          ],
+          "b": [
+            ".35+.55*t",
+            0,
+            0
+          ],
+          "width": ".9*(1-t)"
+        },
+        {
+          "op": "stroke",
+          "color": [
+            1,
+            0.69,
+            0.25
+          ],
+          "a": [
+            0,
+            "-(.35+.55*t)",
+            0
+          ],
+          "b": [
+            0,
+            ".35+.55*t",
+            0
+          ],
+          "width": ".9*(1-t)"
+        },
+        {
+          "op": "particle",
+          "color": [
+            "1",
+            "if(i%2,.69,.93)",
+            "if(i%2,.25,.68)"
+          ],
+          "repeat": 8,
+          "a": [
+            "cos(i*2*pi/8)*(.15+t*(.82+.27*(i%3)))",
+            "(.44+.16*(i%3))*t*(1-t*2)",
+            "sin(i*2*pi/8)*(.15+t*(.82+.27*(i%3)))"
+          ],
+          "size": ".11*(1-t)+.015",
+          "rotation": "i*2*pi/8+t*6"
+        }
+      ],
+      "envelope": false
+    },
+    {
+      "id": "core:vfx_rune_burst",
+      "operations": [
+        {
+          "op": "particle",
+          "color": [
+            0.77,
+            0.69,
+            1
+          ],
+          "a": [
+            0,
+            ".35+.85*(ease(t/.44))",
+            0
+          ],
+          "size": ".78*(1-t)*(1-t)"
+        },
+        {
+          "op": "ring",
+          "color": [
+            ".72*(1-t)",
+            ".53*(1-t)",
+            "1-t"
+          ],
+          "radius": "(.26+(if(radius,radius,blast)-.26)*(ease(t/.44)))",
+          "y": "(.35+1.35*(ease(t/.44))+.20*sin(pi*t))",
+          "width": ".35+.9*(1-t)",
+          "rotation": 0,
+          "sides": 48,
+          "ground": true
+        },
+        {
+          "op": "stroke",
+          "color": [
+            ".61*(1-t)",
+            ".77*(1-t)",
+            "1-t"
+          ],
+          "repeat": 12,
+          "a": [
+            "cos(i*2*pi/12)*((.26+(if(radius,radius,blast)-.26)*(ease(t/.44))))*.68*.76",
+            "(((.35+1.35*(ease(t/.44))+.20*sin(pi*t)))+.48*(ease(t/.44)))*.76",
+            "sin(i*2*pi/12)*((.26+(if(radius,radius,blast)-.26)*(ease(t/.44))))*.68*.76"
+          ],
+          "b": [
+            "cos(i*2*pi/12)*((.26+(if(radius,radius,blast)-.26)*(ease(t/.44))))*.68",
+            "((.35+1.35*(ease(t/.44))+.20*sin(pi*t)))+.48*(ease(t/.44))",
+            "sin(i*2*pi/12)*((.26+(if(radius,radius,blast)-.26)*(ease(t/.44))))*.68"
+          ],
+          "width": ".7*(1-t)",
+          "ground": true,
+          "tail_fraction": 0.76
+        },
+        {
+          "op": "stroke",
+          "color": [
+            ".78*(1-t)",
+            ".61*(1-t)",
+            "1-t"
+          ],
+          "repeat": 8,
+          "a": [
+            "cos(i*2*pi/8)*((.26+(if(radius,radius,blast)-.26)*(ease(t/.44))))*.46",
+            "((.35+1.35*(ease(t/.44))+.20*sin(pi*t)))*.35",
+            "sin(i*2*pi/8)*((.26+(if(radius,radius,blast)-.26)*(ease(t/.44))))*.46"
+          ],
+          "b": [
+            "cos(i*2*pi/8)*((.26+(if(radius,radius,blast)-.26)*(ease(t/.44))))*.9",
+            "((.35+1.35*(ease(t/.44))+.20*sin(pi*t)))*.72",
+            "sin(i*2*pi/8)*((.26+(if(radius,radius,blast)-.26)*(ease(t/.44))))*.9"
+          ],
+          "width": ".5*(1-t)",
+          "ground": true
+        }
+      ],
+      "envelope": false
+    },
+    {
+      "id": "core:vfx_ward_break",
+      "operations": [
+        {
+          "op": "particle",
+          "color": [
+            1,
+            0.86,
+            0.55
+          ],
+          "repeat": 12,
+          "a": [
+            "(.78+1.08*t)*cos(i*pi/6)",
+            "(i%3-1)*.42+.32*t",
+            "(.78+1.08*t)*sin(i*pi/6)"
+          ],
+          "size": ".15*(1-t)+.02",
+          "rotation": "i*pi/6"
+        }
+      ],
+      "envelope": false
+    },
+    {
+      "id": "core:vfx_aegis_shield",
+      "envelope": false,
+      "operations": [
+        {
+          "op": "stroke",
+          "a": [
+            -0.37,
+            0.51,
+            0.15
+          ],
+          "b": [
+            0.37,
+            0.51,
+            0.15
+          ],
+          "width": 0.9,
+          "color": [
+            1,
+            0.79,
+            0.32
+          ]
+        },
+        {
+          "op": "stroke",
+          "a": [
+            0.37,
+            0.51,
+            0.15
+          ],
+          "b": [
+            0.42,
+            -0.37,
+            0.15
+          ],
+          "width": 0.9,
+          "color": [
+            1,
+            0.79,
+            0.32
+          ]
+        },
+        {
+          "op": "stroke",
+          "a": [
+            0.42,
+            -0.37,
+            0.15
+          ],
+          "b": [
+            0.25,
+            -0.66,
+            0.15
+          ],
+          "width": 0.9,
+          "color": [
+            1,
+            0.79,
+            0.32
+          ]
+        },
+        {
+          "op": "stroke",
+          "a": [
+            0.25,
+            -0.66,
+            0.15
+          ],
+          "b": [
+            -0.25,
+            -0.66,
+            0.15
+          ],
+          "width": 0.9,
+          "color": [
+            1,
+            0.79,
+            0.32
+          ]
+        },
+        {
+          "op": "stroke",
+          "a": [
+            -0.25,
+            -0.66,
+            0.15
+          ],
+          "b": [
+            -0.42,
+            -0.37,
+            0.15
+          ],
+          "width": 0.9,
+          "color": [
+            1,
+            0.79,
+            0.32
+          ]
+        },
+        {
+          "op": "stroke",
+          "a": [
+            -0.42,
+            -0.37,
+            0.15
+          ],
+          "b": [
+            -0.37,
+            0.51,
+            0.15
+          ],
+          "width": 0.9,
+          "color": [
+            1,
+            0.79,
+            0.32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core:vfx_aegis_ally",
+      "envelope": false,
+      "operations": [
+        {
+          "op": "stroke",
+          "repeat": 10,
+          "a": [
+            ".78*sin(-1.2+2.4*i/10)",
+            "0.67+.11*cos(-1.2+2.4*i/10)",
+            ".64*cos(-1.2+2.4*i/10)"
+          ],
+          "b": [
+            ".78*sin(-1.2+2.4*(i+1)/10)",
+            "0.67+.11*cos(-1.2+2.4*(i+1)/10)",
+            ".64*cos(-1.2+2.4*(i+1)/10)"
+          ],
+          "width": 0.68,
+          "color": [
+            1,
+            0.79,
+            0.32
+          ]
+        },
+        {
+          "op": "stroke",
+          "repeat": 10,
+          "a": [
+            ".78*sin(-1.2+2.4*i/10)",
+            "1.3+.11*cos(-1.2+2.4*i/10)",
+            ".64*cos(-1.2+2.4*i/10)"
+          ],
+          "b": [
+            ".78*sin(-1.2+2.4*(i+1)/10)",
+            "1.3+.11*cos(-1.2+2.4*(i+1)/10)",
+            ".64*cos(-1.2+2.4*(i+1)/10)"
+          ],
+          "width": 0.68,
+          "color": [
+            1,
+            0.79,
+            0.32
+          ]
+        }
+      ]
+    }
+  ],
+  "gestures": [
+    {
+      "id": "core:gesture_shield_bash",
+      "preparation": {
+        "right": {
+          "offset": [
+            -0.05,
+            0.06,
+            -0.1
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.04,
+            0.09,
+            -0.1
+          ],
+          "rotation": [
+            0,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          -0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            -0.05,
+            0.02,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            0.05,
+            0.42
+          ],
+          "rotation": [
+            -0.08,
+            -0.16,
+            0
+          ]
+        },
+        "torso": [
+          0.16,
+          0.21,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_intervene",
+      "preparation": {
+        "right": {
+          "offset": [
+            -0.02,
+            0.12,
+            -0.09
+          ],
+          "rotation": [
+            0.12,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.1,
+            0.08,
+            0.02
+          ],
+          "rotation": [
+            0,
+            -0.14,
+            0
+          ]
+        },
+        "torso": [
+          -0.1,
+          -0.1,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.04,
+            0.03,
+            0.24
+          ],
+          "rotation": [
+            -0.16,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.16,
+            0.04,
+            0.19
+          ],
+          "rotation": [
+            0,
+            -0.22,
+            0
+          ]
+        },
+        "torso": [
+          0.18,
+          0.16,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_rallying_cry",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.04,
+            0.1,
+            -0.1
+          ],
+          "rotation": [
+            0.18,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.02,
+            0.08,
+            -0.05
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          -0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.1,
+            0.4,
+            0.06
+          ],
+          "rotation": [
+            0.38,
+            -0.15,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.12,
+            0.24,
+            0.02
+          ],
+          "rotation": [
+            0.08,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.1,
+          -0.12,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_camouflage",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.22,
+            0.26,
+            0.0
+          ],
+          "rotation": [
+            -0.14,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.08,
+          -0.04,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.36,
+            0.12,
+            -0.1
+          ],
+          "rotation": [
+            0.12,
+            0.1,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.09,
+          0.06,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_concussive_shot",
+      "preparation": {
+        "right": {
+          "offset": [
+            -0.12,
+            0.24,
+            -0.2
+          ],
+          "rotation": [
+            0.16,
+            -0.14,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          -0.04,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.27,
+            0.16,
+            0.16
+          ],
+          "rotation": [
+            -0.1,
+            0.16,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.1,
+          0.05,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_disengage",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.05,
+            -0.08,
+            -0.13
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.04,
+            -0.08,
+            -0.13
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.04,
+          0.14,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            -0.1,
+            0.2,
+            -0.24
+          ],
+          "rotation": [
+            -0.18,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.12,
+            0.18,
+            -0.2
+          ],
+          "rotation": [
+            -0.14,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          -0.24,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_sap",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.12,
+            0.07,
+            -0.18
+          ],
+          "rotation": [
+            -0.1,
+            0.18,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.08,
+            0.03,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          -0.24,
+          -0.07,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.25,
+            0.02,
+            0.32
+          ],
+          "rotation": [
+            -0.28,
+            0.22,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            0.08,
+            0.06
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.2,
+          0.2,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_wound_poison",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.2,
+            0.1,
+            -0.03
+          ],
+          "rotation": [
+            -0.08,
+            0.26,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.2,
+            0.1,
+            -0.02
+          ],
+          "rotation": [
+            -0.08,
+            -0.26,
+            0
+          ]
+        },
+        "torso": [
+          0.02,
+          0.06,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.25,
+            0.19,
+            0.08
+          ],
+          "rotation": [
+            -0.18,
+            0.38,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.24,
+            0.14,
+            0.08
+          ],
+          "rotation": [
+            -0.14,
+            -0.35,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          0.08,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_shadowstep",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.1,
+            -0.04,
+            -0.13
+          ],
+          "rotation": [
+            0.08,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.1,
+            -0.04,
+            -0.13
+          ],
+          "rotation": [
+            0.08,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.22,
+          0.18,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            -0.12,
+            0.06,
+            -0.24
+          ],
+          "rotation": [
+            0.2,
+            -0.12,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.12,
+            0.06,
+            -0.24
+          ],
+          "rotation": [
+            0.2,
+            0.12,
+            0
+          ]
+        },
+        "torso": [
+          0.24,
+          0.13,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_consecration",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.08,
+            0.34,
+            -0.1
+          ],
+          "rotation": [
+            0.44,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.04,
+            0.1,
+            -0.05
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.14,
+          -0.18,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.14,
+            -0.2,
+            0.28
+          ],
+          "rotation": [
+            -0.55,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.09,
+            -0.04,
+            0.12
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.13,
+          0.24,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_blessing_of_sacrifice",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.02,
+            0.08,
+            -0.03
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.14,
+            0.2,
+            -0.04
+          ],
+          "rotation": [
+            -0.08,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.1,
+          -0.03,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.02,
+            0.05,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.02,
+            0.24,
+            0.38
+          ],
+          "rotation": [
+            -0.24,
+            -0.1,
+            0
+          ]
+        },
+        "torso": [
+          0.14,
+          0.1,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_word_of_glory",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.03,
+            0.1,
+            -0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.16,
+            0.18,
+            -0.04
+          ],
+          "rotation": [
+            0.12,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          -0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.04,
+            0.1,
+            0.03
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.03,
+            0.4,
+            0.27
+          ],
+          "rotation": [
+            -0.16,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.08,
+          -0.04,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_renew",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.18,
+            0.13,
+            -0.02
+          ],
+          "rotation": [
+            0.12,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          -0.06,
+          -0.03,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.03,
+            0.3,
+            0.27
+          ],
+          "rotation": [
+            -0.22,
+            0.08,
+            0
+          ]
+        },
+        "torso": [
+          0.1,
+          0.08,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_prayer_of_mending",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.15,
+            0.25,
+            -0.1
+          ],
+          "rotation": [
+            0.22,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          -0.1,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.06,
+            0.38,
+            0.31
+          ],
+          "rotation": [
+            -0.16,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          0.13,
+          0.02,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_purify",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.2,
+            0.23,
+            -0.03
+          ],
+          "rotation": [
+            0.16,
+            -0.18,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          -0.04,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.17,
+            0.18,
+            0.25
+          ],
+          "rotation": [
+            -0.24,
+            0.28,
+            0
+          ]
+        },
+        "torso": [
+          0.16,
+          0.08,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_blink",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.16,
+            0.2,
+            -0.1
+          ],
+          "rotation": [
+            0.2,
+            -0.16,
+            0
+          ]
+        },
+        "torso": [
+          -0.18,
+          -0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.07,
+            0.27,
+            0.28
+          ],
+          "rotation": [
+            -0.24,
+            0.12,
+            0
+          ]
+        },
+        "torso": [
+          0.2,
+          0.15,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_frost_nova",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.18,
+            0.12,
+            -0.06
+          ],
+          "rotation": [
+            0.16,
+            -0.2,
+            0
+          ]
+        },
+        "torso": [
+          -0.1,
+          0.12,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.3,
+            0.23,
+            0.15
+          ],
+          "rotation": [
+            -0.15,
+            0.38,
+            0
+          ]
+        },
+        "torso": [
+          0.12,
+          -0.12,
+          -0.08
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_detonate_rune",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            -0.14,
+            0.16
+          ],
+          "rotation": [
+            -0.32,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          0.2,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.12,
+            0.28,
+            0.2
+          ],
+          "rotation": [
+            0.3,
+            0.18,
+            0
+          ]
+        },
+        "torso": [
+          0.13,
+          -0.12,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_sneak",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.08,
+            -0.06,
+            -0.06
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.08,
+            -0.06,
+            -0.06
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.06,
+          0.1,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.12,
+            -0.16,
+            -0.03
+          ],
+          "rotation": [
+            -0.16,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            -0.16,
+            -0.03
+          ],
+          "rotation": [
+            -0.16,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.05,
+          0.16,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_vanish",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.22,
+            0.18,
+            -0.08
+          ],
+          "rotation": [
+            0.12,
+            0.22,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.22,
+            0.18,
+            -0.08
+          ],
+          "rotation": [
+            0.12,
+            -0.22,
+            0
+          ]
+        },
+        "torso": [
+          -0.12,
+          0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.32,
+            0.26,
+            0.1
+          ],
+          "rotation": [
+            -0.12,
+            0.32,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.32,
+            0.26,
+            0.1
+          ],
+          "rotation": [
+            -0.12,
+            -0.32,
+            0
+          ]
+        },
+        "torso": [
+          0.12,
+          -0.06,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_ward",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.14,
+            0.14,
+            -0.04
+          ],
+          "rotation": [
+            0.2,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          -0.07,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.06,
+            0.34,
+            0.34
+          ],
+          "rotation": [
+            -0.2,
+            -0.08,
+            0
+          ]
+        },
+        "torso": [
+          0.08,
+          0.08,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_judgment",
+      "preparation": {
+        "right": {
+          "offset": [
+            0.06,
+            0.16,
+            -0.07
+          ],
+          "rotation": [
+            0.2,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.16,
+            0.12,
+            -0.06
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.16,
+          -0.1,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0.04,
+            0.13,
+            0.08
+          ],
+          "rotation": [
+            -0.12,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.02,
+            0.24,
+            0.42
+          ],
+          "rotation": [
+            -0.2,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          0.18,
+          0.12,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_rune_place",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.12,
+            0.12,
+            -0.06
+          ],
+          "rotation": [
+            0.14,
+            -0.12,
+            0
+          ]
+        },
+        "torso": [
+          -0.08,
+          0.05,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.04,
+            -0.16,
+            0.3
+          ],
+          "rotation": [
+            -0.38,
+            0.14,
+            0
+          ]
+        },
+        "torso": [
+          0.12,
+          0.2,
+          0
+        ]
+      },
+      "allow_staff_recovery": false
+    },
+    {
+      "id": "core:gesture_radiance",
+      "preparation": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            -0.14,
+            0.06,
+            -0.08
+          ],
+          "rotation": [
+            0.16,
+            0,
+            0
+          ]
+        },
+        "torso": [
+          -0.1,
+          0.08,
+          0
+        ]
+      },
+      "release": {
+        "right": {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "offset": [
+            0.25,
+            0.34,
+            0.15
+          ],
+          "rotation": [
+            -0.15,
+            0.28,
+            0
+          ]
+        },
+        "torso": [
+          0.1,
+          -0.16,
+          -0.08
+        ]
+      },
+      "allow_staff_recovery": true
+    }
+  ],
+  "bindings": [
+    {
+      "id": "core:shield_bash",
+      "cast": "core:vfx_shield_bash",
+      "impact": "core:vfx_shield_bash",
+      "gesture": "core:gesture_shield_bash",
+      "legacy_kind": 1,
+      "icon": "core:shield_bash",
+      "fallback": "core:fallback_shield_bash"
+    },
+    {
+      "id": "core:intervene",
+      "cast": "core:vfx_intervene",
+      "impact": "core:vfx_intervene",
+      "gesture": "core:gesture_intervene",
+      "legacy_kind": 2,
+      "icon": "core:intervene",
+      "fallback": "core:fallback_intervene"
+    },
+    {
+      "id": "core:rallying_cry",
+      "cast": "core:vfx_rallying_cry",
+      "impact": "core:vfx_rallying_cry",
+      "gesture": "core:gesture_rallying_cry",
+      "legacy_kind": 3,
+      "icon": "core:rallying_cry",
+      "fallback": "core:fallback_rallying_cry"
+    },
+    {
+      "id": "core:camouflage",
+      "cast": "core:vfx_camouflage",
+      "impact": "core:vfx_camouflage",
+      "gesture": "core:gesture_camouflage",
+      "legacy_kind": 4,
+      "icon": "core:camouflage",
+      "fallback": "core:fallback_camouflage"
+    },
+    {
+      "id": "core:concussive_shot",
+      "cast": "core:vfx_concussive_shot_cast",
+      "impact": "core:vfx_concussive_shot_impact",
+      "gesture": "core:gesture_concussive_shot",
+      "legacy_kind": 5,
+      "icon": "core:concussive_shot",
+      "fallback": "core:fallback_concussive_shot"
+    },
+    {
+      "id": "core:disengage",
+      "cast": "core:vfx_disengage",
+      "impact": "core:vfx_disengage",
+      "gesture": "core:gesture_disengage",
+      "legacy_kind": 6,
+      "icon": "core:disengage",
+      "fallback": "core:fallback_disengage"
+    },
+    {
+      "id": "core:sap",
+      "cast": "core:vfx_sap",
+      "impact": "core:vfx_sap",
+      "gesture": "core:gesture_sap",
+      "legacy_kind": 7,
+      "icon": "core:sap",
+      "fallback": "core:fallback_sap"
+    },
+    {
+      "id": "core:wound_poison",
+      "cast": "core:vfx_wound_poison",
+      "impact": "core:vfx_wound_poison",
+      "gesture": "core:gesture_wound_poison",
+      "legacy_kind": 8,
+      "icon": "core:wound_poison",
+      "fallback": "core:fallback_wound_poison"
+    },
+    {
+      "id": "core:shadowstep",
+      "cast": "core:vfx_shadowstep",
+      "impact": "core:vfx_shadowstep",
+      "gesture": "core:gesture_shadowstep",
+      "legacy_kind": 9,
+      "icon": "core:shadowstep",
+      "fallback": "core:fallback_shadowstep"
+    },
+    {
+      "id": "core:consecration",
+      "cast": "core:vfx_consecration_cast",
+      "impact": "core:vfx_consecration_impact",
+      "gesture": "core:gesture_consecration",
+      "legacy_kind": 10,
+      "icon": "core:consecration",
+      "fallback": "core:fallback_consecration"
+    },
+    {
+      "id": "core:blessing_of_sacrifice",
+      "cast": "core:vfx_blessing_of_sacrifice",
+      "impact": "core:vfx_blessing_of_sacrifice",
+      "gesture": "core:gesture_blessing_of_sacrifice",
+      "legacy_kind": 11,
+      "icon": "core:blessing_of_sacrifice",
+      "fallback": "core:fallback_blessing_of_sacrifice"
+    },
+    {
+      "id": "core:word_of_glory",
+      "cast": "core:vfx_word_of_glory",
+      "impact": "core:vfx_word_of_glory",
+      "gesture": "core:gesture_word_of_glory",
+      "legacy_kind": 12,
+      "icon": "core:word_of_glory",
+      "fallback": "core:fallback_word_of_glory"
+    },
+    {
+      "id": "core:renew",
+      "cast": "core:vfx_renew",
+      "impact": "core:vfx_renew",
+      "gesture": "core:gesture_renew",
+      "legacy_kind": 13,
+      "icon": "core:renew",
+      "fallback": "core:fallback_renew"
+    },
+    {
+      "id": "core:prayer_of_mending",
+      "cast": "core:vfx_prayer_of_mending",
+      "impact": "core:vfx_prayer_of_mending",
+      "gesture": "core:gesture_prayer_of_mending",
+      "legacy_kind": 14,
+      "icon": "core:prayer_of_mending",
+      "fallback": "core:fallback_prayer_of_mending"
+    },
+    {
+      "id": "core:purify",
+      "cast": "core:vfx_purify",
+      "impact": "core:vfx_purify",
+      "gesture": "core:gesture_purify",
+      "legacy_kind": 15,
+      "icon": "core:purify",
+      "fallback": "core:fallback_purify"
+    },
+    {
+      "id": "core:blink",
+      "cast": "core:vfx_blink",
+      "impact": "core:vfx_blink",
+      "gesture": "core:gesture_blink",
+      "legacy_kind": 16,
+      "icon": "core:blink",
+      "fallback": "core:fallback_blink"
+    },
+    {
+      "id": "core:frost_nova",
+      "cast": "core:vfx_frost_nova",
+      "impact": "core:vfx_frost_nova",
+      "gesture": "core:gesture_frost_nova",
+      "legacy_kind": 17,
+      "icon": "core:frost_nova",
+      "fallback": "core:fallback_frost_nova"
+    },
+    {
+      "id": "core:detonate_rune",
+      "cast": "core:vfx_detonate_rune",
+      "impact": "core:vfx_detonate_rune",
+      "gesture": "core:gesture_detonate_rune",
+      "legacy_kind": 18,
+      "icon": "core:detonate_rune",
+      "fallback": "core:fallback_detonate_rune"
+    },
+    {
+      "id": "core:sneak",
+      "cast": "core:vfx_sneak",
+      "impact": "core:vfx_sneak",
+      "gesture": "core:gesture_sneak",
+      "legacy_kind": 19,
+      "icon": "action:sneak"
+    },
+    {
+      "id": "core:vanish",
+      "cast": "core:vfx_vanish",
+      "impact": "core:vfx_vanish",
+      "gesture": "core:gesture_vanish",
+      "legacy_kind": 20,
+      "icon": "action:vanish"
+    },
+    {
+      "id": "core:ward",
+      "cast": "core:vfx_ward",
+      "impact": "core:vfx_ward",
+      "gesture": "core:gesture_ward",
+      "legacy_kind": 21,
+      "projection": "core:projection_ward",
+      "icon": "action:ward"
+    },
+    {
+      "id": "core:judgment",
+      "cast": "core:vfx_judgment",
+      "impact": "core:vfx_judgment",
+      "gesture": "core:gesture_judgment",
+      "legacy_kind": 22,
+      "projection": "core:projection_judgment",
+      "icon": "action:judgment"
+    },
+    {
+      "id": "core:rune_place",
+      "cast": "core:vfx_rune_place",
+      "impact": "core:vfx_rune_place",
+      "gesture": "core:gesture_rune_place",
+      "legacy_kind": 23,
+      "rune": "core:proximity_glyph",
+      "icon": "action:proximity_rune"
+    },
+    {
+      "id": "core:radiance",
+      "cast": "core:vfx_radiance",
+      "impact": "core:vfx_radiance",
+      "gesture": "core:gesture_radiance",
+      "legacy_kind": 24,
+      "projection": "core:projection_radiance",
+      "icon": "action:radiance"
+    },
+    {
+      "id": "core:judgment_burst",
+      "cast": "core:vfx_judgment_burst",
+      "impact": "core:vfx_judgment_burst"
+    },
+    {
+      "id": "core:rune_burst",
+      "cast": "core:vfx_rune_burst",
+      "impact": "core:vfx_rune_burst"
+    },
+    {
+      "id": "core:ward_break",
+      "cast": "core:vfx_ward_break",
+      "impact": "core:vfx_ward_break"
+    },
+    {
+      "id": "core:aegis_shield",
+      "cast": "core:vfx_aegis_shield",
+      "impact": "core:vfx_aegis_shield"
+    },
+    {
+      "id": "core:aegis_ally",
+      "cast": "core:vfx_aegis_ally",
+      "impact": "core:vfx_aegis_ally"
+    },
+    {
+      "id": "core:missing_ability",
+      "fallback": "core:fallback_missing_ability"
+    },
+    {
+      "id": "core:missing_character",
+      "fallback": "core:fallback_missing_character"
+    }
+  ],
+  "runes": [
+    {
+      "id": "core:proximity_glyph",
+      "blast_radius": 4,
+      "trigger_radius": 3,
+      "operations": [
+        {
+          "op": "ring",
+          "radius": "blast",
+          "sides": 96,
+          "rim": true
+        },
+        {
+          "op": "ring",
+          "radius": "trigger",
+          "sides": 80,
+          "rim": true
+        },
+        {
+          "op": "ring",
+          "radius": "blast*.065",
+          "sides": 20,
+          "rim": true
+        },
+        {
+          "op": "stroke",
+          "a": [
+            "(trigger*.92)*cos(i*2*pi/3+pi/2)",
+            0,
+            "(trigger*.92)*sin(i*2*pi/3+pi/2)"
+          ],
+          "b": [
+            "(trigger*.92)*cos(i*2*pi/3+pi/2+2*pi/3)",
+            0,
+            "(trigger*.92)*sin(i*2*pi/3+pi/2+2*pi/3)"
+          ],
+          "repeat": 3
+        },
+        {
+          "op": "ring",
+          "a": [
+            "(trigger*.56)*cos(i*2*pi/3+pi/2+.22)",
+            0,
+            "(trigger*.56)*sin(i*2*pi/3+pi/2+.22)"
+          ],
+          "radius": "blast*.12",
+          "sides": 20,
+          "repeat": 3
+        },
+        {
+          "op": "ring",
+          "a": [
+            "blast*.22",
+            0,
+            "blast*.14"
+          ],
+          "radius": "blast*.085",
+          "sides": 16
+        },
+        {
+          "op": "ring",
+          "a": [
+            "-blast*.22",
+            0,
+            "blast*.13"
+          ],
+          "radius": "blast*.094",
+          "sides": 16
+        },
+        {
+          "op": "stroke",
+          "a": [
+            "(blast*.94)*cos(i*2*pi/16)",
+            0,
+            "(blast*.94)*sin(i*2*pi/16)"
+          ],
+          "b": [
+            "(blast*.82)*cos(i*2*pi/16+.035)",
+            0,
+            "(blast*.82)*sin(i*2*pi/16+.035)"
+          ],
+          "repeat": 16
+        },
+        {
+          "op": "stroke",
+          "a": [
+            "(blast*.94)*cos(i*2*pi/16)",
+            0,
+            "(blast*.94)*sin(i*2*pi/16)"
+          ],
+          "b": [
+            "(blast*.87)*cos(i*2*pi/16-.07)",
+            0,
+            "(blast*.87)*sin(i*2*pi/16-.07)"
+          ],
+          "repeat": 16
+        },
+        {
+          "op": "stroke",
+          "a": [
+            "(blast*.82)*cos(i*2*pi/16+.035)",
+            0,
+            "(blast*.82)*sin(i*2*pi/16+.035)"
+          ],
+          "b": [
+            "(blast*.90)*cos(i*2*pi/16+.081)",
+            0,
+            "(blast*.90)*sin(i*2*pi/16+.081)"
+          ],
+          "repeat": 16
+        },
+        {
+          "op": "stroke",
+          "a": [
+            "(trigger)*cos(i*2*pi/4-.07)",
+            0,
+            "(trigger)*sin(i*2*pi/4-.07)"
+          ],
+          "b": [
+            "(trigger*.85)*cos(i*2*pi/4)",
+            0,
+            "(trigger*.85)*sin(i*2*pi/4)"
+          ],
+          "repeat": 4
+        },
+        {
+          "op": "stroke",
+          "a": [
+            "(trigger*.85)*cos(i*2*pi/4)",
+            0,
+            "(trigger*.85)*sin(i*2*pi/4)"
+          ],
+          "b": [
+            "(trigger)*cos(i*2*pi/4+.07)",
+            0,
+            "(trigger)*sin(i*2*pi/4+.07)"
+          ],
+          "repeat": 4
+        },
+        {
+          "op": "stroke",
+          "a": [
+            "(blast*.82)*cos((i*4+2)*2*pi/16+.035)",
+            0,
+            "(blast*.82)*sin((i*4+2)*2*pi/16+.035)"
+          ],
+          "b": [
+            "(blast*.83)*cos((i*4+2)*2*pi/16-.08)",
+            0,
+            "(blast*.83)*sin((i*4+2)*2*pi/16-.08)"
+          ],
+          "repeat": 4
+        }
+      ],
+      "blast_tuning": "rune.blast_radius",
+      "trigger_tuning": "rune.trigger_radius",
+      "preview_rim": [
+        0.34,
+        1,
+        0.18
+      ],
+      "preview_glyph": [
+        0.56,
+        0.91,
+        0.34
+      ],
+      "invalid_rim": [
+        1,
+        0.22,
+        0.17
+      ],
+      "invalid_glyph": [
+        0.92,
+        0.33,
+        0.26
+      ],
+      "active_rim": [
+        0.53,
+        0.72,
+        1
+      ],
+      "active_glyph": [
+        0.88,
+        0.56,
+        0.99
+      ]
+    }
+  ],
+  "projections": [
+    {
+      "id": "core:projection_judgment",
+      "anchor_height": 0,
+      "strokes": [
+        {
+          "points": [
+            [
+              0,
+              -8.5
+            ],
+            [
+              8.5,
+              0
+            ],
+            [
+              0,
+              8.5
+            ],
+            [
+              -8.5,
+              0
+            ]
+          ],
+          "color": [
+            0.08235294117647059,
+            0.06274509803921569,
+            0.0392156862745098,
+            0.8862745098039215
+          ],
+          "width": 3.2,
+          "closed": true
+        },
+        {
+          "points": [
+            [
+              0,
+              -8.5
+            ],
+            [
+              8.5,
+              0
+            ],
+            [
+              0,
+              8.5
+            ],
+            [
+              -8.5,
+              0
+            ]
+          ],
+          "color": [
+            1.0,
+            0.8235294117647058,
+            0.4470588235294118,
+            1.0
+          ],
+          "width": 1.25,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "core:projection_ward",
+      "anchor_height": 2.18,
+      "strokes": [
+        {
+          "points": [
+            [
+              0,
+              -5.6
+            ],
+            [
+              5.6,
+              0
+            ],
+            [
+              0,
+              5.6
+            ],
+            [
+              -5.6,
+              0
+            ]
+          ],
+          "color": [
+            0.6196078431372549,
+            0.792156862745098,
+            1.0,
+            0.9607843137254902
+          ],
+          "width": 1.6,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "core:projection_radiance",
+      "anchor_height": 2.18,
+      "strokes": [
+        {
+          "points": [
+            [
+              -5.6,
+              0
+            ],
+            [
+              5.6,
+              0
+            ]
+          ],
+          "color": [
+            0.6196078431372549,
+            0.9568627450980393,
+            0.5686274509803921,
+            0.9607843137254902
+          ],
+          "width": 1.6,
+          "closed": false
+        },
+        {
+          "points": [
+            [
+              0,
+              -5.6
+            ],
+            [
+              0,
+              5.6
+            ]
+          ],
+          "color": [
+            0.6196078431372549,
+            0.9568627450980393,
+            0.5686274509803921,
+            0.9607843137254902
+          ],
+          "width": 1.6,
+          "closed": false
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_shield_bash",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.2,
+              0.18
+            ],
+            [
+              0.5,
+              0.07
+            ],
+            [
+              0.8,
+              0.18
+            ],
+            [
+              0.8,
+              0.51
+            ],
+            [
+              0.7,
+              0.72
+            ],
+            [
+              0.5,
+              0.88
+            ],
+            [
+              0.3,
+              0.72
+            ],
+            [
+              0.2,
+              0.51
+            ]
+          ],
+          "closed": true,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.35,
+              0.45
+            ],
+            [
+              0.65,
+              0.45
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.30000000000000004
+            ],
+            [
+              0.5,
+              0.6
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_intervene",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.2,
+              0.18
+            ],
+            [
+              0.5,
+              0.07
+            ],
+            [
+              0.8,
+              0.18
+            ],
+            [
+              0.8,
+              0.51
+            ],
+            [
+              0.7,
+              0.72
+            ],
+            [
+              0.5,
+              0.88
+            ],
+            [
+              0.3,
+              0.72
+            ],
+            [
+              0.2,
+              0.51
+            ]
+          ],
+          "closed": true,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.32,
+              0.59
+            ],
+            [
+              0.68,
+              0.28
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.53,
+              0.28
+            ],
+            [
+              0.68,
+              0.28
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.68,
+              0.28
+            ],
+            [
+              0.68,
+              0.43
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_rallying_cry",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.25,
+              0.1
+            ],
+            [
+              0.25,
+              0.9
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.25,
+              0.12
+            ],
+            [
+              0.78,
+              0.12
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.78,
+              0.12
+            ],
+            [
+              0.66,
+              0.29
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.66,
+              0.29
+            ],
+            [
+              0.78,
+              0.46
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.78,
+              0.46
+            ],
+            [
+              0.25,
+              0.46
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.35,
+              0.29
+            ],
+            [
+              0.53,
+              0.29
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.44,
+              0.19999999999999998
+            ],
+            [
+              0.44,
+              0.38
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_concussive_shot",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.15,
+              0.78
+            ],
+            [
+              0.78,
+              0.15
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.53,
+              0.15
+            ],
+            [
+              0.78,
+              0.15
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.78,
+              0.15
+            ],
+            [
+              0.78,
+              0.4
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.15,
+              0.58
+            ],
+            [
+              0.15,
+              0.78
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.15,
+              0.78
+            ],
+            [
+              0.35,
+              0.78
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.22,
+              0.26
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.13,
+          "segments": 16
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_disengage",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.83,
+              0.52
+            ],
+            [
+              0.17,
+              0.52
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.17,
+              0.52
+            ],
+            [
+              0.36,
+              0.34
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.17,
+              0.52
+            ],
+            [
+              0.36,
+              0.7
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.3,
+              0.18
+            ],
+            [
+              0.67,
+              0.18
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.67,
+              0.18
+            ],
+            [
+              0.79,
+              0.26
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_camouflage",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.19,
+              0.77
+            ],
+            [
+              0.1,
+              0.38
+            ],
+            [
+              0.45,
+              0.12
+            ],
+            [
+              0.84,
+              0.15
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "bezier"
+        },
+        {
+          "points": [
+            [
+              0.84,
+              0.15
+            ],
+            [
+              0.84,
+              0.56
+            ],
+            [
+              0.58,
+              0.87
+            ],
+            [
+              0.19,
+              0.77
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "bezier"
+        },
+        {
+          "points": [
+            [
+              0.15,
+              0.86
+            ],
+            [
+              0.68,
+              0.29
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_wound_poison",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.08
+            ],
+            [
+              0.37,
+              0.3
+            ],
+            [
+              0.19,
+              0.47
+            ],
+            [
+              0.25,
+              0.65
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "bezier"
+        },
+        {
+          "points": [
+            [
+              0.25,
+              0.65
+            ],
+            [
+              0.3,
+              0.95
+            ],
+            [
+              0.7,
+              0.95
+            ],
+            [
+              0.75,
+              0.65
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "bezier"
+        },
+        {
+          "points": [
+            [
+              0.75,
+              0.65
+            ],
+            [
+              0.81,
+              0.47
+            ],
+            [
+              0.63,
+              0.3
+            ],
+            [
+              0.5,
+              0.08
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "bezier"
+        },
+        {
+          "points": [
+            [
+              0.39,
+              0.59
+            ],
+            [
+              0.61,
+              0.59
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.48
+            ],
+            [
+              0.5,
+              0.7
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_shadowstep",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.13,
+              0.32
+            ],
+            [
+              0.8,
+              0.32
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.65,
+              0.18
+            ],
+            [
+              0.8,
+              0.32
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.65,
+              0.46
+            ],
+            [
+              0.8,
+              0.32
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.87,
+              0.68
+            ],
+            [
+              0.2,
+              0.68
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.35,
+              0.54
+            ],
+            [
+              0.2,
+              0.68
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.35,
+              0.82
+            ],
+            [
+              0.2,
+              0.68
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_sap",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.06
+            ],
+            [
+              0.59,
+              0.36
+            ],
+            [
+              0.9,
+              0.48
+            ],
+            [
+              0.59,
+              0.59
+            ],
+            [
+              0.5,
+              0.91
+            ],
+            [
+              0.4,
+              0.59
+            ],
+            [
+              0.1,
+              0.48
+            ],
+            [
+              0.4,
+              0.36
+            ]
+          ],
+          "closed": true,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_consecration",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.2,
+          "segments": 24
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.06,
+          "segments": 24
+        },
+        {
+          "points": [
+            [
+              0.81,
+              0.5
+            ],
+            [
+              0.9299999999999999,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.719203102912561,
+              0.7192031014230985
+            ],
+            [
+              0.8040559169432296,
+              0.8040559148772011
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5000000021064179,
+              0.81
+            ],
+            [
+              0.5000000029218056,
+              0.9299999999999999
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.28079690006636393,
+              0.7192031044020233
+            ],
+            [
+              0.19594408718882733,
+              0.8040559190092582
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.19000000000000006,
+              0.500000004212836
+            ],
+            [
+              0.07000000000000006,
+              0.5000000058436112
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.28079689410851416,
+              0.28079690155582643
+            ],
+            [
+              0.19594407892471316,
+              0.195944089254856
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.4999999936807462,
+              0.19000000000000006
+            ],
+            [
+              0.49999999123458344,
+              0.07000000000000012
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.7192030969547112,
+              0.28079689261905183
+            ],
+            [
+              0.8040559086791155,
+              0.1959440768586848
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_blessing_of_sacrifice",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.2,
+              0.18
+            ],
+            [
+              0.5,
+              0.07
+            ],
+            [
+              0.8,
+              0.18
+            ],
+            [
+              0.8,
+              0.51
+            ],
+            [
+              0.7,
+              0.72
+            ],
+            [
+              0.5,
+              0.88
+            ],
+            [
+              0.3,
+              0.72
+            ],
+            [
+              0.2,
+              0.51
+            ]
+          ],
+          "closed": true,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.32999999999999996,
+              0.48
+            ],
+            [
+              0.67,
+              0.48
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.30999999999999994
+            ],
+            [
+              0.5,
+              0.65
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_word_of_glory",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.36,
+          "segments": 24
+        },
+        {
+          "points": [
+            [
+              0.26,
+              0.5
+            ],
+            [
+              0.74,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.26
+            ],
+            [
+              0.5,
+              0.74
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_renew",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.19,
+              0.77
+            ],
+            [
+              0.1,
+              0.38
+            ],
+            [
+              0.45,
+              0.12
+            ],
+            [
+              0.84,
+              0.15
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "bezier"
+        },
+        {
+          "points": [
+            [
+              0.84,
+              0.15
+            ],
+            [
+              0.84,
+              0.56
+            ],
+            [
+              0.58,
+              0.87
+            ],
+            [
+              0.19,
+              0.77
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "bezier"
+        },
+        {
+          "points": [
+            [
+              0.15,
+              0.86
+            ],
+            [
+              0.68,
+              0.29
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.36,
+              0.43
+            ],
+            [
+              0.6,
+              0.43
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.48,
+              0.31
+            ],
+            [
+              0.48,
+              0.55
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_prayer_of_mending",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.35,
+          "segments": 24
+        },
+        {
+          "points": [
+            [
+              0.28,
+              0.5
+            ],
+            [
+              0.72,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.28
+            ],
+            [
+              0.5,
+              0.72
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.18,
+              0.18
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.03,
+          "segments": 24
+        },
+        {
+          "points": [
+            [
+              0.82,
+              0.18
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.03,
+          "segments": 24
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_purify",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.06
+            ],
+            [
+              0.59,
+              0.36
+            ],
+            [
+              0.9,
+              0.48
+            ],
+            [
+              0.59,
+              0.59
+            ],
+            [
+              0.5,
+              0.91
+            ],
+            [
+              0.4,
+              0.59
+            ],
+            [
+              0.1,
+              0.48
+            ],
+            [
+              0.4,
+              0.36
+            ]
+          ],
+          "closed": true,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.1,
+              0.16
+            ],
+            [
+              0.24000000000000002,
+              0.16
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.17,
+              0.09
+            ],
+            [
+              0.17,
+              0.23
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_frost_nova",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.9,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.7000000004145136,
+              0.8464101612744559
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.3000000008290273,
+              0.8464101619924147
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.09999999999999998,
+              0.5000000014359174
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.2999999983419454,
+              0.1535898394435028
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.6999999979274318,
+              0.15358983728962672
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.1,
+          "segments": 24
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_blink",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.58,
+              0.08
+            ],
+            [
+              0.23,
+              0.53
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.23,
+              0.53
+            ],
+            [
+              0.48,
+              0.53
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.48,
+              0.53
+            ],
+            [
+              0.39,
+              0.92
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.39,
+              0.92
+            ],
+            [
+              0.79,
+              0.39
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.79,
+              0.39
+            ],
+            [
+              0.54,
+              0.39
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.54,
+              0.39
+            ],
+            [
+              0.58,
+              0.08
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_detonate_rune",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.39,
+          "segments": 24
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.26,
+          "segments": 24
+        },
+        {
+          "points": [
+            [
+              0.24,
+              0.5
+            ],
+            [
+              0.76,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.24
+            ],
+            [
+              0.5,
+              0.76
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.32,
+              0.32
+            ],
+            [
+              0.68,
+              0.68
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.68,
+              0.32
+            ],
+            [
+              0.32,
+              0.68
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_missing_ability",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1,
+          "type": "circle",
+          "radius": 0.34,
+          "segments": 24
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.06
+            ],
+            [
+              0.59,
+              0.36
+            ],
+            [
+              0.9,
+              0.48
+            ],
+            [
+              0.59,
+              0.59
+            ],
+            [
+              0.5,
+              0.91
+            ],
+            [
+              0.4,
+              0.59
+            ],
+            [
+              0.1,
+              0.48
+            ],
+            [
+              0.4,
+              0.36
+            ]
+          ],
+          "closed": true,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    },
+    {
+      "id": "core:fallback_missing_character",
+      "strokes": [
+        {
+          "points": [
+            [
+              0.2,
+              0.18
+            ],
+            [
+              0.5,
+              0.07
+            ],
+            [
+              0.8,
+              0.18
+            ],
+            [
+              0.8,
+              0.51
+            ],
+            [
+              0.7,
+              0.72
+            ],
+            [
+              0.5,
+              0.88
+            ],
+            [
+              0.3,
+              0.72
+            ],
+            [
+              0.2,
+              0.51
+            ]
+          ],
+          "closed": true,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.35,
+              0.45
+            ],
+            [
+              0.65,
+              0.45
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        },
+        {
+          "points": [
+            [
+              0.5,
+              0.30000000000000004
+            ],
+            [
+              0.5,
+              0.6
+            ]
+          ],
+          "closed": false,
+          "color": [
+            0.9215686274509803,
+            0.9058823529411765,
+            0.8627450980392157,
+            1
+          ],
+          "width": 0.045,
+          "minimum_width": 1.1
+        }
+      ]
+    }
+  ]
+}

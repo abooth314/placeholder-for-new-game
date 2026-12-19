@@ -1,0 +1,20 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Replaceable interface package v1",
+  "type":"object",
+  "required":["schema","protocol","name","entry","shell","style","presenter","documents"],
+  "properties":{
+    "schema":{"const":1},"protocol":{"const":"asterhallow.interface/1"},
+    "name":{"type":"string","minLength":1,"maxLength":120},
+    "entry":{"$ref":"#/$defs/identity"},
+    "shell":{"$ref":"#/$defs/path"},"style":{"$ref":"#/$defs/path"},"presenter":{"$ref":"#/$defs/path"},
+    "documents":{"type":"object","minProperties":1,"maxProperties":48,"propertyNames":{"$ref":"#/$defs/identity"},"additionalProperties":{"type":"object","required":["file"],"properties":{"file":{"$ref":"#/$defs/path"}}}},
+    "templates":{"type":"object","maxProperties":256,"propertyNames":{"$ref":"#/$defs/identity"},"additionalProperties":{"$ref":"#/$defs/path"}},
+    "shortcuts":{"type":"object","additionalProperties":{"$ref":"#/$defs/identity"}},
+    "global_shortcuts":{"type":"array","maxItems":32,"items":{"type":"string"}}
+  },
+  "$defs":{
+    "identity":{"type":"string","minLength":1,"maxLength":80,"pattern":"^[a-zA-Z0-9_.-]+$"},
+    "path":{"type":"string","minLength":1,"description":"Contained relative forward-slash path; native loader also rejects traversal, absolute paths and reparse points."}
+  }
+}

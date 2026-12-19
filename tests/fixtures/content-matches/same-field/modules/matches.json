@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "definitions": [
+    {
+      "id":"relay_rules:one", "name":"Signal One", "capabilities":["control","respawn"],
+      "control":{"teams":2,"sites":5,"cap":3,"warning":2,"channel_ticks":1,"claim_ticks":1,
+        "income_clock":"held_ticks","award_order":"income_then_capture","lock_due_capture":false,
+        "intervals":[0,1,1,1,1,1],"income":[0,1,1,1,1,1]},
+      "numbers":{"preparation_ticks":1,"wave_ticks":30},
+      "labels":{"score":"Signals"}, "script":"one.lua"
+    },
+    {
+      "id":"relay_rules:two", "name":"Signal Two", "capabilities":["control","respawn"],
+      "control":{"teams":2,"sites":5,"cap":7,"warning":6,"channel_ticks":1,"claim_ticks":1,
+        "income_clock":"held_ticks","award_order":"income_then_capture","lock_due_capture":false,
+        "intervals":[0,1,1,1,1,1],"income":[0,1,1,1,1,1]},
+      "numbers":{"preparation_ticks":1,"wave_ticks":30},
+      "labels":{"score":"Signals"}, "script":"two.lua"
+    }
+  ]
+}

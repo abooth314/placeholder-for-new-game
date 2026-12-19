@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "kilnwater",
+  "dependencies": [
+    "core"
+  ],
+  "replace": false,
+  "sessions": [
+    {
+      "id": "kilnwater:narrows",
+      "name": "Kilnwater Narrows",
+      "description": "Two towns, one open battlefield. Forty fighters per side race to 150 enemy eliminations.",
+      "native_rules": "kilnwater",
+      "scenario": "kilnwater:narrows",
+      "order": 35,
+      "rules": "kilnwater:narrows"
+    }
+  ],
+  "files": [
+    "teams.json",
+    "architecture.json",
+    "architecture-dwellings.json",
+    "architecture-outskirts.json",
+    "scenery.json",
+    "scenery-furnishings.json",
+    "scenery-trees.json"
+  ]
+}

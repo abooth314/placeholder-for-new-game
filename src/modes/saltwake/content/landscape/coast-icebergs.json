@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "attachment_bytes": 4325,
+  "tables": [
+    {
+      "id": "saltwake/coast-icebergs/placements",
+      "rows": 39,
+      "scalar": 0,
+      "payload_sha256": "2bb280aa92f78ef6ec77d3fc43fb576234c9ffaa8485419a43eb2addcd1fcdd9"
+    }
+  ]
+}

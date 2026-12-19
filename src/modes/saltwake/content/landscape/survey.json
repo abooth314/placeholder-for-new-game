@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/survey.hpp",
+  "source_bytes": 144413,
+  "source_sha256": "b72cd16000298cd398daad62b224550fd6a36ec4c163214ea473ec9ea44ace8b",
+  "attachment_bytes": 62647,
+  "attachment_sha256": "11a10e5d9239a18bc3a7ce313c09644810fe7eb03921f9f54ffe39051c19609e",
+  "tables": [
+    {
+      "id": "saltwake/survey/heights",
+      "element": "float",
+      "rows": 15651,
+      "scalar": 5,
+      "payload_bytes": 62604,
+      "payload_sha256": "d3597ce7a91331c888011ed9e8456e1a61ae8fad51f0d58c40dd183ae4b5c12e"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated editable control stations. tools/isle/fit_survey.py; see survey.json."
+    },
+    {
+      "line": 987,
+      "note": "namespace curved::saltwake::survey"
+    }
+  ]
+}

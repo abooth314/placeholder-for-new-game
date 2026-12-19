@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "protocol": "asterhallow.interface/1",
+  "name": "Operations station",
+  "entry": "station",
+  "shell": "layout.rml",
+  "style": "paper.rcss",
+  "presenter": "station.lua",
+  "documents": {
+    "station": {
+      "file": "station.rml"
+    }
+  },
+  "templates": {},
+  "shortcuts": {},
+  "report": {
+    "document": "report/feedback.rml",
+    "styles": [
+      "report/palette.rcss",
+      "report/feedback-theme.rcss",
+      "report/feedback.rcss"
+    ],
+    "presenter": "report.lua",
+    "bindings": "report/bindings.json"
+  }
+}

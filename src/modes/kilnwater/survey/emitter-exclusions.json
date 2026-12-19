@@ -1,0 +1,29 @@
+[
+  {
+    "id": "attachment.9861235-4",
+    "reference_ids": [
+      "attachment.9861235-4",
+      "model.m2-199954"
+    ],
+    "parent_placement_id": 9861235,
+    "reason": "Original particle emitter has no static source geometry; do not substitute an unrelated native crate. A native smoke recipe would be separate work."
+  },
+  {
+    "id": "attachment.9861236-4",
+    "reference_ids": [
+      "attachment.9861236-4",
+      "model.m2-199954"
+    ],
+    "parent_placement_id": 9861236,
+    "reason": "Original particle emitter has no static source geometry; do not substitute an unrelated native crate. A native smoke recipe would be separate work."
+  },
+  {
+    "id": "attachment.9861238-2",
+    "reference_ids": [
+      "attachment.9861238-2",
+      "model.m2-199954"
+    ],
+    "parent_placement_id": 9861238,
+    "reason": "Original particle emitter has no static source geometry; do not substitute an unrelated native crate. A native smoke recipe would be separate work."
+  }
+]

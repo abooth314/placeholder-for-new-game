@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "integration": "runtime_attached; selection edits require a new catalog/session; proposed UI requests remain future work",
+  "native_report": "World::actor_control_report(Handle) returns optional ActorControlReport without Lua/JSON headers",
+  "inventory_owner": "prepared bot package",
+  "policy_inventory": {
+    "items": ["id", "label", "source_fingerprint"],
+    "selection": ["nullable external default ID", "nullable faction bindings", "nullable unit bindings"],
+    "missing_selection_behavior": "retain the stored ID, diagnose unavailable, keep claimed scripted body idle"
+  },
+  "pilot_diagnostics": ["live handle", "policy ID", "label", "source fingerprint", "latest reason", "latest error", "plans", "failures", "deferred turns", "last planning tick", "committed copied memory"],
+  "proposed_requests": [
+    {
+      "semantic": "select external controller policy",
+      "arguments": ["profile or team scope", "nullable policy ID", "expected package fingerprint"],
+      "validator": "native controller and preferences owners",
+      "effect": "apply an admitted content selection at a controller boundary; no compilation; no UI-owned gameplay state"
+    },
+    {
+      "semantic": "explicit diagnostic visibility",
+      "arguments": ["live actor handle", "enabled"],
+      "validator": "native debug permissions and live handle owner",
+      "effect": "observe diagnostics only; selecting an actor does not activate an overlay"
+    }
+  ],
+  "coordination": {
+    "interface_sources": "experiments/interface-workshop",
+    "bot_sources": "experiments/bot-scripting",
+    "shared_compile_lock": "out/native-compiler.lock",
+    "native_primitives_rule": "generic observations, metric math and individually validated commands; no complete-feature native wrapper"
+  }
+}

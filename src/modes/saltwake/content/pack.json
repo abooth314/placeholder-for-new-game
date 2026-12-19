@@ -1,0 +1,35 @@
+{
+  "api": 1,
+  "dependencies": [
+    "core"
+  ],
+  "files": [
+    "teams.json",
+    "sounds.json",
+    "visuals.json",
+    "visuals-2.json",
+    "visuals-3.json",
+    "visuals-4.json",
+    "quarry-detail.json",
+    "refinery-detail.json",
+    "coast-icebergs.json",
+    "quarry-scatter.json",
+    "docks-major.json",
+    "quarry-major.json",
+    "quarry-gangway-major.json"
+  ],
+  "id": "saltwake",
+  "replace": false,
+  "schema": 1,
+  "sessions": [
+    {
+      "description": "Reconstructed island siege battlefield. Capture objectives, command siege vehicles, breach gates and defeat the enemy commander. 40 versus 40.",
+      "id": "saltwake:strait",
+      "name": "Saltwake Strait",
+      "native_rules": "saltwake",
+      "order": 44,
+      "scenario": "saltwake:strait",
+      "rules": "saltwake:strait"
+    }
+  ]
+}

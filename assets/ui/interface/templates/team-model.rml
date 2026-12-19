@@ -1,0 +1,1 @@
+<button id="team-model-{{key}}" class="{{selected}}" data-action="team-model" data-value="{{id}}">{{label}}</button>

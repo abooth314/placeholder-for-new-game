@@ -1,12 +1,16 @@
 #include "sim/entities.hpp"
 #include <stdexcept>
 namespace curved {
-Entities::Entities(std::uint32_t epoch) : epoch_(epoch) {
+Entities::Entities(std::uint32_t epoch, h3::Space space)
+    : slots_(limits::actors + limits::animals), space_(space), epoch_(epoch) {
     if (epoch == 0 || epoch >= 0x7fffffff)
         throw std::invalid_argument("Invalid world epoch");
 }
-Handle Entities::create(std::string base, int faction, h3::Vec p, double health, double speed) {
-    if (faction < 0 || faction > 3 || !h3::valid(p) || next_ >= 0x7fffffff)
+Handle Entities::create(std::string base, int faction, h3::Vec p, double health, double speed, ActorRole role,
+                        std::uint64_t spawn_tick) {
+    const bool animal = role == ActorRole::Animal;
+    if ((faction < 0 && (!animal || faction != -1)) || !space_.valid(p) || next_ >= 0x7fffffff ||
+        (animal ? animal_count_ >= limits::animals : population() >= limits::actors))
         return {};
     for (std::size_t i = 0; i < slots_.size(); ++i)
         if (!slots_[i].actor) {
@@ -16,11 +20,14 @@ Handle Entities::create(std::string base, int faction, h3::Vec p, double health,
             a.handle = h;
             a.base = std::move(base);
             a.faction = faction;
+            a.role = role;
+            a.combat_state.until = spawn_tick;
             a.values = ActorValues(health, speed);
             a.position = p;
             a.move_goal = p;
             s.actor = std::move(a);
             refs_.emplace(h.ref, i);
+            animal_count_ += animal;
             return h;
         }
     return {};
@@ -53,6 +60,7 @@ bool Entities::destroy(Handle h) {
     auto &s = slots_[it->second];
     if (s.generation != h.generation)
         return false;
+    animal_count_ -= s.actor->role == ActorRole::Animal;
     s.actor.reset();
     ++s.generation;
     refs_.erase(it);
@@ -91,8 +99,12 @@ const char *state_name(ActorState s) {
         return "Guarding allied support";
     case ActorState::Flanking:
         return "Taking a navigable flank";
+    case ActorState::Scouting:
+        return "Scouting the battlefield";
     case ActorState::Player:
         return "Possessed by player";
+    case ActorState::Searching:
+        return "Investigating";
     }
     return "Unknown";
 }

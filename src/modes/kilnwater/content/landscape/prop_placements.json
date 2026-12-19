@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/kilnwater/prop_placements.inc",
+  "source_bytes": 2003645,
+  "source_sha256": "5068fedc67a98aad1a5669108191cc776d3ca6c6f81bd52ec6a4c46fa9d31619",
+  "attachment_bytes": 1908106,
+  "attachment_sha256": "49e0c842569ddc28f0f5ff3d719356f3795ef843a77fb68aba9136ec482ce657",
+  "tables": [
+    {
+      "id": "kilnwater/prop_placements/scenery",
+      "element": "SceneProp",
+      "rows": 17590,
+      "scalar": 0,
+      "payload_bytes": 1908053,
+      "payload_sha256": "659db5b238f4433f380604ad4cdb975b2e71bcab83aa95176ed8e38bab0eb02a"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numeric source placements; project-authored procedural families."
+    }
+  ]
+}

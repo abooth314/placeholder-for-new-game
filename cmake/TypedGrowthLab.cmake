@@ -1,0 +1,50 @@
+# Opt-in laboratory. It links native simulation and Windows compute directly;
+# no renderer, audio scene or battleground factory is constructed or required.
+if(NOT WIN32)
+  message(FATAL_ERROR "Typed growth GPU tools currently require Windows")
+endif()
+add_executable(curved_typed_growth_lab tools/typed_growth_lab.cpp tools/typed_microarena.cpp src/app/typed_gpu.cpp)
+target_link_libraries(curved_typed_growth_lab PRIVATE curved_domain nlohmann_json::nlohmann_json psapi)
+add_executable(curved_typed_microarena_tests tools/typed_microarena_tests.cpp tools/typed_microarena.cpp)
+target_link_libraries(curved_typed_microarena_tests PRIVATE curved_domain nlohmann_json::nlohmann_json)
+add_executable(curved_typed_growth_manifest_tests tests/typed_growth_manifest_tests.cpp)
+target_link_libraries(curved_typed_growth_manifest_tests PRIVATE curved_domain)
+add_test(NAME typed_growth_manifest COMMAND curved_typed_growth_manifest_tests)
+add_executable(curved_typed_growth_contract_tests tests/typed_growth_contract_tests.cpp tests/typed_growth_replay_tests.cpp
+  tests/typed_growth_sources_tests.cpp tests/typed_growth_readout_options_tests.cpp tests/typed_external_inference_tests.cpp
+  tools/typed_idle_control_tests.cpp)
+target_link_libraries(curved_typed_growth_contract_tests PRIVATE curved_domain nlohmann_json::nlohmann_json)
+add_test(NAME typed_growth_contract COMMAND curved_typed_growth_contract_tests "${CMAKE_SOURCE_DIR}/out/activation-growth-study-20261122/contract-fixtures")
+add_executable(curved_typed_growth_diagnostics_tests tests/typed_growth_diagnostics_tests.cpp)
+target_link_libraries(curved_typed_growth_diagnostics_tests PRIVATE curved_domain nlohmann_json::nlohmann_json)
+add_test(NAME typed_growth_diagnostics COMMAND curved_typed_growth_diagnostics_tests)
+add_executable(curved_typed_growth_gpu_tests tests/typed_growth_gpu_tests.cpp tests/typed_growth_boundary_gpu_tests.cpp
+  tests/typed_frozen_real_head_rows_gpu_tests.cpp tests/typed_frozen_final_dense_tail_gpu_tests.cpp src/app/typed_gpu.cpp)
+target_link_libraries(curved_typed_growth_gpu_tests PRIVATE curved_domain)
+add_test(NAME typed_growth_gpu COMMAND curved_typed_growth_gpu_tests)
+set_tests_properties(typed_growth_gpu PROPERTIES TIMEOUT 1800)
+# Existing production-path test sources also run in this smaller dependency set.
+add_executable(curved_typed_growth_legacy_gpu_tests tests/typed_gpu_tests.cpp tests/typed_policy_loss_gpu_tests.cpp src/app/typed_gpu.cpp)
+target_link_libraries(curved_typed_growth_legacy_gpu_tests PRIVATE curved_domain)
+add_test(NAME typed_growth_legacy_gpu COMMAND curved_typed_growth_legacy_gpu_tests)
+set_tests_properties(typed_growth_legacy_gpu PROPERTIES TIMEOUT 600)
+add_executable(curved_typed_growth_readout_features_tests tests/typed_readout_features_tests.cpp src/app/typed_gpu.cpp)
+target_link_libraries(curved_typed_growth_readout_features_tests PRIVATE curved_domain)
+add_test(NAME typed_growth_readout_features COMMAND curved_typed_growth_readout_features_tests)
+set_tests_properties(typed_growth_readout_features PROPERTIES TIMEOUT 300)
+add_executable(curved_typed_growth_distribution_tests tests/typed_activation_distribution_tests.cpp)
+target_link_libraries(curved_typed_growth_distribution_tests PRIVATE curved_domain)
+add_test(NAME typed_growth_distribution COMMAND curved_typed_growth_distribution_tests)
+# Standalone delayed public-cue fixture; native pair/physical qualification is
+# separate from the growth runtime and from this pure contract test.
+add_executable(curved_typed_memory_fixture_tests tools/typed_memory_fixture_tests.cpp tools/typed_memory_fixture.cpp)
+target_link_libraries(curved_typed_memory_fixture_tests PRIVATE curved_domain nlohmann_json::nlohmann_json advapi32)
+add_test(NAME typed_memory_fixture_contract COMMAND curved_typed_memory_fixture_tests "${CMAKE_SOURCE_DIR}")
+add_executable(curved_typed_cpu_activation_observer tools/typed_cpu_activation_observer.cpp tools/typed_microarena.cpp)
+target_link_libraries(curved_typed_cpu_activation_observer PRIVATE curved_domain nlohmann_json::nlohmann_json advapi32)
+add_executable(curved_typed_cpu_aim_audit tools/typed_cpu_aim_audit.cpp)
+target_link_libraries(curved_typed_cpu_aim_audit PRIVATE curved_domain nlohmann_json::nlohmann_json advapi32)
+add_custom_target(curved_typed_growth_qualification DEPENDS curved_typed_growth_lab curved_typed_microarena_tests
+  curved_typed_growth_manifest_tests curved_typed_growth_contract_tests curved_typed_growth_diagnostics_tests
+  curved_typed_growth_gpu_tests curved_typed_growth_legacy_gpu_tests
+  curved_typed_growth_readout_features_tests curved_typed_growth_distribution_tests)

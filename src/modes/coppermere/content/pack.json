@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "coppermere",
+  "dependencies": [
+    "core"
+  ],
+  "sessions": [
+    {
+      "id": "coppermere:field",
+      "name": "Coppermere",
+      "description": "Two teams of fifteen fight for five bases around a lake.",
+      "native_rules": "coppermere",
+      "scenario": "coppermere:field",
+      "order": 20,
+      "rules": "coppermere:field"
+    }
+  ],
+  "files": [
+    "teams.json",
+    "landmarks.json",
+    "fence-grades.json",
+    "worksites.json",
+    "camps.json",
+    "details.json",
+    "waterfalls.json",
+    "waterfalls-east.json",
+    "fidelity.json",
+    "interior_fixtures.json",
+    "uppers.json"
+  ]
+}

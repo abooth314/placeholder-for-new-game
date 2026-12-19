@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "source": "src/modes/tideglass/ship_furnishings.inc",
+  "source_bytes": 2064,
+  "source_sha256": "b24dae0ff7cb74e84b32d8074f7be9d1ffcdce002eb9e3fd1205db42ff93e8ef",
+  "attachment_bytes": 1968,
+  "attachment_sha256": "2791917437ef61d13d25dce8d587669f3dccb8a89606b268d26fa65a4425a038",
+  "tables": [
+    {
+      "id": "tideglass/ship_furnishings/ship_furniture",
+      "element": "Furnishing",
+      "rows": 18,
+      "scalar": 0,
+      "payload_bytes": 1907,
+      "payload_sha256": "6bc9b6890c171f3768e55026d995906e28d419403974d24da2885b358200914b"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Selected 70783 ship attachments; native support settlement."
+    }
+  ],
+  "previous_source_sha256": "b24dae0ff7cb74e84b32d8074f7be9d1ffcdce002eb9e3fd1205db42ff93e8ef"
+}

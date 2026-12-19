@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/furnishing-survey.hpp",
+  "source_bytes": 71414,
+  "source_sha256": "59475120f89280d0e2ef1976003d241824f312f0ca6d212eae4641e02551762b",
+  "attachment_bytes": 59441,
+  "attachment_sha256": "476c2a610c8e804dca26df167be492f7c6370590ef2875f30da8902e5dade72c",
+  "tables": [
+    {
+      "id": "saltwake/furnishing-survey/models",
+      "element": "Model",
+      "rows": 39,
+      "scalar": 0,
+      "payload_bytes": 4576,
+      "payload_sha256": "09197599a883609caa98cf8a6c81da892233222e52acc4820b930bafe344be78"
+    },
+    {
+      "id": "saltwake/furnishing-survey/placements",
+      "element": "Placement",
+      "rows": 375,
+      "scalar": 0,
+      "payload_bytes": 54763,
+      "payload_sha256": "a3f34016173750828b8b060d1b83470f1f935c9b70f60eaaf9ed546fe1321541"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numerical source controls only. Procedural furniture is authored independently."
+    }
+  ]
+}

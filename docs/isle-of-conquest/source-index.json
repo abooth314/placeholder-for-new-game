@@ -1,0 +1,289 @@
+{
+  "schema": 1,
+  "archive_build": "12.1.5.70783",
+  "reference_only": true,
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "records": [
+    {
+      "id": "src.blizzard-2018-epic-direct",
+      "title": "Feedback: Epic Battlegrounds — Phalanx post 1",
+      "url": "https://us.forums.blizzard.com/en/wow/t/feedback-epic-battlegrounds/16669.json",
+      "extension": "json",
+      "author": "Phalanx / Blizzard",
+      "published": "2018-07-27",
+      "edition_tags": [
+        "retail",
+        "bfa"
+      ],
+      "evidence_type": "official developer post; replies are player discussion, not official rules",
+      "rights": "Blizzard and individual forum authors",
+      "retrieval": "retained",
+      "snapshot": "evidence/sources/src.blizzard-2018-epic-direct.json",
+      "bytes": 105892,
+      "sha256": "7bb0e3032fb4521823317cb26ecb459ffc8e50050204a73bc1c1cead922d80d3",
+      "retrieved_utc": "2026-11-18T00:46:30.228240+00:00",
+      "kind": "source",
+      "snapshot_bytes": 105892,
+      "snapshot_sha256": "7bb0e3032fb4521823317cb26ecb459ffc8e50050204a73bc1c1cead922d80d3"
+    },
+    {
+      "id": "src.blue-2009-qa",
+      "title": "Q&A: Crusaders Coliseum and Isle of Conquest",
+      "url": "https://www.bluetracker.gg/wow/topic/eu-en/10222324845-qa-crusaders-coliseum-and-isle-of-conquest/",
+      "author": "Blizzard development team, archived by Blue Tracker",
+      "published": "2009-07-31",
+      "edition_tags": [
+        "wrath-original",
+        "ptr-3.2"
+      ],
+      "evidence_type": "archived official design Q&A; target duration is not a hard time limit",
+      "rights": "Blizzard original text; mirror site terms",
+      "retrieval": "retained",
+      "snapshot": "evidence/sources/src.blue-2009-qa.html",
+      "bytes": 59060,
+      "sha256": "eb5588d66862d26814ae30da1b6fa38bf633f99c80c674aec159e43874a862a0",
+      "retrieved_utc": "2026-11-18T00:46:29.710909+00:00",
+      "text_path": "evidence/sources/src.blue-2009-qa.txt",
+      "kind": "source",
+      "snapshot_bytes": 59060,
+      "snapshot_sha256": "eb5588d66862d26814ae30da1b6fa38bf633f99c80c674aec159e43874a862a0"
+    },
+    {
+      "id": "src.blue-2018-aug-hotfix",
+      "title": "Hotfixes: August 17, 2018",
+      "url": "https://www.bluetracker.gg/wow/topic/us-en/21973195-hotfixes-august-17-2018/",
+      "author": "Blizzard Entertainment; BlueTracker archive",
+      "published": "2018-08-17",
+      "evidence_type": "archived official live hotfix",
+      "edition_tags": [
+        "retail",
+        "bfa"
+      ],
+      "rights": "Blizzard original text; BlueTracker wrapper; research reference",
+      "retrieval": "retained",
+      "snapshot": "evidence/sources/src.blue-2018-aug-hotfix.html",
+      "bytes": 113293,
+      "sha256": "1e3fe1da10e8c460ee876228f26ab943ab8ab0979872005214c770eabb212406",
+      "retrieved_utc": "2026-11-17T23:35:14.408024+00:00",
+      "text_path": "evidence/sources/src.blue-2018-aug-hotfix.txt",
+      "kind": "source",
+      "snapshot_bytes": 113293,
+      "snapshot_sha256": "1e3fe1da10e8c460ee876228f26ab943ab8ab0979872005214c770eabb212406"
+    },
+    {
+      "id": "src.client-retail-70783",
+      "kind": "source",
+      "title": "Pinned public client data: Isle of Conquest map 628, 12.1.5.70783",
+      "url": "https://wago.tools/api/casc/821811?build=12.1.5.70783",
+      "author": "Blizzard Entertainment; delivered by Wago Tools",
+      "build": "12.1.5.70783",
+      "edition_tags": [
+        "retail"
+      ],
+      "evidence_type": "authored client data and mirror metadata",
+      "snapshot": "evidence/client/build-12.1.5.70783/receipt.json",
+      "raw_directory": "evidence/client/raw/build-12.1.5.70783",
+      "rights": "Blizzard game assets/data; Wago delivery terms; no redistribution license established",
+      "scope": "terrain/placement receipt owns extraction completeness. Model and table receipts own their additional scope. No independent CASC root-key validation of public mirror payloads.",
+      "snapshot_bytes": 38671,
+      "snapshot_sha256": "250c525d3761539529b11d53049bf0c20b681f32651b49dcab4a35ed798b85e3"
+    },
+    {
+      "id": "src.m2-format",
+      "kind": "source",
+      "title": "wow-export-M2Loader.js",
+      "url": "https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/loaders/M2Loader.js",
+      "author": "Kruithne / wow.export contributors",
+      "commit": "81cc25e4c500d2153c503b381eba82a906f52ba8",
+      "snapshot": "evidence/sources/wow-export-M2Loader.js",
+      "evidence_type": "technical format implementation",
+      "edition_tags": [
+        "technical"
+      ],
+      "rights": "Consult project license; source attribution retained. Blizzard payloads separately owned.",
+      "snapshot_bytes": 26608,
+      "snapshot_sha256": "630e287749ccb830db040092ef4acb7abcb7ee6f519c131b781c1d735da76a70"
+    },
+    {
+      "id": "src.trinitycore-battlegroundic-h",
+      "title": "TrinityCore/TrinityCore src/server/game/Battlegrounds/Zones/BattlegroundIC.h",
+      "url": "https://github.com/TrinityCore/TrinityCore/blob/bc47ca8fe5b4a8f20272bbc0847217653cc95dc9/src/server/game/Battlegrounds/Zones/BattlegroundIC.h",
+      "download_url": "https://raw.githubusercontent.com/TrinityCore/TrinityCore/bc47ca8fe5b4a8f20272bbc0847217653cc95dc9/src/server/game/Battlegrounds/Zones/BattlegroundIC.h",
+      "commit": "bc47ca8fe5b4a8f20272bbc0847217653cc95dc9",
+      "branch": "3.3.5",
+      "author": "TrinityCore/TrinityCore contributors",
+      "evidence_type": "community server implementation; not proof of Blizzard server behavior",
+      "edition_tags": [
+        "wrath-emulation"
+      ],
+      "snapshot": "evidence/sources/trinitycore-BattlegroundIC.h",
+      "bytes": 46022,
+      "sha256": "7528ddbb22f08492ddd43656b3b1a6740b6bbbaed2e0a0a63a9f17a18e3f576e",
+      "rights": "GPL-2.0-or-later; consult retained copyright/license",
+      "kind": "source",
+      "snapshot_bytes": 46022,
+      "snapshot_sha256": "7528ddbb22f08492ddd43656b3b1a6740b6bbbaed2e0a0a63a9f17a18e3f576e"
+    },
+    {
+      "id": "src.video.-kt20PMGJ8U",
+      "kind": "source",
+      "title": "Isle of Conquest - World of Warcraft PTR 3.2 First Look (HD) (PART 1)",
+      "url": "https://www.youtube.com/watch?v=-kt20PMGJ8U",
+      "author": "Exiio",
+      "author_url": "https://www.youtube.com/channel/UCN98XHfEBxPFvP0zZmTLCVA",
+      "published": "20090624",
+      "duration_seconds": 596,
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "edition_tags": [
+        "wrath-original",
+        "ptr-3.2"
+      ],
+      "evidence_type": "public video recording; perspective and timestamps attached to observations",
+      "qualification": "Original 3.2 PTR first look, published 2009-06-24; pre-launch mechanics",
+      "snapshot": "evidence/video/ptr-2009-first-look--kt20PMGJ8U.info.json",
+      "rights": "No explicit open license in retained metadata; uploader and Blizzard retain respective rights",
+      "music_rights_note": "May contain creator-added music or voice; inspect description. Hayven explicitly credits Adrian Von Ziegler and Silent Partner.",
+      "snapshot_bytes": 46693,
+      "snapshot_sha256": "cf75f7fd385c75d97f19be8da1208b528e729dd25f8d9feb8cca3553e4e69613"
+    },
+    {
+      "id": "src.video.AEmsV_hjV7s",
+      "kind": "source",
+      "title": "Battle It Out: Isle of Conquest Epic Battleground (Ret Paladin) | May 31 2026",
+      "url": "https://www.youtube.com/watch?v=AEmsV_hjV7s",
+      "author": "Threads of Design",
+      "author_url": "https://www.youtube.com/channel/UC6ShrvLQQfL8pSL7vCQZXVw",
+      "published": "20260602",
+      "duration_seconds": 1667,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "edition_tags": [
+        "retail",
+        "midnight"
+      ],
+      "evidence_type": "public video recording; perspective and timestamps attached to observations",
+      "qualification": "Title dates match 2026-05-31; published 2026-06-02. Level 90 and Midnight quest UI visible. Loading discontinuity around 16 minutes must be accounted for",
+      "snapshot": "evidence/video/retail-2026-match-AEmsV_hjV7s.info.json",
+      "rights": "No explicit open license in retained metadata; uploader and Blizzard retain respective rights",
+      "music_rights_note": "May contain creator-added music or voice; inspect description. Hayven explicitly credits Adrian Von Ziegler and Silent Partner.",
+      "snapshot_bytes": 525211,
+      "snapshot_sha256": "d600cf0fae70aa670f360c4a2eea9203d3554262d7a85185ad9d8491bdd23ba6"
+    },
+    {
+      "id": "src.video.QB8amQQQzmE",
+      "kind": "source",
+      "title": "WoW Epic BG Isle of Conquest New Player Guide l Manny V",
+      "url": "https://www.youtube.com/watch?v=QB8amQQQzmE",
+      "author": "Manny V",
+      "author_url": "https://www.youtube.com/channel/UCq1GHJNJJkg_Hu68Hq8g9Hw",
+      "published": "20230114",
+      "duration_seconds": 462,
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "edition_tags": [
+        "retail",
+        "dragonflight"
+      ],
+      "evidence_type": "public video recording; perspective and timestamps attached to observations",
+      "qualification": "Manny V guide published 2023-01-14; edited/frozen explanatory segments; unsuitable for unqualified global cadence timing",
+      "snapshot": "evidence/video/new-player-guide-QB8amQQQzmE.info.json",
+      "rights": "No explicit open license in retained metadata; uploader and Blizzard retain respective rights",
+      "music_rights_note": "May contain creator-added music or voice; inspect description. Hayven explicitly credits Adrian Von Ziegler and Silent Partner.",
+      "snapshot_bytes": 505912,
+      "snapshot_sha256": "1e5946cf8b1b72fb80359483ee2b77c83a0969711c96b6de8e40a154ac816ef4"
+    },
+    {
+      "id": "src.video.V-M7gsp9A6E",
+      "kind": "source",
+      "title": "Isle of Conquest - World of Warcraft PTR 3.2 First Look (HD) (PART 2)",
+      "url": "https://www.youtube.com/watch?v=V-M7gsp9A6E",
+      "author": "Exiio",
+      "author_url": "https://www.youtube.com/channel/UCN98XHfEBxPFvP0zZmTLCVA",
+      "published": "20090624",
+      "duration_seconds": 594,
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "edition_tags": [
+        "wrath-original",
+        "ptr-3.2"
+      ],
+      "evidence_type": "public video recording; perspective and timestamps attached to observations",
+      "qualification": "Original 3.2 PTR second look, published 2009-06-24; pre-launch mechanics",
+      "snapshot": "evidence/video/ptr-2009-second-look-V-M7gsp9A6E.info.json",
+      "rights": "No explicit open license in retained metadata; uploader and Blizzard retain respective rights",
+      "music_rights_note": "May contain creator-added music or voice; inspect description. Hayven explicitly credits Adrian Von Ziegler and Silent Partner.",
+      "snapshot_bytes": 47444,
+      "snapshot_sha256": "f028ea6772f5444d7ae2d4bd932405355b597840be0d6f7f571bd8dd9abfa0e4"
+    },
+    {
+      "id": "src.video.nb3EIHvUMqw",
+      "kind": "source",
+      "title": "WoW Battleground Basics: Isle of Conquest Explained",
+      "url": "https://www.youtube.com/watch?v=nb3EIHvUMqw",
+      "author": "DamnableGaming",
+      "author_url": "https://www.youtube.com/channel/UCPsNRgpow7CmgIG93c51RyA",
+      "published": "20240905",
+      "duration_seconds": 736,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "edition_tags": [
+        "retail",
+        "tww"
+      ],
+      "evidence_type": "public video recording; perspective and timestamps attached to observations",
+      "qualification": "Guide published 2024-09-05; edited explanatory footage; exact build and continuity not assumed",
+      "snapshot": "evidence/video/guide-overview-nb3EIHvUMqw.info.json",
+      "rights": "No explicit open license in retained metadata; uploader and Blizzard retain respective rights",
+      "music_rights_note": "May contain creator-added music or voice; inspect description. Hayven explicitly credits Adrian Von Ziegler and Silent Partner.",
+      "snapshot_bytes": 516846,
+      "snapshot_sha256": "7fa416e23961a62a5ab5e01dcec9ec23ebb1bb9738f65fed22bb0cc36f3c88c7"
+    },
+    {
+      "id": "src.video.qOxXyREVWMQ",
+      "kind": "source",
+      "title": "Isle of Conquest - Quick way into Alliance base",
+      "url": "https://www.youtube.com/watch?v=qOxXyREVWMQ",
+      "author": "Namelyss Gaming",
+      "author_url": "https://www.youtube.com/channel/UCjTdkT821b2Cvd6uML3m5Ig",
+      "published": "20141228",
+      "duration_seconds": 167,
+      "width": 1920,
+      "height": 1080,
+      "fps": 60,
+      "edition_tags": [
+        "retail",
+        "wod"
+      ],
+      "evidence_type": "public video recording; perspective and timestamps attached to observations",
+      "qualification": "Alliance base route demonstration, published 2014-12-28; historical movement only",
+      "snapshot": "evidence/video/alliance-base-route-qOxXyREVWMQ.info.json",
+      "rights": "No explicit open license in retained metadata; uploader and Blizzard retain respective rights",
+      "music_rights_note": "May contain creator-added music or voice; inspect description. Hayven explicitly credits Adrian Von Ziegler and Silent Partner.",
+      "snapshot_bytes": 511413,
+      "snapshot_sha256": "dcfbe391d492cb258b6fa19bb1bae8ebf1a9756549c319faa18eec1a7dab4f0b"
+    },
+    {
+      "id": "src.wmo-format",
+      "kind": "source",
+      "title": "wow-export-WMOLoader.js",
+      "url": "https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/loaders/WMOLoader.js",
+      "author": "Kruithne / wow.export contributors",
+      "commit": "81cc25e4c500d2153c503b381eba82a906f52ba8",
+      "snapshot": "evidence/sources/wow-export-WMOLoader.js",
+      "evidence_type": "technical format implementation",
+      "edition_tags": [
+        "technical"
+      ],
+      "rights": "Consult project license; source attribution retained. Blizzard payloads separately owned.",
+      "snapshot_bytes": 12838,
+      "snapshot_sha256": "5206acb34ece65f2ec16e98fdfac1a1987ea6000b74ff698e6d96c7408ebbfeb"
+    }
+  ]
+}

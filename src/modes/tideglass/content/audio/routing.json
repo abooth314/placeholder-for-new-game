@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "bindings": [
+    {
+      "id": "tideglass:notice:0",
+      "cue": "",
+      "gain": 0.65,
+      "audience": "listener"
+    },
+    {
+      "id": "tideglass:notice:1",
+      "cue": "tideglass:signal-gate",
+      "gain": 0.65,
+      "audience": "listener",
+      "phase": "battle",
+      "priority": 8
+    },
+    {
+      "id": "tideglass:notice:2",
+      "cue": "tideglass:signal-lift",
+      "gain": 0.65,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "tideglass:signal-lift-low"
+    },
+    {
+      "id": "tideglass:notice:3",
+      "cue": "tideglass:signal-secure",
+      "gain": 0.65,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "tideglass:signal-secure-low"
+    },
+    {
+      "id": "tideglass:notice:4",
+      "cue": "",
+      "gain": 0.65,
+      "audience": "listener"
+    },
+    {
+      "id": "tideglass:notice:5",
+      "cue": "core:heal",
+      "gain": 0.65,
+      "audience": "world"
+    },
+    {
+      "id": "tideglass:notice:6",
+      "cue": "tideglass:signal-victory",
+      "gain": 0.65,
+      "audience": "listener",
+      "phase": "complete",
+      "priority": 9,
+      "alternate": "tideglass:signal-victory-low"
+    },
+    {
+      "id": "tideglass:surf",
+      "cue": "tideglass:surf",
+      "gain": 0.55,
+      "range": 48,
+      "priority": 1,
+      "ambience": true,
+      "audience": "world"
+    },
+    {
+      "id": "tideglass:outdoors",
+      "cue": "tideglass:rain-through-leaves",
+      "gain": 0.8,
+      "audience": "listener",
+      "ambience": true,
+      "priority": 2.8
+    },
+    {
+      "id": "tideglass:draw",
+      "cue": "tideglass:signal-draw",
+      "audience": "listener",
+      "gain": 0.74,
+      "priority": 8,
+      "phase": "complete"
+    }
+  ],
+  "music_routes": [
+    {
+      "map": "tideglass:reach",
+      "playlist": "tideglass:field-program"
+    }
+  ],
+  "areas": [
+    {
+      "id": "tideglass:field-air",
+      "binding": "tideglass:outdoors",
+      "underground": false,
+      "source_offset": 37
+    }
+  ]
+}

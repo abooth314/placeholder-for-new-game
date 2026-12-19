@@ -1,0 +1,734 @@
+{
+  "schema": 1,
+  "purpose": "Read-only source reference inventory for future procedural reconstruction; not runtime asset definitions or placement instructions.",
+  "build": "2.5.6.69546",
+  "map_id": 30,
+  "coordinate_basis": "X north, Y west, Z up; source units.",
+  "rotation_convention": "Raw ADT x/y/z degrees; local-to-world R=diag(-1,-1,1) * Rz(ADT_y) * Ry(ADT_x) * Rx(ADT_z). Derive native tangent yaw from transformed entrance at placement; preserve nonzero pitch/roll as an explicit limitation.",
+  "sources": [
+    "D:/Battleground Research/Alterac Valley/indexes/catalog.sqlite",
+    "D:/Battleground Research/Alterac Valley/data/structures.json",
+    "D:/Battleground Research/Alterac Valley/docs/coordinates.md",
+    "D:/Battleground Research/Alterac Valley/docs/structures.md"
+  ],
+  "uncertainty": "Static geometry and model transforms do not establish runtime prop selection, exact live collision, support, entrances, movement, faction spawn or resurrection locations. Visibility apertures describe rendering connections. Do not import source meshes.",
+  "placements": [
+    {
+      "placement_id": 482972,
+      "file_data_id": 111061,
+      "label": "Wildpaw Cavern / md icecave04",
+      "source_model_path": "world/wmo/dungeon/md_mountaincave/md_icecave04.wmo",
+      "pivot_xyz_north_west_up": [
+        -1436.77669,
+        -455.71029,
+        75.10892
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        171.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        270.97281,
+        186.22907,
+        64.48316
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1681.69254,
+          -516.32011,
+          43.16699
+        ],
+        [
+          -1411.62434,
+          -328.07634,
+          107.65015
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1693.42708,
+          -537.4974,
+          43.13921
+        ],
+        [
+          -1396.5931,
+          -311.10872,
+          107.67793
+        ]
+      ],
+      "group_count": 4,
+      "visibility_portal_count": 3,
+      "source_record_id": "structure.2.5.6.69546.map30.482972",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/111061.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 492508,
+      "file_data_id": 111385,
+      "label": "md snogremound1room",
+      "source_model_path": "world/wmo/dungeon/md_ogremound/md_snogremound1room.wmo",
+      "pivot_xyz_north_west_up": [
+        -1288.33333,
+        -354.47591,
+        62.70116
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        159.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        56.9321,
+        65.71215,
+        37.54136
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1337.09435,
+          -381.3641,
+          56.13836
+        ],
+        [
+          -1276.70102,
+          -320.2463,
+          93.67972
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1346.77083,
+          -388.32161,
+          56.11059
+        ],
+        [
+          -1270.36068,
+          -306.76302,
+          93.7075
+        ]
+      ],
+      "group_count": 2,
+      "visibility_portal_count": 1,
+      "source_record_id": "structure.2.5.6.69546.map30.492508",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/111385.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 576315,
+      "file_data_id": 113027,
+      "label": "blackrockorckennel",
+      "source_model_path": "world/wmo/kalimdor/buildings/orckennel/blackrockorckennel.wmo",
+      "pivot_xyz_north_west_up": [
+        -1261.58529,
+        -602.76107,
+        57.2195
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        86.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        36.70609,
+        31.38834,
+        23.28119
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1277.60569,
+          -619.56877,
+          54.47959
+        ],
+        [
+          -1244.73838,
+          -582.95209,
+          77.76078
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1278.15755,
+          -620.70638,
+          54.45181
+        ],
+        [
+          -1244.22786,
+          -581.83919,
+          77.78856
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.576315",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/113027.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 492368,
+      "file_data_id": 113343,
+      "label": "trolltentdesert01",
+      "source_model_path": "world/wmo/kalimdor/collidabledoodads/tanaris/trolltent/trolltentdesert01.wmo",
+      "pivot_xyz_north_west_up": [
+        -1197.20833,
+        -349.94857,
+        53.97915
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        158.5,
+        0.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        18.06655,
+        15.28017,
+        11.35837
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1207.38949,
+          -359.44265,
+          53.15971
+        ],
+        [
+          -1187.19989,
+          -340.30969,
+          64.51808
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1207.64583,
+          -360.8763,
+          53.13193
+        ],
+        [
+          -1185.16341,
+          -339.96419,
+          64.54585
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.492368",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/113343.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 492395,
+      "file_data_id": 113343,
+      "label": "trolltentdesert01",
+      "source_model_path": "world/wmo/kalimdor/collidabledoodads/tanaris/trolltent/trolltentdesert01.wmo",
+      "pivot_xyz_north_west_up": [
+        -1221.59701,
+        -352.30404,
+        58.02866
+      ],
+      "rotation_adt_xyz_degrees": [
+        -1.0,
+        100.0,
+        -2.5
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        18.06655,
+        15.28017,
+        11.35837
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1230.43236,
+          -362.17562,
+          56.80171
+        ],
+        [
+          -1212.86054,
+          -342.96552,
+          68.5839
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1230.73177,
+          -363.50326,
+          56.71218
+        ],
+        [
+          -1212.04036,
+          -342.72786,
+          69.09862
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.492395",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/113343.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 492435,
+      "file_data_id": 113343,
+      "label": "trolltentdesert01",
+      "source_model_path": "world/wmo/kalimdor/collidabledoodads/tanaris/trolltent/trolltentdesert01.wmo",
+      "pivot_xyz_north_west_up": [
+        -1328.94466,
+        -261.63802,
+        91.83231
+      ],
+      "rotation_adt_xyz_degrees": [
+        -2.5,
+        137.0,
+        -1.5
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        18.06655,
+        15.28017,
+        11.35837
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1340.08075,
+          -271.56146,
+          90.53232
+        ],
+        [
+          -1318.94033,
+          -250.65612,
+          102.40456
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1340.3724,
+          -274.1849,
+          90.43433
+        ],
+        [
+          -1316.50521,
+          -250.08138,
+          103.02502
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.492435",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/113343.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 573967,
+      "file_data_id": 113343,
+      "label": "trolltentdesert01",
+      "source_model_path": "world/wmo/kalimdor/collidabledoodads/tanaris/trolltent/trolltentdesert01.wmo",
+      "pivot_xyz_north_west_up": [
+        -1181.34505,
+        -268.01302,
+        72.79568
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        7.5,
+        1.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        18.06655,
+        15.28017,
+        11.35837
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1191.33651,
+          -276.24834,
+          71.8582
+        ],
+        [
+          -1172.37674,
+          -259.18487,
+          83.3251
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1192.28451,
+          -276.78841,
+          71.81225
+        ],
+        [
+          -1172.29036,
+          -259.02279,
+          83.49208
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.573967",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/113343.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 586208,
+      "file_data_id": 113343,
+      "label": "trolltentdesert01",
+      "source_model_path": "world/wmo/kalimdor/collidabledoodads/tanaris/trolltent/trolltentdesert01.wmo",
+      "pivot_xyz_north_west_up": [
+        -1428.80794,
+        -326.44076,
+        89.54153
+      ],
+      "rotation_adt_xyz_degrees": [
+        -2.0,
+        213.999954,
+        -0.5
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        18.06655,
+        15.28017,
+        11.35837
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1439.68757,
+          -337.35627,
+          88.41384
+        ],
+        [
+          -1419.09534,
+          -316.49419,
+          100.10958
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1440.11458,
+          -337.59701,
+          88.34514
+        ],
+        [
+          -1416.14193,
+          -314.61458,
+          100.51787
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.586208",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/113343.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 586276,
+      "file_data_id": 108125,
+      "label": "ironfootbridge",
+      "source_model_path": "world/wmo/azeroth/collidable doodads/ironforge/footbridge/ironfootbridge.wmo",
+      "pivot_xyz_north_west_up": [
+        -1377.54232,
+        -311.13216,
+        88.37692
+      ],
+      "rotation_adt_xyz_degrees": [
+        5.499999,
+        27.0,
+        -0.5
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        26.25883,
+        8.16278,
+        4.95502
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1390.9037,
+          -320.40094,
+          87.77915
+        ],
+        [
+          -1363.83774,
+          -301.33138,
+          93.45781
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1391.05404,
+          -320.53255,
+          86.57543
+        ],
+        [
+          -1363.57161,
+          -301.06576,
+          94.15626
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.586276",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/108125.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors.",
+      "specific_uncertainty": "Nonzero ADT pitch and roll; yaw-only native placement is an approximation and deck support needs independent validation."
+    },
+    {
+      "placement_id": 600508,
+      "file_data_id": 116216,
+      "label": "alteracvalleyhordewallslower",
+      "source_model_path": "world/wmo/pvp/alterac/walls/alteracvalleyhordewallslower.wmo",
+      "pivot_xyz_north_west_up": [
+        -1240.77865,
+        -323.3138,
+        69.30222
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        169.21677,
+        217.17861,
+        52.16952
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1322.6189,
+          -428.90138,
+          47.9585
+        ],
+        [
+          -1153.40213,
+          -211.72277,
+          100.12802
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1322.64583,
+          -428.92904,
+          47.93072
+        ],
+        [
+          -1153.37435,
+          -211.69466,
+          100.15579
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.600508",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/116216.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 600509,
+      "file_data_id": 116218,
+      "label": "alteracvalleyhordewallsupper",
+      "source_model_path": "world/wmo/pvp/alterac/walls/alteracvalleyhordewallsupper.wmo",
+      "pivot_xyz_north_west_up": [
+        -1351.11458,
+        -290.64583,
+        93.55864
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        359.700012,
+        0.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        146.83593,
+        116.96143,
+        19.34564
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1423.11586,
+          -349.3654,
+          86.3765
+        ],
+        [
+          -1275.98472,
+          -232.51594,
+          105.72214
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1423.17708,
+          -349.69076,
+          86.34872
+        ],
+        [
+          -1275.67708,
+          -231.90755,
+          105.74992
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.600509",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/116218.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 492436,
+      "file_data_id": 112998,
+      "label": "blackrockorcgreathall",
+      "source_model_path": "world/wmo/kalimdor/buildings/orcgreathall/blackrockorcgreathall.wmo",
+      "pivot_xyz_north_west_up": [
+        -1240.07747,
+        -250.41341,
+        72.54015
+      ],
+      "rotation_adt_xyz_degrees": [
+        0.0,
+        175.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        60.72796,
+        63.42106,
+        45.70348
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1271.21355,
+          -281.83646,
+          70.40194
+        ],
+        [
+          -1209.59911,
+          -218.6653,
+          116.10542
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1273.33333,
+          -284.64974,
+          70.37417
+        ],
+        [
+          -1207.2474,
+          -216.11654,
+          116.13321
+        ]
+      ],
+      "group_count": 4,
+      "visibility_portal_count": 5,
+      "source_record_id": "structure.2.5.6.69546.map30.492436",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/112998.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors."
+    },
+    {
+      "placement_id": 574900,
+      "file_data_id": 112921,
+      "label": "blackrockorcblacksmith",
+      "source_model_path": "world/wmo/kalimdor/buildings/orcblacksmith/blackrockorcblacksmith.wmo",
+      "pivot_xyz_north_west_up": [
+        -1250.39583,
+        -310.19076,
+        61.18502
+      ],
+      "rotation_adt_xyz_degrees": [
+        2.0,
+        116.5,
+        2.0
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        29.92862,
+        30.39116,
+        18.63408
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1265.15957,
+          -329.29044,
+          57.85016
+        ],
+        [
+          -1237.00423,
+          -298.36301,
+          77.34785
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1288.0013,
+          -332.11849,
+          57.64038
+        ],
+        [
+          -1228.02083,
+          -252.63802,
+          79.90804
+        ]
+      ],
+      "group_count": 1,
+      "visibility_portal_count": 0,
+      "source_record_id": "structure.2.5.6.69546.map30.574900",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/112921.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors.",
+      "specific_uncertainty": "Transformed root header and MODF extents differ by about 38.246 units; retain authored transform and do not force an AABB fit."
+    },
+    {
+      "placement_id": 575085,
+      "file_data_id": 110598,
+      "label": "pvp alterac snow01",
+      "source_model_path": "world/wmo/dungeon/md_cavetunnels/pvp_alterac_snow01.wmo",
+      "pivot_xyz_north_west_up": [
+        -1383.94661,
+        -542.31185,
+        53.10131
+      ],
+      "rotation_adt_xyz_degrees": [
+        -0.499882,
+        222.0,
+        0.010861
+      ],
+      "scale": 1.0,
+      "local_mesh_extents_xyz": [
+        330.11626,
+        79.20997,
+        27.98106
+      ],
+      "world_mesh_bounds_min_max": [
+        [
+          -1589.91974,
+          -777.71324,
+          46.69139
+        ],
+        [
+          -1356.50543,
+          -513.19475,
+          76.21789
+        ]
+      ],
+      "raw_modf_bounds_min_max": [
+        [
+          -1627.6849,
+          -784.73372,
+          45.60094
+        ],
+        [
+          -1329.11263,
+          -504.74154,
+          76.53208
+        ]
+      ],
+      "group_count": 3,
+      "visibility_portal_count": 2,
+      "source_record_id": "structure.2.5.6.69546.map30.575085",
+      "source_model_survey": "evidence/atlas/build-2.5.6.69546-models/110598.png",
+      "qualification": "Model pivot and bounds are authored geometry, not floor, gate, spawn, obstacle volume or proof of traversability; visibility portals are not confirmed doors.",
+      "specific_uncertainty": "TBC/map30 Horde cave model pivot is not a gate, player spawn, safe location or resurrection anchor; cave placement differs by era."
+    }
+  ]
+}

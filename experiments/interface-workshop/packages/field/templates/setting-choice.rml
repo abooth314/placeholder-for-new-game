@@ -1,0 +1,1 @@
+<div class="setting"><span class="setting-label">{{label}}</span><button id="setting-{{id}}" data-action="setting-cycle" data-field="{{id}}">{{display}}</button></div>

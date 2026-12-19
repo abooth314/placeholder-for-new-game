@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "visuals": [
+    {
+      "id": "valley:mature_spruce",
+      "parts": [
+        {"primitive":"cone","center":[0,-1.05,0],"size":[0.4,5.84,0.23],"color":[0.24,0.17,0.13],"sides":6,"finish":"bark","solid":true},
+        {"primitive":"beam","center":[0,2.58,0],"size":[0.073,0.073,0.073],"color":[0.24,0.17,0.13],"end":[-1.67,1.87,0.56],"sides":5,"finish":"bark"},
+        {"primitive":"beam","center":[0.08,2.73,-0.04],"size":[0.062,0.062,0.062],"color":[0.24,0.17,0.13],"end":[1.24,2.07,-0.9],"sides":5,"finish":"bark"},
+        {"primitive":"cone","center":[-0.14,2.1,0.05],"size":[2.84,4.13,0.21],"color":[0.08,0.22,0.19],"sides":7,"finish":"foliage"},
+        {"primitive":"cone","center":[0.28,3.75,-0.14],"size":[2.32,3.85,0.16],"color":[0.1,0.26,0.23],"sides":7,"finish":"foliage"},
+        {"primitive":"cone","center":[-0.21,5.42,0.18],"size":[1.84,3.47,0.14],"color":[0.1,0.26,0.23],"sides":6,"finish":"foliage"},
+        {"primitive":"cone","center":[0.04,7.09,0.04],"size":[1.26,3.19,0.08],"color":[0.13,0.32,0.26],"sides":6,"finish":"foliage"},
+        {"primitive":"cone","center":[0.16,8.63,-0.03],"size":[0.83,3.03,0.025],"color":[0.13,0.32,0.26],"sides":6,"finish":"foliage"},
+        {"primitive":"canopy","center":[1.61,2.61,0.89],"size":[0.89,0.27,0.66],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[-1.54,2.54,-1.26],"size":[0.84,0.23,0.67],"color":[0.78,0.87,0.92],"sides":5},
+        {"primitive":"canopy","center":[-0.93,4.23,1.45],"size":[0.64,0.24,0.56],"color":[0.78,0.87,0.92],"sides":5},
+        {"primitive":"canopy","center":[1.17,5.89,-0.44],"size":[0.56,0.2,0.47],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"cone","center":[0.16,10.93,-0.03],"size":[0.24,0.73,0.025],"color":[0.78,0.87,0.92],"sides":6}
+      ]
+    },
+    {
+      "id": "valley:silver_birches",
+      "parts": [
+        {"primitive":"cone","center":[-0.72,-1.1,-0.19],"size":[0.26,7.54,0.042],"color":[0.68,0.65,0.57],"sides":6,"finish":"birch","solid":true},
+        {"primitive":"cone","center":[0.73,-1.06,0.62],"size":[0.22,6.14,0.037],"color":[0.68,0.65,0.57],"sides":6,"finish":"birch","solid":true},
+        {"primitive":"cone","center":[0.45,-1.09,-1.16],"size":[0.16,5.1,0.034],"color":[0.49,0.47,0.4],"sides":5,"finish":"birch","solid":true},
+        {"primitive":"beam","center":[-0.72,2.58,-0.19],"size":[0.09,0.09,0.09],"color":[0.68,0.65,0.57],"end":[-1.9,4.53,-0.82],"sides":5,"finish":"birch"},
+        {"primitive":"beam","center":[-1.41,3.72,-0.58],"size":[0.041,0.041,0.041],"color":[0.49,0.47,0.4],"end":[-2.49,5.12,-0.5],"sides":4},
+        {"primitive":"beam","center":[-0.71,3.62,-0.19],"size":[0.081,0.081,0.081],"color":[0.68,0.65,0.57],"end":[0.03,5.61,-1.45],"sides":5,"finish":"birch"},
+        {"primitive":"beam","center":[-0.7,4.67,-0.18],"size":[0.053,0.053,0.053],"color":[0.68,0.65,0.57],"end":[-1.04,6.26,1.13],"sides":4},
+        {"primitive":"beam","center":[0.73,1.95,0.62],"size":[0.078,0.078,0.078],"color":[0.68,0.65,0.57],"end":[1.75,3.84,1.54],"sides":5,"finish":"birch"},
+        {"primitive":"beam","center":[0.73,2.86,0.62],"size":[0.05,0.05,0.05],"color":[0.68,0.65,0.57],"end":[0.16,4.39,1.75],"sides":4},
+        {"primitive":"beam","center":[1.34,3.08,1.19],"size":[0.037,0.037,0.037],"color":[0.49,0.47,0.4],"end":[2.28,4.24,1.15],"sides":4},
+        {"primitive":"beam","center":[0.45,1.87,-1.16],"size":[0.06,0.06,0.06],"color":[0.68,0.65,0.57],"end":[1.46,3.71,-1.9],"sides":5,"finish":"birch"},
+        {"primitive":"beam","center":[0.45,2.55,-1.16],"size":[0.045,0.045,0.045],"color":[0.49,0.47,0.4],"end":[-0.29,4.07,-1.76],"sides":4},
+        {"primitive":"canopy","center":[-1.58,4.03,-0.6],"size":[0.48,0.15,0.23],"color":[0.64,0.77,0.85],"sides":4},
+        {"primitive":"canopy","center":[1.48,3.53,1.34],"size":[0.42,0.13,0.25],"color":[0.78,0.87,0.92],"sides":4},
+        {"primitive":"canopy","center":[-0.94,5.91,0.82],"size":[0.35,0.14,0.31],"color":[0.64,0.77,0.85],"sides":4}
+      ]
+    },
+    {
+      "id": "valley:stunted_pines",
+      "parts": [
+        {"primitive":"cone","center":[-1.03,-0.92,-0.42],"size":[0.24,3.03,0.15],"color":[0.24,0.17,0.13],"sides":5,"finish":"bark","solid":true},
+        {"primitive":"cone","center":[0.91,-0.93,0.56],"size":[0.17,2.42,0.13],"color":[0.24,0.17,0.13],"sides":5,"finish":"bark","solid":true},
+        {"primitive":"cone","center":[-0.89,0.76,-0.36],"size":[1.62,2.24,0.21],"color":[0.08,0.22,0.19],"sides":6,"finish":"foliage"},
+        {"primitive":"cone","center":[-0.59,1.92,-0.26],"size":[1.04,2.58,0.022],"color":[0.13,0.32,0.26],"sides":6,"finish":"foliage"},
+        {"primitive":"cone","center":[0.98,0.65,0.52],"size":[1.02,1.71,0.17],"color":[0.1,0.26,0.23],"sides":5,"finish":"foliage"},
+        {"primitive":"cone","center":[1.21,1.61,0.45],"size":[0.68,1.89,0.022],"color":[0.13,0.32,0.26],"sides":5,"finish":"foliage"},
+        {"primitive":"canopy","center":[-1.58,1,0.41],"size":[0.69,0.28,0.46],"color":[0.78,0.87,0.92],"sides":5},
+        {"primitive":"canopy","center":[-0.29,2.16,-0.79],"size":[0.64,0.22,0.47],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[1.29,0.96,1.13],"size":[0.57,0.23,0.43],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[1.19,2.2,0.29],"size":[0.37,0.15,0.28],"color":[0.78,0.87,0.92],"sides":4}
+      ]
+    },
+    {
+      "id": "valley:ground_juniper",
+      "parts": [
+        {"primitive":"canopy","center":[-0.47,0.02,0.09],"size":[1.05,0.56,0.64],"color":[0.08,0.22,0.19],"sides":6,"finish":"foliage"},
+        {"primitive":"canopy","center":[0.53,0.16,0.24],"size":[0.83,0.58,0.55],"color":[0.13,0.32,0.26],"sides":5,"finish":"foliage"},
+        {"primitive":"canopy","center":[0.47,0.06,-0.57],"size":[0.75,0.43,0.59],"color":[0.23,0.4,0.31],"sides":5,"finish":"foliage"},
+        {"primitive":"canopy","center":[-0.78,0.4,0.18],"size":[0.51,0.22,0.35],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[0.72,0.47,0.49],"size":[0.47,0.22,0.36],"color":[0.78,0.87,0.92],"sides":5},
+        {"primitive":"canopy","center":[0.17,0.36,-0.71],"size":[0.38,0.14,0.37],"color":[0.64,0.77,0.85],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:red_dogwood",
+      "parts": [
+        {"primitive":"beam","center":[-0.12,-0.35,0],"size":[0.038,0.038,0.038],"color":[0.46,0.18,0.15],"end":[-0.79,1.26,-0.21],"sides":4},
+        {"primitive":"beam","center":[0.06,-0.35,0.09],"size":[0.031,0.031,0.031],"color":[0.64,0.29,0.19],"end":[0.63,1.43,0.57],"sides":4},
+        {"primitive":"beam","center":[0.02,-0.34,0.13],"size":[0.038,0.038,0.038],"color":[0.46,0.18,0.15],"end":[0.25,1.49,-0.39],"sides":4},
+        {"primitive":"beam","center":[-0.11,-0.36,-0.05],"size":[0.029,0.029,0.029],"color":[0.64,0.29,0.19],"end":[-0.2,1.33,-0.74],"sides":4},
+        {"primitive":"beam","center":[0.18,-0.28,0.07],"size":[0.032,0.032,0.032],"color":[0.46,0.18,0.15],"end":[1.06,0.84,-0.31],"sides":4},
+        {"primitive":"beam","center":[-0.4,0.61,-0.1],"size":[0.025,0.025,0.025],"color":[0.64,0.29,0.19],"end":[-1.02,1.02,0.32],"sides":4},
+        {"primitive":"beam","center":[0.4,0.91,0.36],"size":[0.026,0.026,0.026],"color":[0.46,0.18,0.15],"end":[0.95,1.22,0.28],"sides":4},
+        {"primitive":"beam","center":[0.2,0.86,-0.19],"size":[0.023,0.023,0.023],"color":[0.64,0.29,0.19],"end":[0.67,1.25,-0.59],"sides":4},
+        {"primitive":"canopy","center":[-0.21,-0.14,0.05],"size":[0.73,0.45,0.57],"color":[0.33,0.42,0.3],"sides":5,"finish":"foliage"},
+        {"primitive":"canopy","center":[-0.71,0.93,-0.15],"size":[0.15,0.09,0.09],"color":[0.64,0.77,0.85],"sides":4},
+        {"primitive":"canopy","center":[0.58,1.15,0.46],"size":[0.17,0.09,0.1],"color":[0.78,0.87,0.92],"sides":4}
+      ]
+    },
+    {
+      "id": "valley:amber_grass",
+      "parts": [
+        {"primitive":"leaf","center":[-0.45,-0.37,0.16],"size":[0.12,0.2,0.034],"color":[0.44,0.33,0.2],"end":[-0.92,0.72,0.26]},
+        {"primitive":"leaf","center":[-0.39,-0.34,0.18],"size":[0.085,0.16,0.034],"color":[0.54,0.41,0.22],"end":[-0.53,1.12,-0.27]},
+        {"primitive":"leaf","center":[-0.19,-0.36,0.14],"size":[0.1,0.18,0.034],"color":[0.7,0.55,0.3],"end":[-0.2,0.82,0.69]},
+        {"primitive":"leaf","center":[0.44,-0.32,-0.16],"size":[0.095,0.18,0.034],"color":[0.54,0.41,0.22],"end":[0.87,0.85,-0.49]},
+        {"primitive":"leaf","center":[0.58,-0.32,-0.2],"size":[0.091,0.18,0.034],"color":[0.7,0.55,0.3],"end":[0.63,1.16,0.06]},
+        {"primitive":"leaf","center":[0.39,-0.35,-0.07],"size":[0.12,0.17,0.034],"color":[0.44,0.33,0.2],"end":[0.35,0.83,0.62]},
+        {"primitive":"leaf","center":[0.02,-0.34,-0.4],"size":[0.083,0.18,0.034],"color":[0.54,0.41,0.22],"end":[-0.33,1.04,-0.71]},
+        {"primitive":"canopy","center":[0.32,-0.15,0.21],"size":[0.62,0.33,0.43],"color":[0.64,0.77,0.85],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:blue_heath",
+      "parts": [
+        {"primitive":"canopy","center":[-0.57,-0.09,0.05],"size":[0.69,0.5,0.61],"color":[0.32,0.36,0.36],"sides":6,"finish":"foliage"},
+        {"primitive":"canopy","center":[0.25,0.07,-0.31],"size":[0.67,0.5,0.62],"color":[0.4,0.27,0.34],"sides":5,"finish":"foliage"},
+        {"primitive":"canopy","center":[0.47,-0.03,0.48],"size":[0.67,0.46,0.59],"color":[0.33,0.42,0.3],"sides":5,"finish":"foliage"},
+        {"primitive":"canopy","center":[-0.52,0.27,0.19],"size":[0.39,0.18,0.32],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[0.45,0.29,0.5],"size":[0.31,0.15,0.34],"color":[0.78,0.87,0.92],"sides":5},
+        {"primitive":"leaf","center":[0.05,-0.18,-0.05],"size":[0.1,0.13,0.034],"color":[0.4,0.27,0.34],"end":[-0.22,0.72,0.54]},
+        {"primitive":"leaf","center":[-0.49,-0.18,0.02],"size":[0.092,0.12,0.034],"color":[0.32,0.36,0.36],"end":[-0.96,0.56,-0.33]}
+      ]
+    },
+    {
+      "id": "valley:frost_fern",
+      "parts": [
+        {"primitive":"leaf","center":[-0.16,-0.28,0.13],"size":[0.24,0.31,0.034],"color":[0.13,0.32,0.26],"end":[-1.25,0.56,0.11]},
+        {"primitive":"leaf","center":[-0.15,-0.28,0.06],"size":[0.22,0.28,0.034],"color":[0.23,0.4,0.31],"end":[-0.68,0.75,-0.69]},
+        {"primitive":"leaf","center":[0.06,-0.27,0.05],"size":[0.2,0.29,0.034],"color":[0.13,0.32,0.26],"end":[0.44,0.78,-0.94]},
+        {"primitive":"leaf","center":[0.11,-0.29,0.12],"size":[0.24,0.31,0.034],"color":[0.23,0.4,0.31],"end":[1.23,0.54,-0.08]},
+        {"primitive":"leaf","center":[0.09,-0.27,0.14],"size":[0.23,0.32,0.034],"color":[0.13,0.32,0.26],"end":[0.75,0.57,0.88]},
+        {"primitive":"leaf","center":[-0.05,-0.28,0.2],"size":[0.2,0.27,0.034],"color":[0.23,0.4,0.31],"end":[-0.53,0.71,1.02]},
+        {"primitive":"canopy","center":[0.59,0.33,0.62],"size":[0.32,0.15,0.22],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[-0.6,0.46,-0.44],"size":[0.27,0.13,0.25],"color":[0.78,0.87,0.92],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:lichen_talus",
+      "parts": [
+        {"primitive":"canopy","center":[-0.61,-0.34,0.17],"size":[0.84,0.83,0.67],"color":[0.43,0.39,0.33],"sides":5,"finish":"mineral"},
+        {"primitive":"canopy","center":[0.6,-0.32,0.01],"size":[0.65,0.76,0.58],"color":[0.39,0.43,0.46],"sides":5,"finish":"mineral"},
+        {"primitive":"canopy","center":[0.09,-0.36,-0.55],"size":[0.61,0.65,0.6],"color":[0.28,0.32,0.38],"sides":5,"finish":"mineral"},
+        {"primitive":"canopy","center":[-0.6,0.29,0.24],"size":[0.41,0.21,0.33],"color":[0.52,0.53,0.34],"sides":5},
+        {"primitive":"canopy","center":[0.62,0.29,0.09],"size":[0.43,0.24,0.31],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[0.08,0.12,-0.61],"size":[0.38,0.18,0.28],"color":[0.78,0.87,0.92],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:split_boulder",
+      "parts": [
+        {"primitive":"ellipsoid","center":[-0.43,-0.36,0.05],"size":[1.72,1.63,1.33],"color":[0.28,0.32,0.38],"sides":6,"finish":"mineral","solid":true},
+        {"primitive":"canopy","center":[-1.15,-0.26,0.15],"size":[1.26,1.62,1.24],"color":[0.39,0.43,0.46],"sides":5,"finish":"mineral"},
+        {"primitive":"canopy","center":[0.87,-0.37,-0.34],"size":[1.46,1.3,1.02],"color":[0.43,0.39,0.33],"sides":5,"finish":"mineral"},
+        {"primitive":"canopy","center":[0.57,-0.6,0.72],"size":[0.91,1.04,0.89],"color":[0.4,0.43,0.45],"sides":5,"finish":"mineral"},
+        {"primitive":"canopy","center":[-1.16,1.04,0.19],"size":[0.85,0.4,0.79],"color":[0.78,0.87,0.92],"sides":5},
+        {"primitive":"canopy","center":[0.92,0.67,-0.27],"size":[0.83,0.43,0.73],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[0.49,0.26,0.81],"size":[0.47,0.24,0.45],"color":[0.52,0.53,0.34],"sides":4}
+      ]
+    },
+    {
+      "id": "valley:fallen_spruce",
+      "parts": [
+        {"primitive":"ellipsoid","center":[-1.25,-0.12,0.05],"size":[0.72,0.79,0.66],"color":[0.24,0.17,0.13],"sides":6,"finish":"bark","solid":true},
+        {"primitive":"beam","center":[-1.69,0.33,0.18],"size":[0.27,0.27,0.27],"color":[0.24,0.17,0.13],"end":[1.97,0.24,-0.29],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[1.91,0.24,-0.29],"size":[0.22,0.22,0.22],"color":[0.39,0.27,0.18],"end":[2.38,0.23,-0.35],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[-0.67,0.45,0.1],"size":[0.098,0.098,0.098],"color":[0.24,0.17,0.13],"end":[-0.24,0.98,0.65],"sides":5,"finish":"bark"},
+        {"primitive":"beam","center":[0.86,0.36,-0.13],"size":[0.083,0.083,0.083],"color":[0.24,0.17,0.13],"end":[1.35,0.69,-0.81],"sides":5,"finish":"bark"},
+        {"primitive":"canopy","center":[-0.25,0.51,0.06],"size":[0.97,0.23,0.25],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[-1.25,0.5,0.03],"size":[0.52,0.31,0.56],"color":[0.78,0.87,0.92],"sides":5},
+        {"primitive":"canopy","center":[0.9,0.44,-0.19],"size":[0.52,0.17,0.24],"color":[0.33,0.42,0.3],"sides":5,"finish":"foliage"}
+      ]
+    },
+    {
+      "id": "valley:log_stack",
+      "parts": [
+        {"primitive":"box","center":[0,-0.1,0],"size":[3.54,0.72,1.52],"color":[0.33,0.23,0.16],"finish":"boards","solid":true},
+        {"primitive":"beam","center":[-1.65,0.36,-0.46],"size":[0.22,0.22,0.22],"color":[0.24,0.17,0.13],"end":[1.67,0.33499999999999996,-0.435],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[-1.65,0.35,0],"size":[0.241,0.241,0.241],"color":[0.24,0.17,0.13],"end":[1.67,0.32499999999999996,0.025],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[-1.65,0.36,0.47],"size":[0.22,0.22,0.22],"color":[0.24,0.17,0.13],"end":[1.67,0.33499999999999996,0.495],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[-1.65,0.74,-0.24],"size":[0.241,0.241,0.241],"color":[0.24,0.17,0.13],"end":[1.67,0.715,-0.215],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[-1.65,0.73,0.25],"size":[0.22,0.22,0.22],"color":[0.24,0.17,0.13],"end":[1.67,0.705,0.275],"sides":7,"finish":"bark"},
+        {"primitive":"beam","center":[1.63,0.33499999999999996,-0.435],"size":[0.213,0.213,0.213],"color":[0.43,0.3,0.19],"end":[1.74,0.33499999999999996,-0.435],"sides":7,"finish":"boards"},
+        {"primitive":"beam","center":[1.63,0.32499999999999996,0.025],"size":[0.213,0.213,0.213],"color":[0.43,0.3,0.19],"end":[1.82,0.32499999999999996,0.025],"sides":7,"finish":"boards"},
+        {"primitive":"beam","center":[1.63,0.33499999999999996,0.495],"size":[0.213,0.213,0.213],"color":[0.43,0.3,0.19],"end":[1.74,0.33499999999999996,0.495],"sides":7,"finish":"boards"},
+        {"primitive":"beam","center":[1.63,0.715,-0.215],"size":[0.213,0.213,0.213],"color":[0.43,0.3,0.19],"end":[1.82,0.715,-0.215],"sides":7,"finish":"boards"},
+        {"primitive":"beam","center":[1.63,0.705,0.275],"size":[0.213,0.213,0.213],"color":[0.43,0.3,0.19],"end":[1.74,0.705,0.275],"sides":7,"finish":"boards"},
+        {"primitive":"canopy","center":[-0.49,0.97,0.08],"size":[1.29,0.23,0.58],"color":[0.78,0.87,0.92],"sides":6},
+        {"primitive":"canopy","center":[0.8,0.92,-0.2],"size":[0.82,0.18,0.43],"color":[0.64,0.77,0.85],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:woodcutters_shelter",
+      "parts": [
+        {"primitive":"box","center":[0,-0.32,0],"size":[5.34,0.8,4.4],"color":[0.43,0.39,0.33],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[-2.23,1,-1.72],"size":[0.23,2.9,0.24],"color":[0.33,0.23,0.16],"finish":"boards","solid":true},
+        {"primitive":"box","center":[2.23,1,-1.72],"size":[0.23,2.9,0.24],"color":[0.33,0.23,0.16],"finish":"boards","solid":true},
+        {"primitive":"box","center":[-2.23,1,1.72],"size":[0.23,2.9,0.24],"color":[0.33,0.23,0.16],"finish":"boards","solid":true},
+        {"primitive":"box","center":[2.23,1,1.72],"size":[0.23,2.9,0.24],"color":[0.33,0.23,0.16],"finish":"boards","solid":true},
+        {"primitive":"box","center":[0,1.02,-1.7],"size":[4.44,2.05,0.21],"color":[0.43,0.3,0.19],"finish":"boards","solid":true},
+        {"primitive":"box","center":[-2.21,0.64,-0.81],"size":[0.21,1.32,1.68],"color":[0.43,0.3,0.19],"finish":"boards","solid":true},
+        {"primitive":"box","center":[0.89,0.36,-0.54],"size":[2.3,0.62,1.51],"color":[0.33,0.23,0.16],"finish":"boards","solid":true},
+        {"primitive":"beam","center":[-2.26,1.35,1.77],"size":[0.099,0.099,0.099],"color":[0.33,0.23,0.16],"end":[-1.44,2.45,1.77],"sides":5,"finish":"boards"},
+        {"primitive":"beam","center":[2.26,1.35,1.77],"size":[0.099,0.099,0.099],"color":[0.33,0.23,0.16],"end":[1.44,2.45,1.77],"sides":5,"finish":"boards"},
+        {"primitive":"roof","center":[0,2.37,0],"size":[5.96,1.27,4.82],"color":[0.72,0.82,0.88],"finish":"shingles","gable_color":[0.33,0.23,0.16],"gable_finish":"boards","lining_color":[0.43,0.3,0.19],"solid":true},
+        {"primitive":"box","center":[0,0.15,1.97],"size":[2.84,0.23,0.67],"color":[0.43,0.3,0.19],"finish":"boards","solid":true}
+      ]
+    },
+    {
+      "id": "valley:quarry_derrick",
+      "parts": [
+        {"primitive":"box","center":[0,-0.34,-0.34],"size":[4.54,0.84,3.62],"color":[0.39,0.43,0.46],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[-1.68,0.03,-1.42],"size":[0.57,0.54,0.58],"color":[0.43,0.39,0.33],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[1.68,0.03,-1.42],"size":[0.57,0.54,0.58],"color":[0.43,0.39,0.33],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[-1.68,0.03,0.78],"size":[0.57,0.54,0.58],"color":[0.43,0.39,0.33],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[1.68,0.03,0.78],"size":[0.57,0.54,0.58],"color":[0.43,0.39,0.33],"finish":"masonry","solid":true},
+        {"primitive":"beam","center":[-1.68,0.11,-1.42],"size":[0.175,0.175,0.175],"color":[0.43,0.3,0.19],"end":[-1.06,4.31,-0.55],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[1.68,0.11,-1.42],"size":[0.175,0.175,0.175],"color":[0.43,0.3,0.19],"end":[1.06,4.31,-0.55],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[-1.68,0.11,0.78],"size":[0.175,0.175,0.175],"color":[0.33,0.23,0.16],"end":[-1.06,4.31,-0.55],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[1.68,0.11,0.78],"size":[0.175,0.175,0.175],"color":[0.33,0.23,0.16],"end":[1.06,4.31,-0.55],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[-1.32,4.34,-0.55],"size":[0.24,0.24,0.24],"color":[0.33,0.23,0.16],"end":[1.32,4.34,-0.55],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[0,4.37,-1.24],"size":[0.2,0.2,0.2],"color":[0.43,0.3,0.19],"end":[0,4.37,1.9],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[0,4.26,1.65],"size":[0.039,0.039,0.039],"color":[0.44,0.33,0.2],"end":[0,1.64,1.65],"sides":5},
+        {"primitive":"box","center":[0,1.55,1.65],"size":[0.27,0.35,0.27],"color":[0.33,0.23,0.16],"finish":"boards"},
+        {"primitive":"box","center":[0,0.23,0.83],"size":[1.32,0.42,1.03],"color":[0.4,0.43,0.45],"finish":"masonry","solid":true},
+        {"primitive":"canopy","center":[0.48,0.1,-1.33],"size":[0.88,0.31,0.53],"color":[0.64,0.77,0.85],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:stone_stack",
+      "parts": [
+        {"primitive":"box","center":[-0.77,-0.13,0.04],"size":[1.68,1.19,1.64],"color":[0.39,0.43,0.46],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[0.8,-0.16,0.03],"size":[1.28,1,1.48],"color":[0.43,0.39,0.33],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[-0.56,0.56,0.2],"size":[1.31,0.6,1.17],"color":[0.4,0.43,0.45],"finish":"masonry","solid":true},
+        {"primitive":"box","center":[0.64,0.46,-0.18],"size":[1.18,0.46,1.07],"color":[0.28,0.32,0.38],"finish":"masonry","solid":true},
+        {"primitive":"canopy","center":[-0.52,0.88,0.23],"size":[0.75,0.19,0.6],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[0.64,0.69,-0.19],"size":[0.52,0.16,0.43],"color":[0.78,0.87,0.92],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:trail_tent",
+      "parts": [
+        {"primitive":"box","center":[0,-0.34,0],"size":[3.96,0.78,4.16],"color":[0.43,0.39,0.33],"finish":"masonry","solid":true},
+        {"primitive":"roof","center":[0,0.035,0],"size":[3.86,2.955,4.06],"color":[0.52,0.38,0.22],"finish":"weave","gable_color":[0.49,0.31,0.19],"gable_finish":"weave","lining_color":[0.33,0.23,0.16],"solid":true},
+        {"primitive":"beam","center":[0,-0.27,2.04],"size":[0.088,0.088,0.088],"color":[0.33,0.23,0.16],"end":[0,3.04,2.04],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[0,-0.27,-2.04],"size":[0.088,0.088,0.088],"color":[0.33,0.23,0.16],"end":[0,3.04,-2.04],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[-2.54,0.13,1.9],"size":[0.025,0.025,0.025],"color":[0.44,0.33,0.2],"end":[-1.62,0.51,1.88],"sides":4},
+        {"primitive":"beam","center":[2.54,0.13,1.9],"size":[0.025,0.025,0.025],"color":[0.44,0.33,0.2],"end":[1.62,0.51,1.88],"sides":4},
+        {"primitive":"beam","center":[-2.54,-0.43,1.9],"size":[0.048,0.048,0.048],"color":[0.33,0.23,0.16],"end":[-2.54,0.17,1.9],"sides":5},
+        {"primitive":"beam","center":[2.54,-0.43,1.9],"size":[0.048,0.048,0.048],"color":[0.33,0.23,0.16],"end":[2.54,0.17,1.9],"sides":5},
+        {"primitive":"canopy","center":[-0.76,-0.14,1.91],"size":[0.83,0.35,0.49],"color":[0.64,0.77,0.85],"sides":5},
+        {"primitive":"canopy","center":[1.32,-0.15,-1.54],"size":[0.79,0.37,0.6],"color":[0.78,0.87,0.92],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:crate_stack",
+      "parts": [
+        {"primitive":"box","center":[-0.55,0.14,-0.06],"size":[0.99,1.14,0.96],"color":[0.43,0.3,0.19],"finish":"boards","solid":true},
+        {"primitive":"box","center":[0.46,0.04,-0.14],"size":[0.88,0.91,0.89],"color":[0.33,0.23,0.16],"finish":"boards","solid":true},
+        {"primitive":"box","center":[-0.42,0.9,-0.1],"size":[0.79,0.55,0.75],"color":[0.39,0.27,0.18],"finish":"boards","solid":true},
+        {"primitive":"box","center":[0.12,-0.13,0.56],"size":[1.44,0.57,0.4],"color":[0.43,0.3,0.19],"finish":"boards","solid":true},
+        {"primitive":"box","center":[-0.54,0.21,0.44],"size":[0.14,0.96,0.049],"color":[0.33,0.23,0.16],"finish":"boards"},
+        {"primitive":"box","center":[0.46,0.07,0.32],"size":[0.14,0.72,0.049],"color":[0.39,0.27,0.18],"finish":"boards"},
+        {"primitive":"canopy","center":[-0.49,1.17,-0.08],"size":[0.47,0.19,0.38],"color":[0.78,0.87,0.92],"sides":5},
+        {"primitive":"canopy","center":[0.55,0.52,-0.15],"size":[0.43,0.15,0.38],"color":[0.64,0.77,0.85],"sides":5}
+      ]
+    },
+    {
+      "id": "valley:lantern_post",
+      "parts": [
+        {"primitive":"box","center":[0,0.89,0],"size":[0.26,2.86,0.25],"color":[0.33,0.23,0.16],"finish":"boards","solid":true},
+        {"primitive":"beam","center":[0,2.2,0],"size":[0.079,0.079,0.079],"color":[0.43,0.3,0.19],"end":[0.7,2.2,0.08],"sides":6,"finish":"boards"},
+        {"primitive":"beam","center":[0,1.65,0],"size":[0.064,0.064,0.064],"color":[0.33,0.23,0.16],"end":[0.55,2.17,0.06],"sides":5,"finish":"boards"},
+        {"primitive":"beam","center":[0.64,1.98,0.07],"size":[0.034,0.034,0.034],"color":[0.33,0.23,0.16],"end":[0.64,2.19,0.07],"sides":5},
+        {"primitive":"box","center":[0.64,1.81,0.07],"size":[0.3,0.31,0.3],"color":[0.71,0.41,0.17],"finish":"weave"},
+        {"primitive":"roof","center":[0.64,1.95,0.07],"size":[0.37,0.15,0.36],"color":[0.39,0.43,0.46],"finish":"mineral"},
+        {"primitive":"box","center":[0.64,1.65,0.07],"size":[0.36,0.072,0.35],"color":[0.33,0.23,0.16],"finish":"boards"}
+      ],
+      "lights": [{"center":[0.64,1.78,0.07],"color":[1,0.63,0.29],"radius":4.8,"intensity":0.32,"flicker":0.11}]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "source": "src/modes/kilnwater/survey_landcover.inc",
+  "source_bytes": 354884,
+  "source_sha256": "8c143ac3db5d893fa04b77d30fb089ac8eee78c638eb3836663ab85a1c279488",
+  "attachment_bytes": 305876,
+  "attachment_sha256": "8c9086db88375a3ca5c0705d1138022f5be9e5f2404fdce64e764dfacf1ccb84",
+  "tables": [
+    {
+      "id": "kilnwater/survey_landcover/cover_points",
+      "element": "Site",
+      "rows": 13133,
+      "scalar": 0,
+      "payload_bytes": 290550,
+      "payload_sha256": "8344cb1e45633a7b7b4ebe5862880c04e465393a433c5d9a8680782d26c3f6a5"
+    },
+    {
+      "id": "kilnwater/survey_landcover/cover_rings",
+      "element": "CoverRing",
+      "rows": 282,
+      "scalar": 0,
+      "payload_bytes": 15217,
+      "payload_sha256": "460c85dd81e815104a11384f3ba96c0c7a849e8b1b939ceaa8890e3d198bee5e"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Editable numeric outline controls; survey/landcover.json records sources and limits."
+    }
+  ]
+}

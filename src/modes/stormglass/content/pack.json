@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "stormglass",
+  "dependencies": [
+    "core"
+  ],
+  "replace": false,
+  "sessions": [
+    {
+      "id": "stormglass:reach",
+      "name": "Stormglass Reach",
+      "description": "A floating battlefield with four ruined towers, two side bridges and a central flag. 15 versus 15.",
+      "native_rules": "stormglass",
+      "scenario": "stormglass:reach",
+      "order": 42,
+      "rules": "stormglass:reach"
+    }
+  ],
+  "files": [
+    "teams.json",
+    "sounds.json",
+    "powerups.json"
+  ]
+}

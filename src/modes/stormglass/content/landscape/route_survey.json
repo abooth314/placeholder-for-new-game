@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "source": "src/modes/stormglass/route_survey.inc",
+  "source_bytes": 1815,
+  "source_sha256": "f973155675ddbc3e7e394944b6d729f18502ca307b8ca6fda0a0540a5e2a978e",
+  "attachment_bytes": 1672,
+  "attachment_sha256": "dc50ad828ccbc7b70bfe1a60bb8410b95ba6c12b5ba94625b1de4eb623a13a5d",
+  "tables": [
+    {
+      "id": "stormglass/route_survey/west_bridge",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 188,
+      "payload_sha256": "bf41ac29c61005c22c75a57f08ce0011a89a7515c521e46c8701a9e45d9c29eb"
+    },
+    {
+      "id": "stormglass/route_survey/east_bridge",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 181,
+      "payload_sha256": "f283921c430da6d061d0d684776ce8a2c34a08903a7ff63173637842d999b1ad"
+    },
+    {
+      "id": "stormglass/route_survey/north_crossfield",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 181,
+      "payload_sha256": "d9c72070e329db05eb3536a74a0d9620264eeaac7b0120fe434b3339925c646b"
+    },
+    {
+      "id": "stormglass/route_survey/south_crossfield",
+      "element": "Site",
+      "rows": 5,
+      "scalar": 0,
+      "payload_bytes": 187,
+      "payload_sha256": "830775ec633e4bda7ab3b7ecf4ee33c57cde490075316d034bbfcd1f1033dd2c"
+    },
+    {
+      "id": "stormglass/route_survey/flag_north",
+      "element": "Site",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 121,
+      "payload_sha256": "c65c69a9a73e7267d019ea8b28061067ff275cc4d86969b6eb57a4b84acfa3fd"
+    },
+    {
+      "id": "stormglass/route_survey/flag_south",
+      "element": "Site",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 123,
+      "payload_sha256": "1b373482035a8ef3da499e823fad840b0562579087d659856d4bc3d67d9f9196"
+    },
+    {
+      "id": "stormglass/route_survey/alliance_release",
+      "element": "Site",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 145,
+      "payload_sha256": "12c8feefdc7cbd462af5f6af2633d27b9ae3567e49d23782cb073b53652a6ee9"
+    },
+    {
+      "id": "stormglass/route_survey/horde_release",
+      "element": "Site",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 147,
+      "payload_sha256": "e9842c199f2f706ade772212317a2d0735d2b5febd15aac24b1c06e912c3e2c4"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Archive inspection transects; native navigation validates actual travel."
+    }
+  ]
+}

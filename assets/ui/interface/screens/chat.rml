@@ -1,0 +1,2 @@
+<div class="panel"><div id="chat-lines"></div></div><label for="chat-text">Team message</label><input id="chat-text" type="text" maxlength="240" data-action="chat-edit" data-submit="chat-send" />
+<button id="chat-send" class="primary" data-action="chat-send">Send</button>

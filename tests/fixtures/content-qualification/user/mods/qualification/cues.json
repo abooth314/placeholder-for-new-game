@@ -1,0 +1,6 @@
+{"schema":1,"groups":[{"title":"Qualification cues","cues":[
+  {"n":1,"id":"qualification:cast","title":"Crossing cast","seconds":0.4,"peak":0.4,"placement":"point","layers":[{"patch":"qualification:chime"}]},
+  {"n":2,"id":"qualification:impact","title":"Crossing pulse","seconds":0.4,"peak":0.4,"placement":"point","layers":[{"patch":"qualification:chime","speed":1.2}]},
+  {"n":3,"id":"qualification:announcement","title":"Crossing announcement","seconds":0.4,"peak":0.4,"placement":"listener","layers":[{"patch":"qualification:chime","speed":0.8}]},
+  {"n":4,"id":"qualification:platform","title":"Crossing platform emitter","seconds":0.5,"peak":0.2,"placement":"area","loop":true,"layers":[{"patch":"qualification:chime","speed":0.7}]}
+]}]}

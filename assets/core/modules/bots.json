@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "core:bot-strategy",
+      "source": "bots/strategy.lua"
+    },
+    {
+      "id": "core:bot-navigation",
+      "source": "bots/navigation.lua"
+    },
+    {
+      "id": "core:bot-stealth",
+      "source": "bots/stealth.lua"
+    },
+    {
+      "id": "core:bot-targets",
+      "source": "bots/targets.lua"
+    },
+    {
+      "id": "core:bot-movement",
+      "source": "bots/movement.lua"
+    },
+    {
+      "id": "core:bot-combat",
+      "source": "bots/combat.lua"
+    },
+    {
+      "id": "core:bot-abilities",
+      "source": "bots/abilities.lua"
+    },
+    {
+      "id": "core:bot-objects",
+      "source": "bots/objects.lua"
+    },
+    {
+      "id": "core:bot-reports",
+      "source": "bots/reports.lua"
+    },
+    {
+      "id": "core:bot-tactical",
+      "source": "bots/tactical.lua"
+    }
+  ],
+  "policies": [
+    {
+      "id": "core:scripted",
+      "label": "Scripted tactics",
+      "source": "bots/tactical.lua",
+      "parameters": {
+        "retreat_health": 0.28,
+        "resume_health": 0.65,
+        "retreat_strength_ratio": 0.58,
+        "finish_bonus": 0.8,
+        "target_memory_bonus": 0.2,
+        "preferred_range_fraction": 0.72,
+        "patient_threshold": 0.96,
+        "mount_distance": 24,
+        "mount_health": 0.5,
+        "secondary_range": 10,
+        "patrol_radius": 12
+      }
+    }
+  ],
+  "bindings": {
+    "default": "core:scripted",
+    "units": {},
+    "factions": {}
+  },
+  "learning": {
+    "source": "combat_ai.lua"
+  }
+}

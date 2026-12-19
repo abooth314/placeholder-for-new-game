@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "state": "primary-interface-restored-and-remaining-tools-migrating",
+  "runtime_integration": true,
+  "interface_contract": "../../docs/INTERFACE.md",
+  "native_host_links_game": false,
+  "screens": [
+    {
+      "document": "title",
+      "source": [
+        "src/app/front_menu.cpp"
+      ],
+      "prepared": "external layout and navigation",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "battlefields",
+      "source": [
+        "src/app/front_menu.cpp",
+        "src/content/match_sessions.cpp"
+      ],
+      "prepared": "observed session identity, labels and launch draft",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "deployment",
+      "source": [
+        "src/ui/shell.cpp",
+        "src/modes/valley/hud.cpp",
+        "src/modes/gulch/hud.cpp"
+      ],
+      "prepared": "observed actor roster and possess/watch requests",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "pause",
+      "source": [
+        "src/ui/shell.cpp",
+        "src/ui/game_menu.hpp"
+      ],
+      "prepared": "external page routing and owner requests",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "settings",
+      "source": [
+        "src/ui/shell.cpp"
+      ],
+      "prepared": "external category navigation",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "graphics",
+      "source": [
+        "src/ui/graphics_settings.cpp"
+      ],
+      "prepared": "external sliders and choices, apply/discard drafts",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "audio",
+      "source": [
+        "src/ui/shell.cpp"
+      ],
+      "prepared": "volume/mute drafts and bounded settings patches",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package",
+      "remaining": "physical listening"
+    },
+    {
+      "document": "interface",
+      "source": [
+        "src/ui/shell.cpp"
+      ],
+      "prepared": "size/nameplates/resource-bar choices",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "controls",
+      "source": [
+        "src/app/input.cpp",
+        "src/app/gamepad.cpp",
+        "src/ui/shell.cpp"
+      ],
+      "prepared": "35 observed actions, next-key capture, reserved keys and swap validation",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package",
+      "remaining": "physical-device evidence"
+    },
+    {
+      "document": "hud",
+      "source": [
+        "src/ui/character_hud.cpp",
+        "src/ui/ui.cpp",
+        "src/ui/match_hud.cpp"
+      ],
+      "prepared": "copied pools, abilities, targets and objectives",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package",
+      "remaining": "world-space labels, procedural icon recipes, cast/status overlays and specialized mode HUDs retain native adapters"
+    },
+    {
+      "document": "scoreboard",
+      "source": [
+        "src/ui/battle_score.cpp",
+        "src/ui/arena_score.cpp"
+      ],
+      "prepared": "external standings template and result observations",
+      "runtime_integrated": false,
+      "status": "Battle/Arena score strips and standings integrated; specialized battleground and final result screens remain native"
+    },
+    {
+      "document": "teams",
+      "source": [
+        "src/ui/shell.cpp"
+      ],
+      "prepared": "observed team metadata and policy-mode request",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "models",
+      "source": [
+        "src/ui/combat_models.cpp",
+        "src/app/combat_model_library.cpp"
+      ],
+      "prepared": "external model selection using observed identities",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "training",
+      "source": [
+        "src/app/training_regimen_screen.cpp",
+        "src/app/training_dashboard.cpp"
+      ],
+      "prepared": "class counters, separate shots/updates, Frozen observations and pause/speed requests",
+      "remaining": "Long-running training/checkpoint behavior is outside presentation fixture qualification",
+      "runtime_integrated": true,
+      "status": "External Lua widget presenters in the normal package; native owners retained"
+    },
+    {
+      "document": "lobby",
+      "source": [
+        "src/app/front_menu.cpp",
+        "src/net/lan_lobby.cpp"
+      ],
+      "prepared": "external address/Host/Join/Ready flow with fixtures",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package",
+      "remaining": "real two-machine transport/gameplay qualification"
+    },
+    {
+      "document": "console",
+      "source": [
+        "src/ui/shell.cpp",
+        "src/ui/console.cpp"
+      ],
+      "prepared": "external editor/history display and bounded submit request",
+      "remaining": "Physical input and full-session qualification",
+      "runtime_integrated": true,
+      "status": "External Lua widget presenters in the normal package; native owners retained"
+    },
+    {
+      "document": "chat",
+      "source": [
+        "src/ui/team_chat.cpp",
+        "src/app/team_chat_session.cpp"
+      ],
+      "prepared": "external escaped log/editor/send request",
+      "remaining": "Physical input and full-session qualification",
+      "runtime_integrated": true,
+      "status": "External Lua widget presenters in the normal package; native owners retained"
+    },
+    {
+      "document": "feedback",
+      "source": [
+        "src/ui/feedback.cpp",
+        "src/app/feedback_report.cpp"
+      ],
+      "prepared": "external form logic, attachment defaults and validated draft request",
+      "remaining": "preserve existing capture, spelling/undo and durable report writer",
+      "runtime_integrated": false,
+      "status": "prototype only; existing native tool or specialized view retained"
+    },
+    {
+      "document": "help",
+      "source": [
+        "src/ui/ui.cpp",
+        "src/ui/combat_input_help.hpp"
+      ],
+      "prepared": "external guide content/navigation",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    },
+    {
+      "document": "inspector",
+      "source": [
+        "src/ui/combat_inspector.cpp"
+      ],
+      "prepared": "copied inspection rows; selecting does not enable debug overlays",
+      "remaining": "explicit native debug controls, complete observations",
+      "runtime_integrated": false,
+      "status": "Native identity inspector integrated; neural decision inspector remains native"
+    },
+    {
+      "document": "tactical",
+      "source": [
+        "src/ui/ui.cpp",
+        "src/view/terrain_atlas.cpp"
+      ],
+      "prepared": "external objective list and clearly labeled illustrative chart",
+      "remaining": "real native map projection/visibility/selection, diplomacy and council controls",
+      "runtime_integrated": false,
+      "status": "War council, diplomacy and field guide integrated; projected map composition remains native"
+    },
+    {
+      "document": "confirmation",
+      "source": [
+        "src/ui/shell.cpp"
+      ],
+      "prepared": "external confirmation flow with Cancel focused on each entry",
+      "runtime_integrated": true,
+      "status": "normal client uses external primary package"
+    }
+  ],
+  "additional_native_surfaces_requiring_later_adapters": [
+    "specialized scoreboards and battle maps/markers",
+    "diplomacy and war-council controls",
+    "AI test cell and debug inspectors",
+    "live training dashboard",
+    "mode-specific vehicle/objective HUDs",
+    "world-space nameplates, cast/status tooltips and combat text",
+    "rich feedback spelling/undo and controller text keyboard",
+    "console completion/editor and team-chat editor"
+  ],
+  "excluded_from_this_task": [
+    "player profiles and launchers",
+    "gameplay outcome ownership",
+    "training checkpoints",
+    "publication"
+  ],
+  "production_package": "assets/ui/interface",
+  "production_native_adapters": "src/ui/interface_*.cpp"
+}

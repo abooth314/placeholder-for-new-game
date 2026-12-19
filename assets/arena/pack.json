@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "arena",
+  "dependencies": ["core"],
+  "replace": false,
+  "sessions": [
+    {"id":"arena:combat","name":"Arena","description":"Set up a custom game on compact combat fields, a medium objective map, or a closed training globe.","map":"arena:combat","order":5}
+  ],
+  "files": ["combat.json", "graveyard.json", "globe.json", "waypost.json"]
+}

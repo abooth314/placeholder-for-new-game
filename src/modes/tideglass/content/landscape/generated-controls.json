@@ -1,0 +1,37 @@
+{
+  "attachment_bytes": 2599,
+  "native_generated": true,
+  "schema": 1,
+  "tables": [
+    {
+      "bytes": 13,
+      "id": "tideglass/authored/battlefield-hpp/supply_kinds",
+      "rows": 3
+    },
+    {
+      "bytes": 1290,
+      "id": "tideglass/authored/buildings",
+      "rows": 8
+    },
+    {
+      "bytes": 196,
+      "id": "tideglass/authored/crossings",
+      "rows": 2
+    },
+    {
+      "bytes": 160,
+      "id": "tideglass/authored/landform-hpp/camps",
+      "rows": 2
+    },
+    {
+      "bytes": 439,
+      "id": "tideglass/authored/landform-hpp/districts",
+      "rows": 3
+    },
+    {
+      "bytes": 200,
+      "id": "tideglass/authored/landform-hpp/rim_sites",
+      "rows": 8
+    }
+  ]
+}

@@ -1,0 +1,3434 @@
+[
+  {
+    "id": "kilnwater:structure-9860326",
+    "recipe": "kilnwater:south_inn",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860326,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9860327",
+    "recipe": "kilnwater:stable",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860327,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9861235",
+    "recipe": "kilnwater:small_house",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861235,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9861236",
+    "recipe": "kilnwater:small_house",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861235,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9861238",
+    "recipe": "kilnwater:two_storey",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861238,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9861239",
+    "recipe": "kilnwater:town_hall",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861239,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9865495",
+    "recipe": "kilnwater:dock",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9865495,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9871686",
+    "recipe": "kilnwater:guard_tower",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9871686,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-10268968",
+    "recipe": "kilnwater:abandoned_barn",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268968,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-10268969",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-10268970",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-10268971",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-10268972",
+    "recipe": "kilnwater:chapel",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268972,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-10293403",
+    "recipe": "kilnwater:open_grave",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      -0.5
+    ],
+    "family_reference": 10293403,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-10293404",
+    "recipe": "kilnwater:open_grave",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      -0.5
+    ],
+    "family_reference": 10293403,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-10293407",
+    "recipe": "kilnwater:open_grave",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      -0.5
+    ],
+    "family_reference": 10293403,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9856985",
+    "recipe": "kilnwater:footbridge",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9856985,
+    "detailed": true
+  },
+  {
+    "id": "kilnwater:structure-9855139",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855243",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 1.1709217741363778,
+    "outer_scale": 0.7451320380867857,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855244",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.6374503292132688,
+    "outer_scale": 0.4056502094993529,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855245",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855246",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855247",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855248",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855249",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855250",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855391",
+    "recipe": "kilnwater:guard_tower",
+    "scale": 0.9326871791542871,
+    "outer_scale": 0.5935282049163645,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9871686,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855392",
+    "recipe": "kilnwater:mine",
+    "scale": 1.8631963288097382,
+    "outer_scale": 0.8807837190736943,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855392,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855393",
+    "recipe": "kilnwater:forge",
+    "scale": 1.5713347437360656,
+    "outer_scale": 0.9999402914684052,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855393,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855553",
+    "recipe": "kilnwater:wall_gate",
+    "scale": 1.4914062134663213,
+    "outer_scale": 0.9490766812967498,
+    "source_tilt_omitted_deg": [
+      2.0,
+      5.0
+    ],
+    "family_reference": 9855553,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855554",
+    "recipe": "kilnwater:wall_gate",
+    "scale": 0.4296459077463217,
+    "outer_scale": 0.2734110322022047,
+    "source_tilt_omitted_deg": [
+      0.0,
+      -6.5
+    ],
+    "family_reference": 9855553,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855555",
+    "recipe": "kilnwater:cave",
+    "scale": 2.1153846153846154,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855556",
+    "recipe": "kilnwater:cave",
+    "scale": 0.3384615384615385,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855557",
+    "recipe": "kilnwater:town_hall",
+    "scale": 0.5435109369456976,
+    "outer_scale": 0.1729352981190856,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861239,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855558",
+    "recipe": "kilnwater:small_house",
+    "scale": 0.24617962566924578,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861235,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855559",
+    "recipe": "kilnwater:small_house",
+    "scale": 0.2869401961654606,
+    "outer_scale": 0.18649159637669033,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861235,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855560",
+    "recipe": "kilnwater:small_house",
+    "scale": 0.28929300045209677,
+    "outer_scale": 0.1880207590148997,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861235,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855561",
+    "recipe": "kilnwater:sawmill",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855561,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855562",
+    "recipe": "kilnwater:grain_silo",
+    "scale": 0.3696754391875254,
+    "outer_scale": 0.23524800675569793,
+    "source_tilt_omitted_deg": [
+      1.0,
+      2.5
+    ],
+    "family_reference": 9855562,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855563",
+    "recipe": "kilnwater:grain_silo",
+    "scale": 0.34455889270558226,
+    "outer_scale": 0.21926474990355233,
+    "source_tilt_omitted_deg": [
+      0.5,
+      0.5
+    ],
+    "family_reference": 9855562,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855564",
+    "recipe": "kilnwater:grain_silo",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.5,
+      3.5
+    ],
+    "family_reference": 9855562,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855565",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.2456870072805187,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855566",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.35330866649103587,
+    "outer_scale": 0.2300870007913037,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855567",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.2456870072805187,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855568",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.2456870072805187,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855569",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.3391917145364635,
+    "outer_scale": 0.22089354633177405,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855570",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.34389381893729287,
+    "outer_scale": 0.22395572170873118,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855571",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 1.491765180452002,
+    "outer_scale": 0.9714898297401591,
+    "source_tilt_omitted_deg": [
+      -5.0,
+      1.5
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855572",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 1.4202873408807963,
+    "outer_scale": 0.9249409525407429,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855573",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.3968661552254072,
+    "outer_scale": 0.25845316583454575,
+    "source_tilt_omitted_deg": [
+      -1.5,
+      -5.5
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855574",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.44756427090534,
+    "outer_scale": 0.29146955770067134,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855575",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.27822497263732715,
+    "outer_scale": 0.1770522553146627,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855576",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 1.0268762544410561,
+    "outer_scale": 0.6534667073715811,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855577",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.8792241618628093,
+    "outer_scale": 0.5595062848217877,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855578",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 1.283161000379072,
+    "outer_scale": 0.8165570002412276,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855579",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 1.3399527783202743,
+    "outer_scale": 0.8526972225674472,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855580",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.8140959138589424,
+    "outer_scale": 0.5180610360920542,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855581",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      -1.5,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855582",
+    "recipe": "kilnwater:two_storey",
+    "scale": 0.31257200435211935,
+    "outer_scale": 0.19890945731498502,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861238,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855583",
+    "recipe": "kilnwater:two_storey",
+    "scale": 0.31599931960229083,
+    "outer_scale": 0.20109047611054867,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861238,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855584",
+    "recipe": "kilnwater:barn",
+    "scale": 0.278314134359821,
+    "outer_scale": 0.17710899459261334,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855584,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855585",
+    "recipe": "kilnwater:barn",
+    "scale": 0.3152864151950216,
+    "outer_scale": 0.20063680966955919,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855584,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855586",
+    "recipe": "kilnwater:barn",
+    "scale": 0.3178499739302552,
+    "outer_scale": 0.2022681652283442,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855584,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9855587",
+    "recipe": "kilnwater:mine",
+    "scale": 0.14285023044685358,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855392,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9856989",
+    "recipe": "kilnwater:abandoned_inn",
+    "scale": 0.7176266962629526,
+    "outer_scale": 0.45667153398551524,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9856989,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857277",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.2942217209531453,
+    "outer_scale": 0.18723200424291062,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857278",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.3320861773249809,
+    "outer_scale": 0.21132756738862418,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857279",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857280",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857281",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.289762080657982,
+    "outer_scale": 0.1843940513278067,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857282",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857283",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.2660007380721572,
+    "outer_scale": 0.1692731969550091,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857284",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857285",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857286",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857287",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.308677947729053,
+    "outer_scale": 0.6200207335425445,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857288",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.6141056343949405,
+    "outer_scale": 0.7647251649570128,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857289",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.0284361116098093,
+    "outer_scale": 0.4872487638601018,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857290",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.055211637072532,
+    "outer_scale": 0.4999343760591862,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857291",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.5067484304552312,
+    "outer_scale": 0.7146029408478584,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857292",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.0616482987757465,
+    "outer_scale": 0.5035060804556887,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857293",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.6126273383900145,
+    "outer_scale": 0.7648179451940692,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857294",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.2750826543142324,
+    "outer_scale": 0.6047312186824387,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857295",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.6450728679330688,
+    "outer_scale": 0.6495421768160169,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857296",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.5000906900434816,
+    "outer_scale": 0.592297272191062,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857297",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.5359844054101544,
+    "outer_scale": 0.21162860576928239,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857298",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.40522643219186344,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857299",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.144444780361917,
+    "outer_scale": 0.7131287403676035,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857300",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.3903110122049418,
+    "outer_scale": 0.866333402769662,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857301",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.89610363273511,
+    "outer_scale": 0.5583819034494042,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857302",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.3373393026062252,
+    "outer_scale": 0.8333255642181985,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857303",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.0549226384343633,
+    "outer_scale": 0.6573455226857358,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857304",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.33107427159254854,
+    "outer_scale": 0.20629966803138605,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857305",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.26989498235712656,
+    "outer_scale": 0.16817750589854405,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857306",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25677153996558405,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857307",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25677153996558405,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857308",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25677153996558405,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857309",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25677153996558405,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857310",
+    "recipe": "kilnwater:abandoned_barn",
+    "scale": 1.0064053392848509,
+    "outer_scale": 0.6404397613630868,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268968,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857311",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.6743063926636463,
+    "outer_scale": 0.6610847702534504,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857312",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.44435240034647,
+    "outer_scale": 0.17544853545430383,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857313",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.40522643219186344,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857314",
+    "recipe": "kilnwater:prison_tower",
+    "scale": 1.3862435935215216,
+    "outer_scale": 0.88215501405915,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857314,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857444",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.12863067281326906,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857445",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.12863067281326906,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857447",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 2.4077476934948017,
+    "outer_scale": 0.7661015388392549,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857448",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 2.6702712374059874,
+    "outer_scale": 0.8496317573564505,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857449",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.9511920487731681,
+    "outer_scale": 0.3026520155187353,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857450",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 1.474254426187675,
+    "outer_scale": 0.46908095378698744,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857451",
+    "recipe": "kilnwater:wall_gate",
+    "scale": 1.9734100346603258,
+    "outer_scale": 0.6279031928464672,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855553,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857452",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 2.269405716144459,
+    "outer_scale": 0.7220836369550552,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857453",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 2.5417556903618554,
+    "outer_scale": 0.8087404469333176,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857454",
+    "recipe": "kilnwater:manor",
+    "scale": 1.6773194440693588,
+    "outer_scale": 0.7929146462873332,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857454,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857455",
+    "recipe": "kilnwater:manor",
+    "scale": 0.3384615384615385,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857454,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857456",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 2.719733262261637,
+    "outer_scale": 0.8653696743559753,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857457",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.868799188307979,
+    "outer_scale": 0.27643610537072055,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857458",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 1.044427569257351,
+    "outer_scale": 0.33231786294552074,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9857459",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 1.6317501320744032,
+    "outer_scale": 0.5191932238418555,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9858665",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.0670935780213129,
+    "outer_scale": 0.6790595496499263,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860167",
+    "recipe": "kilnwater:town_hall",
+    "scale": 3.1289420140412196,
+    "outer_scale": 0.9955724590131152,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861239,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860168",
+    "recipe": "kilnwater:small_house",
+    "scale": 0.39384129688229935,
+    "outer_scale": 0.25597003541564833,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861235,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860171",
+    "recipe": "kilnwater:abandoned_hall",
+    "scale": 0.8301670762209695,
+    "outer_scale": 0.5282881394133442,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860171,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860172",
+    "recipe": "kilnwater:abandoned_hall",
+    "scale": 0.6940838239311156,
+    "outer_scale": 0.4416897061379826,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860171,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860173",
+    "recipe": "kilnwater:chapel",
+    "scale": 1.1131677372612618,
+    "outer_scale": 0.7083794691662575,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268972,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860174",
+    "recipe": "kilnwater:cave",
+    "scale": 0.8114599138100249,
+    "outer_scale": 0.9996851069362307,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860328",
+    "recipe": "kilnwater:hut",
+    "scale": 1.2253987573244005,
+    "outer_scale": 0.7797992092064366,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860328,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860329",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 1.6613905885234703,
+    "outer_scale": 0.6773483006053088,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860330",
+    "recipe": "kilnwater:manor",
+    "scale": 0.6844228500435302,
+    "outer_scale": 0.6001661192831962,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857454,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860332",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 2.1017795100569296,
+    "outer_scale": 0.8446587636899114,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860333",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.6215783307148618,
+    "outer_scale": 0.2497986024917681,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860334",
+    "recipe": "kilnwater:shrine",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860334,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860600",
+    "recipe": "kilnwater:dock",
+    "scale": 0.08295249132671044,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9865495,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860601",
+    "recipe": "kilnwater:ship",
+    "scale": 0.32724370461538466,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860601,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860602",
+    "recipe": "kilnwater:dock",
+    "scale": 0.07202428938829977,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9865495,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860603",
+    "recipe": "kilnwater:dock",
+    "scale": 0.08200754635007265,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9865495,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860817",
+    "recipe": "kilnwater:prison_hall",
+    "scale": 1.2297513696278735,
+    "outer_scale": 0.7825690533995557,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860817,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860818",
+    "recipe": "kilnwater:prison_longhouse",
+    "scale": 1.3403801490956075,
+    "outer_scale": 0.8529691857881138,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860818,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860819",
+    "recipe": "kilnwater:greenhouse",
+    "scale": 1.5527263998335992,
+    "outer_scale": 0.9880986180759266,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860819,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860820",
+    "recipe": "kilnwater:greenhouse",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860819,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860821",
+    "recipe": "kilnwater:greenhouse",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860819,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860822",
+    "recipe": "kilnwater:greenhouse",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860819,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860823",
+    "recipe": "kilnwater:two_storey",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861238,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9860828",
+    "recipe": "kilnwater:cave",
+    "scale": 1.3226759727195398,
+    "outer_scale": 0.4646983379387492,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9861227",
+    "recipe": "kilnwater:cave",
+    "scale": 0.12987448278339309,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9861228",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9861229",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.34366793514651717,
+    "outer_scale": 0.21869777691142,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9861230",
+    "recipe": "kilnwater:barn",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855584,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9861231",
+    "recipe": "kilnwater:grain_silo",
+    "scale": 2.6984718400565884,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855562,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9861232",
+    "recipe": "kilnwater:small_house",
+    "scale": 1.5386226604327862,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861235,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9861233",
+    "recipe": "kilnwater:small_house",
+    "scale": 1.5386226604327862,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861235,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9861240",
+    "recipe": "kilnwater:cave",
+    "scale": 0.2635555078942908,
+    "outer_scale": 0.2782925402512259,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862455",
+    "recipe": "kilnwater:manor",
+    "scale": 0.5755235704887235,
+    "outer_scale": 0.17661990387155208,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857454,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862456",
+    "recipe": "kilnwater:forge",
+    "scale": 0.3485967387700197,
+    "outer_scale": 0.1998289798103698,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855393,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862457",
+    "recipe": "kilnwater:hut",
+    "scale": 0.29519885273053453,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860328,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862458",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862459",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.27883330999980405,
+    "outer_scale": 0.17743937909078436,
+    "source_tilt_omitted_deg": [
+      0.5,
+      -1.5
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862460",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.2529233009880703,
+    "outer_scale": 0.16095119153786291,
+    "source_tilt_omitted_deg": [
+      -0.5,
+      -1.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862491",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 1.049036627569118,
+    "outer_scale": 0.4204794631860114,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862492",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.25801017132992293,
+    "outer_scale": 0.16208665339382183,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862493",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.25468862826407873,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862494",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.32179031316795526,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862495",
+    "recipe": "kilnwater:cave",
+    "scale": 0.45540975372074727,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      7.0,
+      5.5
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862496",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.29980211802951834,
+    "outer_scale": 0.2403367197993198,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862497",
+    "recipe": "kilnwater:ruin_gate",
+    "scale": 0.33014978084320085,
+    "outer_scale": 0.16989101481736904,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9862497,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862498",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.2514286233816685,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862743",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862744",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862745",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862746",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.9423508168799442,
+    "outer_scale": 0.37771718851491787,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862747",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.2514286233816685,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862748",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.2514286233816685,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862749",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.3620015477500482,
+    "outer_scale": 0.2303645736948765,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862750",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.3529556799081096,
+    "outer_scale": 0.22460811353038235,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862751",
+    "recipe": "kilnwater:footbridge",
+    "scale": 0.4426710438955307,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9856985,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862752",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.12259135192344929,
+    "outer_scale": 0.1648522507808957,
+    "source_tilt_omitted_deg": [
+      -32.5,
+      39.5
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862753",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.11898300578147142,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      -24.5,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862754",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.1339868034095303,
+    "outer_scale": 0.18017605459470795,
+    "source_tilt_omitted_deg": [
+      -11.5,
+      -9.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862755",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.1549815190643623,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862756",
+    "recipe": "kilnwater:cave",
+    "scale": 0.09982263100836652,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862757",
+    "recipe": "kilnwater:manor",
+    "scale": 0.21946478412135828,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857454,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862758",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.40522643219186344,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862759",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.5028571428571429,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862760",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.14398279551440232,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      -7.5,
+      -42.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9862761",
+    "recipe": "kilnwater:dock",
+    "scale": 0.08295249132671044,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9865495,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864340",
+    "recipe": "kilnwater:wall_gate",
+    "scale": 0.25174997529524484,
+    "outer_scale": 0.16020452973333763,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855553,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864341",
+    "recipe": "kilnwater:wall_gate",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855553,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864342",
+    "recipe": "kilnwater:wall_gate",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855553,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864343",
+    "recipe": "kilnwater:guard_tower",
+    "scale": 0.40552052830672747,
+    "outer_scale": 0.258058518013372,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9871686,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864344",
+    "recipe": "kilnwater:guard_tower",
+    "scale": 1.2889276641347598,
+    "outer_scale": 0.8202266953584835,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9871686,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864347",
+    "recipe": "kilnwater:wall_stairs",
+    "scale": 0.8375254464589184,
+    "outer_scale": 0.5329707386556752,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864347,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864348",
+    "recipe": "kilnwater:wall_stairs",
+    "scale": 0.517922612818778,
+    "outer_scale": 0.32958711724831324,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864347,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864349",
+    "recipe": "kilnwater:wall_stairs",
+    "scale": 0.9307729981559708,
+    "outer_scale": 0.5923100897356177,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864347,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864350",
+    "recipe": "kilnwater:wall_stairs",
+    "scale": 1.4369718727759693,
+    "outer_scale": 0.9144366463119804,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864347,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864351",
+    "recipe": "kilnwater:wall_tunnel",
+    "scale": 0.8417951157746885,
+    "outer_scale": 0.535687800947529,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864351,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864352",
+    "recipe": "kilnwater:wall_tunnel",
+    "scale": 0.6955979551621535,
+    "outer_scale": 0.44265324419409763,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864351,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864353",
+    "recipe": "kilnwater:wall_tunnel",
+    "scale": 0.9273945740255475,
+    "outer_scale": 0.5901601834708029,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864351,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864354",
+    "recipe": "kilnwater:wall_tunnel",
+    "scale": 1.0435899825826291,
+    "outer_scale": 0.6641027161889457,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864351,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864355",
+    "recipe": "kilnwater:wall_tunnel",
+    "scale": 1.4371557860007422,
+    "outer_scale": 0.9145536820004723,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864351,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864356",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.1910184400068258,
+    "outer_scale": 0.37896041272944453,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864357",
+    "recipe": "kilnwater:ruin",
+    "scale": 2.6232524238680845,
+    "outer_scale": 0.8346712257762087,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864358",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.2034575826976202,
+    "outer_scale": 0.7658366435348491,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864359",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.3222320195051298,
+    "outer_scale": 0.8414203760487189,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9864360",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.30133235308441,
+    "outer_scale": 0.8281205883264426,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865459",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865460",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865461",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865462",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865463",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865464",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865465",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.5233018596112385,
+    "outer_scale": 0.33301027429806085,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865466",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.6346630867051601,
+    "outer_scale": 0.4038765097214655,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865467",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 1.0484907926723643,
+    "outer_scale": 0.6672214135187773,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865468",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 1.0133824088549956,
+    "outer_scale": 0.6448797147259062,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865469",
+    "recipe": "kilnwater:stable",
+    "scale": 0.25270467292740884,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860327,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865470",
+    "recipe": "kilnwater:stable",
+    "scale": 0.25270467292740884,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860327,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865471",
+    "recipe": "kilnwater:stable",
+    "scale": 0.3269921982109532,
+    "outer_scale": 0.2070351573149636,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860327,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865472",
+    "recipe": "kilnwater:stable",
+    "scale": 0.25270467292740884,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860327,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865473",
+    "recipe": "kilnwater:forge",
+    "scale": 0.27968024285623844,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855393,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865474",
+    "recipe": "kilnwater:forge",
+    "scale": 0.8787097132459226,
+    "outer_scale": 0.5026939074549348,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855393,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865475",
+    "recipe": "kilnwater:manor",
+    "scale": 0.21967356504872548,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857454,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865476",
+    "recipe": "kilnwater:manor",
+    "scale": 0.9661056567877057,
+    "outer_scale": 0.7036663926847385,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857454,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865477",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865478",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865479",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 1.3273369605537675,
+    "outer_scale": 0.8446689748978519,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865480",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 0.971763422608234,
+    "outer_scale": 0.6183949052961488,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865481",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 0.7077050103133832,
+    "outer_scale": 0.45035773383578925,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865482",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 0.32301928953168557,
+    "outer_scale": 0.20555772970198172,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865483",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865484",
+    "recipe": "kilnwater:abandoned_two_storey",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268971,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865485",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865486",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 0.9236018936449242,
+    "outer_scale": 0.5877466595922244,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865487",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 0.8617385467095645,
+    "outer_scale": 0.5483790751788137,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865488",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 0.6527130583616226,
+    "outer_scale": 0.41536285532103256,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865489",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 0.8116699438180646,
+    "outer_scale": 0.516517236975132,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865490",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 0.7714235224627064,
+    "outer_scale": 0.4909058779308131,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865491",
+    "recipe": "kilnwater:ruin_gate",
+    "scale": 0.3109285384615385,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9862497,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865492",
+    "recipe": "kilnwater:ruin_gate",
+    "scale": 1.0287192619754495,
+    "outer_scale": 0.5293662740978411,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9862497,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865493",
+    "recipe": "kilnwater:dock",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9865495,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865494",
+    "recipe": "kilnwater:dock",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9865495,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865562",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 1.39673224523325,
+    "outer_scale": 0.8888296106029772,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865563",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.19958805680953084,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865931",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.5395827635030231,
+    "outer_scale": 0.43255715567626624,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865932",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 0.7327813455161134,
+    "outer_scale": 0.5874350257063047,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865933",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 1.1534162954287321,
+    "outer_scale": 0.9246375270075007,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865934",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.24906039246430872,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865935",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.24906039246430872,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865936",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.24906039246430872,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865937",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.24906039246430872,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865938",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.24906039246430872,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865939",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.74159063773385,
+    "outer_scale": 0.4764085564284158,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865940",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.5119065262227463,
+    "outer_scale": 0.3288561596857546,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865941",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.5167780149802886,
+    "outer_scale": 0.3319856745535932,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865942",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.5786036475381804,
+    "outer_scale": 0.37170335551998873,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865943",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865944",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9865945",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9866714",
+    "recipe": "kilnwater:prison_tower",
+    "scale": 1.4182969447376934,
+    "outer_scale": 0.9025526011967139,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857314,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871603",
+    "recipe": "kilnwater:curtain_wall",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855139,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871604",
+    "recipe": "kilnwater:abandoned_house",
+    "scale": 1.2547828565753987,
+    "outer_scale": 0.7984981814570717,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268969,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871605",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 0.3559414569039535,
+    "outer_scale": 0.23180156628961615,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871606",
+    "recipe": "kilnwater:wall_tunnel",
+    "scale": 0.5717607875478855,
+    "outer_scale": 0.3638477738941089,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9864351,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871613",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.7260198241678193,
+    "outer_scale": 0.4620126153795213,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871614",
+    "recipe": "kilnwater:ruin",
+    "scale": 0.25677153996558405,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871615",
+    "recipe": "kilnwater:chapel",
+    "scale": 0.25142857142857145,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 10268972,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871617",
+    "recipe": "kilnwater:cave",
+    "scale": 0.26428363270339306,
+    "outer_scale": 0.16,
+    "source_tilt_omitted_deg": [
+      3.0,
+      -3.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871685",
+    "recipe": "kilnwater:grain_silo",
+    "scale": 0.28359628724854297,
+    "outer_scale": 0.18047036461270913,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855562,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871687",
+    "recipe": "kilnwater:ruin",
+    "scale": 1.5400892393899803,
+    "outer_scale": 0.4900283943513573,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-9871689",
+    "recipe": "kilnwater:wall_tower",
+    "scale": 1.1646274066865212,
+    "outer_scale": 0.3705632657638931,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855243,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10268857",
+    "recipe": "kilnwater:ruin",
+    "scale": 3.1428571428571432,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10268887",
+    "recipe": "kilnwater:cave",
+    "scale": 2.749677358109248,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269293",
+    "recipe": "kilnwater:guard_tower",
+    "scale": 0.39313375774650045,
+    "outer_scale": 0.5702285994178558,
+    "source_tilt_omitted_deg": [
+      7.5,
+      3.5
+    ],
+    "family_reference": 9871686,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269311",
+    "recipe": "kilnwater:ruin",
+    "scale": 3.1428571428571432,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269335",
+    "recipe": "kilnwater:burnt_house",
+    "scale": 1.5714285714285716,
+    "outer_scale": 1.0,
+    "source_tilt_omitted_deg": [
+      0.0,
+      -0.5
+    ],
+    "family_reference": 9855575,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269603",
+    "recipe": "kilnwater:prison_longhouse",
+    "scale": 1.0497384839689985,
+    "outer_scale": 0.6680153988893626,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860818,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269604",
+    "recipe": "kilnwater:prison_longhouse",
+    "scale": 1.2271668153271547,
+    "outer_scale": 0.7809243370263711,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860818,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269605",
+    "recipe": "kilnwater:prison_longhouse",
+    "scale": 1.1207455372710513,
+    "outer_scale": 0.7132017055361235,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860818,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269606",
+    "recipe": "kilnwater:guard_tower",
+    "scale": 0.582406180477715,
+    "outer_scale": 0.8447625115934645,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9871686,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269629",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 1.2682658360087709,
+    "outer_scale": 0.8070782592783087,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269630",
+    "recipe": "kilnwater:ruin",
+    "scale": 2.7209918640776705,
+    "outer_scale": 0.8657701385701677,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269631",
+    "recipe": "kilnwater:ruin",
+    "scale": 2.5446627236030372,
+    "outer_scale": 0.8096654120555118,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9857277,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269632",
+    "recipe": "kilnwater:broken_wall",
+    "scale": 2.502703542046845,
+    "outer_scale": 0.7963147633785416,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9861228,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269756",
+    "recipe": "kilnwater:prison_longhouse",
+    "scale": 1.4817799023277924,
+    "outer_scale": 0.9429508469358678,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860818,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269757",
+    "recipe": "kilnwater:guard_tower",
+    "scale": 0.6573748825376906,
+    "outer_scale": 0.953502341571128,
+    "source_tilt_omitted_deg": [
+      6.0,
+      2.5
+    ],
+    "family_reference": 9871686,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269774",
+    "recipe": "kilnwater:prison_longhouse",
+    "scale": 1.4925666925302394,
+    "outer_scale": 0.9498151679737886,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9860818,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10269872",
+    "recipe": "kilnwater:guard_tower",
+    "scale": 0.6286932320978916,
+    "outer_scale": 0.9119004769715859,
+    "source_tilt_omitted_deg": [
+      -4.0,
+      -6.5
+    ],
+    "family_reference": 9871686,
+    "detailed": false
+  },
+  {
+    "id": "kilnwater:structure-10567253",
+    "recipe": "kilnwater:cave",
+    "scale": 1.2288812116858954,
+    "outer_scale": 0.7439771879116406,
+    "source_tilt_omitted_deg": [
+      0.0,
+      0.0
+    ],
+    "family_reference": 9855555,
+    "detailed": false
+  }
+]

@@ -1,0 +1,7 @@
+<div class="menu-stack">
+  <button id="open-graphics" data-action="navigate" data-value="graphics">Graphics</button>
+  <button id="open-audio" data-action="navigate" data-value="audio">Audio</button>
+  <button id="open-interface" data-action="navigate" data-value="interface">Interface</button>
+  <button id="open-controls" data-action="navigate" data-value="controls">Controls</button>
+  <button id="open-gameplay" data-action="navigate" data-value="gameplay">Bot behavior</button>
+</div>

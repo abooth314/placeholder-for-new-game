@@ -1,0 +1,2 @@
+<h2 id="match-result"></h2><div class="score-row score-heading"><span class="name">Character / team</span><span class="number">Score</span><span class="number">Kills</span><span class="number">Deaths</span></div>
+<div id="scores"></div><div class="actions"><button data-action="navigate" data-value="hud">Return to battle view</button></div>

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/stormglass/prop_profiles.inc",
+  "source_bytes": 16233,
+  "source_sha256": "0174c2b66b5051fbbd8a3832b5d559037878f6fbef8b9103deeda4424ef19c26",
+  "attachment_bytes": 15632,
+  "attachment_sha256": "83f4ebe137dc0c343460d6fd4c24c646ae30666af39b58bd8af53969502dd81a",
+  "tables": [
+    {
+      "id": "stormglass/prop_profiles/profiles",
+      "element": "Profile",
+      "rows": 140,
+      "scalar": 0,
+      "payload_bytes": 15579,
+      "payload_sha256": "08bea05e55b91b76a8a55ffaf17e235202e34bf1de5742429e3788453167079f"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Measured scalar bounds only. No original mesh data."
+    }
+  ]
+}

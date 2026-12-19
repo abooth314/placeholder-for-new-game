@@ -1,0 +1,543 @@
+{
+  "schema": 1,
+  "scope": "Scoring events are discrete. Derived steady times assume uninterrupted ownership and a full first interval. Null means this value is inapplicable or unverified, as described by the record.",
+  "editions": [
+    {
+      "id": "rules.classic",
+      "title": "Classic resource ticks and 2000 cap",
+      "editions": [
+        "classic"
+      ],
+      "aliases": [
+        "WoW Classic",
+        "Vanilla",
+        "Classic Era",
+        "Classic Anniversary",
+        "Fall Conquest",
+        "points rate",
+        "max score",
+        "time limit",
+        "score cadence",
+        "fully occupied bases",
+        "match duration",
+        "tick"
+      ],
+      "target_score": 2000,
+      "players_per_team": 15,
+      "hard_match_time_limit_seconds": null,
+      "hard_match_time_limit_status": "Publisher describes race to cap. Separate live hard cap unverified.",
+      "nominal_contested_seconds": 60,
+      "interaction_seconds": null,
+      "scoring_rows": [
+        {
+          "bases": 0,
+          "points_per_award": 0,
+          "interval_seconds": null,
+          "mean_points_per_minute": 0,
+          "seconds_from_zero_steady": null,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 1,
+          "points_per_award": 10,
+          "interval_seconds": 12,
+          "mean_points_per_minute": 50,
+          "seconds_from_zero_steady": 2400,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 2,
+          "points_per_award": 10,
+          "interval_seconds": 9,
+          "mean_points_per_minute": 66.666667,
+          "seconds_from_zero_steady": 1800,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 3,
+          "points_per_award": 10,
+          "interval_seconds": 6,
+          "mean_points_per_minute": 100,
+          "seconds_from_zero_steady": 1200,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 4,
+          "points_per_award": 10,
+          "interval_seconds": 3,
+          "mean_points_per_minute": 200,
+          "seconds_from_zero_steady": 600,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 5,
+          "points_per_award": 30,
+          "interval_seconds": 1,
+          "mean_points_per_minute": 1800,
+          "seconds_from_zero_steady": 67,
+          "confidence": "footage-observed",
+          "source_id": "classic-five-cap-match",
+          "evidence_note": "2020-04-30 Classic Horde POV, score 1660 at 466s, 1990 at 477s, capped 2000 at 478s."
+        }
+      ],
+      "alternative_report": {
+        "points_per_award": 10,
+        "one_base_interval_seconds": 11,
+        "two_base_interval_seconds": 10,
+        "scope": "Wowhead Classic and Fresh reports, exact queue equivalence unresolved",
+        "source_ids": [
+          "classic-wowhead",
+          "classic-wowhead-fresh"
+        ]
+      },
+      "source_ids": [
+        "blizzard-classic",
+        "blizzard-anniversary",
+        "blizzard-tournament-rules",
+        "classic-core-header",
+        "classic-match",
+        "blizzard-tournament-finals",
+        "classic-core-shared-logic",
+        "classic-five-cap-match"
+      ],
+      "read": "rules.md",
+      "media_ids": [
+        "frame.classic-1base-tick-strip",
+        "frame.classic-2v3-tick-strip",
+        "frame.classic-4base-tick-strip",
+        "frame.classic-five-base-scores",
+        "clip.classic-five-base-scores"
+      ]
+    },
+    {
+      "id": "rules.wrath",
+      "title": "Wrath 3.2+ 1600 rules",
+      "editions": [
+        "wrath"
+      ],
+      "aliases": [
+        "WotLK",
+        "Call of the Crusade",
+        "1600",
+        "3.2.0",
+        "legacy",
+        "tick"
+      ],
+      "target_score": 1600,
+      "players_per_team": 15,
+      "hard_match_time_limit_seconds": null,
+      "interaction_seconds": 8,
+      "nominal_contested_seconds": 60,
+      "warning_score_reconstruction": 1400,
+      "scoring_rows": [
+        {
+          "bases": 0,
+          "points_per_award": 0,
+          "interval_seconds": null,
+          "mean_points_per_minute": 0,
+          "seconds_from_zero_steady": null,
+          "confidence": "documented"
+        },
+        {
+          "bases": 1,
+          "points_per_award": 10,
+          "interval_seconds": 12,
+          "mean_points_per_minute": 50,
+          "seconds_from_zero_steady": 1920,
+          "confidence": "documented"
+        },
+        {
+          "bases": 2,
+          "points_per_award": 10,
+          "interval_seconds": 9,
+          "mean_points_per_minute": 66.666667,
+          "seconds_from_zero_steady": 1440,
+          "confidence": "documented"
+        },
+        {
+          "bases": 3,
+          "points_per_award": 10,
+          "interval_seconds": 6,
+          "mean_points_per_minute": 100,
+          "seconds_from_zero_steady": 960,
+          "confidence": "documented"
+        },
+        {
+          "bases": 4,
+          "points_per_award": 10,
+          "interval_seconds": 3,
+          "mean_points_per_minute": 200,
+          "seconds_from_zero_steady": 480,
+          "confidence": "documented"
+        },
+        {
+          "bases": 5,
+          "points_per_award": 30,
+          "interval_seconds": 1,
+          "mean_points_per_minute": 1800,
+          "seconds_from_zero_steady": 54,
+          "confidence": "documented"
+        }
+      ],
+      "scoring_scope": "Table and warning from AzerothCore reconstruction. Winning target and interaction change come from historical patch notes.",
+      "source_ids": [
+        "wrath-patch",
+        "wrath-core-data",
+        "wrath-core-logic"
+      ],
+      "read": "rules.md"
+    },
+    {
+      "id": "rules.retail-standard",
+      "title": "Retail standard resource ticks and 1500 cap",
+      "editions": [
+        "retail"
+      ],
+      "aliases": [
+        "Retail random battleground",
+        "regular AB",
+        "standard",
+        "points rate",
+        "match duration",
+        "max score",
+        "time limit",
+        "tick"
+      ],
+      "target_score": 1500,
+      "players_per_team": 15,
+      "hard_match_time_limit_seconds": null,
+      "hard_match_time_limit_status": "Separate fixed clock unverified.",
+      "interaction_seconds": 6,
+      "nominal_contested_seconds": 60,
+      "warning_score_reconstruction": 1200,
+      "scoring_rows": [
+        {
+          "bases": 0,
+          "points_per_award": 0,
+          "interval_seconds": null,
+          "mean_points_per_minute": 0,
+          "seconds_from_zero_steady": null,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 1,
+          "points_per_award": 2,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 60,
+          "seconds_from_zero_steady": 1500,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 2,
+          "points_per_award": 3,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 90,
+          "seconds_from_zero_steady": 1000,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 3,
+          "points_per_award": 4,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 120,
+          "seconds_from_zero_steady": 750,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 4,
+          "points_per_award": 7,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 210,
+          "seconds_from_zero_steady": 430,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 5,
+          "points_per_award": 60,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 1800,
+          "seconds_from_zero_steady": 50,
+          "confidence": "documented"
+        }
+      ],
+      "scoring_scope": "Player footage is a December 2020 match. Table matches modern reconstruction through 4 bases. Interaction is a standard comparator in official 2023 Blitz notes.",
+      "source_ids": [
+        "retail-match",
+        "retail-core",
+        "retail-wiki",
+        "blizzard-blitz"
+      ],
+      "read": "rules.md",
+      "media_ids": [
+        "frame.retail-1base-tick-strip",
+        "frame.retail-2v3-tick-strip",
+        "frame.retail-4base-tick-strip"
+      ]
+    },
+    {
+      "id": "rules.blitz",
+      "title": "Rated Battleground Blitz resource ticks and lock cycle",
+      "editions": [
+        "blitz"
+      ],
+      "aliases": [
+        "solo RBG",
+        "BGB",
+        "rated blitz",
+        "tick rate",
+        "max score",
+        "time limit",
+        "objective tracker",
+        "shield",
+        "tick"
+      ],
+      "target_score": 1500,
+      "players_per_team": 8,
+      "hard_match_time_limit_seconds": null,
+      "hard_match_time_limit_status": "Arathi-specific hard cap unverified. Announced 12-minute CTF cap applies to Warsong Gulch and Twin Peaks.",
+      "interaction_seconds": 4,
+      "nominal_contested_seconds": 30,
+      "scoring_lock_seconds": 45,
+      "reset_seconds": 5,
+      "scoring_rows": [
+        {
+          "bases": 0,
+          "points_per_award": 0,
+          "interval_seconds": null,
+          "mean_points_per_minute": 0,
+          "seconds_from_zero_steady": null,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 1,
+          "points_per_award": 7,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 210,
+          "seconds_from_zero_steady": null,
+          "confidence": "footage-observed"
+        },
+        {
+          "bases": 2,
+          "points_per_award": 10,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 300,
+          "seconds_from_zero_steady": null,
+          "confidence": "documented"
+        },
+        {
+          "bases": 3,
+          "points_per_award": 15,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 450,
+          "seconds_from_zero_steady": null,
+          "confidence": "documented"
+        },
+        {
+          "bases": 4,
+          "points_per_award": 50,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 1500,
+          "seconds_from_zero_steady": null,
+          "confidence": "documented"
+        },
+        {
+          "bases": 5,
+          "points_per_award": 65,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 1950,
+          "seconds_from_zero_steady": null,
+          "confidence": "documented"
+        }
+      ],
+      "older_table_points_per_award_by_held_bases": [
+        0,
+        7,
+        10,
+        13,
+        20,
+        80
+      ],
+      "scoring_scope": "Later TWW-era table. 5-base interval and award also reported by Capping issue author. Steady finish times omitted because bases reset.",
+      "source_ids": [
+        "blitz-match",
+        "blitz-wiki",
+        "blitz-capping",
+        "blizzard-blitz",
+        "blizzard-undermine",
+        "blizzard-midnight-prepatch"
+      ],
+      "read": "rules.md",
+      "media_ids": [
+        "frame.blitz-1base-tick-strip"
+      ]
+    },
+    {
+      "id": "rules.rated-cata",
+      "title": "Historical 10v10 Rated Arathi Basin",
+      "editions": [
+        "wrath",
+        "retail"
+      ],
+      "aliases": [
+        "Cataclysm",
+        "4.1",
+        "rated battleground",
+        "RBG"
+      ],
+      "target_score": null,
+      "players_per_team": 10,
+      "interaction_seconds": 7,
+      "hard_match_time_limit_seconds": null,
+      "scoring_rows": [],
+      "source_ids": [
+        "blizzard-rated"
+      ],
+      "read": "rules.md"
+    },
+    {
+      "id": "rules.frozen",
+      "title": "Frozen Arathi Blizzard",
+      "editions": [
+        "frozen"
+      ],
+      "aliases": [
+        "Arathi Blizzard",
+        "winter",
+        "snow",
+        "fog of war",
+        "frozen lake"
+      ],
+      "target_score": null,
+      "players_per_team": null,
+      "hard_match_time_limit_seconds": null,
+      "scoring_rows": [],
+      "source_ids": [
+        "blizzard-frozen"
+      ],
+      "read": "rules.md",
+      "media_ids": [
+        "photo.frozen-arathi-blizzard"
+      ]
+    },
+    {
+      "id": "rules.training-grounds",
+      "title": "Comp Stomp and Training Grounds",
+      "editions": [
+        "training-grounds",
+        "retail"
+      ],
+      "aliases": [
+        "PvE",
+        "AI opponents",
+        "bots",
+        "Comp Stomp",
+        "Midnight Training Grounds"
+      ],
+      "target_score": null,
+      "players_per_team": null,
+      "hard_match_time_limit_seconds": null,
+      "scoring_rows": [],
+      "source_ids": [
+        "blizzard-remaster",
+        "blizzard-midnight"
+      ],
+      "read": "rules.md"
+    },
+    {
+      "id": "rules.forever",
+      "title": "Forever terrain viewer",
+      "editions": [
+        "forever"
+      ],
+      "aliases": [
+        "1.60.1.69893",
+        "Forever",
+        "60.tools",
+        "529"
+      ],
+      "target_score": null,
+      "players_per_team": null,
+      "hard_match_time_limit_seconds": null,
+      "scoring_rows": [],
+      "source_ids": [
+        "forever-atlas"
+      ],
+      "read": "rules.md"
+    },
+    {
+      "id": "rules.comp-stomp-bfa",
+      "title": "2019 BFA Comp Stomp five-base score ticks",
+      "editions": [
+        "comp-stomp"
+      ],
+      "aliases": [
+        "five bases",
+        "5 cap",
+        "tick",
+        "PvE",
+        "brawl"
+      ],
+      "target_score": 1500,
+      "hard_match_time_limit_seconds": null,
+      "scoring_rows": [
+        {
+          "bases": 5,
+          "points_per_award": 60,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 1800,
+          "confidence": "footage-observed"
+        }
+      ],
+      "source_ids": [
+        "blizzard-remaster",
+        "bfa-comp-stomp-match"
+      ],
+      "media_ids": [
+        "frame.hud-comp-stomp-five-timeline",
+        "clip.bfa-comp-stomp-5base-ticks"
+      ],
+      "scope": "Observed in the opening BFA Comp Stomp release week. Queued match against automated opponents.",
+      "read": "rules.md"
+    },
+    {
+      "id": "rules.shadowlands-rated",
+      "title": "Shadowlands rated five-base resource ticks",
+      "editions": [
+        "retail-rated",
+        "shadowlands-rated"
+      ],
+      "aliases": [
+        "Shadowlands 9.2",
+        "2022 rated battleground",
+        "RBG",
+        "five cap",
+        "five bases",
+        "+60 per tick"
+      ],
+      "scope": "Player video labeled 9.2 rated. Only the stable five-base interval is measured in this record.",
+      "players_per_team": 10,
+      "target_score": 1500,
+      "hard_match_time_limit_seconds": null,
+      "scoring_rows": [
+        {
+          "bases": 5,
+          "points_per_award": 60,
+          "interval_seconds": 2,
+          "mean_points_per_minute": 1800,
+          "seconds_from_zero_steady": 50,
+          "confidence": "footage-observed",
+          "last_full_score": 1461,
+          "final_credited_delta": 39
+        }
+      ],
+      "source_ids": [
+        "shadowlands-rated-five-cap"
+      ],
+      "media_ids": [
+        "frame.shadowlands-rated-five-base-scores",
+        "clip.shadowlands-rated-five-base-scores"
+      ],
+      "read": "rules.md#retail-standard-resource-awards"
+    }
+  ]
+}

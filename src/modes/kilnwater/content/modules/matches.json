@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "definitions": [
+    {
+      "id": "kilnwater:narrows",
+      "name": "Kilnwater Narrows",
+      "capabilities": [
+        "kills",
+        "respawn"
+      ],
+      "numbers": {
+        "target": 150,
+        "staging": 300,
+        "clock": 54000,
+        "wave": 720,
+        "field_supplies": 0,
+        "kills_per_rank": 10,
+        "max_rank": 14,
+        "rank_bonus": 0.01,
+        "guard_wait": 600,
+        "credit_window": 360,
+        "supply_wait": 1650,
+        "kill_points": 1,
+        "guard_points": 1,
+        "patrol_ticks": 360
+      },
+      "labels": {
+        "score": "Honorable kills",
+        "result": "wins Kilnwater Narrows!"
+      },
+      "tables": {},
+      "pickups": [
+        {
+          "id": "swiftness",
+          "duration_ticks": 300,
+          "modifiers": [
+            {
+              "source": "kilnwater:swiftness",
+              "value": "movement.max_speed",
+              "multiplier": 1.4
+            }
+          ]
+        },
+        {
+          "id": "renewal",
+          "restore_fraction": [
+            0.35,
+            0.35,
+            0
+          ]
+        }
+      ],
+      "script": "matches/rules.lua"
+    }
+  ]
+}

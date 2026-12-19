@@ -1,0 +1,1 @@
+<div class="setting kind-{{kind}}"><label for="{{label_for}}" class="setting-label">{{label}}</label><select id="setting-{{id}}" data-action="setting-select" data-field="{{id}}"></select><div class="checkbox-control"><input id="checkbox-{{id}}" type="checkbox" data-action="setting-check" data-field="{{id}}" /><span id="checkmark-{{id}}">✓</span></div></div>

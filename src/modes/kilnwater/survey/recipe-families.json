@@ -1,0 +1,562 @@
+{
+  "curtain_wall": {
+    "unit": 0.35,
+    "center": [
+      -0.01051499999999983,
+      24.19765
+    ],
+    "source_size": [
+      14.89629,
+      48.3953,
+      27.71028
+    ],
+    "reference_model_id": 107001,
+    "reference_structure_id": 9855139
+  },
+  "wall_tower": {
+    "unit": 0.35,
+    "center": [
+      -4.999999999810711e-06,
+      -4.999999999810711e-06
+    ],
+    "source_size": [
+      20.93395,
+      20.93395,
+      38.65953
+    ],
+    "reference_model_id": 107021,
+    "reference_structure_id": 9855243
+  },
+  "guard_tower": {
+    "unit": 0.35,
+    "center": [
+      6.483644999999999,
+      -0.02092000000000027
+    ],
+    "source_size": [
+      69.99331,
+      55.0,
+      46.43321
+    ],
+    "reference_model_id": 106869,
+    "reference_structure_id": 9871686
+  },
+  "mine": {
+    "unit": 0.26,
+    "center": [
+      -102.84711999999999,
+      19.471420000000002
+    ],
+    "source_size": [
+      251.39686,
+      204.04914,
+      45.14469
+    ],
+    "reference_model_id": 110796,
+    "reference_structure_id": 9855392
+  },
+  "forge": {
+    "unit": 0.35,
+    "center": [
+      -5.667264999999999,
+      4.73098
+    ],
+    "source_size": [
+      43.74981,
+      37.32038,
+      29.84135
+    ],
+    "reference_model_id": 106848,
+    "reference_structure_id": 9855393
+  },
+  "wall_gate": {
+    "unit": 0.35,
+    "center": [
+      0.12270000000000003,
+      0.0
+    ],
+    "source_size": [
+      14.82518,
+      62.23696,
+      21.65327
+    ],
+    "reference_model_id": 106986,
+    "reference_structure_id": 9855553
+  },
+  "cave": {
+    "unit": 0.26,
+    "center": [
+      -39.827275,
+      13.910894999999996
+    ],
+    "source_size": [
+      146.77919,
+      134.19689,
+      45.68949
+    ],
+    "reference_model_id": 111137,
+    "reference_structure_id": 9855555
+  },
+  "town_hall": {
+    "unit": 0.35,
+    "center": [
+      -39.8182,
+      -8.055465000000002
+    ],
+    "source_size": [
+      56.19364,
+      55.35913,
+      64.11057
+    ],
+    "reference_model_id": 108063,
+    "reference_structure_id": 9861239
+  },
+  "small_house": {
+    "unit": 0.35,
+    "center": [
+      0.0761049999999992,
+      0.04393499999999939
+    ],
+    "source_size": [
+      19.27623,
+      18.43073,
+      17.22817
+    ],
+    "reference_model_id": 108016,
+    "reference_structure_id": 9861235
+  },
+  "sawmill": {
+    "unit": 0.35,
+    "center": [
+      -8.783294999999999,
+      0.03143000000000029
+    ],
+    "source_size": [
+      47.94979,
+      43.9646,
+      32.32977
+    ],
+    "reference_model_id": 106834,
+    "reference_structure_id": 9855561
+  },
+  "grain_silo": {
+    "unit": 0.35,
+    "center": [
+      0.2010850000000004,
+      2.7890900000000003
+    ],
+    "source_size": [
+      13.90665,
+      19.49612,
+      28.77139
+    ],
+    "reference_model_id": 108191,
+    "reference_structure_id": 9855562
+  },
+  "burnt_house": {
+    "unit": 0.35,
+    "center": [
+      0.4288099999999999,
+      0.04393499999999939
+    ],
+    "source_size": [
+      14.87442,
+      18.43073,
+      17.22817
+    ],
+    "reference_model_id": 106738,
+    "reference_structure_id": 9855575
+  },
+  "two_storey": {
+    "unit": 0.35,
+    "center": [
+      7.5646,
+      4.2207
+    ],
+    "source_size": [
+      32.2489,
+      37.2972,
+      19.08418
+    ],
+    "reference_model_id": 108024,
+    "reference_structure_id": 9861238
+  },
+  "barn": {
+    "unit": 0.35,
+    "center": [
+      0.0,
+      0.0
+    ],
+    "source_size": [
+      24.4072,
+      37.2174,
+      21.51801
+    ],
+    "reference_model_id": 106701,
+    "reference_structure_id": 9855584
+  },
+  "footbridge": {
+    "unit": 0.35,
+    "center": [
+      -0.5453799999999998,
+      -0.19745499999999994
+    ],
+    "source_size": [
+      26.25884,
+      8.19181,
+      4.57586
+    ],
+    "reference_model_id": 114119,
+    "reference_structure_id": 9856985
+  },
+  "abandoned_inn": {
+    "unit": 0.35,
+    "center": [
+      -7.915190000000001,
+      2.5778549999999996
+    ],
+    "source_size": [
+      59.66006,
+      32.15099,
+      29.98287
+    ],
+    "reference_model_id": 106822,
+    "reference_structure_id": 9856989
+  },
+  "ruin": {
+    "unit": 0.35,
+    "center": [
+      5.655685,
+      -0.64093
+    ],
+    "source_size": [
+      28.63705,
+      22.22938,
+      13.26336
+    ],
+    "reference_model_id": 114582,
+    "reference_structure_id": 9857277
+  },
+  "abandoned_barn": {
+    "unit": 0.35,
+    "center": [
+      0.0,
+      0.0
+    ],
+    "source_size": [
+      24.4072,
+      37.2174,
+      21.51801
+    ],
+    "reference_model_id": 106793,
+    "reference_structure_id": 10268968
+  },
+  "prison_tower": {
+    "unit": 0.35,
+    "center": [
+      0.0,
+      0.0
+    ],
+    "source_size": [
+      12.03684,
+      11.80576,
+      30.46344
+    ],
+    "reference_model_id": 106982,
+    "reference_structure_id": 9857314
+  },
+  "manor": {
+    "unit": 0.26,
+    "center": [
+      -0.3628999999999998,
+      27.57787
+    ],
+    "source_size": [
+      104.71094,
+      117.61316,
+      56.85254
+    ],
+    "reference_model_id": 113897,
+    "reference_structure_id": 9857454
+  },
+  "abandoned_hall": {
+    "unit": 0.35,
+    "center": [
+      -39.8182,
+      -8.055465000000002
+    ],
+    "source_size": [
+      56.19364,
+      55.35913,
+      64.11057
+    ],
+    "reference_model_id": 106836,
+    "reference_structure_id": 9860171
+  },
+  "chapel": {
+    "unit": 0.35,
+    "center": [
+      10.063859999999998,
+      0.0
+    ],
+    "source_size": [
+      42.30384,
+      23.58984,
+      45.51564
+    ],
+    "reference_model_id": 106695,
+    "reference_structure_id": 10268972
+  },
+  "south_inn": {
+    "unit": 0.35,
+    "center": [
+      -7.915190000000001,
+      2.5778549999999996
+    ],
+    "source_size": [
+      59.66006,
+      32.15099,
+      29.98287
+    ],
+    "reference_model_id": 108031,
+    "reference_structure_id": 9860326
+  },
+  "stable": {
+    "unit": 0.35,
+    "center": [
+      -0.8990900000000002,
+      0.0
+    ],
+    "source_size": [
+      23.50946,
+      21.70534,
+      11.62468
+    ],
+    "reference_model_id": 108051,
+    "reference_structure_id": 9860327
+  },
+  "hut": {
+    "unit": 0.35,
+    "center": [
+      0.0,
+      0.0
+    ],
+    "source_size": [
+      10.87148,
+      27.88036,
+      21.89157
+    ],
+    "reference_model_id": 113200,
+    "reference_structure_id": 9860328
+  },
+  "shrine": {
+    "unit": 0.35,
+    "center": [
+      14.215635,
+      0.010825000000000529
+    ],
+    "source_size": [
+      64.12541,
+      37.01553,
+      22.80095
+    ],
+    "reference_model_id": 114424,
+    "reference_structure_id": 9860334
+  },
+  "dock": {
+    "unit": 0.35,
+    "center": [
+      8.050719999999998,
+      23.991655
+    ],
+    "source_size": [
+      49.34648,
+      71.47107,
+      26.62704
+    ],
+    "reference_model_id": 108193,
+    "reference_structure_id": 9865495
+  },
+  "ship": {
+    "unit": 0.26891273616226774,
+    "center": [
+      -2.236419999999999,
+      -5.77317
+    ],
+    "source_size": [
+      96.68564,
+      57.44682,
+      69.70125
+    ],
+    "reference_model_id": 111424,
+    "reference_structure_id": 9860601
+  },
+  "prison_hall": {
+    "unit": 0.35,
+    "center": [
+      0.23510999999999882,
+      -1.7002349999999993
+    ],
+    "source_size": [
+      40.90596,
+      38.55493,
+      28.56229
+    ],
+    "reference_model_id": 107099,
+    "reference_structure_id": 9860817
+  },
+  "prison_longhouse": {
+    "unit": 0.35,
+    "center": [
+      -0.34561500000000045,
+      -0.13126000000000015
+    ],
+    "source_size": [
+      40.90595,
+      25.8158,
+      15.40377
+    ],
+    "reference_model_id": 107111,
+    "reference_structure_id": 9860818
+  },
+  "greenhouse": {
+    "unit": 0.35,
+    "center": [
+      2.0850750000000007,
+      -2.303655
+    ],
+    "source_size": [
+      20.37411,
+      22.38773,
+      17.79865
+    ],
+    "reference_model_id": 114127,
+    "reference_structure_id": 9860819
+  },
+  "broken_wall": {
+    "unit": 0.35,
+    "center": [
+      0.04673999999999978,
+      24.19765
+    ],
+    "source_size": [
+      22.34444,
+      48.3953,
+      27.09854
+    ],
+    "reference_model_id": 107015,
+    "reference_structure_id": 9861228
+  },
+  "ruin_gate": {
+    "unit": 0.2830232323974517,
+    "center": [
+      3.5906649999999996,
+      0.759525
+    ],
+    "source_size": [
+      50.00087,
+      91.86525,
+      36.82624
+    ],
+    "reference_model_id": 106992,
+    "reference_structure_id": 9862497
+  },
+  "wall_stairs": {
+    "unit": 0.35,
+    "center": [
+      -6.275835,
+      24.19765
+    ],
+    "source_size": [
+      27.42693,
+      48.3953,
+      27.84753
+    ],
+    "reference_model_id": 107019,
+    "reference_structure_id": 9864347
+  },
+  "wall_tunnel": {
+    "unit": 0.35,
+    "center": [
+      -4.999999999810711e-06,
+      -4.999999999810711e-06
+    ],
+    "source_size": [
+      20.93395,
+      20.93395,
+      38.65953
+    ],
+    "reference_model_id": 107027,
+    "reference_structure_id": 9864351
+  },
+  "abandoned_two_storey": {
+    "unit": 0.35,
+    "center": [
+      7.440575,
+      4.22014
+    ],
+    "source_size": [
+      32.80245,
+      37.29832,
+      19.52287
+    ],
+    "reference_model_id": 106803,
+    "reference_structure_id": 10268971
+  },
+  "abandoned_house": {
+    "unit": 0.35,
+    "center": [
+      0.1323850000000002,
+      -0.16239500000000007
+    ],
+    "source_size": [
+      18.87381,
+      18.01807,
+      16.87667
+    ],
+    "reference_model_id": 106800,
+    "reference_structure_id": 10268969
+  },
+  "open_grave": {
+    "unit": 0.35,
+    "center": [
+      0.41012499999999985,
+      0.021865000000000023
+    ],
+    "source_size": [
+      13.03715,
+      10.31465,
+      1.84536
+    ],
+    "reference_model_id": 462301,
+    "reference_structure_id": 10293403
+  },
+  "guard_tower_upper": {
+    "unit": 0.35,
+    "center": [
+      6.483644999999999,
+      -0.02092000000000027
+    ],
+    "source_size": [
+      69.99331,
+      55.0,
+      46.43321
+    ],
+    "reference_model_id": 106869,
+    "reference_structure_id": 9871686
+  },
+  "guard_tower_collision": {
+    "unit": 0.35,
+    "center": [
+      6.483644999999999,
+      -0.02092000000000027
+    ],
+    "source_size": [
+      69.99331,
+      55.0,
+      46.43321
+    ],
+    "reference_model_id": 106869,
+    "reference_structure_id": 9871686
+  }
+}

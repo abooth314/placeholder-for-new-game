@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "source": "src/modes/tideglass/wall_layout.inc",
+  "source_bytes": 660,
+  "source_sha256": "f516852673b45399793097bfcf6c5339ba6921a3b19c7af3567fb2c2276c2443",
+  "attachment_bytes": 589,
+  "attachment_sha256": "1c6cca3f6bbb99dfd74f6526730c4a69033e03c1eb2ccbc3a6764f596e1abfef",
+  "tables": [
+    {
+      "id": "tideglass/wall_layout/wall_stations",
+      "element": "WallStation",
+      "rows": 11,
+      "scalar": 0,
+      "payload_bytes": 413,
+      "payload_sha256": "8a5786a42d5c2506af7839cb2e6cc864ad89dc3c444507686e2782999eff5942"
+    },
+    {
+      "id": "tideglass/wall_layout/wall_towers",
+      "element": "WallStation",
+      "rows": 2,
+      "scalar": 0,
+      "payload_bytes": 76,
+      "payload_sha256": "347aecf413040115fe6239bd5fc65890d2b0ecccdc061061d3f11fa62c1f9c37"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "WMO 457667: authored curtain crest stations, local XY/Z measurements."
+    }
+  ]
+}

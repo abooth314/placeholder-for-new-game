@@ -1,0 +1,2259 @@
+{
+  "schema": 1,
+  "visuals": [
+    {
+      "id": "valley:north_bridge_fullscale",
+      "route_points": [
+        [
+          0.085,
+          -1.8798000000000004,
+          -48
+        ],
+        [
+          0.085,
+          -1.383,
+          -40
+        ],
+        [
+          0.085,
+          -0.762,
+          -30
+        ],
+        [
+          0.085,
+          -0.14100000000000001,
+          -20
+        ],
+        [
+          0.085,
+          0.48,
+          -10
+        ],
+        [
+          0.085,
+          1.101,
+          0
+        ],
+        [
+          0.085,
+          -0.09000000000000008,
+          10
+        ],
+        [
+          0.085,
+          -1.2810000000000001,
+          20
+        ],
+        [
+          0.085,
+          -2.472,
+          30
+        ],
+        [
+          0.085,
+          -3.6630000000000003,
+          40
+        ],
+        [
+          0.085,
+          -4.6158,
+          48
+        ]
+      ],
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -0.791,
+            -20
+          ],
+          "size": [
+            16.61,
+            1.3,
+            40
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "rise_z": [
+            0.0621,
+            0.0621
+          ]
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -1.931,
+            20
+          ],
+          "size": [
+            16.61,
+            1.3,
+            40
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "rise_z": [
+            -0.1191,
+            -0.1191
+          ]
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.06405,
+            -40.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.12615,
+            -41.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.18825,
+            -42.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.25035,
+            -43.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.31245,
+            -44.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.37455,
+            -45.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.43665,
+            -46.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.4987500000000002,
+            -47.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.4987500000000002,
+            -48
+          ],
+          "size": [
+            16.61,
+            1.3,
+            24
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -4.37255,
+            40.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -4.49165,
+            41.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -4.61075,
+            42.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -4.72985,
+            43.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -4.84895,
+            44.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -4.96805,
+            45.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -5.08715,
+            46.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -5.20625,
+            47.5
+          ],
+          "size": [
+            16.61,
+            1.3,
+            1
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -5.20625,
+            48
+          ],
+          "size": [
+            16.61,
+            1.3,
+            24
+          ],
+          "color": [
+            0.4,
+            0.42,
+            0.4
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "walkable": true,
+          "material": "bridge"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -48,
+            -48
+          ],
+          "size": [
+            3.6,
+            48,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -12,
+            -48
+          ],
+          "size": [
+            3.6,
+            24,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -1.5903,
+            -48
+          ],
+          "size": [
+            3.8,
+            2.2,
+            3.8
+          ],
+          "color": [
+            0.48,
+            0.5,
+            0.49
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -48,
+            -48
+          ],
+          "size": [
+            3.6,
+            48,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -12,
+            -48
+          ],
+          "size": [
+            3.6,
+            24,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -1.5903,
+            -48
+          ],
+          "size": [
+            3.8,
+            2.2,
+            3.8
+          ],
+          "color": [
+            0.48,
+            0.5,
+            0.49
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -48,
+            -22
+          ],
+          "size": [
+            3.6,
+            48,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -12,
+            -22
+          ],
+          "size": [
+            3.6,
+            24,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            0.3347999999999999,
+            -22
+          ],
+          "size": [
+            3.8,
+            2.2,
+            3.8
+          ],
+          "color": [
+            0.48,
+            0.5,
+            0.49
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -48,
+            -22
+          ],
+          "size": [
+            3.6,
+            48,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -12,
+            -22
+          ],
+          "size": [
+            3.6,
+            24,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            0.3347999999999999,
+            -22
+          ],
+          "size": [
+            3.8,
+            2.2,
+            3.8
+          ],
+          "color": [
+            0.48,
+            0.5,
+            0.49
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -48,
+            22
+          ],
+          "size": [
+            3.6,
+            48,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -12,
+            22
+          ],
+          "size": [
+            3.6,
+            24,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -0.9192000000000001,
+            22
+          ],
+          "size": [
+            3.8,
+            2.2,
+            3.8
+          ],
+          "color": [
+            0.48,
+            0.5,
+            0.49
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -48,
+            22
+          ],
+          "size": [
+            3.6,
+            48,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -12,
+            22
+          ],
+          "size": [
+            3.6,
+            24,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -0.9192000000000001,
+            22
+          ],
+          "size": [
+            3.8,
+            2.2,
+            3.8
+          ],
+          "color": [
+            0.48,
+            0.5,
+            0.49
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -48,
+            48
+          ],
+          "size": [
+            3.6,
+            48,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -12,
+            48
+          ],
+          "size": [
+            3.6,
+            24,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10.5,
+            -4.6113,
+            48
+          ],
+          "size": [
+            3.8,
+            2.2,
+            3.8
+          ],
+          "color": [
+            0.48,
+            0.5,
+            0.49
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -48,
+            48
+          ],
+          "size": [
+            3.6,
+            48,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -12,
+            48
+          ],
+          "size": [
+            3.6,
+            24,
+            3.6
+          ],
+          "color": [
+            0.33,
+            0.36,
+            0.37
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            -4.6113,
+            48
+          ],
+          "size": [
+            3.8,
+            2.2,
+            3.8
+          ],
+          "color": [
+            0.48,
+            0.5,
+            0.49
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -1.8887000000000003,
+            -48
+          ],
+          "size": [
+            0.55,
+            1.1,
+            24.0
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -1.5161,
+            -48
+          ],
+          "size": [
+            0.55,
+            1.1,
+            12.0
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -1.1435000000000002,
+            -45
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -0.7708999999999999,
+            -39
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -0.3983000000000001,
+            -33
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -0.025700000000000056,
+            -27
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            0.3469,
+            -21
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            0.7195,
+            -15
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            1.0920999999999998,
+            -9
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            1.4647000000000001,
+            -3
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            1.2937,
+            3
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            0.5791,
+            9
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -0.13549999999999995,
+            15
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -0.8501000000000001,
+            21
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -1.5647,
+            27
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -2.2793,
+            33
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -2.9939,
+            39
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -3.7085,
+            45
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -4.4231,
+            48
+          ],
+          "size": [
+            0.55,
+            1.1,
+            12.0
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.75,
+            -5.1377,
+            48
+          ],
+          "size": [
+            0.55,
+            1.1,
+            24.0
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -1.8887000000000003,
+            -48
+          ],
+          "size": [
+            0.55,
+            1.1,
+            24.0
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -1.5161,
+            -48
+          ],
+          "size": [
+            0.55,
+            1.1,
+            12.0
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -1.1435000000000002,
+            -45
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -0.7708999999999999,
+            -39
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -0.3983000000000001,
+            -33
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -0.025700000000000056,
+            -27
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            0.3469,
+            -21
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            0.7195,
+            -15
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            1.0920999999999998,
+            -9
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            1.4647000000000001,
+            -3
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            1.2937,
+            3
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            0.5791,
+            9
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -0.13549999999999995,
+            15
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -0.8501000000000001,
+            21
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -1.5647,
+            27
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -2.2793,
+            33
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -2.9939,
+            39
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -3.7085,
+            45
+          ],
+          "size": [
+            0.55,
+            1.1,
+            6
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -4.4231,
+            48
+          ],
+          "size": [
+            0.55,
+            1.1,
+            12.0
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            8.75,
+            -5.1377,
+            48
+          ],
+          "size": [
+            0.55,
+            1.1,
+            24.0
+          ],
+          "color": [
+            0.43,
+            0.46,
+            0.45
+          ],
+          "finish": "masonry",
+          "solid": true,
+          "material": "rail"
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -3.2329999999999997,
+            -38.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.9846000000000004,
+            -34.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.7362,
+            -30.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.4878,
+            -26.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.2394,
+            -22.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -1.991,
+            -18.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -1.7426000000000001,
+            -14.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -1.4942000000000002,
+            -10.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -1.2458,
+            -6.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -0.9974000000000001,
+            -2.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -1.2254000000000003,
+            2.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -1.7018000000000002,
+            6.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.1782000000000004,
+            10.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -2.6546000000000003,
+            14.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -3.1310000000000002,
+            18.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -3.6074,
+            22.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -4.0838,
+            26.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -4.5602,
+            30.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -5.0366,
+            34.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.085,
+            -5.513,
+            38.0
+          ],
+          "size": [
+            16.61,
+            1.1,
+            4
+          ],
+          "color": [
+            0.3,
+            0.33,
+            0.34
+          ],
+          "finish": "masonry",
+          "solid": true
+        }
+      ],
+      "surfaces": [
+        {
+          "center": [
+            0.085,
+            -0.14100000000000001,
+            -20
+          ],
+          "size": [
+            16.61,
+            0.04,
+            40
+          ],
+          "rise_z": 0.0621,
+          "material": "bridge"
+        },
+        {
+          "center": [
+            0.085,
+            -1.2810000000000001,
+            20
+          ],
+          "size": [
+            16.61,
+            0.04,
+            40
+          ],
+          "rise_z": -0.1191,
+          "material": "bridge"
+        }
+      ]
+    }
+  ]
+}

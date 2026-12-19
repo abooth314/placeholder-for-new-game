@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/fidelity_placements.inc",
+  "source_bytes": 100533,
+  "source_sha256": "bbb827a185839f513791d14cf55aa735db16431ee3f33ebcf82dd551260667d2",
+  "attachment_bytes": 82216,
+  "attachment_sha256": "09ca2494fecb6a57dfc36eca707a6b94acec8ed0a1a4b73d7295663a5a6daaa7",
+  "tables": [
+    {
+      "id": "cinderlock/fidelity_placements/fidelity_fixtures",
+      "element": "FidelityFixture",
+      "rows": 820,
+      "scalar": 0,
+      "payload_bytes": 82042,
+      "payload_sha256": "db6ced42168f8b8d76be94a2bcfb287747a6fe9b08d3629f38cdf91907a3fff3"
+    },
+    {
+      "id": "cinderlock/fidelity_placements/broad_stair",
+      "element": "std::array<double,3>",
+      "rows": 2,
+      "scalar": 6,
+      "payload_bytes": 48,
+      "payload_sha256": "1e47c088910a3856fb9528c02605af7d268a67648546f56aecdf72fe4d1c928f"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numeric bounds and regular samples; independently authored primitive fits."
+    }
+  ]
+}

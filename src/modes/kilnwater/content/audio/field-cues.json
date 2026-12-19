@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "title": "Kilnwater field signals",
+      "cues": [
+        {"n": 1, "id": "kilnwater:signal-gate", "title": "Signal gate", "seconds": 7.9, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.83, "gain": 0.65},
+           {"patch": "long-horn", "at": 0.08, "speed": 0.79, "gain": 1},
+           {"patch": "long-horn", "at": 1.76, "speed": 0.97, "gain": 0.89},
+           {"patch": "long-horn", "at": 3.06, "speed": 0.78, "gain": 0.62},
+           {"patch": "long-horn", "at": 4.27, "speed": 0.78, "gain": 0.12}
+         ]},
+        {"n": 2, "id": "kilnwater:signal-rank", "title": "Signal rank", "seconds": 1.62, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "hardware", "at": 0, "speed": 1, "gain": 0.54},
+           {"patch": "field-call", "at": 0.13, "speed": 1.25, "gain": 1},
+           {"patch": "field-call", "at": 0.56, "speed": 1.5, "gain": 0.74}
+         ]},
+        {"n": 3, "id": "kilnwater:signal-victory", "title": "Signal victory", "seconds": 9.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0, "speed": 1, "gain": 0.82},
+           {"patch": "field-call", "at": 0.48, "speed": 1.33, "gain": 0.82},
+           {"patch": "field-call", "at": 1.1, "speed": 1.19, "gain": 0.82},
+           {"patch": "long-horn", "at": 2.04, "speed": 1.5, "gain": 0.94},
+           {"patch": "long-horn", "at": 3.65, "speed": 1.33, "gain": 0.94},
+           {"patch": "drum", "at": 0, "speed": 0.8, "gain": 0.49},
+           {"patch": "drum", "at": 0.83, "speed": 0.88, "gain": 0.49},
+           {"patch": "drum", "at": 1.69, "speed": 0.96, "gain": 0.49},
+           {"patch": "drum", "at": 2.76, "speed": 0.8, "gain": 0.49},
+           {"patch": "drum", "at": 3.86, "speed": 0.88, "gain": 0.49},
+           {"patch": "long-horn", "at": 4.76, "speed": 0.9975, "gain": 0.42},
+           {"patch": "long-horn", "at": 6.06, "speed": 1.33, "gain": 0.12}
+         ]},
+        {"n": 4, "id": "kilnwater:signal-draw", "title": "Draw", "seconds": 3.16, "peak": 0.54, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "speed": 0.87, "gain": 0.64},
+           {"patch": "field-call", "at": 0.51, "speed": 0.87, "gain": 0.45},
+           {"patch": "drum", "at": 0.97, "speed": 0.79, "gain": 0.58}
+         ]},
+        {"n": 5, "id": "kilnwater:signal-victory-low", "title": "Low field salute", "seconds": 10.1, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0.0, "speed": 0.79, "gain": 0.82},
+           {"patch": "field-call", "at": 0.547, "speed": 1.051, "gain": 0.82},
+           {"patch": "field-call", "at": 1.254, "speed": 0.94, "gain": 0.82},
+           {"patch": "long-horn", "at": 2.326, "speed": 1.185, "gain": 0.94},
+           {"patch": "long-horn", "at": 4.161, "speed": 1.051, "gain": 0.94},
+           {"patch": "drum", "at": 0.0, "speed": 0.632, "gain": 0.5782},
+           {"patch": "drum", "at": 0.946, "speed": 0.695, "gain": 0.5782},
+           {"patch": "drum", "at": 1.927, "speed": 0.758, "gain": 0.5782},
+           {"patch": "drum", "at": 3.146, "speed": 0.632, "gain": 0.5782},
+           {"patch": "drum", "at": 4.4, "speed": 0.695, "gain": 0.5782},
+           {"patch": "long-horn", "at": 5.426, "speed": 0.788, "gain": 0.42},
+           {"patch": "long-horn", "at": 6.908, "speed": 1.051, "gain": 0.12}
+         ]}
+      ]
+    }
+  ]
+}

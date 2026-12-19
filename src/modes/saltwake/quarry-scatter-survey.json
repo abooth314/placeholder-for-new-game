@@ -1,0 +1,608 @@
+{
+  "schema": 1,
+  "source_id": "src.client-retail-70783",
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "selection": "Additional previously omitted source blue-rock anchors, 5 source units from selected rocks; source height near ground, pitch/roll <=5 degrees, height .12–2.8 native m.",
+  "source_texture_reference": "evidence/textures/thumbnails/308260.png",
+  "input_sha256": {
+    "placements.csv": "c165f0d85936b3782648088e9471e27c984e09b6508e4b4db30760d9e4241634",
+    "scenery-models.json": "b42ca22290d214837a7ce0dc256a4c7103ef61d9b46fa69f6aebe52634a3d6d8"
+  },
+  "models": [
+    {
+      "file_data_id": 307230,
+      "bounds_source": [
+        [
+          -3.2301723957061768,
+          3.2301723957061768
+        ],
+        [
+          -3.8419029712677,
+          3.8419029712677
+        ],
+        [
+          -0.002186516998335719,
+          4.153090000152588
+        ]
+      ]
+    },
+    {
+      "file_data_id": 307232,
+      "bounds_source": [
+        [
+          -0.8955916166305542,
+          1.1082346439361572
+        ],
+        [
+          -1.1043202877044678,
+          1.0739614963531494
+        ],
+        [
+          -0.0990743339061737,
+          0.9964756369590759
+        ]
+      ]
+    },
+    {
+      "file_data_id": 307233,
+      "bounds_source": [
+        [
+          -0.3131144344806671,
+          0.3144991993904114
+        ],
+        [
+          -0.32235532999038696,
+          0.30993470549583435
+        ],
+        [
+          -0.2546190023422241,
+          0.2784578502178192
+        ]
+      ]
+    },
+    {
+      "file_data_id": 307234,
+      "bounds_source": [
+        [
+          -0.5923758745193481,
+          0.6743770837783813
+        ],
+        [
+          -0.55738365650177,
+          0.5978289842605591
+        ],
+        [
+          -0.10170923173427582,
+          0.926884651184082
+        ]
+      ]
+    },
+    {
+      "file_data_id": 307262,
+      "bounds_source": [
+        [
+          -5.300268650054932,
+          4.910788059234619
+        ],
+        [
+          -5.702093124389648,
+          5.923854827880859
+        ],
+        [
+          -0.10248010605573654,
+          3.490741014480591
+        ]
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "placement.retail.4157210",
+      "asset": "quarry_source_rock_307262",
+      "north": 336.80729,
+      "west": -1144.88607,
+      "up": 18.78833,
+      "yaw_deg": 261.0,
+      "pitch_deg": -3.766879,
+      "roll_deg": -2.839123,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 307262
+    },
+    {
+      "id": "placement.retail.4157238",
+      "asset": "quarry_source_rock_307234",
+      "north": 328.89714,
+      "west": -1130.94271,
+      "up": 19.80471,
+      "yaw_deg": 244.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4157241",
+      "asset": "quarry_source_rock_307230",
+      "north": 330.64323,
+      "west": -1135.75716,
+      "up": 19.69806,
+      "yaw_deg": 216.0,
+      "pitch_deg": -1.176771,
+      "roll_deg": -0.54329,
+      "source_scale": 1.0,
+      "native_scale": 1.2222222222222223,
+      "file_data_id": 307230
+    },
+    {
+      "id": "placement.retail.4157251",
+      "asset": "quarry_source_rock_307232",
+      "north": 300.76823,
+      "west": -1192.82943,
+      "up": 15.89138,
+      "yaw_deg": 5.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 0.8798828,
+      "native_scale": 1.0754123111111111,
+      "file_data_id": 307232
+    },
+    {
+      "id": "placement.retail.4157262",
+      "asset": "quarry_source_rock_307230",
+      "north": 304.79557,
+      "west": -1203.08919,
+      "up": 16.22277,
+      "yaw_deg": 236.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 0.7099609,
+      "native_scale": 0.867729988888889,
+      "file_data_id": 307230
+    },
+    {
+      "id": "placement.retail.4157324",
+      "asset": "quarry_source_rock_307233",
+      "north": 293.96549,
+      "west": -1196.19661,
+      "up": 16.15596,
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.8798828,
+      "native_scale": 2.2976345333333335,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4157401",
+      "asset": "quarry_source_rock_307234",
+      "north": 185.51628,
+      "west": -1143.53255,
+      "up": 2.65107,
+      "yaw_deg": 196.5,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 0.859375,
+      "native_scale": 1.0503472222222223,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222362",
+      "asset": "quarry_source_rock_307232",
+      "north": 294.37956,
+      "west": -1175.89779,
+      "up": 16.66841,
+      "yaw_deg": 353.22998,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307232
+    },
+    {
+      "id": "placement.retail.4222363",
+      "asset": "quarry_source_rock_307233",
+      "north": 307.27214,
+      "west": -1172.3724,
+      "up": 17.54241,
+      "yaw_deg": 298.590424,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 2.0693359,
+      "native_scale": 2.5291883222222222,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222364",
+      "asset": "quarry_source_rock_307262",
+      "north": 313.5319,
+      "west": -1117.55404,
+      "up": 19.56763,
+      "yaw_deg": 129.88327,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.0097656,
+      "native_scale": 1.2341579555555555,
+      "file_data_id": 307262
+    },
+    {
+      "id": "placement.retail.4222366",
+      "asset": "quarry_source_rock_307232",
+      "north": 315.09245,
+      "west": -1111.14583,
+      "up": 19.46213,
+      "yaw_deg": 334.511475,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307232
+    },
+    {
+      "id": "placement.retail.4222367",
+      "asset": "quarry_source_rock_307232",
+      "north": 313.78971,
+      "west": -1122.80599,
+      "up": 19.62127,
+      "yaw_deg": 247.176117,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.2998047,
+      "native_scale": 1.5886501888888889,
+      "file_data_id": 307232
+    },
+    {
+      "id": "placement.retail.4222371",
+      "asset": "quarry_source_rock_307233",
+      "north": 325.32292,
+      "west": -1134.76107,
+      "up": 19.80116,
+      "yaw_deg": 334.225281,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.8496094,
+      "native_scale": 2.260633711111111,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222372",
+      "asset": "quarry_source_rock_307234",
+      "north": 319.77799,
+      "west": -1108.88216,
+      "up": 19.63365,
+      "yaw_deg": 339.036377,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222374",
+      "asset": "quarry_source_rock_307234",
+      "north": 276.92057,
+      "west": -1111.5306,
+      "up": 14.19716,
+      "yaw_deg": 288.21228,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222375",
+      "asset": "quarry_source_rock_307234",
+      "north": 225.71159,
+      "west": -1065.72005,
+      "up": 27.377,
+      "yaw_deg": 207.286987,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222378",
+      "asset": "quarry_source_rock_307233",
+      "north": 235.70378,
+      "west": -1057.80013,
+      "up": 28.1186,
+      "yaw_deg": 33.069885,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 2.1699219,
+      "native_scale": 2.6521267666666666,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222384",
+      "asset": "quarry_source_rock_307234",
+      "north": 173.92643,
+      "west": -1164.08138,
+      "up": 1.54074,
+      "yaw_deg": 356.799988,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222386",
+      "asset": "quarry_source_rock_307234",
+      "north": 177.37956,
+      "west": -1145.76497,
+      "up": 2.24875,
+      "yaw_deg": 189.936829,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222388",
+      "asset": "quarry_source_rock_307234",
+      "north": 214.72721,
+      "west": -1096.91146,
+      "up": 4.36965,
+      "yaw_deg": 259.657623,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222389",
+      "asset": "quarry_source_rock_307234",
+      "north": 259.72331,
+      "west": -1105.7806,
+      "up": 0.13283,
+      "yaw_deg": 19.369751,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222393",
+      "asset": "quarry_source_rock_307233",
+      "north": 231.68424,
+      "west": -1127.64583,
+      "up": 1.75548,
+      "yaw_deg": 193.596008,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.8496094,
+      "native_scale": 2.260633711111111,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222395",
+      "asset": "quarry_source_rock_307234",
+      "north": 219.50065,
+      "west": -1118.36068,
+      "up": 1.95912,
+      "yaw_deg": 274.944794,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222396",
+      "asset": "quarry_source_rock_307234",
+      "north": 170.77799,
+      "west": -1174.41536,
+      "up": 1.9949,
+      "yaw_deg": 174.072144,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222398",
+      "asset": "quarry_source_rock_307262",
+      "north": 284.5944,
+      "west": -1279.08138,
+      "up": 55.63979,
+      "yaw_deg": 279.831451,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.109375,
+      "native_scale": 1.3559027777777777,
+      "file_data_id": 307262
+    },
+    {
+      "id": "placement.retail.4222401",
+      "asset": "quarry_source_rock_307232",
+      "north": 328.44987,
+      "west": -1168.01888,
+      "up": 18.43692,
+      "yaw_deg": 257.125488,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307232
+    },
+    {
+      "id": "placement.retail.4222402",
+      "asset": "quarry_source_rock_307232",
+      "north": 252.93229,
+      "west": -1082.31966,
+      "up": 3.31929,
+      "yaw_deg": 237.675751,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307232
+    },
+    {
+      "id": "placement.retail.4222403",
+      "asset": "quarry_source_rock_307230",
+      "north": 247.20182,
+      "west": -1085.89583,
+      "up": 3.72935,
+      "yaw_deg": 287.671265,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.2099609,
+      "native_scale": 1.4788411000000001,
+      "file_data_id": 307230
+    },
+    {
+      "id": "placement.retail.4222405",
+      "asset": "quarry_source_rock_307230",
+      "north": 170.27995,
+      "west": -1130.84701,
+      "up": 10.04325,
+      "yaw_deg": 169.163025,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.0595703,
+      "native_scale": 1.2950303666666667,
+      "file_data_id": 307230
+    },
+    {
+      "id": "placement.retail.4222410",
+      "asset": "quarry_source_rock_307232",
+      "north": 223.4069,
+      "west": -1099.11458,
+      "up": 4.36965,
+      "yaw_deg": 296.075378,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307232
+    },
+    {
+      "id": "placement.retail.4222421",
+      "asset": "quarry_source_rock_307233",
+      "north": 162.89518,
+      "west": -1177.22982,
+      "up": -5.07612,
+      "yaw_deg": 12.686432,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222422",
+      "asset": "quarry_source_rock_307233",
+      "north": 167.55143,
+      "west": -1197.70833,
+      "up": -5.07651,
+      "yaw_deg": 189.70462,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222425",
+      "asset": "quarry_source_rock_307233",
+      "north": 281.11979,
+      "west": -1273.13411,
+      "up": 55.79244,
+      "yaw_deg": 250.756287,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222427",
+      "asset": "quarry_source_rock_307232",
+      "north": 274.77214,
+      "west": -1263.11068,
+      "up": 42.03213,
+      "yaw_deg": 270.335632,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307232
+    },
+    {
+      "id": "placement.retail.4222434",
+      "asset": "quarry_source_rock_307230",
+      "north": 298.02214,
+      "west": -1129.85286,
+      "up": 20.91358,
+      "yaw_deg": 269.5,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 0.359375,
+      "native_scale": 0.4392361111111111,
+      "file_data_id": 307230
+    },
+    {
+      "id": "placement.retail.4222439",
+      "asset": "quarry_source_rock_307234",
+      "north": 326.00456,
+      "west": -1126.35677,
+      "up": 20.92082,
+      "yaw_deg": 358.619141,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307234
+    },
+    {
+      "id": "placement.retail.4222443",
+      "asset": "quarry_source_rock_307233",
+      "north": 293.87565,
+      "west": -1120.25716,
+      "up": 20.91741,
+      "yaw_deg": 329.688538,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.5996094,
+      "native_scale": 1.9550781555555559,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222444",
+      "asset": "quarry_source_rock_307233",
+      "north": 331.42448,
+      "west": -1125.92122,
+      "up": 19.97865,
+      "yaw_deg": 171.491699,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 1.3291016,
+      "native_scale": 1.624457511111111,
+      "file_data_id": 307233
+    },
+    {
+      "id": "placement.retail.4222447",
+      "asset": "quarry_source_rock_307234",
+      "north": 176.77214,
+      "west": -1188.52669,
+      "up": 2.59682,
+      "yaw_deg": 188.5,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "source_scale": 0.859375,
+      "native_scale": 1.0503472222222223,
+      "file_data_id": 307234
+    }
+  ]
+}

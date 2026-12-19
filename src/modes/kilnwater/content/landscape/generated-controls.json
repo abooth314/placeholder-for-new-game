@@ -1,0 +1,27 @@
+{
+  "attachment_bytes": 433,
+  "native_generated": true,
+  "schema": 1,
+  "tables": [
+    {
+      "bytes": 20,
+      "id": "kilnwater/authored/battlefield/grave_facings",
+      "rows": 2
+    },
+    {
+      "bytes": 74,
+      "id": "kilnwater/authored/battlefield/graves_source",
+      "rows": 2
+    },
+    {
+      "bytes": 33,
+      "id": "kilnwater/authored/battlefield/start_facings",
+      "rows": 2
+    },
+    {
+      "bytes": 74,
+      "id": "kilnwater/authored/battlefield/starts_source",
+      "rows": 2
+    }
+  ]
+}

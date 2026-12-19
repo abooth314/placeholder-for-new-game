@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/fidelity_ore.inc",
+  "source_bytes": 1808,
+  "source_sha256": "e0082fa17e2a983b15ed105f2882d443be3eb8d52b6bc8a01224b6f0a1aca160",
+  "attachment_bytes": 698,
+  "attachment_sha256": "cbf52920b1a68fa668355db89872a6cddd5d3eec2ef29ac9390a54ac5f9519b0",
+  "tables": [
+    {
+      "id": "cinderlock/fidelity_ore/ore_material_cells",
+      "element": "std::array<int,2>",
+      "rows": 79,
+      "scalar": 4,
+      "payload_bytes": 632,
+      "payload_sha256": "e23241416a2a5984525c7d7697b2a6a62b28f448e4bb5be015f0773e14388170"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Regular source material-12 cells; color only, no support policy."
+    }
+  ]
+}

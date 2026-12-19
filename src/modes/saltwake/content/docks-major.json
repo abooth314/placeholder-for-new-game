@@ -1,0 +1,6360 @@
+{
+  "schema": 1,
+  "visuals": [
+    {
+      "id": "saltwake:docks_major_complex",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            21.45,
+            3.605,
+            -25.68
+          ],
+          "size": [
+            4.9,
+            0.47,
+            12.4
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.45,
+            3.605,
+            -14.0
+          ],
+          "size": [
+            4.9,
+            0.47,
+            11.3
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.45,
+            3.605,
+            -2.35
+          ],
+          "size": [
+            4.9,
+            0.47,
+            12.2
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            21.45,
+            3.605,
+            11.18
+          ],
+          "size": [
+            4.9,
+            0.47,
+            15.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.5,
+            3.605,
+            -29.25
+          ],
+          "size": [
+            22.2,
+            0.47,
+            5.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9.0,
+            3.605,
+            -7.8
+          ],
+          "size": [
+            26.4,
+            0.47,
+            5.0
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            10.6,
+            3.605,
+            16.3
+          ],
+          "size": [
+            22.0,
+            0.47,
+            5.2
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.3,
+            3.605,
+            23.1
+          ],
+          "size": [
+            4.9,
+            0.47,
+            17.0
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.15,
+            3.605,
+            28.5
+          ],
+          "size": [
+            11.9,
+            0.47,
+            6.7
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -14.4,
+            2.565,
+            -7.8
+          ],
+          "size": [
+            11.6,
+            0.47,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "bridge",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.574999999999999,
+            3.1599999999999997,
+            -7.8
+          ],
+          "size": [
+            5.55,
+            0.32,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": false,
+          "walkable": false,
+          "rise_x": [
+            0.1873873873873874,
+            0.1873873873873874
+          ]
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            -29
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            -29
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            -29
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            -29
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            -24
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            -24
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            -24
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            -24
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            -19
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            -19
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            -19
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            -19
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            -14
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            -14
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            -14
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            -14
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            -9
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            -9
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            -9
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            -9
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            -4
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            -4
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            -4
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            -4
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            1
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            1
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            1
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            1
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            6
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            6
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            6
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            6
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            11
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            11
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            11
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            11
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            -1.13,
+            16
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            19.22,
+            3.9,
+            16
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            -1.13,
+            16
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            23.68,
+            3.9,
+            16
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            -1.13,
+            -31.490000000000002
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            3.9,
+            -31.490000000000002
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            -1.13,
+            -27.009999999999998
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            3.9,
+            -27.009999999999998
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            -1.13,
+            -31.490000000000002
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            3.9,
+            -31.490000000000002
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            -1.13,
+            -27.009999999999998
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            3.9,
+            -27.009999999999998
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            -1.13,
+            -31.490000000000002
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            3.9,
+            -31.490000000000002
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            -1.13,
+            -27.009999999999998
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            3.9,
+            -27.009999999999998
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            -1.13,
+            -31.490000000000002
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            3.9,
+            -31.490000000000002
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            -1.13,
+            -27.009999999999998
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            3.9,
+            -27.009999999999998
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            -1.13,
+            -31.490000000000002
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            3.9,
+            -31.490000000000002
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            -1.13,
+            -27.009999999999998
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            3.9,
+            -27.009999999999998
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            -1.13,
+            -10.04
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            3.9,
+            -10.04
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            -1.13,
+            -5.56
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            3.9,
+            -5.56
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            -1.13,
+            -10.04
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            3.9,
+            -10.04
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            -1.13,
+            -5.56
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            3.9,
+            -5.56
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            -1.13,
+            -10.04
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            3.9,
+            -10.04
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            -1.13,
+            -5.56
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            3.9,
+            -5.56
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            -1.13,
+            -10.04
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            3.9,
+            -10.04
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            -1.13,
+            -5.56
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            3.9,
+            -5.56
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            -1.13,
+            -10.04
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            3.9,
+            -10.04
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            -1.13,
+            -5.56
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            3.9,
+            -5.56
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            -1.13,
+            14.06
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            3.9,
+            14.06
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            -1.13,
+            18.54
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1,
+            3.9,
+            18.54
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            -1.13,
+            14.06
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            3.9,
+            14.06
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            -1.13,
+            18.54
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5,
+            3.9,
+            18.54
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            -1.13,
+            14.06
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            3.9,
+            14.06
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            -1.13,
+            18.54
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            9,
+            3.9,
+            18.54
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            -1.13,
+            14.06
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            3.9,
+            14.06
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            -1.13,
+            18.54
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            13,
+            3.9,
+            18.54
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            -1.13,
+            14.06
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            3.9,
+            14.06
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            -1.13,
+            18.54
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            17,
+            3.9,
+            18.54
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.1,
+            -1.13,
+            21
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.1,
+            3.9,
+            21
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.52,
+            -1.13,
+            21
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.52,
+            3.9,
+            21
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.1,
+            -1.13,
+            25
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.1,
+            3.9,
+            25
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.52,
+            -1.13,
+            25
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.52,
+            3.9,
+            25
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.1,
+            -1.13,
+            29
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.1,
+            3.9,
+            29
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.52,
+            -1.13,
+            29
+          ],
+          "size": [
+            0.36,
+            9.34,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.52,
+            3.9,
+            29
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18,
+            -1.65,
+            -10.02
+          ],
+          "size": [
+            0.36,
+            8.3,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18,
+            2.86,
+            -10.02
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18,
+            -1.65,
+            -5.58
+          ],
+          "size": [
+            0.36,
+            8.3,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -18,
+            2.86,
+            -5.58
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -14,
+            -1.65,
+            -10.02
+          ],
+          "size": [
+            0.36,
+            8.3,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -14,
+            2.86,
+            -10.02
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -14,
+            -1.65,
+            -5.58
+          ],
+          "size": [
+            0.36,
+            8.3,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -14,
+            2.86,
+            -5.58
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10,
+            -1.65,
+            -10.02
+          ],
+          "size": [
+            0.36,
+            8.3,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10,
+            2.86,
+            -10.02
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10,
+            -1.65,
+            -5.58
+          ],
+          "size": [
+            0.36,
+            8.3,
+            0.36
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -10,
+            2.86,
+            -5.58
+          ],
+          "size": [
+            0.25,
+            0.78,
+            0.25
+          ],
+          "color": [
+            0.46,
+            0.34,
+            0.23
+          ],
+          "finish": "boards",
+          "material": "wood",
+          "solid": false,
+          "walkable": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            19.33,
+            3.29,
+            -31.7
+          ],
+          "end": [
+            19.33,
+            3.29,
+            18.8
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.2,
+            3.29,
+            -31.37
+          ],
+          "end": [
+            20.2,
+            3.29,
+            -31.37
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.2,
+            3.29,
+            -9.92
+          ],
+          "end": [
+            20.2,
+            3.29,
+            -9.92
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.2,
+            3.29,
+            14.18
+          ],
+          "end": [
+            20.2,
+            3.29,
+            14.18
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            23.57,
+            3.29,
+            -31.7
+          ],
+          "end": [
+            23.57,
+            3.29,
+            18.8
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.2,
+            3.29,
+            -27.13
+          ],
+          "end": [
+            20.2,
+            3.29,
+            -27.13
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.2,
+            3.29,
+            -5.68
+          ],
+          "end": [
+            20.2,
+            3.29,
+            -5.68
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.2,
+            3.29,
+            18.42
+          ],
+          "end": [
+            20.2,
+            3.29,
+            18.42
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.25,
+            3.29,
+            16.1
+          ],
+          "end": [
+            0.25,
+            3.29,
+            31.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            4.35,
+            3.29,
+            16.1
+          ],
+          "end": [
+            4.35,
+            3.29,
+            31.5
+          ],
+          "size": [
+            0.12,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -9.229347826086956,
+            2.692608695652174,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.988043478260868,
+            2.7378260869565216,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.746739130434783,
+            2.7830434782608693,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.505434782608695,
+            2.8282608695652174,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.264130434782608,
+            2.873478260869565,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -8.02282608695652,
+            2.9186956521739127,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.781521739130434,
+            2.963913043478261,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.540217391304347,
+            3.0091304347826084,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.29891304347826,
+            3.054347826086956,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -7.057608695652172,
+            3.099565217391304,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.816304347826087,
+            3.144782608695652,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.574999999999999,
+            3.19,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.333695652173912,
+            3.2352173913043476,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -6.092391304347825,
+            3.2804347826086957,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.851086956521739,
+            3.3256521739130434,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.609782608695651,
+            3.370869565217391,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.368478260869564,
+            3.416086956521739,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -5.127173913043478,
+            3.4613043478260868,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.885869565217391,
+            3.506521739130435,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.644565217391303,
+            3.5517391304347825,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.403260869565218,
+            3.59695652173913,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.16195652173913,
+            3.6421739130434783,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.920652173913043,
+            3.687391304347826,
+            -7.8
+          ],
+          "size": [
+            0.24130434782608695,
+            0.24,
+            4.9
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        }
+      ],
+      "surfaces": [
+        {
+          "center": [
+            -6.574999999999999,
+            3.32,
+            -7.8
+          ],
+          "size": [
+            5.55,
+            0.32,
+            4.9
+          ],
+          "rise_x": 0.1873873873873874,
+          "rise_z": 0,
+          "material": "stairs"
+        }
+      ],
+      "route_points": [
+        [
+          21.4,
+          3.84,
+          -29
+        ],
+        [
+          21.4,
+          3.84,
+          -22
+        ],
+        [
+          21.4,
+          3.84,
+          -15.2
+        ],
+        [
+          21.4,
+          3.84,
+          -8
+        ],
+        [
+          21.4,
+          3.84,
+          0
+        ],
+        [
+          21.4,
+          3.84,
+          8
+        ],
+        [
+          21.4,
+          3.84,
+          16.3
+        ],
+        [
+          17,
+          3.84,
+          -29.25
+        ],
+        [
+          10,
+          3.84,
+          -29.25
+        ],
+        [
+          4,
+          3.84,
+          -29.25
+        ],
+        [
+          17,
+          3.84,
+          -7.8
+        ],
+        [
+          10,
+          3.84,
+          -7.8
+        ],
+        [
+          2,
+          3.84,
+          -7.8
+        ],
+        [
+          -3.9,
+          3.84,
+          -7.8
+        ],
+        [
+          -9.25,
+          2.8,
+          -7.8
+        ],
+        [
+          -14,
+          2.8,
+          -7.8
+        ],
+        [
+          -19,
+          2.8,
+          -7.8
+        ],
+        [
+          17,
+          3.84,
+          16.3
+        ],
+        [
+          10,
+          3.84,
+          16.3
+        ],
+        [
+          3,
+          3.84,
+          16.3
+        ],
+        [
+          2.3,
+          3.84,
+          23
+        ],
+        [
+          2.3,
+          3.84,
+          29.4
+        ],
+        [
+          2.3,
+          3.84,
+          26.0
+        ],
+        [
+          -0.2,
+          3.84,
+          26.0
+        ],
+        [
+          -2.6,
+          3.84,
+          26.0
+        ],
+        [
+          -6.3,
+          3.84,
+          26.0
+        ],
+        [
+          -6.3,
+          3.84,
+          29.4
+        ]
+      ]
+    },
+    {
+      "id": "saltwake:docks_major_shore",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            0.0,
+            -0.16,
+            0
+          ],
+          "size": [
+            9.0,
+            0.32,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": false,
+          "walkable": false,
+          "rise_x": [
+            0.12777777777777777,
+            0.12777777777777777
+          ]
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -4.5,
+            -0.8,
+            -1.72
+          ],
+          "end": [
+            4.5,
+            0.35,
+            -1.72
+          ],
+          "size": [
+            0.09,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -4.5,
+            -0.8,
+            1.72
+          ],
+          "end": [
+            4.5,
+            0.35,
+            1.72
+          ],
+          "size": [
+            0.09,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -4.326923076923077,
+            -0.6828846153846153,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.980769230769231,
+            -0.6386538461538461,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.6346153846153846,
+            -0.5944230769230769,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -3.2884615384615383,
+            -0.5501923076923076,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -2.9423076923076925,
+            -0.5059615384615385,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -2.5961538461538463,
+            -0.4617307692307692,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -2.25,
+            -0.4175,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.9038461538461537,
+            -0.37326923076923074,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.5576923076923075,
+            -0.3290384615384615,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -1.2115384615384617,
+            -0.2848076923076923,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -0.8653846153846154,
+            -0.24057692307692308,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -0.5192307692307692,
+            -0.19634615384615384,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            -0.17307692307692335,
+            -0.15211538461538465,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.17307692307692335,
+            -0.10788461538461536,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.5192307692307692,
+            -0.06365384615384617,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            0.865384615384615,
+            -0.019423076923076987,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.2115384615384617,
+            0.02480769230769231,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.5576923076923075,
+            0.06903846153846149,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            1.9038461538461542,
+            0.11326923076923079,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.25,
+            0.15749999999999997,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.596153846153846,
+            0.20173076923076916,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            2.9423076923076925,
+            0.24596153846153845,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            3.2884615384615383,
+            0.29019230769230764,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            3.634615384615385,
+            0.33442307692307693,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            3.98076923076923,
+            0.378653846153846,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.326923076923077,
+            0.4228846153846153,
+            0
+          ],
+          "size": [
+            0.34615384615384615,
+            0.24,
+            3.6
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        }
+      ],
+      "surfaces": [
+        {
+          "center": [
+            0.0,
+            0.0,
+            0
+          ],
+          "size": [
+            9.0,
+            0.32,
+            3.6
+          ],
+          "rise_x": 0.12777777777777777,
+          "rise_z": 0,
+          "material": "stairs"
+        }
+      ],
+      "route_points": [
+        [
+          -4.2,
+          -0.5367,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4.15,
+          0.5303,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "saltwake:docks_major_shipwalk",
+      "parts": [
+        {
+          "primitive": "box",
+          "center": [
+            3.5,
+            4.475,
+            3
+          ],
+          "size": [
+            1.8,
+            0.25,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": true
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.699999999999999,
+            4.06,
+            3
+          ],
+          "size": [
+            3.8,
+            0.32,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": false,
+          "walkable": false,
+          "rise_x": [
+            -0.19999999999999996,
+            -0.19999999999999996
+          ]
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.8,
+            4.38,
+            2.01
+          ],
+          "end": [
+            7.6,
+            3.6199999999999997,
+            2.01
+          ],
+          "size": [
+            0.075,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.8,
+            4.38,
+            3.99
+          ],
+          "end": [
+            7.6,
+            3.6199999999999997,
+            3.99
+          ],
+          "size": [
+            0.075,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            3.9117647058823524,
+            4.447647058823529,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.135294117647058,
+            4.402941176470588,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.358823529411764,
+            4.358235294117646,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.58235294117647,
+            4.313529411764706,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            4.805882352941175,
+            4.2688235294117645,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.029411764705881,
+            4.224117647058823,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.252941176470587,
+            4.179411764705882,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.476470588235293,
+            4.134705882352941,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.699999999999999,
+            4.09,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            5.923529411764705,
+            4.0452941176470585,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            6.147058823529411,
+            4.000588235294117,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            6.370588235294116,
+            3.955882352941176,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            6.594117647058823,
+            3.9111764705882353,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            6.817647058823528,
+            3.866470588235294,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            7.041176470588234,
+            3.821764705882353,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            7.26470588235294,
+            3.7770588235294116,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        },
+        {
+          "primitive": "box",
+          "center": [
+            7.488235294117646,
+            3.7323529411764707,
+            3
+          ],
+          "size": [
+            0.22352941176470587,
+            0.24,
+            2.1
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "material": "stairs",
+          "solid": true,
+          "walkable": false
+        }
+      ],
+      "surfaces": [
+        {
+          "center": [
+            5.699999999999999,
+            4.22,
+            3
+          ],
+          "size": [
+            3.8,
+            0.32,
+            2.1
+          ],
+          "rise_x": -0.19999999999999996,
+          "rise_z": 0,
+          "material": "stairs"
+        }
+      ],
+      "route_points": [
+        [
+          3.05,
+          4.6,
+          3
+        ],
+        [
+          4.15,
+          4.6,
+          3
+        ],
+        [
+          5.7,
+          4.22,
+          3
+        ],
+        [
+          7.3,
+          3.9,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "saltwake:docks_major_ship_detail",
+      "parts": [
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            4.6,
+            -6.7
+          ],
+          "end": [
+            0.15,
+            10.9,
+            -6.7
+          ],
+          "size": [
+            0.14,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -3.2,
+            9.85,
+            -6.7
+          ],
+          "end": [
+            3.2,
+            9.85,
+            -6.7
+          ],
+          "size": [
+            0.105,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -3.2,
+            9.81,
+            -6.7
+          ],
+          "end": [
+            3.2,
+            9.81,
+            -6.7
+          ],
+          "tip": [
+            0.1,
+            9.19,
+            -6.62
+          ],
+          "color": [
+            0.74,
+            0.7,
+            0.57
+          ],
+          "finish": "weave",
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -2.5600000000000005,
+            8.75,
+            -6.7
+          ],
+          "end": [
+            2.5600000000000005,
+            8.75,
+            -6.7
+          ],
+          "size": [
+            0.105,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -2.5600000000000005,
+            8.71,
+            -6.7
+          ],
+          "end": [
+            2.5600000000000005,
+            8.71,
+            -6.7
+          ],
+          "tip": [
+            0.1,
+            8.09,
+            -6.62
+          ],
+          "color": [
+            0.74,
+            0.7,
+            0.57
+          ],
+          "finish": "weave",
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            10.85,
+            -6.7
+          ],
+          "end": [
+            -3.25,
+            4.74,
+            -4.5
+          ],
+          "size": [
+            0.029,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.62,
+            0.56,
+            0.42
+          ],
+          "finish": "weave",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            10.65,
+            -6.7
+          ],
+          "end": [
+            -3.25,
+            4.74,
+            -8.7
+          ],
+          "size": [
+            0.029,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.62,
+            0.56,
+            0.42
+          ],
+          "finish": "weave",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            10.85,
+            -6.7
+          ],
+          "end": [
+            3.25,
+            4.74,
+            -4.5
+          ],
+          "size": [
+            0.029,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.62,
+            0.56,
+            0.42
+          ],
+          "finish": "weave",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            10.65,
+            -6.7
+          ],
+          "end": [
+            3.25,
+            4.74,
+            -8.7
+          ],
+          "size": [
+            0.029,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.62,
+            0.56,
+            0.42
+          ],
+          "finish": "weave",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            4.6,
+            -2.5
+          ],
+          "end": [
+            0.15,
+            13.6,
+            -2.5
+          ],
+          "size": [
+            0.14,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -4.2,
+            12.549999999999999,
+            -2.5
+          ],
+          "end": [
+            4.2,
+            12.549999999999999,
+            -2.5
+          ],
+          "size": [
+            0.105,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -4.2,
+            12.51,
+            -2.5
+          ],
+          "end": [
+            4.2,
+            12.51,
+            -2.5
+          ],
+          "tip": [
+            0.1,
+            11.889999999999999,
+            -2.42
+          ],
+          "color": [
+            0.74,
+            0.7,
+            0.57
+          ],
+          "finish": "weave",
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -3.3600000000000003,
+            11.45,
+            -2.5
+          ],
+          "end": [
+            3.3600000000000003,
+            11.45,
+            -2.5
+          ],
+          "size": [
+            0.105,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.39,
+            0.28,
+            0.19
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "triangle",
+          "center": [
+            -3.3600000000000003,
+            11.41,
+            -2.5
+          ],
+          "end": [
+            3.3600000000000003,
+            11.41,
+            -2.5
+          ],
+          "tip": [
+            0.1,
+            10.79,
+            -2.42
+          ],
+          "color": [
+            0.74,
+            0.7,
+            0.57
+          ],
+          "finish": "weave",
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            13.549999999999999,
+            -2.5
+          ],
+          "end": [
+            -3.25,
+            4.74,
+            -0.2999999999999998
+          ],
+          "size": [
+            0.029,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.62,
+            0.56,
+            0.42
+          ],
+          "finish": "weave",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            13.35,
+            -2.5
+          ],
+          "end": [
+            -3.25,
+            4.74,
+            -4.5
+          ],
+          "size": [
+            0.029,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.62,
+            0.56,
+            0.42
+          ],
+          "finish": "weave",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            13.549999999999999,
+            -2.5
+          ],
+          "end": [
+            3.25,
+            4.74,
+            -0.2999999999999998
+          ],
+          "size": [
+            0.029,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.62,
+            0.56,
+            0.42
+          ],
+          "finish": "weave",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            0.15,
+            13.35,
+            -2.5
+          ],
+          "end": [
+            3.25,
+            4.74,
+            -4.5
+          ],
+          "size": [
+            0.029,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.62,
+            0.56,
+            0.42
+          ],
+          "finish": "weave",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -1.6624999999999999,
+            4.25,
+            -10.5
+          ],
+          "end": [
+            -3.515,
+            4.25,
+            -8.2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -3.515,
+            4.25,
+            -8.2
+          ],
+          "end": [
+            -3.7049999999999996,
+            4.25,
+            -2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -3.7049999999999996,
+            4.25,
+            -2
+          ],
+          "end": [
+            -3.3249999999999997,
+            4.25,
+            5
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -3.3249999999999997,
+            4.25,
+            5
+          ],
+          "end": [
+            -2.1374999999999997,
+            4.25,
+            9
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -2.1374999999999997,
+            4.25,
+            9
+          ],
+          "end": [
+            -0.11399999999999999,
+            4.25,
+            11.6
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            1.6624999999999999,
+            4.25,
+            -10.5
+          ],
+          "end": [
+            3.515,
+            4.25,
+            -8.2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.515,
+            4.25,
+            -8.2
+          ],
+          "end": [
+            3.7049999999999996,
+            4.25,
+            -2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.7049999999999996,
+            4.25,
+            -2
+          ],
+          "end": [
+            3.3249999999999997,
+            4.25,
+            5
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.3249999999999997,
+            4.25,
+            5
+          ],
+          "end": [
+            2.1374999999999997,
+            4.25,
+            9
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            2.1374999999999997,
+            4.25,
+            9
+          ],
+          "end": [
+            0.11399999999999999,
+            4.25,
+            11.6
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -1.3825,
+            3.45,
+            -10.5
+          ],
+          "end": [
+            -2.9230000000000005,
+            3.45,
+            -8.2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -2.9230000000000005,
+            3.45,
+            -8.2
+          ],
+          "end": [
+            -3.081,
+            3.45,
+            -2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -3.081,
+            3.45,
+            -2
+          ],
+          "end": [
+            -2.765,
+            3.45,
+            5
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -2.765,
+            3.45,
+            5
+          ],
+          "end": [
+            -1.7775,
+            3.45,
+            9
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -1.7775,
+            3.45,
+            9
+          ],
+          "end": [
+            -0.0948,
+            3.45,
+            11.6
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            1.3825,
+            3.45,
+            -10.5
+          ],
+          "end": [
+            2.9230000000000005,
+            3.45,
+            -8.2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            2.9230000000000005,
+            3.45,
+            -8.2
+          ],
+          "end": [
+            3.081,
+            3.45,
+            -2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            3.081,
+            3.45,
+            -2
+          ],
+          "end": [
+            2.765,
+            3.45,
+            5
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            2.765,
+            3.45,
+            5
+          ],
+          "end": [
+            1.7775,
+            3.45,
+            9
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            1.7775,
+            3.45,
+            9
+          ],
+          "end": [
+            0.0948,
+            3.45,
+            11.6
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -1.12,
+            2.65,
+            -10.5
+          ],
+          "end": [
+            -2.3680000000000003,
+            2.65,
+            -8.2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -2.3680000000000003,
+            2.65,
+            -8.2
+          ],
+          "end": [
+            -2.496,
+            2.65,
+            -2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -2.496,
+            2.65,
+            -2
+          ],
+          "end": [
+            -2.24,
+            2.65,
+            5
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -2.24,
+            2.65,
+            5
+          ],
+          "end": [
+            -1.44,
+            2.65,
+            9
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            -1.44,
+            2.65,
+            9
+          ],
+          "end": [
+            -0.0768,
+            2.65,
+            11.6
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            1.12,
+            2.65,
+            -10.5
+          ],
+          "end": [
+            2.3680000000000003,
+            2.65,
+            -8.2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            2.3680000000000003,
+            2.65,
+            -8.2
+          ],
+          "end": [
+            2.496,
+            2.65,
+            -2
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            2.496,
+            2.65,
+            -2
+          ],
+          "end": [
+            2.24,
+            2.65,
+            5
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            2.24,
+            2.65,
+            5
+          ],
+          "end": [
+            1.44,
+            2.65,
+            9
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        },
+        {
+          "primitive": "beam",
+          "center": [
+            1.44,
+            2.65,
+            9
+          ],
+          "end": [
+            0.0768,
+            2.65,
+            11.6
+          ],
+          "size": [
+            0.055,
+            0.03,
+            0.03
+          ],
+          "color": [
+            0.24,
+            0.18,
+            0.13
+          ],
+          "finish": "boards",
+          "sides": 6,
+          "solid": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "factions": [
+    {"id":"valley:northwatch","name":"Northwatch Garrison","short":"Northwatch","color":[0.35,0.76,0.83]},
+    {"id":"valley:cinderhold","name":"Cinderhold Garrison","short":"Cinderhold","color":[0.95,0.47,0.22]}
+  ],
+  "scenarios": [
+    {"id":"valley:rimegate","factions":["core:iron","core:ashen","valley:northwatch","valley:cinderhold","core:stable_mounts"],
+     "starting_per_faction":0,"relations":[[1,-1,1,-1,0],[-1,1,-1,1,0],[1,-1,1,-1,0],[-1,1,-1,1,0],[0,0,0,0,1]]}
+  ],
+  "attacks": [
+    {"id":"valley:tower_longbow","mode":"projectile","damage":16,"range":52,"cooldown":2.25,
+     "sound":"core:bow","damage_type":"pierce","impact_sound":"core:arrow_stop","flight_speed":48,
+     "arc":0.0162,"projectile_visual":"core:projectile","projectile_radius":0.045}
+  ],
+  "units": [
+    {"id":"valley:tower_archer","name":"Tower Longbowman","armor":"light","attack":"valley:tower_longbow",
+     "appearance":"core:archer","health":90,"speed":3.2,"radius":0.58,"rigged":true,
+     "pose_art":"core:archer_pose","discover":false,"menu":false,"reinforce":false,
+     "capabilities":["move","projectile","guard"]},
+    {"id":"valley:flag_guard","name":"Standard Guard","armor":"heavy","attack":"core:sword",
+     "appearance":"core:soldier","health":115,"speed":3.5,"radius":0.58,"rigged":true,
+     "pose_art":"core:swordsman_pose","discover":false,"menu":false,"reinforce":false,
+     "capabilities":["move","melee","guard","shield"]}
+  ]
+}

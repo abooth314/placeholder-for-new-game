@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/stormglass/ownership_survey.inc",
+  "source_bytes": 1201,
+  "source_sha256": "38fe8b8a1eae54f37ec9d1bd7e7bee864efe5b1fa7c2b23abdb40333484bbb42",
+  "attachment_bytes": 774,
+  "attachment_sha256": "b2a4282ae5735cb4dd0b8dc65971eb47cfe7a643f900e2bf3181200106f414ee",
+  "tables": [
+    {
+      "id": "stormglass/ownership_survey/standard_plans",
+      "element": "std::array<StandardPlan,3>",
+      "rows": 4,
+      "scalar": 0,
+      "payload_bytes": 712,
+      "payload_sha256": "57bb462d9334b6de0f8f7c92ee22d7b19fdf31effb37692c5d2efc671c66e413"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Community-reported 2023 standard locations; source qualification retained in reference_layout.json."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "source": "src/modes/valley/landform.hpp",
+  "source_bytes": 2185,
+  "source_sha256": "f468cc50d0f5032e45d05ee8e7bca0d4cb7860c9cb3b296d76d16e091865108a",
+  "attachment_bytes": 149,
+  "attachment_sha256": "8c265dc082ed54a87b755401dfc479b81e7d51dc72fc9b60d7974830854c04a5",
+  "tables": [
+    {
+      "id": "valley/controls-landform-hpp/frostbrook_fords",
+      "element": "double",
+      "rows": 2,
+      "scalar": 6,
+      "payload_bytes": 16,
+      "payload_sha256": "d6c20179b666c2ee5ad0f172b816b0ad4533a3318fcf099540d8dba78f48683d"
+    },
+    {
+      "id": "valley/controls-landform-hpp/mirror_tarn",
+      "element": "double",
+      "rows": 2,
+      "scalar": 6,
+      "payload_bytes": 16,
+      "payload_sha256": "014efc45bccb0c59687f20df88f96b2325ae0ee714a30baf915060708612ad9d"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 24,
+      "note": "East/north knots in the Fermi chart. The crossings feed separate tower and graveyard trails."
+    },
+    {
+      "line": 55,
+      "note": "namespace curved::valley"
+    }
+  ]
+}

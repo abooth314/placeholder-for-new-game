@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/fidelity_bridges.inc",
+  "source_bytes": 405,
+  "source_sha256": "264c73f3aca9b2ed104cd063f273494fd5f2eaf1fbeeaced120b86d2e1a6dadf",
+  "attachment_bytes": 270,
+  "attachment_sha256": "52fdafdc07961cb790168c0cd4acc1d79cadb4a518db85e510aa9a7719fce4df",
+  "tables": [
+    {
+      "id": "cinderlock/fidelity_bridges/surveyed_bridges",
+      "element": "BridgeDeck",
+      "rows": 2,
+      "scalar": 0,
+      "payload_bytes": 206,
+      "payload_sha256": "67e4e2b33e647286ed6c4c8cc813b6149984f087a46456d2bad59fae821e5f3f"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Numeric deck-axis fits, separate from public-recreation cart paths."
+    }
+  ]
+}

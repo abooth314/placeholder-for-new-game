@@ -1,0 +1,5 @@
+<div id="character-panel" class="panel"><div class="hud-outline"></div><div id="character-strip"></div><div class="character-heading"><img id="character-portrait" /><div class="character-heading-text"><h2 id="character-name"></h2><div id="character-role" class="muted"></div></div></div><div id="character-status" class="muted"></div><div id="resource-pools"></div></div>
+<div id="ability-bar"><div class="hud-outline"></div><div id="ability-strip"></div><div id="abilities"></div><div id="hud-cursor-hint" class="muted"></div></div>
+<div id="cast-bar"><img id="cast-icon" /><div id="cast-stage"></div><div id="cast-track"><div id="cast-fill"><div class="cast-sheen"></div></div><div id="cast-spark"></div><div id="cast-name"></div><div id="cast-time"></div></div></div>
+<div id="ability-tooltip" class="panel"><h3 id="tooltip-name"></h3><p id="tooltip-description"></p><p id="tooltip-cost"></p><p id="tooltip-state"></p><div id="tooltip-binding" class="muted"></div></div>
+<div id="hud-target" class="panel"><span class="muted">Target</span><div id="target-name"></div></div>

@@ -1,0 +1,7 @@
+{"steps":[
+  {"expect_document":"desk","capture":"desk"},
+  {"click":"hold-training","expect_accepted":true,"expect_state":{"/training/paused":true}},
+  {"click":"telemetry-tab","expect_document":"telemetry","capture":"telemetry"},
+  {"unchanged_frames":40},
+  {"click":"return-desk","expect_document":"desk"}
+]}

@@ -1,11 +1,22 @@
 #pragma once
+#include "content/prepared_lua.hpp"
 #include <cstdint>
 #include <memory>
+#include <optional>
+#include <span>
 #include <string>
 #include <vector>
 
 namespace curved {
 struct BehaviorDef;
+struct ScriptSource {
+    std::string id, source, location;
+    PreparedLua prepared{};
+};
+
+// A setup script chooses among scenario factions and returns a complete plan.
+std::vector<std::optional<unsigned>> lua_deployment_plan(const ScriptSource &script,
+                                                         std::span<const std::string> factions);
 struct PolicyObservation {
     std::uint64_t ref;
     double distance, health, max_health;

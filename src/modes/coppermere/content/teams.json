@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "factions": [
+    {"id":"coppermere:blue","name":"Blue Watch","short":"Blue Watch","color":[0.27,0.59,0.96]},
+    {"id":"coppermere:red","name":"Red Company","short":"Red Company","color":[0.87,0.24,0.25]}
+  ],
+  "scenarios": [
+    {"id":"coppermere:field","factions":["coppermere:blue","coppermere:red","core:stable_mounts"],
+     "starting_per_faction":0,"relations":[[1,-1,0],[-1,1,0],[0,0,1]]}
+  ]
+}

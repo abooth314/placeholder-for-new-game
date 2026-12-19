@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/landform.cpp",
+  "source_bytes": 9528,
+  "source_sha256": "adbc8f9888c3251ca1c77930f41704ca85905515995507be5d380804da46d98c",
+  "attachment_bytes": 530,
+  "attachment_sha256": "c8f3b522b9bc2463b73bc473f090742a8ad84f8b68a64c297f6c36aff1202d71",
+  "tables": [
+    {
+      "id": "saltwake/controls-landform-cpp/road",
+      "element": "Site",
+      "rows": 35,
+      "scalar": 0,
+      "payload_bytes": 306,
+      "payload_sha256": "a843a5f5d48941002cb700def64e5320afad1be19eaf3e4f074abfbab75e4f11"
+    },
+    {
+      "id": "saltwake/controls-landform-cpp/roads",
+      "element": "unsigned",
+      "rows": 7,
+      "scalar": 0,
+      "payload_bytes": 20,
+      "payload_sha256": "de0f24e10ca37c5dcd0d76c729e726aaa585ce3b59d810206570738c9565fa1b"
+    },
+    {
+      "id": "saltwake/controls-landform-cpp/source_flag_height",
+      "element": "double",
+      "rows": 5,
+      "scalar": 6,
+      "payload_bytes": 40,
+      "payload_sha256": "5d0e418b45e1c5cfc92e84ca5ae8df9b56ddf361bb8eff23b688327e41eea320"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 31,
+      "note": "Road stations are authored from the retained north-up minimap and surveyed sites."
+    },
+    {
+      "line": 55,
+      "note": "These banners stand on structures above the terrain."
+    },
+    {
+      "line": 59,
+      "note": "Foundations follow native tangent planes; the outer blend preserves survey relief."
+    },
+    {
+      "line": 68,
+      "note": "Exact normal-ray/geodesic-plane intersection for the courtyard plane."
+    },
+    {
+      "line": 121,
+      "note": "Ocean extends past the observer's normal far plane. Land depth-occludes"
+    },
+    {
+      "line": 122,
+      "note": "it; native flooding still uses the same surveyed bed and local level."
+    },
+    {
+      "line": 132,
+      "note": "namespace"
+    },
+    {
+      "line": 160,
+      "note": "Provisional native exposure policy, deliberately distinct from the surveyed coast."
+    },
+    {
+      "line": 163,
+      "note": "namespace curved::saltwake"
+    }
+  ]
+}

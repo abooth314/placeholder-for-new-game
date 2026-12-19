@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "source": "src/modes/gulch/tree_placements.inc",
+  "source_bytes": 19186,
+  "source_sha256": "dbfa08afdaf637fa355771d36b4026330c5df2c0e6dea999a2a4378b0b20789a",
+  "attachment_bytes": 15536,
+  "attachment_sha256": "c1dfc7c65b82fdc19a3b3dba7221c1eccbd8a91047eb9ca0590f9dc058783f47",
+  "tables": [
+    {
+      "id": "gulch/tree_placements/layout",
+      "element": "ReferenceTree",
+      "rows": 182,
+      "scalar": 0,
+      "payload_bytes": 15488,
+      "payload_sha256": "23d2b5982d4a2a93487d08d73311db2fdae471bcfbea9435fea5b9ef2a0f94c9"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated numeric placement fit; tools/gulch/author_tree_layout.py."
+    },
+    {
+      "line": 2,
+      "note": "Retail 12.1.5.70783 source origins/scales; procedural shape estimates."
+    }
+  ]
+}

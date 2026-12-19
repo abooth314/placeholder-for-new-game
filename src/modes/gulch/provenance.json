@@ -1,0 +1,982 @@
+{
+  "schema": 1,
+  "mode": "gulch",
+  "reference_product": "World of Warcraft / Warsong Gulch (Blizzard Entertainment)",
+  "scope": "Source and runtime provenance/removal inventory, matching the Coppermere inventory format. All listed visual assets intentionally resemble third-party reference content. This is a project tracking flag, not a legal clearance determination.",
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "public_license_assigned": false,
+  "provenance_classes": {
+    "external-reference-only": {
+      "rights": "Third-party images, footage, game data, models and recordings remain reference material. Redistribution permission is not documented here. Owner review is required for publication of the archive or its extracts."
+    },
+    "project-authored-recreation": {
+      "rights": "Project-authored code and procedural recipes patterned after World of Warcraft. No public license or permission for the reference resemblance is recorded here. Owner review is required before distribution."
+    },
+    "reusable-project-content": {
+      "rights": "Project-authored generic recipes or infrastructure. No public project license is assigned by this inventory. Review mode-specific bindings and labels before distribution."
+    }
+  },
+  "reference_index": [
+    "docs/warsong-gulch/reference-index.json"
+  ],
+  "visual_groups": [
+    {
+      "id": "visuals.scenery",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "paths": [
+        "assets/gulch/scenery.json",
+        "tools/battlegrounds/author_powerups.py",
+        "tools/gulch/author_tree_layout.py",
+        "tools/gulch/author_silverwing_rooms.py",
+        "tools/gulch/author_roof_marker_grounding.py"
+      ],
+      "reference_ids": [],
+      "composition": "Editable native primitive recipes, with project-authored geometry and no imported finished mesh, texture or recording. Resemblance is intentional and is not recorded as cleared for distribution.",
+      "consumers": [
+        "src/modes/gulch/battlefield.cpp",
+        "src/modes/gulch/scenery.cpp",
+        "assets/gulch/pack.json",
+        "src/modes/gulch/details.cpp",
+        "src/modes/gulch/details.hpp"
+      ],
+      "removal": "Remove or replace each listed recipe and its mode placement together. Preserve or retarget every shared icon alias that refers to these IDs. Removing this file alone leaves unresolved runtime references.",
+      "assets": [
+        {
+          "id": "gulch:moon_hall",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_tunnel",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_tunnel_branch",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_tunnel_joint",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_entrance_lining",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_portal",
+          "reference_ids": [
+            "evidence.modern-a-tunnel-mouth"
+          ]
+        },
+        {
+          "id": "gulch:moon_ridge_crossing",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_ramp_arch",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_tunnel_lamp",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_speed_room",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_hut",
+          "reference_ids": [
+            "evidence.modern-a-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:moon_fence",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_roof_marker",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:ember_hall",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_tunnel",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_tunnel_branch",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_tunnel_joint",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_entrance_lining",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_portal",
+          "reference_ids": [
+            "evidence.modern-h-tunnel-mouth"
+          ]
+        },
+        {
+          "id": "gulch:ember_ridge_crossing",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_ramp_arch",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_tunnel_lamp",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_speed_room",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_hut",
+          "reference_ids": [
+            "evidence.modern-h-hut-front"
+          ]
+        },
+        {
+          "id": "gulch:ember_fence",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_roof_marker",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:gate",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:flag",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:flag_socket",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:ember_brazier",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:torch",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:speed",
+          "reference_ids": [
+            "evidence.classic-hut-inside",
+            "evidence.retail-field-hut"
+          ],
+          "authoring_source": "tools/battlegrounds/author_powerups.py",
+          "qualification": "Rebuilt gameplay symbol and glow; no original pickup geometry imported."
+        },
+        {
+          "id": "gulch:restoration",
+          "reference_ids": [
+            "evidence.classic-hut-inside",
+            "evidence.retail-field-hut"
+          ],
+          "authoring_source": "tools/battlegrounds/author_powerups.py",
+          "qualification": "Rebuilt gameplay symbol and glow; no original pickup geometry imported."
+        },
+        {
+          "id": "gulch:fury",
+          "reference_ids": [
+            "evidence.classic-hut-inside",
+            "evidence.retail-field-hut"
+          ],
+          "authoring_source": "tools/battlegrounds/author_powerups.py",
+          "qualification": "Rebuilt gameplay symbol and glow; no original pickup geometry imported."
+        },
+        {
+          "id": "gulch:headstone",
+          "reference_ids": [
+            "evidence.retail-a-gy"
+          ]
+        },
+        {
+          "id": "gulch:ember_grave",
+          "reference_ids": [
+            "evidence.modern-h-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:wood_0",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:wood_1",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:wood_2",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:stump_0",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:stump_1",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:snag",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:moon_rock_0",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:moon_rock_1",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:ember_rock_0",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_rock_1",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse"
+          ]
+        },
+        {
+          "id": "gulch:crane",
+          "reference_ids": [
+            "evidence.modern-h-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:wreck",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:log_stack",
+          "reference_ids": [
+            "evidence.modern-h-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:sawmill",
+          "reference_ids": [
+            "evidence.modern-h-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:tent",
+          "reference_ids": [
+            "evidence.modern-mid-north"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visuals.remaster",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "paths": [
+        "assets/gulch/remaster.json",
+        "tools/gulch/author_remaster.py",
+        "assets/gulch/trees.json",
+        "tools/gulch/author_followup_assets.py"
+      ],
+      "reference_ids": [],
+      "composition": "Editable native primitive recipes: rebuilt courts, covered upper terraces, buried tunnel paving, planted graveyard edges, carved waystones, camp provisions, hut backs and interiors, and detailed logging workyards. No imported finished mesh, texture or recording.",
+      "consumers": [
+        "src/modes/gulch/battlefield.cpp",
+        "src/modes/gulch/scenery.cpp",
+        "assets/gulch/pack.json",
+        "src/modes/gulch/details.cpp",
+        "src/modes/gulch/details.hpp",
+        "src/modes/gulch/trees.cpp",
+        "src/modes/gulch/tree_placements.inc"
+      ],
+      "removal": "Remove or replace each listed recipe and its mode placement together. Preserve or retarget every shared icon alias that refers to these IDs. Removing this file alone leaves unresolved runtime references.",
+      "assets": [
+        {
+          "id": "gulch:moon_court_art",
+          "reference_ids": [
+            "evidence.modern-a-room",
+            "evidence.modern-a-upper-court"
+          ]
+        },
+        {
+          "id": "gulch:ember_court_art",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse",
+            "evidence.modern-h-high-walk"
+          ]
+        },
+        {
+          "id": "gulch:moon_portal_art",
+          "reference_ids": [
+            "evidence.modern-a-tunnel-mouth"
+          ]
+        },
+        {
+          "id": "gulch:ember_portal_art",
+          "reference_ids": [
+            "evidence.modern-h-tunnel-mouth"
+          ]
+        },
+        {
+          "id": "gulch:moon_hut_art",
+          "reference_ids": [
+            "evidence.modern-a-outer-wide",
+            "evidence.modern-a-hut-front",
+            "evidence.modern-a-door-reverse"
+          ]
+        },
+        {
+          "id": "gulch:ember_hut_art",
+          "reference_ids": [
+            "evidence.modern-h-hut-front",
+            "evidence.modern-h-hut-reverse",
+            "evidence.modern-h-wood-gate"
+          ]
+        },
+        {
+          "id": "gulch:moon_spire",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:ember_tower",
+          "reference_ids": [
+            "evidence.modern-h-room-reverse",
+            "evidence.modern-h-watchtower"
+          ]
+        },
+        {
+          "id": "gulch:moon_pavilion",
+          "reference_ids": [
+            "evidence.modern-a-gazebo",
+            "evidence.modern-a-carved-props"
+          ]
+        },
+        {
+          "id": "gulch:ancient_tree",
+          "reference_ids": [
+            "evidence.modern-a-gazebo"
+          ]
+        },
+        {
+          "id": "gulch:violet_tree",
+          "reference_ids": [
+            "evidence.modern-a-gazebo"
+          ]
+        },
+        {
+          "id": "gulch:gold_acacia",
+          "reference_ids": [
+            "evidence.modern-h-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:flower_bank",
+          "reference_ids": [
+            "evidence.modern-a-gazebo"
+          ]
+        },
+        {
+          "id": "gulch:scrub_bank",
+          "reference_ids": [
+            "evidence.modern-h-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:moon_lamp",
+          "reference_ids": [
+            "evidence.modern-a-gazebo"
+          ]
+        },
+        {
+          "id": "gulch:ember_post",
+          "reference_ids": [
+            "evidence.modern-h-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:root_arch",
+          "reference_ids": [
+            "evidence.modern-a-gazebo"
+          ]
+        },
+        {
+          "id": "gulch:moon_cliff",
+          "reference_ids": [
+            "evidence.modern-a-room"
+          ]
+        },
+        {
+          "id": "gulch:ember_mesa",
+          "reference_ids": [
+            "evidence.modern-h-outer-wide"
+          ]
+        },
+        {
+          "id": "gulch:tunnel_paving",
+          "reference_ids": [
+            "evidence.modern-a-tunnel-mouth",
+            "evidence.modern-h-tunnel-mouth"
+          ]
+        },
+        {
+          "id": "gulch:tunnel_landing",
+          "reference_ids": [
+            "evidence.modern-a-tunnel-mouth",
+            "evidence.modern-h-tunnel-mouth"
+          ]
+        },
+        {
+          "id": "gulch:moon_waystone",
+          "reference_ids": [
+            "evidence.modern-a-carved-props",
+            "evidence.modern-a-gazebo"
+          ]
+        },
+        {
+          "id": "gulch:moon_camp_supplies",
+          "reference_ids": [
+            "evidence.modern-a-hut-front",
+            "evidence.modern-mid-north"
+          ]
+        },
+        {
+          "id": "gulch:ember_workbench",
+          "reference_ids": [
+            "evidence.modern-h-mill",
+            "evidence.modern-mid-logging"
+          ]
+        },
+        {
+          "id": "gulch:ember_logging_stores",
+          "reference_ids": [
+            "evidence.modern-h-mill",
+            "evidence.modern-h-logs-fence"
+          ]
+        },
+        {
+          "id": "gulch:ember_hoist_art",
+          "reference_ids": [
+            "evidence.modern-h-mill",
+            "evidence.modern-h-logs-fence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visuals.surveyed-landmarks",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "paths": [
+        "assets/gulch/landmarks.json",
+        "tools/gulch/author_detail_assets.py",
+        "tools/gulch/author_followup_assets.py"
+      ],
+      "reference_ids": [],
+      "composition": "Project-authored editable primitive recipes. Retained source envelopes and footage inform proportions; no original mesh, texture or recording is an authoring/runtime input. Original M2 shapes and asymmetric heading calibration remain estimates.",
+      "consumers": [
+        "src/modes/gulch/surveyed_scenery.cpp",
+        "src/modes/gulch/trees.cpp",
+        "src/modes/gulch/scenery.cpp",
+        "src/modes/gulch/battlefield.cpp",
+        "assets/gulch/pack.json"
+      ],
+      "removal": "Remove or replace these recipes together with placements, native support turns and source-fitted includes; retain tests and provenance until replacement routes and references are qualified.",
+      "assets": [
+        {
+          "id": "gulch:moon_gazebo",
+          "reference_ids": [
+            "evidence.model-retail-2445974",
+            "evidence.exploration-20190215-560"
+          ]
+        },
+        {
+          "id": "gulch:moon_camp_tent",
+          "reference_ids": [
+            "evidence.model-retail-113721",
+            "evidence.exploration-20190215-330"
+          ]
+        },
+        {
+          "id": "gulch:ember_camp_tent",
+          "reference_ids": [
+            "evidence.exploration-20190215-088"
+          ]
+        },
+        {
+          "id": "gulch:moon_graveyard_art",
+          "reference_ids": [
+            "evidence.retail-a-gy"
+          ]
+        },
+        {
+          "id": "gulch:ember_graveyard_art",
+          "reference_ids": []
+        },
+        {
+          "id": "gulch:supply_crate",
+          "reference_ids": [
+            "evidence.reconstruction-fit-20261118"
+          ]
+        },
+        {
+          "id": "gulch:field_vessels",
+          "reference_ids": [
+            "evidence.reconstruction-fit-20261118"
+          ]
+        },
+        {
+          "id": "gulch:woodland_bench",
+          "reference_ids": [
+            "evidence.reconstruction-fit-20261118"
+          ]
+        },
+        {
+          "id": "gulch:field_weapon_rack",
+          "reference_ids": [
+            "evidence.reconstruction-fit-20261118"
+          ]
+        },
+        {
+          "id": "gulch:logging_machine",
+          "reference_ids": [
+            "evidence.reconstruction-fit-20261118"
+          ]
+        },
+        {
+          "id": "gulch:woodland_wisps",
+          "reference_ids": [
+            "evidence.reconstruction-fit-20261118"
+          ]
+        },
+        {
+          "id": "gulch:hollow_trunk",
+          "reference_ids": [
+            "evidence.model-retail-2411643"
+          ]
+        },
+        {
+          "id": "gulch:path_stone",
+          "reference_ids": [
+            "evidence.reconstruction-fit-20261118"
+          ]
+        },
+        {
+          "id": "gulch:crane_pier",
+          "reference_ids": [
+            "evidence.reconstruction-fit-20261118"
+          ]
+        },
+        {
+          "id": "gulch:moon_shell_detail",
+          "reference_ids": [
+            "evidence.fidelity-exploration-20190215-347"
+          ]
+        },
+        {
+          "id": "gulch:ember_shell_detail",
+          "reference_ids": [
+            "evidence.fidelity-exploration-20190215-216"
+          ]
+        },
+        {
+          "id": "gulch:moon_camp_detail",
+          "reference_ids": [
+            "evidence.fidelity-exploration-20190215-548"
+          ]
+        },
+        {
+          "id": "gulch:ember_camp_detail",
+          "reference_ids": [
+            "evidence.fidelity-exploration-20190215-100"
+          ]
+        },
+        {
+          "id": "gulch:hoist_load",
+          "reference_ids": [
+            "evidence.fidelity-exploration-20190215-100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visuals.base-fidelity",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "paths": [
+        "assets/gulch/base-fidelity.json",
+        "tools/gulch/author_base_fidelity.py"
+      ],
+      "reference_ids": [],
+      "composition": "Editable native primitives, with a supported work bay adapted to the native approach from the reference lower-hall saw area. No source mesh, texture or recording is used.",
+      "consumers": [
+        "src/modes/gulch/details.cpp",
+        "assets/gulch/pack.json"
+      ],
+      "removal": "Remove or replace the recipe, its placement and approach route checks together; restore the displaced estimated boulder and lantern when appropriate.",
+      "assets": [
+        {
+          "id": "gulch:ember_saw_recess",
+          "reference_ids": ["evidence.modern-h-mill"]
+        }
+      ]
+    },
+    {
+      "id": "visuals.upper-approaches-20261120",
+      "provenance": "project-authored-recreation",
+      "copyright_sensitive": true,
+      "paths": [
+        "assets/gulch/moonwood-upper-pass.json",
+        "assets/gulch/ember-upper-pass.json",
+        "tools/gulch/author_moonwood_upper_pass.py",
+        "tools/gulch/author_ember_upper_pass.py"
+      ],
+      "reference_ids": [],
+      "composition": "Editable native stone, planting, timber, cloth and fire recipes informed by the retained upper-court and raised-route references. Native placements adapt them to the existing route and do not import original artwork.",
+      "consumers": ["src/modes/gulch/details.cpp", "assets/gulch/pack.json"],
+      "removal": "Remove or replace the upper approach recipes with their placements and native traversal checks together.",
+      "assets": [
+        {"id":"gulch:moon_upper_approach_gateway","reference_ids":["evidence.modern-a-upper-court"]},
+        {"id":"gulch:moon_upper_terrace_edge","reference_ids":["evidence.modern-a-upper-court"]},
+        {"id":"gulch:moon_upper_terrace_planter","reference_ids":["evidence.modern-a-upper-court"]},
+        {"id":"gulch:moon_upper_terrace_brazier","reference_ids":["evidence.modern-a-upper-court"]},
+        {"id":"gulch:moon_upper_court_planter_detail","reference_ids":["evidence.modern-a-upper-court"]},
+        {"id":"gulch:ember_upper_gateway","reference_ids":["evidence.classic-h-yard-reverse","evidence.modern-h-high-walk"]},
+        {"id":"gulch:ember_terrace_palisade","reference_ids":["evidence.modern-h-outer-wide"]},
+        {"id":"gulch:ember_terrace_rail","reference_ids":["evidence.modern-h-high-walk"]},
+        {"id":"gulch:ember_terrace_brazier","reference_ids":["evidence.modern-h-outer-wide"]},
+        {"id":"gulch:ember_roof_route_marker","reference_ids":["evidence.modern-h-high-walk"]}
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "map.layout-and-names",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/gulch/landform.cpp",
+        "src/modes/gulch/landform.hpp",
+        "src/modes/gulch/battlefield.cpp",
+        "src/modes/gulch/battlefield.hpp",
+        "src/modes/gulch/scenery.cpp",
+        "src/modes/gulch/scenery.hpp",
+        "assets/gulch/teams.json",
+        "src/modes/gulch/details.cpp",
+        "src/modes/gulch/details.hpp",
+        "src/modes/gulch/trees.cpp",
+        "src/modes/gulch/trees.hpp",
+        "src/modes/gulch/tree_placements.inc",
+        "tools/gulch/author_tree_layout.py",
+        "docs/warsong-gulch/tree-layout.json",
+        "src/modes/gulch/relief.inc",
+        "src/modes/gulch/liquid.inc",
+        "src/modes/gulch/scenery_placements.inc",
+        "src/modes/gulch/surveyed_scenery.cpp",
+        "src/modes/gulch/surveyed_scenery.hpp",
+        "tools/gulch/source_frame.py",
+        "tools/gulch/author_terrain.py",
+        "tools/gulch/author_scenery_layout.py",
+        "tools/gulch/author_liquid.py",
+        "docs/warsong-gulch/relief-fit.json",
+        "docs/warsong-gulch/liquid-fit.json",
+        "docs/warsong-gulch/scenery-layout.json"
+      ],
+      "reference_ids": [
+        "evidence.modern-a-outer-wide",
+        "evidence.modern-h-outer-wide",
+        "evidence.client-retail-70783-placements"
+      ],
+      "composition": "Flag-aligned curved-world terrain with complete covered excavations, lower native tunnel supports, explicit side exits, existing objective routes and Retail-style scene placement. The 256 m hyperbolic geometry remains an adaptation of the source map. Tree and stump origins, headings and instance scales use the pinned Retail numeric survey fitted to the flag chart; native clearance omissions are recorded. Shapes and family heights are procedural footage estimates.",
+      "consumers": [
+        "src/modes/gulch/match.cpp",
+        "src/modes/gulch/client.cpp",
+        "tests/gulch_tests.cpp"
+      ],
+      "removal": "Remove or replace the Gulch map, placement sources, native mode and scenario roster together. Keep generic hyperbolic, terrain, collision, spatial and movement owners."
+    },
+    {
+      "id": "mode.flag-rules-and-ai",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/gulch/match.cpp",
+        "src/modes/gulch/match.hpp",
+        "tests/gulch_tests.cpp"
+      ],
+      "reference_ids": [],
+      "composition": "Prototype capture-the-flag rules, mode-owned routing, flag pickup/drop/return, waves and three-capture target. Rule constants retain their documented prototype values.",
+      "consumers": [
+        "src/modes/gulch/client.cpp",
+        "src/modes/gulch/hud.cpp"
+      ],
+      "removal": "Remove mode rules and their tests, preserving shared native simulation, commands, capability validation and AI."
+    },
+    {
+      "id": "hud.flag-scores-and-map",
+      "provenance": "project-authored-recreation",
+      "paths": [
+        "src/modes/gulch/hud.cpp",
+        "src/modes/gulch/hud.hpp",
+        "src/modes/gulch/client.cpp",
+        "src/modes/gulch/client.hpp",
+        "src/modes/gulch/audit.cpp",
+        "src/modes/gulch/audit.hpp"
+      ],
+      "reference_ids": [
+        "evidence.retail-h-flag-stand"
+      ],
+      "composition": "Native observer HUD, blue/red capture plates, procedural flag glyphs, map markers, labels and results. No Blizzard UI raster or addon layout is imported.",
+      "consumers": [
+        "src/app/main.cpp"
+      ],
+      "removal": "Remove or retarget Gulch score graphics, flag state labels, map markers, title menu and diagnostic dispatch with the native mode. Preserve shared character HUD, controller/input, settings and feedback."
+    },
+    {
+      "id": "integration.build-pack-launch",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "CMakeLists.txt",
+        "assets/gulch/pack.json",
+        "src/app/main.cpp",
+        "src/content/catalog.cpp",
+        "tools/test.ps1",
+        "tools/playtest.ps1",
+        "tests/mount_tests.cpp"
+      ],
+      "reference_ids": [],
+      "composition": "Gulch domain/client/test targets, asset install, gulch:timberline pack/scenario, console alias, diagnostics and bounded bundled recipe capacity.",
+      "consumers": [],
+      "removal": "There is no Gulch OFF switch today. For removal, omit assets/gulch from the install and pack discovery, remove Gulch domain/client/test targets and links, remove main.cpp include/CLI/profile/session/console bindings, remove the Gulch test inventory entry, and retarget the Gulch mount fixture. Do not remove shared catalog capacity or shared runtime APIs just because this mode is removed."
+    },
+    {
+      "id": "shared.icon-recipes-and-aliases",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "assets/icons/icon_recipes.json",
+        "tools/icons/author_icons.py",
+        "tools/icons/render_icons.py"
+      ],
+      "reference_ids": [],
+      "composition": "Existing Gulch-namespaced procedural icons and cross-pack aliases, including reusable logging props and supplies.",
+      "consumers": [
+        "src/ui/icons.cpp"
+      ],
+      "removal": "Review every icon id/subject/alias containing gulch:. Replace aliases used by Coppermere or other modes before deleting an icon. Retarget shared templates and regenerate the registry. The new remaster details currently use shared icon fallback.",
+      "shared_subject_patterns": [
+        "gulch:*",
+        "neutral/gulch:*",
+        "structure/gulch:*",
+        "tree/gulch:*"
+      ],
+      "record_ids": [
+        "neutral/coppermere:mine_cart",
+        "neutral/core:spooky_fence",
+        "neutral/core:spooky_grave",
+        "neutral/gulch:fury",
+        "neutral/gulch:log_stack",
+        "neutral/gulch:restoration",
+        "neutral/gulch:speed",
+        "neutral/valley:lantern_post",
+        "neutral/valley:standard",
+        "structure/gulch:crane",
+        "structure/gulch:ember_entrance_lining",
+        "structure/gulch:ember_hall",
+        "structure/gulch:ember_hut",
+        "structure/gulch:ember_portal",
+        "structure/gulch:ember_ramp_arch",
+        "structure/gulch:ember_ridge_crossing",
+        "structure/gulch:ember_speed_room",
+        "structure/gulch:ember_tunnel",
+        "structure/gulch:ember_tunnel_branch",
+        "structure/gulch:ember_tunnel_joint",
+        "structure/gulch:gate",
+        "structure/gulch:moon_entrance_lining",
+        "structure/gulch:moon_hall",
+        "structure/gulch:moon_hut",
+        "structure/gulch:moon_portal",
+        "structure/gulch:moon_ramp_arch",
+        "structure/gulch:moon_ridge_crossing",
+        "structure/gulch:moon_speed_room",
+        "structure/gulch:moon_tunnel",
+        "structure/gulch:moon_tunnel_branch",
+        "structure/gulch:moon_tunnel_joint",
+        "structure/gulch:sawmill",
+        "structure/gulch:tent",
+        "tree/coppermere:camp_snag",
+        "tree/gulch:wood_0"
+      ]
+    },
+    {
+      "id": "shared.audio-observers",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/audio/scene.cpp",
+        "src/audio/scene.hpp",
+        "src/audio/bank.cpp",
+        "assets/core/audio/cues.json",
+        "src/modes/gulch/client.cpp"
+      ],
+      "reference_ids": [],
+      "composition": "Gulch uses the shared procedural scene and event audio. No reference sound was imported and this visual pass added no sound cues.",
+      "consumers": [
+        "src/modes/gulch/client.cpp"
+      ],
+      "removal": "Remove only the Gulch observer binding with its client. Preserve shared synthesis and generic combat, movement and supply cues; separately review any future Gulch-specific sound records."
+    },
+    {
+      "id": "shared.chat-console-vocabulary",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "tools/team-chat/catalog.json",
+        "tools/team-chat/chat.py",
+        "tools/team-chat/playground.py",
+        "tools/team-chat/seed.py",
+        "tests/team_chat_tests.cpp",
+        "tests/presentation_tests.cpp",
+        "src/ui/feedback_dictionary.cpp",
+        "docs/CONSOLE.md",
+        "docs/COMBAT_AI.md"
+      ],
+      "reference_ids": [],
+      "composition": "Timberline/Gulch examples, map vocabulary, flag-related tests and console entry points outside the mode directory.",
+      "consumers": [],
+      "removal": "Search the listed files for gulch, timberline, moonwood and ember. Remove map-specific entries/examples; retarget shared fixtures instead of deleting the shared system. Review separately generated player-owned models/datasets before distributing them."
+    },
+    {
+      "id": "docs.reference-and-inventory",
+      "provenance": "external-reference-only",
+      "paths": [
+        "docs/warsong-gulch/README.md",
+        "docs/warsong-gulch/reference-index.json",
+        "src/modes/gulch/provenance.json",
+        "tools/gulch/audit_provenance.py",
+        "docs/GULCH.md",
+        "THIRD_PARTY_NOTICES.md",
+        "docs/ARCHITECTURE.md",
+        "docs/BUILD_WORKFLOW.md",
+        "README.md",
+        "docs/warsong-gulch/reconstruction-audit.md",
+        "tools/gulch/update_reference_inventory.py",
+        "tools/gulch/register_followup.py",
+        "docs/RECIPES.md",
+        "docs/warsong-gulch/fidelity-followup.md",
+        "tools/gulch/register_fidelity_pass.py",
+        "tools/gulch/measure_reference_details.py"
+      ],
+      "reference_ids": [],
+      "composition": "Source links, reference-origin/hash metadata and implementation/removal notes. The external D: archive is read-only research, not a game dependency.",
+      "consumers": [],
+      "removal": "Keep the warsong-gulch research-doc install exclusion. Remove or retarget Gulch/Warsong sections from publishable docs and notices when removing the mode. Keep provenance records in private source/evidence until that audit is finished. Out/ task captures are not runtime install inputs.",
+      "external_roots": [
+        "D:\\Battleground Research\\Warsong Gulch"
+      ]
+    },
+    {
+      "id": "shared.powerup-observer",
+      "provenance": "reusable-project-content",
+      "paths": [
+        "src/view/renderer.cpp",
+        "tools/battlegrounds/author_powerups.py"
+      ],
+      "reference_ids": [],
+      "composition": "Native-clock bob and rotation for non-solid Swiftness, Renewal and Fury objects. Each mode retains contact, hidden state, effects and cooldowns.",
+      "consumers": [
+        "src/modes/gulch/battlefield.cpp",
+        "src/modes/coppermere/battlefield.cpp"
+      ],
+      "removal": "Replace or remove the three pickup recipes in each owning pack together with their mode placements. The generic ground-effect observer can remain for other uses."
+    }
+  ]
+}

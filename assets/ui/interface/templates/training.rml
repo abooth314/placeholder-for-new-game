@@ -1,0 +1,1 @@
+<div class="training-row"><span class="role">{{label}}</span><span>{{updates}}</span><span>{{hits}} / {{shots}}</span><span class="frozen">{{frozen}}</span></div>

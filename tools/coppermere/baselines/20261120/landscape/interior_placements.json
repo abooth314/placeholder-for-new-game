@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "source": "src/modes/coppermere/interior_placements.inc",
+  "source_bytes": 7677,
+  "source_sha256": "35541744704d24339005b9f8500a034ac53fbec03be1417e72654691cc5f1868",
+  "attachment_bytes": 4648,
+  "attachment_sha256": "867c1be17195a03ecbb8c8f1f8c2f9320777d8b5f069e5e5f4b1999679147b9d",
+  "tables": [
+    {
+      "id": "coppermere/interior_placements/interior_details",
+      "element": "InteriorDetail",
+      "rows": 63,
+      "scalar": 0,
+      "payload_bytes": 4581,
+      "payload_sha256": "46efd9a77712ec646c132d71f99451008e55b2917edab1c9bf21ecf82f472534"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Active source attachment sets only; fitted to the existing compact native rooms."
+    },
+    {
+      "line": 3,
+      "note": "106732 attachment 1 / 197911"
+    },
+    {
+      "line": 4,
+      "note": "106732 attachment 2 / 197911"
+    },
+    {
+      "line": 5,
+      "note": "106732 attachment 3 / 197912"
+    },
+    {
+      "line": 6,
+      "note": "106732 attachment 4 / 199563"
+    },
+    {
+      "line": 7,
+      "note": "106732 attachment 5 / 199563"
+    },
+    {
+      "line": 8,
+      "note": "106732 attachment 6 / 199563"
+    },
+    {
+      "line": 9,
+      "note": "106732 attachment 7 / 199563"
+    },
+    {
+      "line": 10,
+      "note": "106732 attachment 8 / 199634"
+    },
+    {
+      "line": 11,
+      "note": "106732 attachment 9 / 199634"
+    },
+    {
+      "line": 12,
+      "note": "106732 attachment 10 / 198086"
+    },
+    {
+      "line": 13,
+      "note": "106732 attachment 11 / 198090"
+    },
+    {
+      "line": 14,
+      "note": "106732 attachment 12 / 198090"
+    },
+    {
+      "line": 15,
+      "note": "106732 attachment 13 / 198636"
+    },
+    {
+      "line": 16,
+      "note": "106732 attachment 14 / 198636"
+    },
+    {
+      "line": 17,
+      "note": "106732 attachment 15 / 198644"
+    },
+    {
+      "line": 18,
+      "note": "106732 attachment 16 / 198645"
+    },
+    {
+      "line": 19,
+      "note": "106732 attachment 17 / 198644"
+    },
+    {
+      "line": 20,
+      "note": "106732 attachment 18 / 198645"
+    },
+    {
+      "line": 21,
+      "note": "106732 attachment 19 / 198644"
+    },
+    {
+      "line": 22,
+      "note": "106732 attachment 20 / 198651"
+    },
+    {
+      "line": 23,
+      "note": "106732 attachment 21 / 198650"
+    },
+    {
+      "line": 24,
+      "note": "106732 attachment 22 / 198653"
+    },
+    {
+      "line": 25,
+      "note": "106732 attachment 23 / 198652"
+    },
+    {
+      "line": 26,
+      "note": "106732 attachment 24 / 198653"
+    },
+    {
+      "line": 27,
+      "note": "106732 attachment 25 / 198660"
+    },
+    {
+      "line": 28,
+      "note": "106732 attachment 26 / 198660"
+    },
+    {
+      "line": 29,
+      "note": "106732 attachment 27 / 198662"
+    },
+    {
+      "line": 30,
+      "note": "106732 attachment 28 / 198662"
+    },
+    {
+      "line": 31,
+      "note": "106732 attachment 29 / 198662"
+    },
+    {
+      "line": 32,
+      "note": "110761 attachment 0 / 190671"
+    },
+    {
+      "line": 33,
+      "note": "110761 attachment 1 / 198329"
+    },
+    {
+      "line": 34,
+      "note": "110761 attachment 2 / 190535"
+    },
+    {
+      "line": 35,
+      "note": "110761 attachment 3 / 198168"
+    },
+    {
+      "line": 36,
+      "note": "110761 attachment 4 / 190535"
+    },
+    {
+      "line": 37,
+      "note": "110761 attachment 5 / 198329"
+    },
+    {
+      "line": 38,
+      "note": "110761 attachment 6 / 190535"
+    },
+    {
+      "line": 39,
+      "note": "110761 attachment 7 / 189854"
+    },
+    {
+      "line": 40,
+      "note": "110761 attachment 8 / 198168"
+    },
+    {
+      "line": 41,
+      "note": "110761 attachment 9 / 189834"
+    },
+    {
+      "line": 42,
+      "note": "110761 attachment 10 / 189854"
+    },
+    {
+      "line": 43,
+      "note": "110761 attachment 11 / 198168"
+    },
+    {
+      "line": 44,
+      "note": "110761 attachment 12 / 198329"
+    },
+    {
+      "line": 45,
+      "note": "110761 attachment 13 / 198422"
+    },
+    {
+      "line": 46,
+      "note": "110761 attachment 14 / 198168"
+    },
+    {
+      "line": 47,
+      "note": "110761 attachment 15 / 198328"
+    },
+    {
+      "line": 48,
+      "note": "110761 attachment 16 / 189854"
+    },
+    {
+      "line": 49,
+      "note": "110761 attachment 17 / 198329"
+    },
+    {
+      "line": 50,
+      "note": "110761 attachment 18 / 199883"
+    },
+    {
+      "line": 51,
+      "note": "110761 attachment 19 / 198189"
+    },
+    {
+      "line": 52,
+      "note": "110761 attachment 20 / 199876"
+    },
+    {
+      "line": 53,
+      "note": "110761 attachment 21 / 190256"
+    },
+    {
+      "line": 54,
+      "note": "110761 attachment 22 / 199876"
+    },
+    {
+      "line": 55,
+      "note": "110761 attachment 23 / 189854"
+    },
+    {
+      "line": 56,
+      "note": "110761 attachment 24 / 199886"
+    },
+    {
+      "line": 57,
+      "note": "110761 attachment 25 / 198346"
+    },
+    {
+      "line": 58,
+      "note": "110761 attachment 26 / 189834"
+    },
+    {
+      "line": 59,
+      "note": "110761 attachment 27 / 190671"
+    },
+    {
+      "line": 60,
+      "note": "110761 attachment 28 / 190671"
+    },
+    {
+      "line": 61,
+      "note": "110761 attachment 29 / 190671"
+    },
+    {
+      "line": 62,
+      "note": "110761 attachment 30 / 198329"
+    },
+    {
+      "line": 63,
+      "note": "110761 attachment 31 / 198329"
+    },
+    {
+      "line": 64,
+      "note": "110761 attachment 32 / 198329"
+    },
+    {
+      "line": 65,
+      "note": "110761 attachment 33 / 199883"
+    }
+  ]
+}

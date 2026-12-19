@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "sounds": [
+    {
+      "id": "saltwake:countdown",
+      "duration": 0.2,
+      "frequency": 440,
+      "end_frequency": 330,
+      "noise": 0.1,
+      "tone": 0.8,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:start",
+      "duration": 1.8,
+      "frequency": 115,
+      "end_frequency": 230,
+      "noise": 0.2,
+      "tone": 0.8,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:assault",
+      "duration": 0.7,
+      "frequency": 320,
+      "end_frequency": 180,
+      "noise": 0.15,
+      "tone": 0.8,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:taken",
+      "duration": 0.8,
+      "frequency": 220,
+      "end_frequency": 550,
+      "noise": 0.08,
+      "tone": 0.8,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:gate",
+      "duration": 1.9,
+      "frequency": 70,
+      "end_frequency": 36,
+      "noise": 0.85,
+      "tone": 0.15,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:bomb",
+      "duration": 1.2,
+      "frequency": 80,
+      "end_frequency": 30,
+      "noise": 0.9,
+      "tone": 0.15,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:board",
+      "duration": 0.3,
+      "frequency": 240,
+      "end_frequency": 360,
+      "noise": 0.3,
+      "tone": 0.8,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:supply",
+      "duration": 0.4,
+      "frequency": 620,
+      "end_frequency": 920,
+      "noise": 0.1,
+      "tone": 0.8,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:victory",
+      "duration": 1.9,
+      "frequency": 165,
+      "end_frequency": 440,
+      "noise": 0.1,
+      "tone": 0.8,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:defeat",
+      "duration": 1.7,
+      "frequency": 230,
+      "end_frequency": 82,
+      "noise": 0.15,
+      "tone": 0.8,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:ordnance",
+      "duration": 0.7,
+      "frequency": 100,
+      "end_frequency": 45,
+      "noise": 0.8,
+      "tone": 0.15,
+      "gain": 0.55,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:blade_throw",
+      "duration": 0.48,
+      "frequency": 760,
+      "end_frequency": 190,
+      "noise": 0.38,
+      "tone": 0.6,
+      "gain": 0.5,
+      "priority": 8,
+      "damping": 7
+    },
+    {
+      "id": "saltwake:demolisher_launch",
+      "duration": 0.78,
+      "frequency": 125,
+      "end_frequency": 58,
+      "noise": 0.7,
+      "tone": 0.35,
+      "gain": 0.54,
+      "priority": 8,
+      "damping": 7
+    },
+    {
+      "id": "saltwake:engine_ram",
+      "duration": 0.52,
+      "frequency": 75,
+      "end_frequency": 40,
+      "noise": 0.72,
+      "tone": 0.33,
+      "gain": 0.6,
+      "priority": 8,
+      "damping": 9
+    },
+    {
+      "id": "saltwake:catapult_launch",
+      "duration": 0.72,
+      "frequency": 210,
+      "end_frequency": 75,
+      "noise": 0.48,
+      "tone": 0.5,
+      "gain": 0.5,
+      "priority": 8,
+      "damping": 7
+    },
+    {
+      "id": "saltwake:keep_rocket",
+      "duration": 0.66,
+      "frequency": 310,
+      "end_frequency": 105,
+      "noise": 0.82,
+      "tone": 0.3,
+      "gain": 0.52,
+      "priority": 8,
+      "damping": 8
+    },
+    {
+      "id": "saltwake:ship_cannon",
+      "duration": 1.05,
+      "frequency": 90,
+      "end_frequency": 34,
+      "noise": 0.9,
+      "tone": 0.22,
+      "gain": 0.58,
+      "priority": 8,
+      "damping": 6
+    },
+    {
+      "id": "saltwake:turret_fire",
+      "duration": 0.46,
+      "frequency": 235,
+      "end_frequency": 95,
+      "noise": 0.76,
+      "tone": 0.3,
+      "gain": 0.47,
+      "priority": 8,
+      "damping": 10
+    }
+  ]
+}

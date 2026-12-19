@@ -1,0 +1,1 @@
+<button id="role-{{key}}" class="session {{selected}}" data-action="deployment-role" data-value="{{id}}"><span class="row-title">{{label}}</span><span class="row-description">{{description}}</span></button>

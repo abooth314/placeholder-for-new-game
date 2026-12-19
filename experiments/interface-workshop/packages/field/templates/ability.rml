@@ -1,0 +1,1 @@
+<div class="ability"><span class="ability-key">{{key}}</span><span class="ability-name">{{label}}</span><span class="row-description">{{state}}</span></div>

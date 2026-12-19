@@ -1,0 +1,38 @@
+{
+  "capabilities": [],
+  "training": false,
+  "round": 3,
+  "seed": 17431,
+  "shaped": true,
+  "full_combat": false,
+  "demonstrating": false,
+  "live_fire": false,
+  "mirror": false,
+  "abilities": false,
+  "requested_abilities": false,
+  "setup": 4,
+  "environment": 0,
+  "setup_options": [{"id":4,"label":"Mixed"},{"id":0,"label":"Level"}],
+  "environment_options": [{"id":0,"label":"Off"},{"id":3,"label":"Class abilities"},{"id":4,"label":"Mirror duels"}],
+  "use_checkpoint": false,
+  "show_fps": true,
+  "show_target": false,
+  "autonomous": true,
+  "log": {"first":"Training log: interface fixture","full":"Interface rendering fixture\nNo training run","last":"No training run"},
+  "model_library": {"selected_model":"fixture","models":[{"id":"fixture","label":"Interface rendering fixture","description":"Synthetic display values; no model or training state.","visible":true}]},
+  "lanes": [
+    {
+      "name":"Archer",
+      "skill_name":"Tracking",
+      "setup_name":"Level",
+      "bearing":45,
+      "elevation":0,
+      "ambush":false,
+      "tracking":true,
+      "ability":{"name":"Camouflage","opportunities":10,"casts":3,"outcomes":2},
+      "score":{"hits":2,"attempts":4,"rounds":3,"rounds_with_hit":2,"sneaks":0,"openings":0,"vanishes":0,
+        "moving_hits":2,"resolved_projectiles":4,"projectile_hits":2,"acquisitions":0,"acquisition_seconds":0,"targets_seen":3,
+        "first_side_wins":1,"second_side_wins":1,"duel_draws":1}
+    }
+  ]
+}

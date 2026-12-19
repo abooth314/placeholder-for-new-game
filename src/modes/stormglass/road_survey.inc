@@ -1,0 +1,27 @@
+// Editable painted-road centerlines; source edition and uncertainty in reference_layout.json.
+const LandscapeTable<Site,5> painted_road_0{"stormglass/road_survey/painted_road_0"};
+const LandscapeTable<Site,5> painted_road_1{"stormglass/road_survey/painted_road_1"};
+const LandscapeTable<Site,5> painted_road_2{"stormglass/road_survey/painted_road_2"};
+const LandscapeTable<Site,5> painted_road_3{"stormglass/road_survey/painted_road_3"};
+const LandscapeTable<Site,5> painted_road_4{"stormglass/road_survey/painted_road_4"};
+const LandscapeTable<Site,5> painted_road_5{"stormglass/road_survey/painted_road_5"};
+const LandscapeTable<Site,5> painted_road_6{"stormglass/road_survey/painted_road_6"};
+const LandscapeTable<Site,6> painted_road_7{"stormglass/road_survey/painted_road_7"};
+const LandscapeTable<Site,3> painted_road_8{"stormglass/road_survey/painted_road_8"};
+const LandscapeTable<Site,4> painted_road_9{"stormglass/road_survey/painted_road_9"};
+const LandscapeTable<Site,5> painted_road_10{"stormglass/road_survey/painted_road_10"};
+const LandscapeTable<Site,7> painted_road_11{"stormglass/road_survey/painted_road_11"};
+const LandscapeTable<Site,5> painted_road_12{"stormglass/road_survey/painted_road_12"};
+const LandscapeTable<Site,5> painted_road_13{"stormglass/road_survey/painted_road_13"};
+const LandscapeTable<Site,5> painted_road_14{"stormglass/road_survey/painted_road_14"};
+const LandscapeTable<Site,5> painted_road_15{"stormglass/road_survey/painted_road_15"};
+const LandscapeTable<Site,5> painted_road_16{"stormglass/road_survey/painted_road_16"};
+const LandscapeTable<Site,6> painted_road_17{"stormglass/road_survey/painted_road_17"};
+const LandscapeTable<Site,5> painted_road_18{"stormglass/road_survey/painted_road_18"};
+const LandscapeTable<Site,4> painted_road_19{"stormglass/road_survey/painted_road_19"};
+const LandscapeTable<Site,4> painted_road_20{"stormglass/road_survey/painted_road_20"};
+const LandscapeTable<Site,7> painted_road_21{"stormglass/road_survey/painted_road_21"};
+const LandscapeTable<Site,7> painted_road_22{"stormglass/road_survey/painted_road_22"};
+struct PaintedRoad { std::span<const Site> points; double half_width; };
+const auto painted_widths=authored_landscape_table("stormglass/authored/painted-widths", [] { return std::array{2.200,2.200,2.000,2.000,2.000,2.000,1.600,1.700,2.300,2.300,1.400,1.400,2.100,2.100,1.600,2.200,2.200,1.700,1.700,2.300,2.300,1.400,1.400}; });
+const LandscapeComposition painted_roads{"stormglass/painted_roads", [] { return std::array{PaintedRoad{painted_road_0,painted_widths[0]},PaintedRoad{painted_road_1,painted_widths[1]},PaintedRoad{painted_road_2,painted_widths[2]},PaintedRoad{painted_road_3,painted_widths[3]},PaintedRoad{painted_road_4,painted_widths[4]},PaintedRoad{painted_road_5,painted_widths[5]},PaintedRoad{painted_road_6,painted_widths[6]},PaintedRoad{painted_road_7,painted_widths[7]},PaintedRoad{painted_road_8,painted_widths[8]},PaintedRoad{painted_road_9,painted_widths[9]},PaintedRoad{painted_road_10,painted_widths[10]},PaintedRoad{painted_road_11,painted_widths[11]},PaintedRoad{painted_road_12,painted_widths[12]},PaintedRoad{painted_road_13,painted_widths[13]},PaintedRoad{painted_road_14,painted_widths[14]},PaintedRoad{painted_road_15,painted_widths[15]},PaintedRoad{painted_road_16,painted_widths[16]},PaintedRoad{painted_road_17,painted_widths[17]},PaintedRoad{painted_road_18,painted_widths[18]},PaintedRoad{painted_road_19,painted_widths[19]},PaintedRoad{painted_road_20,painted_widths[20]},PaintedRoad{painted_road_21,painted_widths[21]},PaintedRoad{painted_road_22,painted_widths[22]}}; }};

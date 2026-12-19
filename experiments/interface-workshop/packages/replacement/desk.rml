@@ -1,0 +1,2 @@
+<h1>Dispatch board</h1><p>A different document structure, navigation system, palette and presenter, loaded entirely from this replacement directory.</p>
+<div id="dispatch-cards"></div><button id="hold-training" data-action="hold">Hold / release training</button><div id="response"></div>

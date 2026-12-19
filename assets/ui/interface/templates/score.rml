@@ -1,0 +1,1 @@
+<div class="score-row"><span class="name">{{label}}</span><span class="number">{{score}}</span><span class="number">{{kills}}</span><span class="number">{{deaths}}</span></div>

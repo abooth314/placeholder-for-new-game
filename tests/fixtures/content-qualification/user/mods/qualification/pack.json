@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "qualification",
+  "dependencies": ["core"],
+  "replace": false,
+  "files": ["definitions.json"],
+  "sessions": [
+    {
+      "id": "qualification:field",
+      "name": "Qualification Crossing",
+      "description": "Independent installed pack acceptance field.",
+      "map": "qualification:field",
+      "scenario": "qualification:duel",
+      "rules": "qualification:rules",
+      "order": 1
+    }
+  ]
+}

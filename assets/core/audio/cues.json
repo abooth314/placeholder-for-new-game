@@ -1,0 +1,1800 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "title": "Catapults and siege impacts",
+      "cues": [
+        {
+          "n":1, "id":"siege-stone-dirt", "title":"Stone hits packed dirt", "seconds":1.05, "peak":0.84, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","speed":0.79},
+            {"patch":"dirt-punch","gain":0.91,"at":0.004},
+            {"patch":"grit","gain":0.69,"at":0.018,"speed":0.94,"count":8,"spacing":0.061,"jitter":0.035,"falloff":0.81}
+          ]
+        },
+        {
+          "n":2, "id":"siege-stone-turf", "title":"Stone hits grassy turf", "seconds":0.9, "peak":0.68, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","gain":0.78,"speed":0.72},
+            {"patch":"sod","gain":1.1,"at":0.004,"speed":0.88},
+            {"patch":"grass-step","gain":0.62,"at":0.029,"speed":0.76},
+            {"patch":"grit","gain":0.27,"at":0.09,"speed":0.73,"count":4,"spacing":0.083,"jitter":0.026,"falloff":0.75}
+          ]
+        },
+        {
+          "n":3, "id":"siege-stone-mud", "title":"Stone hits a muddy bank", "seconds":1.12, "peak":0.73, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","gain":0.78,"speed":0.81},
+            {"patch":"mud","gain":1.06,"speed":0.74},
+            {"patch":"mud","gain":0.48,"at":0.14,"speed":1.13,"count":4,"spacing":0.114,"jitter":0.046,"falloff":0.7},
+            {"patch":"bubble","gain":0.34,"at":0.36,"speed":0.78,"count":3,"spacing":0.106,"jitter":0.035,"falloff":0.77}
+          ]
+        },
+        {
+          "n":4, "id":"siege-stone-water", "title":"Stone enters a river", "seconds":1.86, "peak":0.82, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","gain":0.53,"speed":0.91},
+            {"patch":"splash","gain":1.34,"at":0.008,"speed":0.93},
+            {"patch":"water-lap","gain":0.63,"at":0.22,"speed":0.97,"count":4,"spacing":0.27,"jitter":0.067,"falloff":0.78},
+            {"patch":"bubble","gain":0.38,"at":0.24,"speed":0.83,"count":8,"spacing":0.12,"jitter":0.045,"falloff":0.85}
+          ]
+        },
+        {
+          "n":5, "id":"siege-stone-paving", "title":"Stone hits courtyard paving", "seconds":1.11, "peak":0.85, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","gain":0.84,"speed":0.97},
+            {"patch":"rock-crack","gain":1.2,"at":0.001,"speed":1.05},
+            {"patch":"stone-chip","gain":0.71,"at":0.03,"count":8,"spacing":0.064,"jitter":0.028,"falloff":0.82}
+          ]
+        },
+        {
+          "n":6, "id":"siege-stone-wall", "title":"Stone hits a keep wall", "seconds":1.76, "peak":0.88, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","gain":1.22,"speed":0.74},
+            {"patch":"rock-crack","gain":0.99,"at":0.004,"speed":0.79},
+            {"patch":"rubble-roll","gain":0.97,"at":0.11,"speed":0.95},
+            {"patch":"stone-chip","gain":0.57,"at":0.077,"speed":0.84,"count":13,"spacing":0.071,"jitter":0.047,"falloff":0.86}
+          ]
+        },
+        {
+          "n":7, "id":"siege-stone-bridge", "title":"Stone hits a bridge deck", "seconds":1.23, "peak":0.8, "placement":"point",
+          "layers": [
+            {"patch":"deck-boom","gain":1.17,"speed":0.76},
+            {"patch":"rock-crack","gain":0.61,"speed":0.97},
+            {"patch":"deck-boom","gain":0.43,"at":0.082,"speed":0.86},
+            {"patch":"wood-knock","gain":0.37,"at":0.113,"speed":0.84,"count":4,"spacing":0.105,"jitter":0.046,"falloff":0.67}
+          ]
+        },
+        {
+          "n":8, "id":"siege-stone-timber", "title":"Stone hits a timber beam", "seconds":1.2, "peak":0.78, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","gain":0.47,"speed":0.95},
+            {"patch":"wood-split","gain":1.21,"speed":0.69},
+            {"patch":"wood-creak","gain":0.64,"at":0.19,"speed":0.78},
+            {"patch":"wood-knock","gain":0.51,"at":0.059,"speed":1.22,"count":6,"spacing":0.097,"jitter":0.062,"falloff":0.76}
+          ]
+        },
+        {
+          "n":9, "id":"siege-stone-catapult", "title":"Stone hits another catapult", "seconds":1.21, "peak":0.8, "placement":"point",
+          "layers": [
+            {"patch":"wood-split","gain":0.92,"speed":0.84},
+            {"patch":"deck-boom","gain":0.81,"speed":0.81},
+            {"patch":"armor-plate","gain":0.76,"at":0.022,"speed":0.85},
+            {"patch":"metal-click","gain":0.61,"at":0.062,"speed":0.87,"count":8,"spacing":0.075,"jitter":0.044,"falloff":0.8},
+            {"patch":"wood-creak","gain":0.54,"at":0.246,"speed":0.82}
+          ]
+        },
+        {
+          "n":10, "id":"siege-stone-soldier", "title":"Stone hits a soldier directly", "seconds":0.81, "peak":0.78, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","gain":0.86,"speed":0.89},
+            {"patch":"body-hit","gain":1.15,"at":0.004,"speed":0.69},
+            {"patch":"armor-plate","gain":0.6,"at":0.021,"speed":0.82},
+            {"patch":"cloth","gain":0.49,"at":0.056,"speed":0.81}
+          ]
+        },
+        {
+          "n":11, "id":"siege-splash-injury", "title":"A nearby soldier takes splash damage", "seconds":0.68, "peak":0.55, "placement":"point",
+          "layers": [
+            {"patch":"body-hit","gain":0.7,"speed":1.09},
+            {"patch":"grit","gain":0.72,"at":0.005,"speed":1.06,"count":6,"spacing":0.042,"jitter":0.02,"falloff":0.84},
+            {"patch":"armor-plate","gain":0.58,"at":0.031,"speed":1.09},
+            {"patch":"breath-in","gain":0.41,"at":0.09,"speed":1.51}
+          ]
+        },
+        {
+          "n":12, "id":"siege-fragments", "title":"Stone fragments scatter", "seconds":1.65, "peak":0.49, "placement":"point",
+          "layers": [
+            {"patch":"stone-chip","speed":1.11,"count":17,"spacing":0.072,"jitter":0.059,"falloff":0.91},
+            {"patch":"grit","gain":0.55,"at":0.043,"speed":0.96,"count":12,"spacing":0.091,"jitter":0.06,"falloff":0.9},
+            {"patch":"rubble-roll","gain":0.38,"at":0.07,"speed":1.12}
+          ]
+        },
+        {
+          "n":13, "id":"siege-flight", "title":"Siege stone in flight", "seconds":4.8, "peak":0.38, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"flight-air"},
+            {"patch":"wind","gain":0.34,"speed":1.12}
+          ]
+        },
+        {
+          "n":14, "id":"siege-overhead", "title":"Siege stone passes close overhead", "seconds":1.13, "peak":0.64, "placement":"moving",
+          "layers": [
+            {"patch":"heavy-whoosh","gain":1.13},
+            {"patch":"blade-swipe","gain":0.53,"at":0.29,"speed":0.86},
+            {"patch":"wind-whistle","gain":0.37,"at":0.064,"speed":1.65}
+          ]
+        },
+        {
+          "n":15, "id":"siege-load-seat", "title":"Stone seats in the throwing cup", "seconds":0.75, "peak":0.45, "placement":"point",
+          "layers": [
+            {"patch":"boot-scuff","gain":0.71,"speed":0.86},
+            {"patch":"wood-knock","gain":0.85,"at":0.146,"speed":0.66},
+            {"patch":"dirt-punch","gain":0.68,"at":0.15,"speed":1.2},
+            {"patch":"mass-thump","gain":0.39,"at":0.147,"speed":1.08}
+          ]
+        },
+        {
+          "n":16, "id":"siege-rope-tension", "title":"Winch rope takes tension", "seconds":0.78, "peak":0.38, "placement":"point",
+          "layers": [
+            {"patch":"rope-strain","gain":1.2,"speed":0.75},
+            {"patch":"wood-creak","gain":0.44,"at":0.09,"speed":1.03},
+            {"patch":"leather","gain":0.27,"at":0.12,"speed":1.06,"count":3,"spacing":0.12,"jitter":0.035,"falloff":0.85}
+          ]
+        },
+        {
+          "n":17, "id":"siege-ratchet", "title":"Winch ratchet catches", "seconds":0.44, "peak":0.41, "placement":"point",
+          "layers": [
+            {"patch":"metal-click","gain":0.52,"speed":1.01,"count":3,"spacing":0.063,"jitter":0.013},
+            {"patch":"metal-click","gain":1.12,"at":0.204,"speed":0.72},
+            {"patch":"wood-knock","gain":0.69,"at":0.21,"speed":0.94}
+          ]
+        },
+        {
+          "n":18, "id":"siege-arm-stop", "title":"Throwing arm hits its stop", "seconds":1.16, "peak":0.72, "placement":"point",
+          "layers": [
+            {"patch":"driven-weight","gain":1.18,"at":0.113,"speed":0.73},
+            {"patch":"rivet-tremor","gain":0.5,"at":0.164,"speed":0.69,"count":4,"spacing":0.081,"jitter":0.024,"falloff":0.62},
+            {"patch":"blade-swipe","gain":0.86,"speed":0.89},
+            {"patch":"wood-split","gain":0.99,"at":0.108,"speed":0.85},
+            {"patch":"deck-boom","gain":0.79,"at":0.118,"speed":0.94},
+            {"patch":"metal-click","gain":0.59,"at":0.142,"speed":0.86,"count":7,"spacing":0.068,"jitter":0.04,"falloff":0.78}
+          ]
+        },
+        {
+          "n":19, "id":"siege-wheels-road", "title":"Catapult rolls on a road", "seconds":4.6, "peak":0.4, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"wheel-roll","speed":1.12},
+            {"patch":"wood-knock","gain":0.59,"at":0.019,"speed":0.78,"count":14,"spacing":0.325,"jitter":0.035},
+            {"patch":"wood-creak","gain":0.47,"at":0.29,"speed":1.17,"count":6,"spacing":0.71,"jitter":0.12}
+          ]
+        },
+        {
+          "n":20, "id":"siege-wheels-soft", "title":"Catapult rolls over soft ground", "seconds":4.7, "peak":0.33, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"wheel-roll","gain":0.68,"speed":0.78},
+            {"patch":"sod","gain":0.66,"at":0.08,"speed":0.72,"count":13,"spacing":0.35,"jitter":0.079},
+            {"patch":"dirt-punch","gain":0.71,"at":0.16,"speed":0.68,"count":8,"spacing":0.57,"jitter":0.13}
+          ]
+        },
+        {
+          "n":21, "id":"siege-wheels-bridge", "title":"Catapult rolls across a bridge", "seconds":4.25, "peak":0.49, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"wheel-roll","gain":0.75,"speed":1.02},
+            {"patch":"deck-boom","gain":0.68,"at":0.071,"speed":1.4,"count":13,"spacing":0.311,"jitter":0.021},
+            {"patch":"armor-plate","gain":0.39,"at":0.13,"speed":0.93,"count":11,"spacing":0.365,"jitter":0.052}
+          ]
+        },
+        {
+          "n":22, "id":"siege-frame-settles", "title":"Catapult comes to a stop", "seconds":0.96, "peak":0.4, "placement":"point",
+          "layers": [
+            {"patch":"boot-scuff","gain":0.59,"speed":0.65},
+            {"patch":"wood-creak","gain":0.79,"at":0.06,"speed":0.86},
+            {"patch":"wood-knock","at":0.193,"speed":0.7},
+            {"patch":"chain-link","gain":0.4,"at":0.236,"speed":0.92,"count":4,"spacing":0.043,"jitter":0.022,"falloff":0.72}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Footsteps, jumps, and landings",
+      "cues": [
+        {
+          "n":23, "id":"step-grass", "title":"Boots on dry grass", "seconds":0.17, "peak":0.28, "placement":"point",
+          "layers": [
+            {"patch":"boot-contact","gain":0.73,"lowpass":1550},
+            {"patch":"grass-step","gain":0.81,"at":0.005,"speed":1.41},
+            {"patch":"leaf-crush","gain":0.19,"at":0.017,"speed":1.26}
+          ]
+        },
+        {
+          "n":24, "id":"step-road", "title":"Boots on a packed road", "seconds":0.16, "peak":0.31, "placement":"point",
+          "layers": [
+            {"patch":"boot-contact","gain":0.94,"speed":1.12},
+            {"patch":"dirt-punch","gain":0.31,"speed":1.42},
+            {"patch":"grit","gain":0.53,"at":0.015,"speed":1.06}
+          ]
+        },
+        {
+          "n":25, "id":"step-rubble", "title":"Boots on loose rubble", "seconds":0.19, "peak":0.32, "placement":"point",
+          "layers": [
+            {"patch":"boot-contact","gain":0.64},
+            {"patch":"stone-chip","gain":0.54,"at":0.007,"speed":1.08,"count":3,"spacing":0.028,"jitter":0.013,"falloff":0.69},
+            {"patch":"grit","gain":0.51,"at":0.018,"speed":1.09}
+          ]
+        },
+        {
+          "n":26, "id":"step-wet-soil", "title":"Boots on wet riverbank soil", "seconds":0.21, "peak":0.32, "placement":"point",
+          "layers": [
+            {"patch":"mud","gain":0.73,"speed":1.49},
+            {"patch":"boot-contact","gain":0.36,"lowpass":1120},
+            {"patch":"bubble","gain":0.21,"at":0.043,"speed":1.27}
+          ]
+        },
+        {
+          "n":27, "id":"step-forest", "title":"Boots on forest litter", "seconds":0.18, "peak":0.32, "placement":"point",
+          "layers": [
+            {"patch":"leaf-crush","gain":1.16,"speed":1.36},
+            {"patch":"boot-contact","gain":0.48,"lowpass":1450},
+            {"patch":"grass-step","gain":0.28,"at":0.014,"speed":1.29}
+          ]
+        },
+        {
+          "n":28, "id":"step-courtyard", "title":"Boots on courtyard stone", "seconds":0.16, "peak":0.33, "placement":"point",
+          "layers": [
+            {"patch":"stone-step","gain":0.84,"speed":1.25},
+            {"patch":"boot-contact","gain":0.50},
+            {"patch":"stone-chip","gain":0.25,"at":0.019,"speed":0.87}
+          ]
+        },
+        {
+          "n":29, "id":"step-stairs", "title":"Boots on stone stairs", "seconds":0.18, "peak":0.33, "placement":"point",
+          "layers": [
+            {"patch":"stone-step","speed":1.29},
+            {"patch":"boot-contact","gain":0.47,"at":0.005},
+            {"patch":"grit","gain":0.31,"at":0.025,"speed":1.14}
+          ]
+        },
+        {
+          "n":30, "id":"step-wood-floor", "title":"Boots on a wooden interior floor", "seconds":0.19, "peak":0.32, "placement":"point",
+          "layers": [
+            {"patch":"wood-knock","gain":0.57,"speed":1.19},
+            {"patch":"boot-contact","gain":0.57,"lowpass":1790},
+            {"patch":"wood-creak","gain":0.18,"at":0.031,"speed":1.61}
+          ]
+        },
+        {
+          "n":31, "id":"step-bridge", "title":"Boots on a bridge", "seconds":0.19, "peak":0.32, "placement":"point",
+          "layers": [
+            {"patch":"boot-contact","gain":0.86},
+            {"patch":"wood-knock","gain":0.54,"speed":0.96},
+            {"patch":"grit","gain":0.29,"at":0.027,"speed":0.88}
+          ]
+        },
+        {
+          "n":32, "id":"step-crypt", "title":"Boots on the crypt floor", "seconds":0.22, "peak":0.31, "placement":"point",
+          "layers": [
+            {"patch":"stone-step","gain":0.76,"speed":1.14},
+            {"patch":"boot-contact","gain":0.44,"lowpass":1460},
+            {"patch":"stone-step","gain":0.12,"at":0.073,"speed":1.04,"lowpass":850}
+          ]
+        },
+        {
+          "n":33, "id":"sprint-start", "title":"Sprint starts", "seconds":0.74, "peak":0.43, "placement":"point",
+          "layers": [
+            {"patch":"boot-scuff","speed":1.27},
+            {"patch":"boot-heel","gain":0.79,"at":0.063,"speed":0.83},
+            {"patch":"boot-heel","gain":0.87,"at":0.289,"speed":1.02,"count":2,"spacing":0.205,"jitter":0.018},
+            {"patch":"cloth","gain":0.44,"at":0.061,"speed":0.94}
+          ]
+        },
+        {
+          "n":34, "id":"sprint-tread", "title":"Sprinting footfalls", "seconds":1.19, "peak":0.46, "placement":"point",
+          "layers": [
+            {"patch":"boot-heel","gain":1.02,"speed":0.88,"count":5,"spacing":0.219,"jitter":0.013},
+            {"patch":"grass-step","gain":0.54,"at":0.025,"speed":1.16,"count":5,"spacing":0.219,"jitter":0.016},
+            {"patch":"armor-plate","gain":0.31,"at":0.048,"speed":1.22,"count":5,"spacing":0.219,"jitter":0.037}
+          ]
+        },
+        {
+          "n":35, "id":"backpedal", "title":"Backpedaling", "seconds":0.88, "peak":0.33, "placement":"point",
+          "layers": [
+            {"patch":"boot-scuff","gain":0.86,"speed":1.16,"count":3,"spacing":0.229,"jitter":0.027},
+            {"patch":"boot-heel","gain":0.53,"at":0.062,"speed":1.12,"count":3,"spacing":0.231,"jitter":0.023}
+          ]
+        },
+        {
+          "n":36, "id":"sidestep", "title":"Sidestepping", "seconds":0.53, "peak":0.32, "placement":"point",
+          "layers": [
+            {"patch":"boot-scuff","speed":0.88},
+            {"patch":"boot-heel","gain":0.83,"at":0.138,"speed":0.96},
+            {"patch":"cloth","gain":0.43,"at":0.061,"speed":1.08}
+          ]
+        },
+        {
+          "n":37, "id":"foot-pivot", "title":"Sudden stop or turn", "seconds":0.46, "peak":0.37, "placement":"point",
+          "layers": [
+            {"patch":"boot-heel","gain":0.79,"speed":0.89},
+            {"patch":"boot-scuff","gain":1.02,"at":0.037,"speed":0.77},
+            {"patch":"grit","gain":0.51,"at":0.157,"speed":0.94}
+          ]
+        },
+        {
+          "n":38, "id":"ledge-slip", "title":"Foot slips over a ledge", "seconds":0.54, "peak":0.37, "placement":"point",
+          "layers": [
+            {"patch":"boot-scuff","speed":1.25},
+            {"patch":"boot-heel","gain":0.59,"at":0.048,"speed":1.12},
+            {"patch":"grit","gain":0.75,"at":0.082,"speed":1.15,"count":6,"spacing":0.064,"jitter":0.031,"falloff":0.79}
+          ]
+        },
+        {
+          "n":39, "id":"jump-takeoff", "title":"Jump takeoff", "seconds":0.38, "peak":0.37, "placement":"point",
+          "layers": [
+            {"patch":"boot-heel","gain":0.93,"speed":0.76},
+            {"patch":"boot-scuff","gain":0.53,"at":0.007,"speed":1.3},
+            {"patch":"cloth","gain":0.63,"at":0.05,"speed":1.26},
+            {"patch":"chain-link","gain":0.4,"at":0.112,"speed":1.13}
+          ]
+        },
+        {
+          "n":40, "id":"landing-soft", "title":"Soft landing", "seconds":0.29, "peak":0.28, "placement":"point",
+          "layers": [
+            {"patch":"boot-heel","gain":0.68,"speed":1.12},
+            {"patch":"sod","gain":0.6,"at":0.015,"speed":1.22},
+            {"patch":"boot-heel","gain":0.39,"at":0.044,"speed":1.24},
+            {"patch":"cloth","gain":0.32,"at":0.036,"speed":1.3}
+          ]
+        },
+        {
+          "n":41, "id":"landing-hard", "title":"Hard landing", "seconds":0.57, "peak":0.57, "placement":"point",
+          "layers": [
+            {"patch":"body-hit","gain":0.85,"speed":0.75},
+            {"patch":"boot-heel","gain":0.97,"at":0.005,"speed":0.8},
+            {"patch":"boot-heel","gain":0.58,"at":0.037,"speed":0.92},
+            {"patch":"armor-plate","gain":0.48,"at":0.061,"speed":0.92},
+            {"patch":"grit","gain":0.47,"at":0.087,"speed":0.81}
+          ]
+        },
+        {
+          "n":42, "id":"fall-damage", "title":"Fall causes damage", "seconds":0.73, "peak":0.48, "placement":"point",
+          "layers": [
+            {"patch":"body-hit","gain":0.56,"speed":0.84},
+            {"patch":"grunt","gain":0.91,"at":0.044,"speed":0.88},
+            {"patch":"breath-out","gain":0.56,"at":0.17,"speed":1.34}
+          ]
+        },
+        {
+          "n":43, "id":"ceiling-bump", "title":"Head clips a low ceiling", "seconds":0.49, "peak":0.47, "placement":"point",
+          "layers": [
+            {"patch":"stone-step","gain":0.81,"speed":0.83},
+            {"patch":"armor-plate","gain":0.83,"at":0.004,"speed":1.03},
+            {"patch":"grunt","gain":0.48,"at":0.062,"speed":1.32}
+          ]
+        },
+        {
+          "n":44, "id":"body-water-fall", "title":"Soldier falls off a bridge into water", "seconds":1.42, "peak":0.68, "placement":"point",
+          "layers": [
+            {"patch":"splash","gain":1.07,"speed":1.14},
+            {"patch":"body-hit","gain":0.52,"at":0.014,"speed":0.75},
+            {"patch":"breath-out","gain":0.38,"at":0.035,"speed":1.36},
+            {"patch":"water-lap","gain":0.48,"at":0.23,"speed":1.1,"count":3,"spacing":0.31,"jitter":0.062,"falloff":0.76}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Armor, exertion, and injury",
+      "cues": [
+        {
+          "n":45, "id":"gear-cloth", "title":"Loose sleeves and robes move", "seconds":0.48, "peak":0.23, "placement":"moving",
+          "layers": [
+            {"patch":"cloth","speed":0.89},
+            {"patch":"cloth","gain":0.47,"at":0.14,"speed":1.21}
+          ]
+        },
+        {
+          "n":46, "id":"gear-leather", "title":"Leather armor flexes", "seconds":0.35, "peak":0.24, "placement":"moving",
+          "layers": [
+            {"patch":"leather","speed":0.91},
+            {"patch":"cloth","gain":0.46,"at":0.044,"speed":1.28}
+          ]
+        },
+        {
+          "n":47, "id":"gear-mail", "title":"Mail shifts while walking", "seconds":0.47, "peak":0.29, "placement":"moving",
+          "layers": [
+            {"patch":"chain-link","gain":0.88,"at":0.009,"speed":1.04,"count":9,"spacing":0.038,"jitter":0.021,"falloff":0.91},
+            {"patch":"cloth","gain":0.46,"speed":0.97}
+          ]
+        },
+        {
+          "n":48, "id":"gear-plate", "title":"Plate joints articulate", "seconds":0.34, "peak":0.23, "placement":"moving",
+          "layers": [
+            {"patch":"armor-plate","gain":0.64,"speed":0.97,"count":2,"spacing":0.13,"jitter":0.025,"falloff":0.7,"lowpass":1350},
+            {"patch":"leather","gain":0.62,"at":0.018,"speed":0.91}
+          ]
+        },
+        {
+          "n":49, "id":"gear-quiver", "title":"Quiver rattles during a run", "seconds":0.58, "peak":0.28, "placement":"moving",
+          "layers": [
+            {"patch":"shaft-tick","gain":0.87,"speed":1.12,"count":10,"spacing":0.043,"jitter":0.023,"falloff":0.94},
+            {"patch":"leather","gain":0.55,"at":0.049,"speed":0.96}
+          ]
+        },
+        {
+          "n":50, "id":"gear-shield-carry", "title":"Carried shield shifts with each stride", "seconds":0.38, "peak":0.22, "placement":"moving",
+          "layers": [
+            {"patch":"wood-knock","gain":0.42,"speed":0.85,"at":0.027,"lowpass":1050},
+            {"patch":"leather","gain":0.75,"at":0.018,"speed":0.88},
+            {"patch":"chain-link","gain":0.35,"at":0.118,"speed":0.92}
+          ]
+        },
+        {
+          "n":51, "id":"gear-staff-grip", "title":"Cleric adjusts their staff grip", "seconds":0.43, "peak":0.24, "placement":"moving",
+          "layers": [
+            {"patch":"arrow-rub","gain":0.76,"speed":0.81},
+            {"patch":"leather","gain":0.54,"at":0.038,"speed":0.98},
+            {"patch":"wood-knock","gain":0.42,"at":0.15,"speed":1.32}
+          ]
+        },
+        {
+          "n":52, "id":"gear-focus", "title":"Arcanist shifts their focus", "seconds":0.57, "peak":0.25, "placement":"moving",
+          "layers": [
+            {"patch":"glass-tick","at":0.02,"speed":1.16},
+            {"patch":"cloth","gain":0.57,"speed":1.04},
+            {"patch":"glass-tick","gain":0.42,"at":0.113,"speed":0.89}
+          ]
+        },
+        {
+          "n":53, "id":"breathing-sprint", "title":"Breathing during a sprint", "seconds":2.8, "peak":0.36, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"breath-in","gain":0.79,"at":0.04,"speed":1.43,"count":4,"spacing":0.68,"jitter":0.047},
+            {"patch":"breath-out","at":0.292,"speed":1.52,"count":4,"spacing":0.68,"jitter":0.035}
+          ]
+        },
+        {
+          "n":54, "id":"breathing-depleted", "title":"Sprint stamina runs out", "seconds":0.82, "peak":0.42, "placement":"moving",
+          "layers": [
+            {"patch":"breath-in","speed":1.56},
+            {"patch":"grunt","gain":0.43,"at":0.14,"speed":1.28},
+            {"patch":"breath-out","gain":0.89,"at":0.231,"speed":1.12}
+          ]
+        },
+        {
+          "n":55, "id":"breathing-recovery", "title":"Catching breath after a sprint", "seconds":1.51, "peak":0.29, "placement":"moving",
+          "layers": [
+            {"patch":"breath-in","gain":0.69,"speed":0.84},
+            {"patch":"breath-out","at":0.51,"speed":0.68},
+            {"patch":"cloth","gain":0.28,"at":0.39,"speed":0.89}
+          ]
+        },
+        {
+          "n":56, "id":"injury-light", "title":"Light injury reaction", "seconds":0.34, "peak":0.35, "placement":"point",
+          "layers": [
+            {"patch":"breath-in","speed":1.96},
+            {"patch":"grunt","gain":0.38,"at":0.035,"speed":1.75}
+          ]
+        },
+        {
+          "n":57, "id":"injury-heavy", "title":"Heavy injury reaction", "seconds":0.65, "peak":0.51, "placement":"point",
+          "layers": [
+            {"patch":"grunt","gain":1.16,"speed":0.92},
+            {"patch":"breath-out","gain":0.62,"at":0.155,"speed":1.21},
+            {"patch":"cloth","gain":0.38,"at":0.018,"speed":0.93}
+          ]
+        },
+        {
+          "n":58, "id":"breathing-wounded", "title":"Badly wounded idle breathing", "seconds":3.32, "peak":0.29, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"strained-breath","at":0.087,"speed":0.86},
+            {"patch":"breath-in","gain":0.55,"at":1.091,"speed":0.94},
+            {"patch":"strained-breath","gain":0.86,"at":1.58,"speed":1.04},
+            {"patch":"breath-out","gain":0.48,"at":2.34,"speed":0.77}
+          ]
+        },
+        {
+          "n":59, "id":"fatal-exhale", "title":"Fatal hit reaction", "seconds":0.95, "peak":0.42, "placement":"point",
+          "layers": [
+            {"patch":"grunt","gain":0.68,"speed":0.71},
+            {"patch":"strained-breath","gain":0.87,"at":0.12,"speed":0.96},
+            {"patch":"cloth","gain":0.32,"at":0.36,"speed":0.93}
+          ]
+        },
+        {
+          "n":60, "id":"body-fall", "title":"Body hits the ground", "seconds":0.87, "peak":0.57, "placement":"point",
+          "layers": [
+            {"patch":"cloth","gain":0.67,"speed":0.75},
+            {"patch":"body-hit","gain":1.19,"at":0.107,"speed":0.68},
+            {"patch":"boot-heel","gain":0.62,"at":0.163,"speed":0.78},
+            {"patch":"armor-plate","gain":0.46,"at":0.174,"speed":0.85},
+            {"patch":"chain-link","gain":0.42,"at":0.246,"speed":0.99,"count":5,"spacing":0.074,"jitter":0.028,"falloff":0.77}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Swords, shields, and melee contacts",
+      "cues": [
+        {
+          "n":61, "id":"sword-windup", "title":"Sword windup", "seconds":0.31, "peak":0.29, "placement":"moving",
+          "layers": [
+            {"patch":"steel-whistle","gain":0.25,"at":0.063,"speed":0.77},
+            {"patch":"leather","speed":1.13},
+            {"patch":"cloth","gain":0.69,"at":0.036,"speed":1.25},
+            {"patch":"chain-link","gain":0.29,"at":0.071,"speed":0.92},
+            {"patch":"ability-steel-edge","gain":0.18,"at":0.045,"speed":1.24}
+          ]
+        },
+        {
+          "n":62, "id":"sword-backhand", "title":"Backhand sword swing", "seconds":0.3, "peak":0.45, "placement":"moving",
+          "rate_spread":0.017, "layers": [
+            {"patch":"steel-pressure","gain":1.42,"at":0,"speed":1.13},
+            {"patch":"steel-whistle","gain":0.91,"at":0.012,"speed":1.22},
+            {"patch":"leather","gain":0.36,"at":0.041,"speed":1},
+            {"patch":"ability-steel-edge","gain":0.19,"at":0.014,"speed":1}
+          ]
+        },
+        {
+          "n":63, "id":"sword-follow-through", "title":"Sword follow-through", "seconds":0.42, "peak":0.3, "placement":"moving",
+          "rate_spread":0.017, "layers": [
+            {"patch":"steel-whistle","gain":0.46,"at":0.007,"speed":0.71},
+            {"patch":"blade-swipe","gain":0.47,"speed":0.91},
+            {"patch":"cloth","gain":0.87,"at":0.044,"speed":0.91},
+            {"patch":"metal-click","gain":0.26,"at":0.15,"speed":0.86},
+            {"patch":"leather","gain":0.52,"at":0.125,"speed":1.23}
+          ]
+        },
+        {
+          "n":64, "id":"sword-hit-body", "title":"Sword hits an unarmored target", "seconds":0.46, "peak":0.57, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"driven-weight","gain":0.93,"at":0.003,"speed":1},
+            {"patch":"steel-bite","gain":0.71,"at":0,"speed":0.76},
+            {"patch":"blade-slice","speed":0.95},
+            {"patch":"body-hit","gain":0.85,"at":0.01,"speed":0.99},
+            {"patch":"cloth","gain":0.39,"at":0.038,"speed":1.21}
+          ]
+        },
+        {
+          "n":65, "id":"sword-hit-leather", "title":"Sword hits leather armor", "seconds":0.45, "peak":0.53, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"driven-weight","gain":0.82,"at":0,"speed":1.16},
+            {"patch":"steel-bite","gain":0.64,"at":0.002,"speed":1.18},
+            {"patch":"leather","gain":0.89,"speed":1.17},
+            {"patch":"blade-slice","gain":0.68,"at":0.006,"speed":0.84},
+            {"patch":"body-hit","gain":0.61,"at":0.017,"speed":0.88},
+            {"patch":"rope-strain","gain":0.27,"at":0.057,"speed":1.47}
+          ]
+        },
+        {
+          "n":66, "id":"sword-hit-mail", "title":"Sword hits mail", "seconds":0.55, "peak":0.59, "placement":"point",
+          "rate_spread":0.023, "layers": [
+            {"patch":"steel-bite","gain":0.93,"at":0,"speed":1},
+            {"patch":"driven-weight","gain":0.93,"at":0.003,"speed":1},
+            {"patch":"rivet-tremor","gain":0.42,"at":0.034,"speed":1.21,"count":4,"spacing":0.036,"jitter":0.013,"falloff":0.63},
+            {"patch":"blade-scrape","gain":0.94,"speed":1.02},
+            {"patch":"armor-plate","gain":0.71,"at":0.005,"speed":1.25},
+            {"patch":"chain-link","gain":0.82,"at":0.018,"speed":1.15,"count":8,"spacing":0.047,"jitter":0.02,"falloff":0.78}
+          ]
+        },
+        {
+          "n":67, "id":"sword-glances-plate", "title":"Sword glances off plate", "seconds":0.66, "peak":0.61, "placement":"point",
+          "rate_spread":0.023, "layers": [
+            {"patch":"steel-bite","gain":0.93,"at":0,"speed":1},
+            {"patch":"steel-flex","gain":0.76,"at":0.001,"speed":1},
+            {"patch":"driven-weight","gain":0.78,"at":0.003,"speed":1.04},
+            {"patch":"metal-ring","gain":0.94,"speed":1.1},
+            {"patch":"blade-scrape","gain":0.99,"at":0.008,"speed":1.14},
+            {"patch":"metal-click","gain":0.37,"at":0.079,"speed":1.22}
+          ]
+        },
+        {
+          "n":68, "id":"sword-hit-stone", "title":"Sword strikes stone", "seconds":0.56, "peak":0.59, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"steel-bite","gain":0.93,"at":0,"speed":1},
+            {"patch":"steel-flex","gain":0.79,"at":0.004,"speed":1.13},
+            {"patch":"rock-crack","gain":0.68,"speed":1.25},
+            {"patch":"metal-ring","gain":0.72,"at":0.003,"speed":1.36},
+            {"patch":"stone-chip","gain":0.53,"at":0.021,"speed":1.11,"count":5,"spacing":0.055,"jitter":0.027,"falloff":0.79}
+          ]
+        },
+        {
+          "n":69, "id":"sword-hit-furniture", "title":"Sword catches a table or weapon rack", "seconds":0.58, "peak":0.52, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"wood-split","gain":1.02,"speed":1.15},
+            {"patch":"blade-scrape","gain":0.48,"speed":0.91},
+            {"patch":"wood-knock","gain":0.57,"at":0.054,"speed":1.16,"count":4,"spacing":0.069,"jitter":0.027,"falloff":0.74}
+          ]
+        },
+        {
+          "n":70, "id":"sword-hit-barrel", "title":"Sword hits a barrel", "seconds":0.65, "peak":0.54, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"wood-knock","gain":1.08,"speed":0.77},
+            {"patch":"deck-boom","gain":0.61,"at":0.013,"speed":1.23},
+            {"patch":"armor-plate","gain":0.54,"at":0.046,"speed":1.21},
+            {"patch":"metal-click","gain":0.43,"at":0.08,"speed":0.91,"count":3,"spacing":0.067,"jitter":0.029,"falloff":0.69}
+          ]
+        },
+        {
+          "n":71, "id":"sword-hit-railing", "title":"Sword clips a railing", "seconds":0.67, "peak":0.52, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"metal-ring","gain":0.9,"speed":0.79},
+            {"patch":"wood-knock","gain":0.69,"at":0.006,"speed":1.01},
+            {"patch":"armor-plate","gain":0.48,"at":0.064,"speed":1.18,"count":4,"spacing":0.109,"jitter":0.033,"falloff":0.77}
+          ]
+        },
+        {
+          "n":72, "id":"shield-raise", "title":"Shield comes up", "seconds":0.43, "peak":0.36, "placement":"moving",
+          "layers": [
+            {"patch":"leather","speed":1.02},
+            {"patch":"cloth","gain":0.47,"at":0.025,"speed":1.1},
+            {"patch":"wood-knock","gain":0.57,"at":0.123,"speed":1.08},
+            {"patch":"chain-link","gain":0.41,"at":0.151,"speed":0.96}
+          ]
+        },
+        {
+          "n":73, "id":"shield-lower", "title":"Shield lowers", "seconds":0.5, "peak":0.31, "placement":"moving",
+          "layers": [
+            {"patch":"cloth","gain":0.72,"speed":0.89},
+            {"patch":"leather","gain":0.62,"at":0.027,"speed":0.93},
+            {"patch":"wood-knock","gain":0.71,"at":0.148,"speed":0.84},
+            {"patch":"body-hit","gain":0.41,"at":0.164,"speed":1.08}
+          ]
+        },
+        {
+          "n":74, "id":"shield-block-blade", "title":"Raised shield blocks a sword", "seconds":0.68, "peak":0.68, "placement":"point",
+          "rate_spread":0.023, "layers": [
+            {"patch":"shield-cavity","gain":1.17,"at":0,"speed":1},
+            {"patch":"driven-weight","gain":0.93,"at":0.003,"speed":1},
+            {"patch":"steel-flex","gain":0.76,"at":0.001,"speed":1},
+            {"patch":"rivet-tremor","gain":0.42,"at":0.034,"speed":1.21,"count":4,"spacing":0.036,"jitter":0.013,"falloff":0.63},
+            {"patch":"wood-knock","gain":0.73,"at":0,"speed":1},
+            {"patch":"blade-scrape","gain":0.54,"at":0.007,"speed":1},
+            {"patch":"armor-plate","gain":0.39,"at":0.025,"speed":1},
+            {"patch":"leather","gain":0.49,"at":0.074,"speed":1}
+          ]
+        },
+        {
+          "n":75, "id":"shield-block-rim", "title":"Blade catches the shield rim", "seconds":0.63, "peak":0.57, "placement":"point",
+          "rate_spread":0.023, "layers": [
+            {"patch":"steel-bite","gain":1.03,"at":0,"speed":1.26},
+            {"patch":"steel-flex","gain":1.04,"at":0.007,"speed":1.27},
+            {"patch":"rivet-tremor","gain":0.42,"at":0.034,"speed":1.21,"count":4,"spacing":0.036,"jitter":0.013,"falloff":0.63},
+            {"patch":"metal-ring","gain":1.01,"speed":1.39},
+            {"patch":"metal-click","gain":0.8,"at":0.006,"speed":1.21},
+            {"patch":"blade-scrape","gain":0.57,"at":0.013,"speed":1.33},
+            {"patch":"wood-knock","gain":0.39,"at":0.026,"speed":1.23}
+          ]
+        },
+        {
+          "n":76, "id":"shield-passive-catch", "title":"A shield catches a blow while carried at rest", "seconds":0.53, "peak":0.52, "placement":"point",
+          "rate_spread":0.023, "layers": [
+            {"patch":"shield-cavity","gain":0.81,"at":0.003,"speed":0.84},
+            {"patch":"wood-knock","gain":0.84,"speed":0.99},
+            {"patch":"armor-plate","gain":0.6,"at":0.007,"speed":1.11},
+            {"patch":"body-hit","gain":0.7,"at":0.053,"speed":0.91},
+            {"patch":"leather","gain":0.6,"at":0.072,"speed":1.07}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Archery",
+      "cues": [
+        {
+          "n":77, "id":"arrow-nock", "title":"Arrow nocks", "seconds":0.22, "peak":0.32, "placement":"moving",
+          "layers": [
+            {"patch":"shaft-tick","speed":1.08},
+            {"patch":"shaft-tick","gain":0.5,"at":0.065,"speed":0.91},
+            {"patch":"arrow-rub","gain":0.3,"speed":1.6},
+            {"patch":"metal-click","gain":0.13,"at":0.013,"speed":1.5}
+          ]
+        },
+        {
+          "n":78, "id":"arrow-draw-slide", "title":"Shaft slides during the draw", "seconds":0.42, "peak":0.28, "placement":"moving",
+          "layers": [
+            {"patch":"arrow-rub","gain":1.12,"speed":0.87},
+            {"patch":"leather","gain":0.41,"at":0.05,"speed":0.99},
+            {"patch":"shaft-tick","gain":0.34,"at":0.185,"speed":1.03}
+          ]
+        },
+        {
+          "n":79, "id":"bow-draw-limbs", "title":"Bow limbs bend under tension", "seconds":0.74, "peak":0.38, "placement":"moving",
+          "rate_spread":0.017, "layers": [
+            {"patch":"bow-laminate","gain":1.03,"at":0.024,"speed":0.83},
+            {"patch":"bow-laminate","gain":0.88,"at":0.21,"speed":1.17},
+            {"patch":"bow-creak","speed":0.94},
+            {"patch":"rope-strain","gain":0.51,"at":0.06,"speed":0.87}
+          ]
+        },
+        {
+          "n":80, "id":"bow-full-draw", "title":"Bow reaches full draw", "seconds":0.38, "peak":0.29, "placement":"moving",
+          "layers": [
+            {"patch":"bow-laminate","gain":0.5,"at":0.002,"speed":1.38},
+            {"patch":"bow-creak","gain":0.71,"speed":1.94},
+            {"patch":"shaft-tick","gain":0.55,"at":0.087,"speed":1.27},
+            {"patch":"bow-string","gain":0.21,"at":0.154,"speed":1.45}
+          ]
+        },
+        {
+          "n":81, "id":"bow-draw-cancel", "title":"Draw is canceled", "seconds":0.54, "peak":0.31, "placement":"moving",
+          "layers": [
+            {"patch":"bow-string","gain":0.37,"at":0.061,"speed":0.66},
+            {"patch":"rope-strain","gain":0.64,"speed":1.32},
+            {"patch":"arrow-rub","gain":0.64,"at":0.045,"speed":1.05},
+            {"patch":"cloth","gain":0.44,"at":0.026,"speed":0.99}
+          ]
+        },
+        {
+          "n":82, "id":"bow-aim-breath", "title":"Archer steadies aim", "seconds":1.31, "peak":0.26, "placement":"listener",
+          "layers": [
+            {"patch":"breath-in","speed":0.76},
+            {"patch":"leather","gain":0.32,"at":0.132,"speed":0.91},
+            {"patch":"breath-out","gain":0.29,"at":0.767,"speed":1.14}
+          ]
+        },
+        {
+          "n":83, "id":"bowstring-tail", "title":"Bowstring vibrates after release", "seconds":0.56, "peak":0.47, "placement":"moving",
+          "rate_spread":0.017, "layers": [
+            {"patch":"bow-crack","gain":1.23,"at":0,"speed":1},
+            {"patch":"bow-hum","gain":1.32,"at":0.003,"speed":1},
+            {"patch":"feather-cut","gain":0.94,"at":0.009,"speed":1},
+            {"patch":"bow-string","gain":0.46,"at":0.01,"speed":1.06},
+            {"patch":"shaft-tick","gain":0.47,"at":0.005,"speed":1}
+          ]
+        },
+        {
+          "n":84, "id":"arrow-flight", "title":"Arrow in flight", "seconds":4.1, "peak":0.29, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"arrow-air","speed":1.27},
+            {"patch":"flight-air","gain":0.18,"speed":1.17}
+          ]
+        },
+        {
+          "n":85, "id":"arrow-ear-pass", "title":"Arrow misses by inches", "seconds":0.3, "peak":0.48, "placement":"moving",
+          "layers": [
+            {"patch":"feather-cut","gain":1.24,"at":0.002,"speed":1.21},
+            {"patch":"ear-zip","gain":1.18,"speed":1.19},
+            {"patch":"blade-swipe","gain":0.29,"at":0.029,"speed":1.31}
+          ]
+        },
+        {
+          "n":86, "id":"arrow-hit-earth", "title":"Arrow sticks in earth", "seconds":0.44, "peak":0.41, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"quivering-shaft","gain":0.47,"at":0.004,"speed":0.84},
+            {"patch":"dirt-punch","gain":0.93,"speed":1.24},
+            {"patch":"shaft-tick","gain":0.83,"at":0.007,"speed":1.05},
+            {"patch":"sod","gain":0.43,"at":0.009,"speed":1.38},
+            {"patch":"shaft-tick","gain":0.3,"at":0.07,"speed":0.94,"count":4,"spacing":0.071,"jitter":0.023,"falloff":0.71}
+          ]
+        },
+        {
+          "n":87, "id":"arrow-hit-timber", "title":"Arrow lodges in timber", "seconds":0.49, "peak":0.49, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"quivering-shaft","gain":0.72,"at":0.009,"speed":1},
+            {"patch":"bow-crack","gain":0.66,"at":0,"speed":0.78},
+            {"patch":"wood-knock","gain":1.03,"speed":1.02},
+            {"patch":"shaft-tick","gain":0.84,"at":0.004,"speed":1.07},
+            {"patch":"bow-string","gain":0.27,"at":0.035,"speed":1.28},
+            {"patch":"shaft-tick","gain":0.42,"at":0.147,"speed":0.91}
+          ]
+        },
+        {
+          "n":88, "id":"arrow-hit-stone", "title":"Arrow strikes stone", "seconds":0.4, "peak":0.48, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"stone-chip","gain":1.08,"speed":1.12},
+            {"patch":"metal-click","gain":0.66,"at":0.005,"speed":1.22},
+            {"patch":"stone-chip","gain":0.35,"at":0.042,"speed":1.31,"count":3,"spacing":0.062,"jitter":0.026,"falloff":0.72}
+          ]
+        },
+        {
+          "n":89, "id":"arrow-hit-plate", "title":"Arrow strikes plate", "seconds":0.37, "peak":0.59, "placement":"point",
+          "rate_spread":0.023, "layers": [
+            {"patch":"steel-flex","gain":0.71,"at":0.006,"speed":1.37},
+            {"patch":"steel-bite","gain":0.94,"at":0,"speed":1.23},
+            {"patch":"arrow-plate-contact"},
+            {"patch":"arrow-plate-shaft","gain":0.65,"at":0.018},
+            {"patch":"arrow-plate-shaft","gain":0.31,"at":0.064,"speed":1.18},
+            {"patch":"armor-plate","gain":0.21,"at":0.029,"speed":0.89,"lowpass":1800}
+          ]
+        },
+        {
+          "n":90, "id":"arrow-hit-shield", "title":"Arrow sticks in a shield", "seconds":0.48, "peak":0.51, "placement":"point",
+          "rate_spread":0.023, "layers": [
+            {"patch":"shield-cavity","gain":0.78,"at":0,"speed":1.22},
+            {"patch":"quivering-shaft","gain":0.72,"at":0.009,"speed":1},
+            {"patch":"wood-knock","gain":0.94,"speed":0.84},
+            {"patch":"shaft-tick","gain":0.93,"speed":1.11},
+            {"patch":"bow-string","gain":0.37,"at":0.021,"speed":1.47},
+            {"patch":"leather","gain":0.39,"at":0.054,"speed":1.11}
+          ]
+        },
+        {
+          "n":91, "id":"arrow-hit-body", "title":"Arrow hits an unarmored target", "seconds":0.43, "peak":0.48, "placement":"point",
+          "rate_spread":0.028, "layers": [
+            {"patch":"driven-weight","gain":0.77,"at":0,"speed":1.35},
+            {"patch":"quivering-shaft","gain":0.72,"at":0.009,"speed":1},
+            {"patch":"body-hit","gain":0.9,"speed":1.15},
+            {"patch":"blade-slice","gain":0.67,"at":0.006,"speed":1.32},
+            {"patch":"shaft-tick","gain":0.47,"at":0.004,"speed":0.97},
+            {"patch":"cloth","gain":0.43,"at":0.02,"speed":1.19}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Arcana and healing",
+      "cues": [
+        {
+          "n":92, "id":"heal-start", "title":"Cleric begins a successful cast", "seconds":0.74, "peak":0.39, "placement":"moving",
+          "layers": [
+            {"patch":"healing-bloom","gain":0.79,"speed":1.31},
+            {"patch":"wood-knock","gain":0.38,"at":0.026,"speed":0.83},
+            {"patch":"leather","gain":0.31,"at":0.057,"speed":0.91},
+            {"patch":"ability-prayer","gain":0.26,"at":0.046,"speed":1.24}
+          ]
+        },
+        {
+          "n":93, "id":"heal-self", "title":"Cleric heals themself", "seconds":1.36, "peak":0.44, "placement":"listener",
+          "layers": [
+            {"patch":"healing-bloom","speed":0.82},
+            {"patch":"healing-chime","gain":0.43,"at":0.31,"speed":0.92},
+            {"patch":"breath-out","gain":0.32,"at":0.39,"speed":0.83}
+          ]
+        },
+        {
+          "n":94, "id":"heal-travel", "title":"Healing pulse travels to an ally", "seconds":0.98, "peak":0.38, "placement":"moving",
+          "layers": [
+            {"patch":"healing-bloom","gain":1.03,"speed":1.03},
+            {"patch":"healing-bloom","gain":0.35,"at":0.153,"speed":1.34},
+            {"patch":"glass-tick","gain":0.3,"at":0.242,"speed":1.18}
+          ]
+        },
+        {
+          "n":95, "id":"heal-arrival", "title":"Healing reaches the recipient", "seconds":1.24, "peak":0.49, "placement":"point",
+          "layers": [
+            {"patch":"vow-glass","gain":0.57,"at":0.058,"speed":0.75},
+            {"patch":"healing-chime","speed":1.03},
+            {"patch":"healing-bloom","gain":0.35,"at":0.021,"speed":1.2},
+            {"patch":"glass-tick","gain":0.26,"at":0.109,"speed":1.25},
+            {"patch":"ability-holy","gain":0.21,"at":0.04,"speed":1.28}
+          ]
+        },
+        {
+          "n":96, "id":"heal-fade", "title":"Healing link fades", "seconds":1.12, "peak":0.29, "placement":"moving",
+          "layers": [
+            {"patch":"glass-tick","gain":0.66,"speed":1.41},
+            {"patch":"glass-tick","gain":0.42,"at":0.127,"speed":1.13},
+            {"patch":"healing-chime","gain":0.33,"at":0.23,"speed":1.13},
+            {"patch":"wisp","gain":0.46,"at":0.023,"speed":1.15,"lowpass":2500}
+          ]
+        },
+        {
+          "n":97, "id":"heal-no-target", "title":"Heal finds no injured target", "seconds":0.35, "peak":0.26, "placement":"listener",
+          "layers": [
+            {"patch":"wood-knock","gain":0.87,"speed":1.27,"lowpass":1420},
+            {"patch":"ui-low","gain":0.34,"at":0.038,"speed":1.55}
+          ]
+        },
+        {
+          "n":98, "id":"arcane-charge", "title":"Arcane focus energizes", "seconds":0.61, "peak":0.46, "placement":"moving",
+          "layers": [
+            {"patch":"electric-charge","gain":1.05},
+            {"patch":"electric-strike","gain":0.43,"at":0.267,"speed":1.25},
+            {"patch":"glass-tick","gain":0.24,"at":0.174,"speed":1.13},
+            {"patch":"ability-focus-rise","gain":0.35,"at":0.045,"speed":0.95}
+          ]
+        },
+        {
+          "n":99, "id":"arcane-flight", "title":"Arcane bolt in flight", "seconds":4.5, "peak":0.36, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"electric-flight","speed":1.12},
+            {"patch":"arrow-air","gain":0.32,"speed":1.16}
+          ]
+        },
+        {
+          "n":100, "id":"arcane-ear-pass", "title":"Arcane bolt passes close", "seconds":0.69, "peak":0.59, "placement":"moving",
+          "layers": [
+            {"patch":"electric-warp","speed":1.04},
+            {"patch":"ear-zip","gain":0.52,"at":0.102,"speed":0.88},
+            {"patch":"electric-charge","gain":0.32,"at":0.035,"speed":1.34}
+          ]
+        },
+        {
+          "n":101, "id":"arcane-hit-body", "title":"Arcane bolt hits a body", "seconds":0.63, "peak":0.63, "placement":"point",
+          "layers": [
+            {"patch":"driven-weight","gain":0.93,"at":0.003,"speed":1},
+            {"patch":"focus-discharge","gain":0.61,"at":0.006,"speed":0.78},
+            {"patch":"electric-strike","gain":0.95,"speed":0.91},
+            {"patch":"body-hit","gain":0.94,"at":0.013,"speed":0.82},
+            {"patch":"electric-warp","gain":0.45,"at":0.06,"speed":1.48,"lowpass":2300}
+          ]
+        },
+        {
+          "n":102, "id":"arcane-hit-wood", "title":"Arcane bolt hits timber", "seconds":0.68, "peak":0.6, "placement":"point",
+          "layers": [
+            {"patch":"focus-discharge","gain":0.66,"at":0.004,"speed":0.81},
+            {"patch":"electric-strike","gain":0.83,"speed":1.07},
+            {"patch":"wood-split","gain":0.91,"at":0.003,"speed":1.04},
+            {"patch":"ember-pop","gain":0.55,"at":0.059,"speed":0.89,"count":5,"spacing":0.085,"jitter":0.037,"falloff":0.78}
+          ]
+        },
+        {
+          "n":103, "id":"arcane-hit-stone", "title":"Arcane bolt hits stone", "seconds":0.72, "peak":0.63, "placement":"point",
+          "layers": [
+            {"patch":"focus-discharge","gain":0.66,"at":0.004,"speed":1.31},
+            {"patch":"electric-strike","gain":1.05,"speed":1.13},
+            {"patch":"rock-crack","gain":0.78,"at":0.003,"speed":1.07},
+            {"patch":"stone-chip","gain":0.51,"at":0.045,"speed":1.19,"count":6,"spacing":0.074,"jitter":0.04,"falloff":0.79}
+          ]
+        },
+        {
+          "n":104, "id":"arcane-dissipate", "title":"Arcane bolt dissipates at range", "seconds":0.81, "peak":0.39, "placement":"point",
+          "layers": [
+            {"patch":"electric-warp","gain":0.81,"speed":1.15},
+            {"patch":"ember-pop","gain":0.55,"at":0.153,"speed":1.16,"count":5,"spacing":0.101,"jitter":0.053,"falloff":0.71},
+            {"patch":"glass-tick","gain":0.26,"at":0.118,"speed":0.88}
+          ]
+        },
+        {
+          "n":105, "id":"cast-no-mana", "title":"Cast fails for lack of mana", "seconds":0.48, "peak":0.32, "placement":"listener",
+          "layers": [
+            {"patch":"electric-strike","gain":0.64,"speed":1.31,"lowpass":3150},
+            {"patch":"electric-charge","gain":0.32,"speed":2,"lowpass":1800},
+            {"patch":"ember-pop","gain":0.41,"at":0.106,"speed":1.13,"count":3,"spacing":0.065,"jitter":0.025,"falloff":0.66}
+          ]
+        },
+        {
+          "n":106, "id":"mana-ready", "title":"Mana recovers enough for a cast", "seconds":0.64, "peak":0.28, "placement":"listener",
+          "layers": [
+            {"patch":"ui-note","gain":0.7,"speed":1.12},
+            {"patch":"ui-note","gain":0.84,"at":0.105,"speed":1.68},
+            {"patch":"glass-tick","gain":0.21,"at":0.133,"speed":1.31}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Green March, Three Crossings, and their buildings",
+      "cues": [
+        {
+          "n":107, "id":"wind-ridge", "title":"Wind over an exposed ridge", "seconds":5.56, "peak":0.37, "placement":"area", "loop":true,
+          "layers": [
+            {"patch":"wind","gain":1.12,"speed":0.97},
+            {"patch":"hollow-wind","gain":0.43,"speed":1.05},
+            {"patch":"heavy-whoosh","gain":0.39,"at":1.91,"speed":0.64}
+          ]
+        },
+        {
+          "n":108, "id":"wind-grove", "title":"Wind inside a sheltered grove", "seconds":5.04, "peak":0.25, "placement":"area", "loop":true,
+          "layers": [
+            {"patch":"wind","gain":0.64,"speed":1.07,"lowpass":900},
+            {"patch":"canopy","gain":0.5,"speed":0.94},
+            {"patch":"pine","gain":0.46,"speed":0.91}
+          ]
+        },
+        {
+          "n":109, "id":"wind-keep-corner", "title":"Gust curls around a keep corner", "seconds":1.95, "peak":0.34, "placement":"point",
+          "layers": [
+            {"patch":"wind-whistle","gain":0.79,"speed":1.04},
+            {"patch":"heavy-whoosh","gain":0.9,"at":0.12,"speed":0.67},
+            {"patch":"cloth","gain":0.22,"at":0.43,"speed":0.89}
+          ]
+        },
+        {
+          "n":110, "id":"wind-watchtower", "title":"Wind crosses a watchtower opening", "seconds":1.97, "peak":0.3, "placement":"point",
+          "layers": [
+            {"patch":"wind-whistle","gain":1.11,"speed":0.98},
+            {"patch":"wind-whistle","gain":0.32,"at":0.19,"speed":1.09,"lowpass":1290},
+            {"patch":"heavy-whoosh","gain":0.31,"at":0.131,"speed":0.79}
+          ]
+        },
+        {
+          "n":111, "id":"canopy-broadleaf", "title":"Broadleaf or birch canopy rustles", "seconds":5.16, "peak":0.31, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"canopy","gain":1.15,"speed":1.02},
+            {"patch":"leaf-crush","gain":0.35,"at":0.41,"speed":0.91,"count":13,"spacing":0.366,"jitter":0.12}
+          ]
+        },
+        {
+          "n":112, "id":"canopy-pine", "title":"Wind combs through pines", "seconds":5.41, "peak":0.28, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"pine","gain":1.09,"speed":1.04},
+            {"patch":"wind","gain":0.46,"speed":0.94,"lowpass":800},
+            {"patch":"cloth","gain":0.24,"at":0.52,"speed":0.83,"count":7,"spacing":0.665,"jitter":0.14}
+          ]
+        },
+        {
+          "n":113, "id":"branch-flex", "title":"A large branch flexes", "seconds":1.1, "peak":0.29, "placement":"point",
+          "layers": [
+            {"patch":"wood-creak","speed":0.74},
+            {"patch":"rope-strain","gain":0.65,"at":0.073,"speed":0.83,"lowpass":1540},
+            {"patch":"leaf-crush","gain":0.31,"at":0.182,"speed":0.78}
+          ]
+        },
+        {
+          "n":114, "id":"tree-bird", "title":"A bird calls from a particular tree", "seconds":1.14, "peak":0.33, "placement":"point",
+          "layers": [
+            {"patch":"bird-up","gain":0.91,"speed":1.01},
+            {"patch":"bird-down","gain":0.86,"at":0.192,"speed":0.99},
+            {"patch":"bird-up","gain":0.68,"at":0.347,"speed":1.08},
+            {"patch":"bird-down","gain":0.76,"at":0.711,"speed":0.96}
+          ]
+        },
+        {
+          "n":115, "id":"insects-verge", "title":"Insects buzz at a quiet grass verge", "seconds":5.05, "peak":0.23, "placement":"area", "loop":true,
+          "layers": [
+            {"patch":"insect-bed","gain":1.02,"speed":1.08},
+            {"patch":"insect-bed","gain":0.34,"at":0.037,"speed":0.85},
+            {"patch":"pine","gain":0.23,"speed":1.11}
+          ]
+        },
+        {
+          "n":116, "id":"brush-branches", "title":"A soldier brushes past low branches", "seconds":0.64, "peak":0.34, "placement":"moving",
+          "layers": [
+            {"patch":"leaf-crush","gain":0.99,"speed":0.82},
+            {"patch":"cloth","gain":0.67,"at":0.032,"speed":0.88},
+            {"patch":"grit","gain":0.36,"at":0.126,"speed":1.09,"count":4,"spacing":0.083,"jitter":0.043,"falloff":0.85},
+            {"patch":"wood-split","gain":0.38,"at":0.196,"speed":1.71}
+          ]
+        },
+        {
+          "n":117, "id":"river-current", "title":"River current", "seconds":5.5, "peak":0.4, "placement":"area", "loop":true,
+          "layers": [
+            {"patch":"river","gain":1.18,"speed":1.04},
+            {"patch":"water-lap","gain":0.3,"at":0.13,"speed":0.83,"count":10,"spacing":0.524,"jitter":0.15}
+          ]
+        },
+        {
+          "n":118, "id":"river-bank-lap", "title":"Water laps at the bank", "seconds":5.16, "peak":0.34, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"river","gain":0.31,"speed":1.08},
+            {"patch":"water-lap","gain":1.05,"at":0.024,"speed":0.99,"count":9,"spacing":0.557,"jitter":0.13},
+            {"patch":"bubble","gain":0.23,"at":0.11,"speed":0.85,"count":16,"spacing":0.29,"jitter":0.12}
+          ]
+        },
+        {
+          "n":119, "id":"river-under-bridge", "title":"Current passes beneath a bridge", "seconds":5.37, "peak":0.35, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"river","gain":1.18,"speed":0.89,"lowpass":1650},
+            {"patch":"hollow-wind","gain":0.29,"speed":1.01},
+            {"patch":"water-lap","gain":0.53,"at":0.12,"speed":0.85,"lowpass":2200,"count":8,"spacing":0.643,"jitter":0.19}
+          ]
+        },
+        {
+          "n":120, "id":"river-eddy", "title":"Water eddies at the bridge edge", "seconds":4.95, "peak":0.3, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"seep","gain":0.62,"speed":1.09},
+            {"patch":"bubble","gain":0.58,"at":0.04,"speed":0.95,"count":21,"spacing":0.222,"jitter":0.139},
+            {"patch":"water-lap","gain":0.45,"at":0.21,"speed":1.27,"count":8,"spacing":0.57,"jitter":0.18}
+          ]
+        },
+        {
+          "n":121, "id":"bridge-load", "title":"A company's weight loads the bridge", "seconds":1.25, "peak":0.43, "placement":"point",
+          "layers": [
+            {"patch":"deck-boom","gain":0.72,"speed":0.63},
+            {"patch":"wood-creak","gain":0.94,"at":0.056,"speed":0.69},
+            {"patch":"rope-strain","gain":0.42,"at":0.33,"speed":0.79},
+            {"patch":"wood-knock","gain":0.51,"at":0.553,"speed":0.72}
+          ]
+        },
+        {
+          "n":122, "id":"hall-timber-settle", "title":"Frontier Hall timbers settle", "seconds":0.9, "peak":0.28, "placement":"point",
+          "layers": [
+            {"patch":"wood-creak","gain":0.8,"speed":0.87},
+            {"patch":"wood-knock","gain":0.61,"at":0.224,"speed":1.03},
+            {"patch":"wood-knock","gain":0.23,"at":0.354,"speed":0.91,"lowpass":1900}
+          ]
+        },
+        {
+          "n":123, "id":"lodge-balcony-creak", "title":"Someone crosses the Caravan Lodge balcony", "seconds":1.04, "peak":0.37, "placement":"point",
+          "layers": [
+            {"patch":"boot-heel","gain":0.55,"speed":0.72,"lowpass":1200},
+            {"patch":"wood-creak","gain":0.92,"at":0.041,"speed":0.86},
+            {"patch":"deck-boom","gain":0.53,"at":0.069,"speed":0.97,"lowpass":960},
+            {"patch":"wood-knock","gain":0.45,"at":0.436,"speed":0.79}
+          ]
+        },
+        {
+          "n":124, "id":"horse-snorts", "title":"A tethered horse snorts", "seconds":0.98, "peak":0.43, "placement":"point",
+          "layers": [
+            {"patch":"horse-snort","gain":1.14,"speed":0.91},
+            {"patch":"breath-out","gain":0.52,"at":0.35,"speed":1.22},
+            {"patch":"leather","gain":0.34,"at":0.202,"speed":0.85}
+          ]
+        },
+        {
+          "n":125, "id":"horse-hoof-shift", "title":"A tethered horse shifts its hooves", "seconds":0.62, "peak":0.46, "placement":"point",
+          "layers": [
+            {"patch":"hoof","gain":0.96,"speed":0.89},
+            {"patch":"dirt-punch","gain":0.53,"at":0.017,"speed":0.94},
+            {"patch":"boot-scuff","gain":0.62,"at":0.108,"speed":0.92},
+            {"patch":"hoof","gain":0.47,"at":0.331,"speed":1.03}
+          ]
+        },
+        {
+          "n":126, "id":"horse-calls", "title":"A tethered horse calls", "seconds":1.65, "peak":0.52, "placement":"point",
+          "layers": [
+            {"patch":"horse-whinny","speed":0.93},
+            {"patch":"horse-snort","gain":0.33,"at":1.14,"speed":1.34},
+            {"patch":"breath-in","gain":0.25,"at":0.017,"speed":1.27}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hollow Moor and the crypt",
+      "cues": [
+        {
+          "n":127, "id":"torch-flicker", "title":"Mounted torch flickers up close", "seconds":4.86, "peak":0.34, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"fire","gain":1.09,"speed":1.01},
+            {"patch":"ember-pop","gain":0.55,"at":0.054,"speed":0.91,"count":24,"spacing":0.191,"jitter":0.13},
+            {"patch":"ember-pop","gain":0.32,"at":0.09,"speed":1.22,"count":16,"spacing":0.274,"jitter":0.113}
+          ]
+        },
+        {
+          "n":128, "id":"torch-ember", "title":"A torch ember pops", "seconds":0.24, "peak":0.35, "placement":"point",
+          "layers": [
+            {"patch":"ember-pop","gain":1.2,"speed":0.94},
+            {"patch":"ember-pop","gain":0.47,"at":0.021,"speed":1.11},
+            {"patch":"grit","gain":0.27,"at":0.014,"speed":1.39}
+          ]
+        },
+        {
+          "n":129, "id":"torch-gust", "title":"A gust catches an outdoor torch", "seconds":1.38, "peak":0.43, "placement":"point",
+          "layers": [
+            {"patch":"heavy-whoosh","gain":1.12,"speed":0.81},
+            {"patch":"blade-swipe","gain":0.46,"at":0.227,"speed":0.81},
+            {"patch":"ember-pop","gain":0.56,"at":0.118,"speed":0.88,"count":8,"spacing":0.087,"jitter":0.043,"falloff":0.84}
+          ]
+        },
+        {
+          "n":130, "id":"pumpkin-candle", "title":"Jack-o'-lantern candle burns", "seconds":4.78, "peak":0.19, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"wick","gain":0.94,"speed":1.1,"lowpass":3700},
+            {"patch":"fire","gain":0.26,"speed":1.18,"lowpass":1000},
+            {"patch":"ember-pop","gain":0.24,"at":0.17,"speed":1.04,"lowpass":3200,"count":9,"spacing":0.49,"jitter":0.18}
+          ]
+        },
+        {
+          "n":131, "id":"lantern-hardware", "title":"Hanging lantern hardware shifts", "seconds":0.74, "peak":0.28, "placement":"point",
+          "layers": [
+            {"patch":"chain-link","gain":0.76,"speed":0.89,"count":5,"spacing":0.073,"jitter":0.038,"falloff":0.81},
+            {"patch":"glass-tick","gain":0.52,"at":0.094,"speed":1.06},
+            {"patch":"metal-click","gain":0.33,"at":0.231,"speed":0.85}
+          ]
+        },
+        {
+          "n":132, "id":"crypt-lantern", "title":"Cold burial-chamber lantern hums", "seconds":5.16, "peak":0.22, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"cold-lantern","speed":1.06},
+            {"patch":"wick","gain":0.21,"speed":1.12}
+          ]
+        },
+        {
+          "n":133, "id":"moor-dead-branches", "title":"Wind crosses dead branches", "seconds":5.1, "peak":0.34, "placement":"area", "loop":true,
+          "layers": [
+            {"patch":"hollow-wind","gain":1.13,"speed":1.02},
+            {"patch":"wood-creak","gain":0.39,"at":0.4,"speed":0.77,"count":4,"spacing":1.25,"jitter":0.2},
+            {"patch":"wind-whistle","gain":0.46,"at":1.04,"speed":0.89}
+          ]
+        },
+        {
+          "n":134, "id":"cemetery-fence", "title":"Cemetery fence rattles in a gust", "seconds":1.09, "peak":0.4, "placement":"point",
+          "layers": [
+            {"patch":"armor-plate","gain":0.84,"speed":1.17,"count":7,"spacing":0.118,"jitter":0.07,"falloff":0.92},
+            {"patch":"chain-link","gain":0.47,"at":0.061,"speed":0.87,"count":6,"spacing":0.124,"jitter":0.059,"falloff":0.81},
+            {"patch":"wood-creak","gain":0.33,"at":0.108,"speed":1.31}
+          ]
+        },
+        {
+          "n":135, "id":"gravestone-contact", "title":"Weapon clips a gravestone", "seconds":0.75, "peak":0.51, "placement":"point",
+          "layers": [
+            {"patch":"rock-crack","gain":1.02,"speed":0.87},
+            {"patch":"stone-step","gain":0.74,"at":0.013,"speed":0.91},
+            {"patch":"stone-chip","gain":0.54,"at":0.068,"speed":0.84,"count":5,"spacing":0.091,"jitter":0.048,"falloff":0.78}
+          ]
+        },
+        {
+          "n":136, "id":"bat-wingbeats", "title":"Bat passes overhead", "seconds":1.07, "peak":0.29, "placement":"moving",
+          "layers": [
+            {"patch":"wing-flap","gain":0.92,"at":0.011,"speed":1.11,"count":9,"spacing":0.112,"jitter":0.039},
+            {"patch":"cloth","gain":0.23,"at":0.064,"speed":1.54,"count":6,"spacing":0.148,"jitter":0.042}
+          ]
+        },
+        {
+          "n":137, "id":"bat-chirps", "title":"Bat calls while circling", "seconds":0.92, "peak":0.29, "placement":"moving",
+          "layers": [
+            {"patch":"bat-call","gain":0.94,"speed":0.94,"count":4,"spacing":0.101,"jitter":0.031,"falloff":0.87},
+            {"patch":"bat-call","gain":0.68,"at":0.517,"speed":0.81,"count":3,"spacing":0.112,"jitter":0.022,"falloff":0.88}
+          ]
+        },
+        {
+          "n":138, "id":"spider-skitter", "title":"Spider crosses nearby stone", "seconds":0.74, "peak":0.19, "placement":"moving",
+          "layers": [
+            {"patch":"spider-tap","gain":0.84,"at":0.009,"speed":1.11,"count":18,"spacing":0.038,"jitter":0.019},
+            {"patch":"spider-tap","gain":0.47,"at":0.041,"speed":0.87,"count":12,"spacing":0.046,"jitter":0.027}
+          ]
+        },
+        {
+          "n":139, "id":"wisp-passes", "title":"Wisp drifts past a grave", "seconds":1.53, "peak":0.32, "placement":"moving",
+          "layers": [
+            {"patch":"wisp","gain":1.04,"speed":0.86},
+            {"patch":"glass-tick","gain":0.25,"at":0.419,"speed":0.83},
+            {"patch":"breath-out","gain":0.25,"at":0.518,"speed":0.8}
+          ]
+        },
+        {
+          "n":140, "id":"crypt-entrance-draft", "title":"Air funnels down a crypt entrance", "seconds":5.47, "peak":0.31, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"hollow-wind","gain":1.12,"speed":0.98,"lowpass":1700},
+            {"patch":"wind","gain":0.47,"speed":1.01,"lowpass":1060},
+            {"patch":"wind-whistle","gain":0.29,"at":1.21,"speed":0.8,"lowpass":1500}
+          ]
+        },
+        {
+          "n":141, "id":"crypt-water-seep", "title":"Water seeps along a tunnel wall", "seconds":4.95, "peak":0.28, "placement":"point", "loop":true,
+          "layers": [
+            {"patch":"seep","gain":1.07,"speed":1.11},
+            {"patch":"bubble","gain":0.33,"at":0.1,"speed":1.17,"count":22,"spacing":0.211,"jitter":0.121},
+            {"patch":"drop-water","gain":0.32,"at":0.17,"speed":1.3,"count":8,"spacing":0.59,"jitter":0.18}
+          ]
+        },
+        {
+          "n":142, "id":"crypt-drip-stone", "title":"Drop strikes bare stone", "seconds":0.56, "peak":0.34, "placement":"point",
+          "layers": [
+            {"patch":"drop-stone","gain":1.12},
+            {"patch":"drop-stone","gain":0.27,"at":0.105,"lowpass":3400},
+            {"patch":"drop-stone","gain":0.16,"at":0.206,"lowpass":2150}
+          ]
+        },
+        {
+          "n":143, "id":"crypt-drip-pool", "title":"Drop strikes pooled water", "seconds":0.77, "peak":0.35, "placement":"point",
+          "layers": [
+            {"patch":"drop-water","gain":1.09},
+            {"patch":"bubble","gain":0.24,"at":0.071,"speed":0.91},
+            {"patch":"drop-water","gain":0.33,"at":0.119,"lowpass":3300},
+            {"patch":"drop-water","gain":0.19,"at":0.267,"lowpass":1760}
+          ]
+        },
+        {
+          "n":144, "id":"crypt-chamber-ring", "title":"A loud impact rings through the burial chamber", "seconds":2.64, "peak":0.58, "placement":"point",
+          "layers": [
+            {"patch":"rock-crack","gain":0.76,"speed":0.98},
+            {"patch":"deck-boom","gain":0.79,"at":0.042,"speed":0.76},
+            {"patch":"rock-crack","gain":0.57,"at":0.154,"speed":0.98,"lowpass":1400,"count":8,"spacing":0.157,"jitter":0.041,"falloff":0.71},
+            {"patch":"deck-boom","gain":0.38,"at":0.282,"speed":0.76,"lowpass":980,"count":6,"spacing":0.231,"jitter":0.051,"falloff":0.77},
+            {"patch":"far-rumble","gain":0.38,"at":0.137,"speed":1.21}
+          ]
+        },
+        {
+          "n":145, "id":"mausoleum-bell-close", "title":"Mausoleum bell heard up close", "seconds":5.36, "peak":0.72, "placement":"point",
+          "layers": [
+            {"patch":"armor-plate","gain":0.47,"speed":0.76},
+            {"patch":"metal-ring","gain":0.49,"at":0.015,"speed":0.79},
+            {"patch":"bell","gain":1.06,"at":0.011},
+            {"patch":"bell","gain":0.17,"at":0.207,"lowpass":1250}
+          ]
+        },
+        {
+          "n":146, "id":"mausoleum-bell-below", "title":"Mausoleum bell heard underground", "seconds":5.64, "peak":0.46, "placement":"point",
+          "layers": [
+            {"patch":"bell","gain":0.91,"at":0.081,"lowpass":450},
+            {"patch":"bell","gain":0.45,"at":0.301,"lowpass":320},
+            {"patch":"bell","gain":0.24,"at":0.593,"lowpass":245},
+            {"patch":"hollow-wind","gain":0.13,"speed":1.07,"lowpass":270}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Companies, keeps, and the distant battle",
+      "cues": [
+        {
+          "n":147, "id":"scout-patrol", "title":"A scout patrol passes nearby", "seconds":2.75, "peak":0.47, "placement":"moving",
+          "layers": [
+            {"patch":"boot-heel","gain":0.66,"speed":1.04,"count":11,"spacing":0.217,"jitter":0.096},
+            {"patch":"grass-step","gain":0.51,"at":0.048,"speed":1.02,"count":8,"spacing":0.307,"jitter":0.115},
+            {"patch":"leather","gain":0.49,"at":0.075,"speed":0.95,"count":7,"spacing":0.345,"jitter":0.13},
+            {"patch":"chain-link","gain":0.41,"at":0.11,"speed":1.04,"count":10,"spacing":0.238,"jitter":0.11}
+          ]
+        },
+        {
+          "n":148, "id":"company-march", "title":"A company marches in formation", "seconds":3.2, "peak":0.58, "placement":"moving",
+          "layers": [
+            {"patch":"boot-heel","gain":1.1,"speed":0.82,"count":9,"spacing":0.33,"jitter":0.019},
+            {"patch":"boot-heel","gain":0.76,"at":0.047,"speed":0.99,"count":9,"spacing":0.33,"jitter":0.049},
+            {"patch":"deck-boom","gain":0.34,"at":0.055,"speed":1.34,"count":9,"spacing":0.33,"jitter":0.042},
+            {"patch":"armor-plate","gain":0.47,"at":0.11,"speed":0.97,"count":9,"spacing":0.33,"jitter":0.058}
+          ]
+        },
+        {
+          "n":149, "id":"company-rush", "title":"A company rushes into contact", "seconds":2.04, "peak":0.65, "placement":"moving",
+          "layers": [
+            {"patch":"boot-heel","gain":0.87,"speed":0.94,"count":10,"spacing":0.188,"jitter":0.082},
+            {"patch":"grass-step","gain":0.62,"at":0.072,"speed":1.06,"count":10,"spacing":0.178,"jitter":0.083},
+            {"patch":"armor-plate","gain":0.38,"at":0.093,"speed":1.15,"count":9,"spacing":0.196,"jitter":0.07},
+            {"patch":"call","gain":0.72,"at":0.146,"speed":0.92},
+            {"patch":"grunt","gain":0.55,"at":0.43,"speed":1.07},
+            {"patch":"call","gain":0.59,"at":0.764,"speed":1.09}
+          ]
+        },
+        {
+          "n":150, "id":"scout-warning", "title":"A scout spots an enemy", "seconds":0.92, "peak":0.52, "placement":"point",
+          "layers": [
+            {"patch":"breath-in","gain":0.35,"speed":1.9},
+            {"patch":"call","gain":1.02,"at":0.051,"speed":1.11},
+            {"patch":"call","gain":0.53,"at":0.245,"speed":1.24},
+            {"patch":"cloth","gain":0.22,"at":0.042,"speed":1.21}
+          ]
+        },
+        {
+          "n":151, "id":"shield-line", "title":"Several shields rise together", "seconds":0.97, "peak":0.54, "placement":"point",
+          "layers": [
+            {"patch":"leather","gain":0.84,"speed":0.92,"count":5,"spacing":0.08,"jitter":0.056},
+            {"patch":"wood-knock","gain":0.74,"at":0.167,"speed":0.94,"count":6,"spacing":0.084,"jitter":0.063},
+            {"patch":"armor-plate","gain":0.49,"at":0.18,"speed":1.1,"count":5,"spacing":0.076,"jitter":0.047}
+          ]
+        },
+        {
+          "n":152, "id":"archer-volley", "title":"Archers loose a volley", "seconds":0.99, "peak":0.58, "placement":"point",
+          "layers": [
+            {"patch":"bow-string","gain":0.99,"at":0.014,"speed":1.12,"count":10,"spacing":0.043,"jitter":0.028,"falloff":0.94},
+            {"patch":"shaft-tick","gain":0.63,"at":0.002,"speed":0.96,"count":9,"spacing":0.053,"jitter":0.035,"falloff":0.96},
+            {"patch":"blade-swipe","gain":0.48,"at":0.213,"speed":0.93}
+          ]
+        },
+        {
+          "n":153, "id":"company-retreat", "title":"A company breaks and retreats", "seconds":1.7, "peak":0.57, "placement":"moving",
+          "layers": [
+            {"patch":"call","gain":1.04,"at":0.047,"speed":0.83},
+            {"patch":"call","gain":0.65,"at":0.48,"speed":0.71},
+            {"patch":"boot-scuff","gain":0.65,"speed":1.15,"count":8,"spacing":0.179,"jitter":0.07},
+            {"patch":"boot-heel","gain":0.57,"at":0.073,"speed":1.02,"count":7,"spacing":0.193,"jitter":0.078}
+          ]
+        },
+        {
+          "n":154, "id":"company-rally", "title":"Scattered troops rally", "seconds":1.6, "peak":0.56, "placement":"point",
+          "layers": [
+            {"patch":"call","gain":0.92,"speed":1.04},
+            {"patch":"call","gain":0.73,"at":0.387,"speed":1.27},
+            {"patch":"horn","gain":0.36,"at":0.192,"speed":1.17},
+            {"patch":"leather","gain":0.26,"at":0.805,"speed":0.92}
+          ]
+        },
+        {
+          "n":155, "id":"company-muster", "title":"A reinforcement company assembles", "seconds":2.33, "peak":0.6, "placement":"point",
+          "layers": [
+            {"patch":"horn","gain":0.81,"speed":1.12},
+            {"patch":"horn","gain":0.96,"at":0.619,"speed":0.89},
+            {"patch":"horn","gain":0.21,"at":0.861,"speed":0.89,"lowpass":1290},
+            {"patch":"boot-heel","gain":0.43,"at":1.13,"speed":0.97,"count":4,"spacing":0.183,"jitter":0.093}
+          ]
+        },
+        {
+          "n":156, "id":"company-stages", "title":"A company halts at a staging point", "seconds":1.35, "peak":0.43, "placement":"point",
+          "layers": [
+            {"patch":"boot-heel","gain":0.97,"speed":0.89,"count":4,"spacing":0.188,"jitter":0.077,"falloff":0.84},
+            {"patch":"boot-scuff","gain":0.59,"at":0.183,"speed":0.88,"count":4,"spacing":0.171,"jitter":0.092,"falloff":0.78},
+            {"patch":"armor-plate","gain":0.49,"at":0.218,"speed":1.04,"count":5,"spacing":0.128,"jitter":0.072,"falloff":0.78},
+            {"patch":"cloth","gain":0.37,"at":0.73,"speed":0.82}
+          ]
+        },
+        {
+          "n":157, "id":"battle-distant-melee", "title":"Distant melee crowd", "seconds":5.48, "peak":0.31, "placement":"area", "loop":true,
+          "layers": [
+            {"patch":"battle-air","gain":0.92,"speed":1.02,"lowpass":940},
+            {"patch":"call","gain":0.30,"at":0.45,"speed":0.84,"lowpass":760,"count":4,"spacing":1.24,"jitter":0.35}
+          ]
+        },
+        {
+          "n":158, "id":"siege-distant-report", "title":"Distant siege impact", "seconds":3.39, "peak":0.64, "placement":"point",
+          "layers": [
+            {"patch":"far-rumble","gain":1.15,"speed":0.94},
+            {"patch":"mass-thump","gain":0.85,"at":0.027,"speed":0.74,"lowpass":385},
+            {"patch":"far-rumble","gain":0.47,"at":0.405,"speed":0.94,"lowpass":290},
+            {"patch":"far-rumble","gain":0.3,"at":0.856,"speed":0.94,"lowpass":220}
+          ]
+        },
+        {
+          "n":159, "id":"battle-other-floor", "title":"Fighting takes place on another floor", "seconds":2.58, "peak":0.43, "placement":"point",
+          "layers": [
+            {"patch":"boot-heel","gain":0.85,"speed":0.79,"lowpass":470,"count":9,"spacing":0.247,"jitter":0.132},
+            {"patch":"deck-boom","gain":0.49,"at":0.055,"speed":1.03,"lowpass":620,"count":8,"spacing":0.249,"jitter":0.136},
+            {"patch":"metal-ring","gain":0.4,"at":0.24,"speed":0.89,"lowpass":740,"count":5,"spacing":0.397,"jitter":0.18},
+            {"patch":"call","gain":0.32,"at":0.287,"speed":0.88,"lowpass":535}
+          ]
+        },
+        {
+          "n":160, "id":"keep-critical", "title":"A keep reaches critical damage", "seconds":1.3, "peak":0.61, "placement":"point",
+          "layers": [
+            {"patch":"rock-crack","gain":0.84,"speed":0.62},
+            {"patch":"rubble-roll","gain":0.55,"at":0.099,"speed":1.1},
+            {"patch":"wood-creak","gain":0.61,"at":0.145,"speed":0.63,"lowpass":1200},
+            {"patch":"stone-chip","gain":0.45,"at":0.202,"speed":0.76,"count":6,"spacing":0.117,"jitter":0.062,"falloff":0.81}
+          ]
+        },
+        {
+          "n":161, "id":"keep-collapse-debris", "title":"Keep collapse debris settles", "seconds":3.47, "peak":0.92, "placement":"point",
+          "layers": [
+            {"patch":"mass-thump","gain":0.77,"speed":0.63},
+            {"patch":"rubble-roll","gain":1.18,"at":0.03,"speed":0.68},
+            {"patch":"far-rumble","gain":0.8,"at":0.198,"speed":0.82},
+            {"patch":"rock-crack","gain":0.84,"at":0.078,"speed":0.74,"count":8,"spacing":0.271,"jitter":0.141,"falloff":0.84},
+            {"patch":"stone-chip","gain":0.66,"at":0.147,"speed":0.81,"count":21,"spacing":0.13,"jitter":0.097,"falloff":0.93},
+            {"patch":"rubble-roll","gain":0.54,"at":1.12,"speed":0.78}
+          ]
+        },
+        {
+          "n":162, "id":"keep-rebuild", "title":"A keep rebuilds", "seconds":2.18, "peak":0.66, "placement":"point",
+          "layers": [
+            {"patch":"deck-boom","gain":0.85,"at":0.005,"speed":0.74,"count":5,"spacing":0.28,"jitter":0.055,"falloff":0.91},
+            {"patch":"rock-crack","gain":0.58,"at":0.017,"speed":0.8,"count":5,"spacing":0.28,"jitter":0.046,"falloff":0.82},
+            {"patch":"far-rumble","gain":0.5,"at":0.129,"speed":1.32},
+            {"patch":"wood-creak","gain":0.39,"at":0.757,"speed":0.83},
+            {"patch":"stone-step","gain":0.6,"at":1.382,"speed":0.82}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Possession, HUD, and menus",
+      "cues": [
+        {
+          "n":163, "id":"unit-select", "title":"Unit selection changes", "seconds":0.17, "peak":0.24, "placement":"listener",
+          "layers": [
+            {"patch":"ui-wood","speed":1.08},
+            {"patch":"ui-note","gain":0.28,"at":0.011,"speed":1.61}
+          ]
+        },
+        {
+          "n":164, "id":"possess-enter", "title":"Possession begins", "seconds":0.86, "peak":0.39, "placement":"listener",
+          "layers": [
+            {"patch":"ui-air","gain":0.66,"speed":0.89},
+            {"patch":"breath-in","gain":0.79,"at":0.074,"speed":1.1},
+            {"patch":"cloth","gain":0.66,"at":0.265,"speed":0.94},
+            {"patch":"ui-note","gain":0.47,"at":0.326,"speed":0.86}
+          ]
+        },
+        {
+          "n":165, "id":"possess-release", "title":"Possession ends", "seconds":0.79, "peak":0.31, "placement":"listener",
+          "layers": [
+            {"patch":"cloth","gain":0.55,"speed":0.92},
+            {"patch":"breath-out","gain":0.64,"at":0.065,"speed":1.06},
+            {"patch":"ui-air","gain":0.45,"at":0.091,"speed":0.9,"lowpass":1800},
+            {"patch":"ui-low","gain":0.38,"at":0.188,"speed":1.16}
+          ]
+        },
+        {
+          "n":166, "id":"possess-denied", "title":"Possession request is rejected", "seconds":0.34, "peak":0.25, "placement":"listener",
+          "layers": [
+            {"patch":"ui-low","gain":0.81,"speed":1.73},
+            {"patch":"ui-wood","gain":0.46,"speed":0.77,"lowpass":1250}
+          ]
+        },
+        {
+          "n":167, "id":"health-heartbeat", "title":"Possessed character reaches critical health", "seconds":2.26, "peak":0.34, "placement":"listener", "loop":true,
+          "layers": [
+            {"patch":"heart","gain":1.09,"at":0.04,"speed":0.94},
+            {"patch":"heart","gain":0.76,"at":0.21,"speed":1.1},
+            {"patch":"heart","gain":0.99,"at":1.12,"speed":0.88},
+            {"patch":"heart","gain":0.69,"at":1.289,"speed":1.06}
+          ]
+        },
+        {
+          "n":168, "id":"player-offscreen-hit", "title":"Possessed character takes a heavy hit from off-screen", "seconds":0.43, "peak":0.52, "placement":"listener",
+          "layers": [
+            {"patch":"body-hit","gain":0.89,"speed":0.83,"lowpass":1850},
+            {"patch":"heart","gain":0.63,"at":0.02,"speed":0.83},
+            {"patch":"cloth","gain":0.62,"at":0.04,"speed":1.16}
+          ]
+        },
+        {
+          "n":169, "id":"player-death", "title":"Possessed character dies", "seconds":1.28, "peak":0.47, "placement":"listener",
+          "layers": [
+            {"patch":"ui-low","gain":1.09,"speed":0.53},
+            {"patch":"heart","gain":0.64,"at":0.03,"speed":0.82},
+            {"patch":"breath-out","gain":0.43,"at":0.077,"speed":0.78}
+          ]
+        },
+        {
+          "n":170, "id":"player-respawn", "title":"Character respawns at the castle", "seconds":1.01, "peak":0.4, "placement":"listener",
+          "layers": [
+            {"patch":"breath-in","gain":0.85,"speed":0.91},
+            {"patch":"ui-air","gain":0.55,"at":0.141,"speed":1.18},
+            {"patch":"leather","gain":0.56,"at":0.335,"speed":0.9},
+            {"patch":"wood-knock","gain":0.38,"at":0.466,"speed":0.94}
+          ]
+        },
+        {
+          "n":171, "id":"ability-ready", "title":"Ability cooldown finishes", "seconds":0.29, "peak":0.22, "placement":"listener",
+          "layers": [
+            {"patch":"ui-note","gain":0.9,"speed":1.47},
+            {"patch":"shaft-tick","gain":0.3,"at":0.019,"speed":1.02}
+          ]
+        },
+        {
+          "n":172, "id":"ability-cooling", "title":"Player tries an ability during cooldown", "seconds":0.26, "peak":0.25, "placement":"listener",
+          "layers": [
+            {"patch":"ui-wood","gain":0.9,"speed":0.82},
+            {"patch":"ui-low","gain":0.34,"at":0.032,"speed":1.96}
+          ]
+        },
+        {
+          "n":173, "id":"menu-focus", "title":"Menu focus moves", "seconds":0.13, "peak":0.19, "placement":"listener",
+          "layers": [
+            {"patch":"ui-wood","speed":1.22,"lowpass":2700}
+          ]
+        },
+        {
+          "n":174, "id":"menu-confirm", "title":"Menu choice is confirmed", "seconds":0.33, "peak":0.28, "placement":"listener",
+          "layers": [
+            {"patch":"ui-wood","gain":0.95,"speed":1.06},
+            {"patch":"ui-note","gain":0.54,"at":0.047,"speed":1.25},
+            {"patch":"ui-wood","gain":0.55,"at":0.084,"speed":1.34}
+          ]
+        },
+        {
+          "n":175, "id":"menu-back", "title":"Menu is backed out of", "seconds":0.31, "peak":0.25, "placement":"listener",
+          "layers": [
+            {"patch":"ui-wood","gain":0.84,"speed":0.96},
+            {"patch":"ui-note","gain":0.43,"at":0.057,"speed":0.89},
+            {"patch":"ui-wood","gain":0.46,"at":0.087,"speed":0.8}
+          ]
+        },
+        {
+          "n":176, "id":"battle-pause", "title":"Battle pauses", "seconds":0.66, "peak":0.31, "placement":"listener",
+          "layers": [
+            {"patch":"ui-low","gain":0.86,"speed":0.94},
+            {"patch":"ui-air","gain":0.55,"at":0.012,"speed":1.09,"lowpass":1000}
+          ]
+        },
+        {
+          "n":177, "id":"battle-resume", "title":"Battle resumes", "seconds":0.65, "peak":0.33, "placement":"listener",
+          "layers": [
+            {"patch":"ui-air","gain":0.79,"speed":1.17},
+            {"patch":"ui-note","gain":0.56,"at":0.14,"speed":0.82},
+            {"patch":"ui-note","gain":0.45,"at":0.237,"speed":1.24}
+          ]
+        },
+        {
+          "n":178, "id":"map-open", "title":"A battlefield opens", "seconds":1.47, "peak":0.45, "placement":"listener",
+          "layers": [
+            {"patch":"deck-boom","gain":0.76,"speed":0.75},
+            {"patch":"ui-air","gain":0.56,"at":0.077,"speed":0.62},
+            {"patch":"horn","gain":0.35,"at":0.1,"speed":1.08,"lowpass":1580},
+            {"patch":"ui-note","gain":0.4,"at":0.452,"speed":0.86}
+          ]
+        },
+        {
+          "n":179, "id":"diplomacy-change", "title":"Diplomacy changes (ally, neutral, enemy)", "seconds":2.24, "peak":0.42, "placement":"listener",
+          "layers": [
+            {"patch":"ui-note","gain":0.79,"speed":1.02},
+            {"patch":"ui-note","gain":0.83,"at":0.111,"speed":1.53},
+            {"patch":"ui-wood","gain":0.7,"at":0.72,"speed":0.91},
+            {"patch":"ui-note","gain":0.56,"at":0.788,"speed":1.04},
+            {"patch":"ui-low","gain":0.94,"at":1.44,"speed":0.87},
+            {"patch":"ui-wood","gain":0.65,"at":1.551,"speed":0.78,"lowpass":1950}
+          ]
+        },
+        {
+          "n":180, "id":"deploy-confirmed", "title":"Manual deployment succeeds", "seconds":1.15, "peak":0.4, "placement":"listener",
+          "layers": [
+            {"patch":"ui-note","gain":0.7,"speed":1.2},
+            {"patch":"ui-wood","gain":0.68,"at":0.058,"speed":1.02},
+            {"patch":"boot-heel","gain":0.65,"at":0.219,"speed":0.89,"count":4,"spacing":0.145,"jitter":0.048,"falloff":0.84},
+            {"patch":"chain-link","gain":0.43,"at":0.266,"speed":0.94,"count":5,"spacing":0.096,"jitter":0.047,"falloff":0.79}
+          ]
+        },
+        {
+          "n":181, "id":"siege-stone-roll", "title":"Siege stone rolls over ground", "seconds":3.2, "peak":0.43, "placement":"moving", "loop":true,
+          "layers": [
+            {"patch":"deck-boom","gain":0.64,"speed":0.64,"count":8,"spacing":0.36,"jitter":0.09,"lowpass":260},
+            {"patch":"boot-heel","gain":0.42,"at":0.08,"speed":0.75,"count":13,"spacing":0.22,"jitter":0.073,"lowpass":1500}
+          ]
+        },
+        {
+          "n":182, "id":"sneak-detected", "title":"Nearby Infiltrator comes into view", "seconds":0.44, "peak":0.29, "placement":"moving",
+          "layers": [
+            {"patch":"ui-air","gain":0.63,"speed":1.57,"lowpass":3200},
+            {"patch":"ui-note","gain":0.54,"at":0.031,"speed":1.29,"lowpass":3150},
+            {"patch":"ui-low","gain":0.27,"at":0.108,"speed":1.12,"lowpass":1800}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Coppermere objective signals",
+      "cues": [
+        {
+          "n":183, "id":"coppermere-countdown", "title":"Battle countdown", "seconds":0.35, "peak":0.26, "placement":"listener",
+          "layers":[{"patch":"field-brass","speed":1.12,"lowpass":2100}]
+        },
+        {
+          "n":184, "id":"coppermere-assault", "title":"An objective is contested", "seconds":0.55, "peak":0.43, "placement":"listener",
+          "layers":[{"patch":"field-brass","speed":1.12}, {"patch":"field-brass","at":0.17,"speed":0.89}]
+        },
+        {
+          "n":185, "id":"coppermere-defense", "title":"An objective is defended", "seconds":0.63, "peak":0.43, "placement":"listener",
+          "layers":[{"patch":"field-brass","speed":1.0}, {"patch":"field-brass","at":0.135,"speed":1.26},
+                    {"patch":"ui-note","gain":0.25,"at":0.155,"speed":1.34,"lowpass":2300}]
+        },
+        {
+          "n":186, "id":"coppermere-capture", "title":"A team takes an objective", "seconds":0.79, "peak":0.48, "placement":"listener",
+          "layers":[{"patch":"field-brass","speed":1.0}, {"patch":"field-brass","at":0.135,"speed":1.124},
+                    {"patch":"field-brass","at":0.265,"speed":1.496}, {"patch":"field-brass","gain":0.25,"at":0.295,"speed":0.998,"lowpass":1500}]
+        },
+        {
+          "n":187, "id":"coppermere-warning", "title":"A team is nearing victory", "seconds":0.86, "peak":0.43, "placement":"listener",
+          "layers":[{"patch":"field-brass","speed":0.93,"count":2,"spacing":0.22},
+                    {"patch":"field-brass","at":0.46,"speed":0.755}]
+        },
+        {
+          "n":188, "id":"coppermere-victory", "title":"The battle is decided", "seconds":1.24, "peak":0.52, "placement":"listener",
+          "layers":[{"patch":"field-brass","speed":0.891}, {"patch":"field-brass","at":0.16,"speed":1.122},
+                    {"patch":"field-brass","at":0.31,"speed":1.334}, {"patch":"field-brass","at":0.52,"speed":1.782},
+                    {"patch":"horn","gain":0.29,"at":0.45,"speed":1.2,"lowpass":2300}]
+        },
+        {
+          "n":189, "id":"supply-pickup", "title":"You pick up a battlefield supply", "seconds":0.36, "peak":0.29, "placement":"listener",
+          "layers":[{"patch":"ui-note","speed":1.41}, {"patch":"ui-note","gain":0.47,"at":0.081,"speed":1.8}]
+        },
+        {
+          "n":190, "id":"coppermere-gates", "title":"The battlefield gates open", "seconds":0.88, "peak":0.47, "placement":"listener",
+          "layers":[{"patch":"wood-knock","gain":0.43,"speed":0.76}, {"patch":"field-brass","at":0.10,"speed":0.89},
+                    {"patch":"field-brass","at":0.265,"speed":1.335}]
+        }
+      ]
+    },
+    {
+      "title": "Animal deaths",
+      "cues": [
+        {
+          "n":191, "id":"core:horse-death", "title":"Horse cries out and falls", "seconds":1.55, "peak":0.64, "placement":"point",
+          "layers":[{"patch":"horse-whinny","speed":1.24,"lowpass":2950},
+                    {"patch":"horse-snort","gain":0.5,"at":0.48,"speed":0.93},
+                    {"patch":"hoof","gain":0.53,"at":0.26,"count":2,"spacing":0.12,"falloff":0.58},
+                    {"patch":"mass-thump","gain":0.8,"at":0.76,"speed":1.02},
+                    {"patch":"sod","gain":0.53,"at":0.78,"speed":0.91}]
+        },
+        {
+          "n":192, "id":"core:bat-death", "title":"Bat squeals and its wings falter", "seconds":0.72, "peak":0.43, "placement":"point",
+          "layers":[{"patch":"bat-call","gain":0.92,"speed":0.85},
+                    {"patch":"bat-call","gain":0.67,"at":0.065,"speed":0.71},
+                    {"patch":"wing-flap","gain":0.71,"at":0.09,"count":3,"spacing":0.118,"falloff":0.57}]
+        },
+        {
+          "n":193, "id":"core:spider-death", "title":"Spider rasps and curls up", "seconds":0.54, "peak":0.36, "placement":"point",
+          "layers":[{"patch":"spider-tap","gain":1.05,"speed":0.76,"count":5,"spacing":0.044,"falloff":0.71},
+                    {"patch":"breath-out","gain":0.68,"at":0.013,"speed":2.2},
+                    {"patch":"grit","gain":0.62,"at":0.081,"speed":1.29}]
+        }
+      ]
+    },
+    {
+      "title": "Class ability casts and impacts",
+      "cues": [
+        {"n": 194,"id": "ability-shield-bash-cast","title": "Shield Bash: shield thrust","seconds": 0.32,"peak": 0.39,"placement": "moving","layers": [{"patch": "blade-swipe","speed": 0.78},{"patch": "leather","gain": 0.5,"at": 0.035,"speed": 1.12},{"patch": "armor-plate","gain": 0.3,"at": 0.075,"speed": 1.3}]},
+        {"n": 195,"id": "ability-shield-bash-impact","title": "Shield Bash: blunt impact","seconds": 0.48,"peak": 0.64,"placement": "point","layers": [{"patch": "wood-knock","speed": 0.69},{"patch": "body-hit","gain": 0.9,"at": 0.006,"speed": 0.84},{"patch": "ability-hammer-bell","gain": 0.28,"at": 0.015,"speed": 1.35}]},
+        {"n": 196,"id": "ability-intervene-cast","title": "Intervene: armored rush","seconds": 0.42,"peak": 0.42,"placement": "moving","layers": [{"patch": "boot-scuff","speed": 1.3},{"patch": "armor-plate","gain": 0.56,"at": 0.025,"speed": 1.22},{"patch": "blade-swipe","gain": 0.48,"at": 0.042,"speed": 0.81}]},
+        {"n": 197,"id": "ability-intervene-impact","title": "Intervene: protector arrives","seconds": 0.47,"peak": 0.48,"placement": "point","layers": [{"patch": "ability-ward-shell","gain": 0.68,"speed": 0.8},{"patch": "wood-knock","gain": 0.55,"at": 0.012,"speed": 0.89},{"patch": "chain-link","gain": 0.33,"at": 0.07,"count": 3,"spacing": 0.045,"falloff": 0.7}]},
+        {"n": 198,"id": "ability-rallying-cry-cast","title": "Rallying Cry: call to allies","seconds": 0.65,"peak": 0.47,"placement": "point","layers": [{"patch": "ability-rally-brass","speed": 1.05},{"patch": "call","gain": 0.42,"at": 0.035,"speed": 1.3,"lowpass": 2200}]},
+        {"n": 199,"id": "ability-rallying-cry-impact","title": "Rallying Cry: resolve gathers","seconds": 0.55,"peak": 0.39,"placement": "point","layers": [{"patch": "ability-rally-brass","speed": 1.26},{"patch": "ability-rally-brass","gain": 0.5,"at": 0.13,"speed": 1.58},{"patch": "armor-plate","gain": 0.25,"at": 0.045,"speed": 1.4}]},
+        {"n": 200,"id": "ability-camouflage-cast","title": "Camouflage: settle into cover","seconds": 0.42,"peak": 0.24,"placement": "listener","layers": [{"patch": "leaf-crush","gain": 0.48,"speed": 0.9,"lowpass": 2200},{"patch": "ability-shadow-air","gain": 0.6,"at": 0.025,"speed": 1.12},{"patch": "cloth","gain": 0.35,"at": 0.08,"speed": 0.85}]},
+        {"n": 201,"id": "ability-camouflage-impact","title": "Camouflage: blend into cover","seconds": 0.38,"peak": 0.22,"placement": "listener","layers": [{"patch": "ability-shadow-air","speed": 1.2,"lowpass": 2100},{"patch": "grass-step","gain": 0.35,"at": 0.05,"speed": 1.3,"lowpass": 2100}]},
+        {"n": 202,"id": "ability-concussive-shot-cast","title": "Concussive Shot: weighted arrow release","seconds": 0.34,"peak": 0.48,"placement": "moving","layers": [{"patch": "bow-string","speed": 0.84},{"patch": "shaft-tick","gain": 0.75,"at": 0.009,"speed": 0.87},{"patch": "ability-steel-edge","gain": 0.24,"at": 0.026,"speed": 0.9}]},
+        {"n": 203,"id": "ability-concussive-shot-impact","title": "Concussive Shot: stunning strike","seconds": 0.46,"peak": 0.59,"placement": "point","layers": [{"patch": "body-hit","speed": 0.82},{"patch": "ability-hammer-bell","gain": 0.65,"at": 0.005,"speed": 1.38},{"patch": "shaft-tick","gain": 0.45,"at": 0.025,"speed": 0.85}]},
+        {"n": 204,"id": "ability-disengage-cast","title": "Disengage: spring away","seconds": 0.32,"peak": 0.38,"placement": "moving","layers": [{"patch": "bow-creak","gain": 0.55,"speed": 1.8},{"patch": "boot-scuff","gain": 0.8,"at": 0.01,"speed": 1.4},{"patch": "blade-swipe","gain": 0.52,"at": 0.035,"speed": 1.18}]},
+        {"n": 205,"id": "ability-disengage-impact","title": "Disengage: landing brace","seconds": 0.31,"peak": 0.34,"placement": "point","layers": [{"patch": "boot-contact","speed": 1.1},{"patch": "grass-step","gain": 0.58,"at": 0.008,"speed": 1.25},{"patch": "leather","gain": 0.35,"at": 0.06,"speed": 1.2}]},
+        {"n": 206,"id": "ability-sap-cast","title": "Sap: close blade motion","seconds": 0.26,"peak": 0.25,"placement": "moving","layers": [{"patch": "ability-shadow-air","gain": 0.52,"speed": 1.65,"lowpass": 2600},{"patch": "leather","gain": 0.5,"at": 0.03,"speed": 1.35}]},
+        {"n": 207,"id": "ability-sap-impact","title": "Sap: muffled strike","seconds": 0.29,"peak": 0.38,"placement": "point","layers": [{"patch": "body-hit","speed": 1.36,"lowpass": 1500},{"patch": "cloth","gain": 0.6,"at": 0.012,"speed": 1.45},{"patch": "ability-steel-edge","gain": 0.13,"at": 0.02,"speed": 0.7,"lowpass": 1800}]},
+        {"n": 208,"id": "ability-wound-poison-cast","title": "Wound Poison: coat blades","seconds": 0.39,"peak": 0.28,"placement": "moving","layers": [{"patch": "ability-poison","speed": 1.05},{"patch": "leather","gain": 0.39,"at": 0.04,"speed": 1.3},{"patch": "glass-tick","gain": 0.2,"at": 0.12,"speed": 1.2}]},
+        {"n": 209,"id": "ability-wound-poison-impact","title": "Wound Poison: venom takes hold","seconds": 0.4,"peak": 0.35,"placement": "point","layers": [{"patch": "ability-poison","speed": 0.82},{"patch": "bubble","gain": 0.42,"at": 0.045,"speed": 1.55,"count": 3,"spacing": 0.065,"falloff": 0.68},{"patch": "blade-slice","gain": 0.28,"at": 0.007,"speed": 1.4}]},
+        {"n": 210,"id": "ability-shadowstep-cast","title": "Shadowstep: fold into shadow","seconds": 0.34,"peak": 0.3,"placement": "moving","layers": [{"patch": "ability-shadow-air","speed": 1.15},{"patch": "ability-space-fold","gain": 0.4,"at": 0.025,"speed": 1.3,"lowpass": 2600}]},
+        {"n": 211,"id": "ability-shadowstep-impact","title": "Shadowstep: arrive from shadow","seconds": 0.32,"peak": 0.3,"placement": "point","layers": [{"patch": "ability-space-fold","gain": 0.55,"speed": 1.6,"lowpass": 2800},{"patch": "cloth","gain": 0.46,"at": 0.012,"speed": 1.3},{"patch": "boot-contact","gain": 0.3,"at": 0.065,"speed": 1.35,"lowpass": 1700}]},
+        {"n": 212,"id": "ability-consecration-cast","title": "Consecration: invoke sacred ground","seconds": 0.52,"peak": 0.45,"placement": "point","layers": [{"patch": "ability-holy","speed": 0.88},{"patch": "ability-rune-resonance","gain": 0.42,"at": 0.055,"speed": 1.16},{"patch": "ability-purify","gain": 0.2,"at": 0.14,"speed": 0.8}]},
+        {"n": 213,"id": "ability-consecration-impact","title": "Consecration: sacred ground ignites","seconds": 0.58,"peak": 0.52,"placement": "point","layers": [{"patch": "ability-rune-resonance","speed": 0.82},{"patch": "ability-holy","gain": 0.7,"at": 0.045,"speed": 1.18},{"patch": "ability-purify","gain": 0.31,"at": 0.09,"speed": 1.12}]},
+        {"n": 214,"id": "ability-blessing-of-sacrifice-cast","title": "Blessing of Sacrifice: vow","seconds": 0.49,"peak": 0.4,"placement": "moving","layers": [{"patch": "ability-holy","speed": 0.76},{"patch": "ability-prayer","gain": 0.65,"at": 0.055,"speed": 0.9},{"patch": "metal-ring","gain": 0.18,"at": 0.11,"speed": 0.65}]},
+        {"n": 215,"id": "ability-blessing-of-sacrifice-impact","title": "Blessing of Sacrifice: protective bond","seconds": 0.54,"peak": 0.44,"placement": "point","layers": [{"patch": "ability-ward-shell","speed": 0.88},{"patch": "ability-holy","gain": 0.57,"at": 0.035,"speed": 1.11},{"patch": "heart","gain": 0.23,"at": 0.095,"speed": 1.3}]},
+        {"n": 216,"id": "ability-word-of-glory-cast","title": "Word of Glory: gathering light","seconds": 0.43,"peak": 0.42,"placement": "moving","layers": [{"patch": "ability-holy","speed": 1.1},{"patch": "ability-rally-brass","gain": 0.28,"at": 0.035,"speed": 1.55},{"patch": "healing-bloom","gain": 0.3,"at": 0.09,"speed": 1.35}]},
+        {"n": 217,"id": "ability-word-of-glory-impact","title": "Word of Glory: strong healing","seconds": 0.62,"peak": 0.49,"placement": "point","layers": [{"patch": "ability-holy","speed": 1.34},{"patch": "healing-chime","gain": 0.56,"at": 0.04,"speed": 1.06},{"patch": "ability-purify","gain": 0.23,"at": 0.11,"speed": 0.95}]},
+        {"n": 218,"id": "ability-renew-cast","title": "Renew: gentle blessing","seconds": 0.43,"peak": 0.29,"placement": "moving","layers": [{"patch": "ability-prayer","speed": 1.12},{"patch": "healing-bloom","gain": 0.43,"at": 0.025,"speed": 1.45}]},
+        {"n": 219,"id": "ability-renew-impact","title": "Renew: restorative pulse","seconds": 0.49,"peak": 0.33,"placement": "point","layers": [{"patch": "healing-bloom","gain": 0.67,"speed": 1.25},{"patch": "ability-prayer","gain": 0.52,"at": 0.08,"speed": 1.4},{"patch": "glass-tick","gain": 0.18,"at": 0.17,"speed": 1.3}]},
+        {"n": 220,"id": "ability-prayer-of-mending-cast","title": "Prayer of Mending: spoken prayer","seconds": 0.5,"peak": 0.34,"placement": "moving","layers": [{"patch": "ability-prayer","speed": 0.95},{"patch": "ability-holy","gain": 0.31,"at": 0.075,"speed": 1.4},{"patch": "glass-tick","gain": 0.16,"at": 0.16,"speed": 0.92}]},
+        {"n": 221,"id": "ability-prayer-of-mending-impact","title": "Prayer of Mending: blessing passes onward","seconds": 0.53,"peak": 0.4,"placement": "point","layers": [{"patch": "ability-prayer","speed": 1.3},{"patch": "healing-chime","gain": 0.47,"at": 0.055,"speed": 1.32},{"patch": "glass-tick","gain": 0.22,"at": 0.2,"speed": 1.5}]},
+        {"n": 222,"id": "ability-purify-cast","title": "Purify: draw out affliction","seconds": 0.37,"peak": 0.35,"placement": "moving","layers": [{"patch": "ability-purify","speed": 0.83},{"patch": "ability-prayer","gain": 0.37,"at": 0.035,"speed": 1.3}]},
+        {"n": 223,"id": "ability-purify-impact","title": "Purify: clear ringing release","seconds": 0.43,"peak": 0.42,"placement": "point","layers": [{"patch": "ability-purify","speed": 1.17},{"patch": "glass-tick","gain": 0.46,"at": 0.04,"speed": 1.28,"count": 3,"spacing": 0.07,"falloff": 0.63},{"patch": "wisp","gain": 0.22,"at": 0.025,"speed": 1.8}]},
+        {"n": 224,"id": "ability-blink-cast","title": "Blink: space collapses","seconds": 0.32,"peak": 0.42,"placement": "point","layers": [{"patch": "ability-space-fold","speed": 1.17},{"patch": "electric-warp","gain": 0.34,"at": 0.02,"speed": 1.52}]},
+        {"n": 225,"id": "ability-blink-impact","title": "Blink: space opens","seconds": 0.37,"peak": 0.43,"placement": "point","layers": [{"patch": "ability-space-fold","speed": 1.55},{"patch": "ability-focus-rise","gain": 0.35,"at": 0.01,"speed": 1.48},{"patch": "glass-tick","gain": 0.22,"at": 0.08,"speed": 1.6}]},
+        {"n": 226,"id": "ability-frost-nova-cast","title": "Frost Nova: cold gathers","seconds": 0.42,"peak": 0.43,"placement": "moving","layers": [{"patch": "ability-focus-rise","speed": 0.89},{"patch": "ability-frost","gain": 0.42,"at": 0.07,"speed": 0.75},{"patch": "wind-whistle","gain": 0.2,"at": 0.04,"speed": 1.45}]},
+        {"n": 227,"id": "ability-frost-nova-impact","title": "Frost Nova: ice fractures outward","seconds": 0.56,"peak": 0.59,"placement": "point","layers": [{"patch": "ability-frost","speed": 0.88},{"patch": "ability-frost","gain": 0.38,"at": 0.075,"speed": 1.34,"count": 3,"spacing": 0.075,"falloff": 0.67},{"patch": "mass-thump","gain": 0.22,"at": 0.006,"speed": 1.25}]},
+        {"n": 228,"id": "ability-detonate-rune-cast","title": "Detonate Rune: trigger sigil","seconds": 0.37,"peak": 0.4,"placement": "moving","layers": [{"patch": "ability-rune-resonance","speed": 1.35},{"patch": "electric-charge","gain": 0.36,"at": 0.025,"speed": 1.6},{"patch": "glass-tick","gain": 0.26,"at": 0.12,"speed": 1.4}]},
+        {"n": 229,"id": "ability-detonate-rune-impact","title": "Detonate Rune: arcane burst","seconds": 0.61,"peak": 0.62,"placement": "point","layers": [{"patch": "ability-rune-resonance","speed": 0.8},{"patch": "electric-strike","gain": 0.73,"at": 0.006,"speed": 0.9},{"patch": "ability-frost","gain": 0.28,"at": 0.055,"speed": 1.25},{"patch": "mass-thump","gain": 0.32,"at": 0.012,"speed": 1.1}]}
+      ]
+    },
+    {
+      "title": "Existing class ability events",
+      "cues": [
+        {"n": 230,"id": "radiance-launch","title": "Radiance: bright bolt launch","seconds": 0.37,"peak": 0.46,"placement": "moving","layers": [
+            {"patch":"vow-glass","gain":0.94,"at":0.011,"speed":1},
+            {"patch":"ability-holy","speed":1.38},
+            {"patch":"ability-focus-rise","gain":0.42,"at":0.02,"speed":1.6},
+            {"patch":"ability-purify","gain":0.22,"at":0.055,"speed":1.25}
+          ]},
+        {"n": 231,"id": "radiance-impact","title": "Radiance: light strikes","seconds": 0.45,"peak": 0.5,"placement": "point","layers": [
+            {"patch":"driven-weight","gain":0.93,"at":0.003,"speed":1},
+            {"patch":"vow-glass","gain":1.22,"at":0.013,"speed":1.5},
+            {"patch":"ability-purify","speed":0.89},
+            {"patch":"ability-holy","gain":0.55,"at":0.012,"speed":1.6},
+            {"patch":"body-hit","gain":0.27,"at":0.006,"speed":1.25}
+          ]},
+        {"n": 232,"id": "ward-cast","title": "Ward: protective shell forms","seconds": 0.54,"peak": 0.45,"placement": "point","layers": [{"patch": "ability-ward-shell","speed": 0.85},{"patch": "ability-holy","gain": 0.45,"at": 0.04,"speed": 1.45},{"patch": "glass-tick","gain": 0.22,"at": 0.13,"speed": 1.2}]},
+        {"n": 233,"id": "ward-absorb","title": "Ward: shell absorbs a strike","seconds": 0.37,"peak": 0.42,"placement": "point","layers": [{"patch": "ability-ward-shell","speed": 1.27},{"patch": "glass-tick","gain": 0.35,"at": 0.012,"speed": 1.3},{"patch": "electric-warp","gain": 0.16,"at": 0.03,"speed": 1.5,"lowpass": 3000}]},
+        {"n": 234,"id": "ward-break","title": "Ward: shell shatters","seconds": 0.52,"peak": 0.52,"placement": "point","layers": [{"patch": "ability-ward-shell","speed": 1.48},{"patch": "ability-frost","gain": 0.44,"at": 0.01,"speed": 1.38},{"patch": "glass-tick","gain": 0.48,"at": 0.045,"count": 4,"spacing": 0.07,"falloff": 0.65}]},
+        {"n": 235,"id": "arcane-release","title": "Arcane focus: bolt releases","seconds": 0.36,"peak": 0.51,"placement": "moving","layers": [
+            {"patch":"focus-discharge","gain":0.71,"at":0.004,"speed":1},
+            {"patch":"electric-strike","speed":1.06},
+            {"patch":"ability-focus-rise","gain":0.47,"at":0.01,"speed":1.55},
+            {"patch":"ear-zip","gain":0.27,"at":0.03,"speed":1.1}
+          ]},
+        {"n": 236,"id": "arcane-pulse","title": "Arcane pulse: blast of force","seconds": 0.54,"peak": 0.56,"placement": "point","layers": [{"patch": "electric-warp","speed": 0.92},{"patch": "ability-rune-resonance","gain": 0.62,"at": 0.012,"speed": 1.2},{"patch": "mass-thump","gain": 0.35,"at": 0.005,"speed": 1.3}]},
+        {"n": 237,"id": "rune-place","title": "Rune: sigil settles into ground","seconds": 0.49,"peak": 0.43,"placement": "point","layers": [{"patch": "ability-focus-rise","speed": 1.05},{"patch": "ability-rune-resonance","gain": 0.58,"at": 0.07,"speed": 1.35},{"patch": "glass-tick","gain": 0.23,"at": 0.14,"speed": 1.1}]},
+        {"n": 238,"id": "rune-burst","title": "Rune: triggered burst","seconds": 0.59,"peak": 0.59,"placement": "point","layers": [{"patch": "ability-rune-resonance","speed": 0.76},{"patch": "electric-strike","gain": 0.62,"at": 0.012,"speed": 1.13},{"patch": "ability-purify","gain": 0.23,"at": 0.075,"speed": 0.8},{"patch": "mass-thump","gain": 0.29,"at": 0.004,"speed": 1.22}]},
+        {"n": 239,"id": "judgment-cast","title": "Judgment: summon verdict","seconds": 0.44,"peak": 0.45,"placement": "moving","layers": [{"patch": "ability-holy","speed": 1.1},{"patch": "ability-hammer-bell","gain": 0.35,"at": 0.04,"speed": 1.3},{"patch": "ability-focus-rise","gain": 0.24,"at": 0.085,"speed": 1.3}]},
+        {"n": 240,"id": "judgment-impact","title": "Judgment: luminous verdict strikes","seconds": 0.55,"peak": 0.57,"placement": "point","layers": [{"patch": "ability-hammer-bell","speed": 1.22},{"patch": "ability-purify","gain": 0.55,"at": 0.006,"speed": 1.05},{"patch": "ability-holy","gain": 0.4,"at": 0.06,"speed": 1.2}]},
+        {"n": 241,"id": "hammer-windup","title": "Hammer: heavy windup","seconds": 0.38,"peak": 0.34,"placement": "moving","layers": [{"patch": "leather","speed": 0.78},{"patch": "armor-plate","gain": 0.43,"at": 0.055,"speed": 0.9},{"patch": "ability-hammer-bell","gain": 0.16,"at": 0.1,"speed": 0.7}]},
+        {"n": 242,"id": "hammer-swing","title": "Hammer: heavy overhead swing","seconds": 0.35,"peak": 0.49,"placement": "moving","rate_spread":0.017, "layers": [
+            {"patch":"steel-pressure","gain":1.13,"at":0,"speed":0.79},
+            {"patch":"heavy-whoosh","speed":1.45},
+            {"patch":"blade-swipe","gain":0.35,"at":0.02,"speed":0.72},
+            {"patch":"ability-hammer-bell","gain":0.24,"at":0.07,"speed":0.8}
+          ]},
+        {"n": 243,"id": "hammer-impact","title": "Hammer: crushing contact","seconds": 0.5,"peak": 0.62,"placement": "point","rate_spread":0.023, "layers": [
+            {"patch":"driven-weight","gain":1.29,"at":0.002,"speed":0.77},
+            {"patch":"steel-bite","gain":0.94,"at":0,"speed":0.68},
+            {"patch":"rivet-tremor","gain":0.42,"at":0.034,"speed":1.21,"count":4,"spacing":0.036,"jitter":0.013,"falloff":0.63},
+            {"patch":"ability-hammer-bell","speed":0.84},
+            {"patch":"body-hit","gain":0.72,"at":0.006,"speed":0.7},
+            {"patch":"armor-plate","gain":0.43,"at":0.02,"speed":0.82}
+          ]},
+        {"n": 244,"id": "infiltrator-windup","title": "Infiltrator: quick blade preparation","seconds": 0.23,"peak": 0.28,"placement": "moving","layers": [{"patch": "leather","speed": 1.4},{"patch": "ability-steel-edge","gain": 0.28,"at": 0.045,"speed": 1.3},{"patch": "cloth","gain": 0.25,"at": 0.02,"speed": 1.5}]},
+        {"n": 245,"id": "infiltrator-swing","title": "Infiltrator: quick blade thrust","seconds": 0.25,"peak": 0.4,"placement": "moving","rate_spread":0.017, "layers": [
+            {"patch":"steel-pressure","gain":0.79,"at":0.027,"speed":1.32},
+            {"patch":"steel-whistle","gain":0.8,"at":0.039,"speed":1.37},
+            {"patch":"blade-swipe","speed":1.55},
+            {"patch":"ability-steel-edge","gain":0.42,"at":0.012,"speed":1.2},
+            {"patch":"ear-zip","gain":0.21,"at":0.028,"speed":1.45}
+          ]},
+        {"n": 246,"id": "infiltrator-impact","title": "Infiltrator: blade finds its mark","seconds": 0.34,"peak": 0.49,"placement": "point","rate_spread":0.028, "layers": [
+            {"patch":"steel-bite","gain":1.03,"at":0,"speed":1.21},
+            {"patch":"driven-weight","gain":0.71,"at":0.005,"speed":1.34},
+            {"patch":"blade-slice","speed":1.38},
+            {"patch":"ability-steel-edge","gain":0.42,"at":0.003,"speed":1.34},
+            {"patch":"body-hit","gain":0.45,"at":0.012,"speed":1.26}
+          ]},
+        {"n": 247,"id": "sneak-enter","title": "Sneak: settle into stealth","seconds": 0.36,"peak": 0.23,"placement": "listener","layers": [{"patch": "ability-shadow-air","speed": 1.25,"lowpass": 2200},{"patch": "cloth","gain": 0.36,"at": 0.035,"speed": 1.25,"lowpass": 2400}]},
+        {"n": 248,"id": "sneak-vanish","title": "Vanish: earned escape into stealth","seconds": 0.43,"peak": 0.3,"placement": "listener","layers": [{"patch": "ability-shadow-air","speed": 0.9},{"patch": "ability-space-fold","gain": 0.35,"at": 0.03,"speed": 1.3,"lowpass": 2200},{"patch": "breath-in","gain": 0.18,"at": 0.06,"speed": 1.4,"lowpass": 1800}]},
+        {"n": 249,"id": "aegis-cast","title": "Aegis: guardian shield rises","seconds": 0.52,"peak": 0.48,"placement": "point","layers": [{"patch": "ability-ward-shell","speed": 0.76},{"patch": "ability-holy","gain": 0.47,"at": 0.04,"speed": 1.14},{"patch": "ability-hammer-bell","gain": 0.24,"at": 0.08,"speed": 1.2}]},
+        {"n": 250,"id": "aegis-absorb","title": "Aegis: guardian shield absorbs a blow","seconds": 0.42,"peak": 0.49,"placement": "point","layers": [{"patch": "ability-ward-shell","speed": 1.05},{"patch": "ability-hammer-bell","gain": 0.44,"at": 0.006,"speed": 1.3},{"patch": "metal-ring","gain": 0.21,"at": 0.04,"speed": 1.2}]},
+        {"n": 251,"id": "arcane-charge-held","title": "Arcane focus: sustained charging","seconds": 2.1,"peak": 0.38,"placement": "moving","loop": true,"layers": [{"patch": "arcane-held-hum"}]}
+      ]
+    },
+    {
+      "title": "Menu settings",
+      "cues": [
+        {
+          "n":252, "id":"menu-adjust", "title":"Menu setting changes", "seconds":0.18, "peak":0.21, "placement":"listener",
+          "layers": [
+            {"patch":"ui-wood","speed":1.44,"gain":0.65,"lowpass":2600},
+            {"patch":"ui-note","speed":1.50,"gain":0.26,"at":0.017,"lowpass":2300}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Weapon strokes",
+      "cues": [
+        {"n":253,"id":"sword-forehand","title":"Forward sword cut","seconds":0.32,"peak":0.46,"placement":"moving","rate_spread":0.017, "layers":[{"patch":"steel-pressure","gain":1,"at":0,"speed":1},{"patch":"steel-whistle","gain":0.78,"at":0.014,"speed":1},{"patch":"leather","gain":0.37,"at":0.006,"speed":1},{"patch":"ability-steel-edge","gain":0.13,"at":0.039,"speed":1.16}]}
+      ]
+    }
+  ]
+}

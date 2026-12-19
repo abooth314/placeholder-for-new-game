@@ -1,0 +1,114 @@
+{
+  "source_build": "8.1.5.29683",
+  "status": "BFA client safe locations; dated dock change independently supported",
+  "anchors": [
+    {
+      "id": "anchor.4848",
+      "kind": "anchor",
+      "title": "Hillsbrad Foothills BG - Alliance Start",
+      "summary": "Client safe location from BFA build 8.1.5.29683. A named client location is not a fresh server spawn test.",
+      "edition_tags": [
+        "brawl",
+        "retail-12.1.5"
+      ],
+      "source_ids": [
+        "src.db2-bfa"
+      ],
+      "safe_location_id": 4848,
+      "map_id": 1280,
+      "xyz": [
+        1834.0711669922,
+        1077.6372070312,
+        12.05399799347
+      ],
+      "facing_degrees": 350.26208496094,
+      "location_build": "8.1.5.29683",
+      "native_fermi": [
+        42.70046,
+        -228.76086,
+        6.6297
+      ]
+    },
+    {
+      "id": "anchor.4849",
+      "kind": "anchor",
+      "title": "Hillsbrad Foothills BG - Horde Start",
+      "summary": "Client safe location from BFA build 8.1.5.29683. A named client location is not a fresh server spawn test.",
+      "edition_tags": [
+        "brawl",
+        "retail-12.1.5"
+      ],
+      "source_ids": [
+        "src.db2-bfa"
+      ],
+      "safe_location_id": 4849,
+      "map_id": 1280,
+      "xyz": [
+        2671.6242675781,
+        744.13195800781,
+        58.77724075317
+      ],
+      "facing_degrees": 183.49650573731,
+      "location_build": "8.1.5.29683",
+      "native_fermi": [
+        -140.72742,
+        231.89335,
+        32.32748
+      ]
+    },
+    {
+      "id": "anchor.4850",
+      "kind": "anchor",
+      "title": "Hillsbrad BG - Graveyard (A)",
+      "summary": "Client safe location from BFA build 8.1.5.29683. A named client location is not a fresh server spawn test.",
+      "edition_tags": [
+        "brawl",
+        "retail-12.1.5"
+      ],
+      "source_ids": [
+        "src.db2-bfa"
+      ],
+      "safe_location_id": 4850,
+      "map_id": 1280,
+      "xyz": [
+        1759.3454589844,
+        1073.1735839844,
+        6.87960481644
+      ],
+      "facing_degrees": 0.0,
+      "location_build": "8.1.5.29683",
+      "native_fermi": [
+        40.24547,
+        -269.86,
+        3.78378
+      ]
+    },
+    {
+      "id": "anchor.4851",
+      "kind": "anchor",
+      "title": "Hillsbrad BG - Graveyard (H)",
+      "summary": "Client safe location from BFA build 8.1.5.29683. A named client location is not a fresh server spawn test.",
+      "edition_tags": [
+        "brawl",
+        "retail-12.1.5"
+      ],
+      "source_ids": [
+        "src.db2-bfa"
+      ],
+      "safe_location_id": 4851,
+      "map_id": 1280,
+      "xyz": [
+        2654.1875,
+        619.06427001953,
+        55.853515625
+      ],
+      "facing_degrees": 99.94512939453,
+      "location_build": "8.1.5.29683",
+      "native_fermi": [
+        -209.51465,
+        222.30313,
+        30.71943
+      ]
+    }
+  ]
+}

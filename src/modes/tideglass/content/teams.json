@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "factions": [
+    {"id": "tideglass:keelward", "name": "Keelward", "short": "Keelward", "color": [0.20, 0.44, 0.88]},
+    {"id": "tideglass:kilnward", "name": "Kilnward", "short": "Kilnward", "color": [0.86, 0.22, 0.16]}
+  ],
+  "scenarios": [
+    {
+      "id": "tideglass:reach",
+      "factions": ["tideglass:keelward", "tideglass:kilnward"],
+      "relations": [[1, -1], [-1, 1]],
+      "starting_per_faction": 0
+    }
+  ]
+}

@@ -1,0 +1,1048 @@
+{
+  "schema": 1,
+  "source_build": "12.1.5.70783",
+  "copyright_sensitive": true,
+  "distribution_review_required": true,
+  "ui_map_assignment": {
+    "UiMin_0": "0",
+    "UiMin_1": "0",
+    "UiMax_0": "1",
+    "UiMax_1": "1",
+    "Region_0": "-58.33333206177",
+    "Region_1": "-2125",
+    "Region_2": "-1000000",
+    "Region_3": "1708.3332519531",
+    "Region_4": "525",
+    "Region_5": "1000000",
+    "ID": "40413",
+    "UiMapID": "169",
+    "OrderIndex": "0",
+    "MapID": "628",
+    "AreaID": "4710",
+    "WMODoodadPlacementID": "0",
+    "WMOGroupID": "0",
+    "Field_11_2_5_62687_010": "0"
+  },
+  "queue_id": 30,
+  "sites": [
+    {
+      "id": "site.alliance-keep",
+      "label": "Alliance Keep — main building",
+      "source_xyz": [
+        255.05339,
+        -831.92904,
+        48.9162
+      ],
+      "source_ids": [
+        "src.client-retail-70783",
+        "src.video.-kt20PMGJ8U"
+      ],
+      "paper_uv": [
+        0.5120486943396226,
+        0.8226112811000379
+      ],
+      "native_fermi": [
+        7.024388799999997,
+        -119.88825419999999,
+        10.761564000000002
+      ],
+      "position_role": "exact WMO origin; not commander position"
+    },
+    {
+      "id": "site.horde-keep",
+      "label": "Horde Keep — main building",
+      "source_xyz": [
+        1319.38932,
+        -765.0306,
+        48.04024
+      ],
+      "source_ids": [
+        "src.client-retail-70783",
+        "src.video.QB8amQQQzmE",
+        "src.video.AEmsV_hjV7s"
+      ],
+      "paper_uv": [
+        0.486804,
+        0.22015695291479304
+      ],
+      "native_fermi": [
+        -7.693267999999989,
+        114.2656504,
+        10.5688528
+      ],
+      "position_role": "exact WMO origin"
+    },
+    {
+      "id": "site.workshop",
+      "label": "Workshop and Siege Factory",
+      "source_xyz": [
+        765.33366,
+        -883.17904,
+        13.0703
+      ],
+      "source_ids": [
+        "src.client-retail-70783",
+        "src.trinitycore-battlegroundic-h",
+        "src.video.-kt20PMGJ8U"
+      ],
+      "paper_uv": [
+        0.5313883169811321,
+        0.5337733789077899
+      ],
+      "native_fermi": [
+        18.299388799999996,
+        -7.626594799999998,
+        2.875466
+      ],
+      "position_role": "exact WMO origin"
+    },
+    {
+      "id": "site.hangar",
+      "label": "Hangar and Mt. Conquest plateau",
+      "source_xyz": [
+        744.27702,
+        -1195.45638,
+        166.82124
+      ],
+      "source_ids": [
+        "src.client-retail-70783",
+        "src.trinitycore-battlegroundic-h",
+        "src.video.xabyxyB9G_o",
+        "src.video.AEmsV_hjV7s"
+      ],
+      "paper_uv": [
+        0.6492288226415095,
+        0.5456922322955906
+      ],
+      "native_fermi": [
+        87.00040360000001,
+        -12.259055600000002,
+        36.7006728
+      ],
+      "position_role": "exact WMO origin"
+    },
+    {
+      "id": "site.docks",
+      "label": "Docks, piers and ship interior",
+      "source_xyz": [
+        795.48503,
+        -225.43099,
+        -4.86606
+      ],
+      "source_ids": [
+        "src.client-retail-70783",
+        "src.trinitycore-battlegroundic-h",
+        "src.video.QB8amQQQzmE"
+      ],
+      "paper_uv": [
+        0.28318150566037736,
+        0.5167065649017882
+      ],
+      "native_fermi": [
+        -126.40518219999998,
+        -0.9932933999999887,
+        -1.0705332
+      ],
+      "position_role": "exact WMO origin, below the water surface; not a ground standing point"
+    },
+    {
+      "id": "site.refinery",
+      "label": "Refinery and oil platform",
+      "source_xyz": [
+        1292.54362,
+        -398.20833,
+        33.72539
+      ],
+      "source_ids": [
+        "src.client-retail-70783",
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "paper_uv": [
+        0.3483805018867924,
+        0.23535263287099134
+      ],
+      "native_fermi": [
+        -88.3941674,
+        108.35959639999999,
+        7.419585799999999
+      ],
+      "position_role": "exact WMO origin"
+    },
+    {
+      "id": "site.quarry",
+      "label": "Quarry and southeastern extraction bowl",
+      "source_xyz": [
+        251.016,
+        -1159.32,
+        17.2376
+      ],
+      "source_ids": [
+        "src.client-retail-70783",
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "paper_uv": [
+        0.6355924528301886,
+        0.8248965963012937
+      ],
+      "native_fermi": [
+        79.05039999999998,
+        -120.77648,
+        3.792272
+      ],
+      "position_role": "qualified historical banner anchor, not an independently observed live position"
+    },
+    {
+      "id": "site.lighthouse",
+      "label": "Northwestern lighthouse and beam",
+      "source_xyz": [
+        1045.04948,
+        -219.51497,
+        26.90782
+      ],
+      "source_ids": [
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.28094904528301884,
+        0.3754436620665245
+      ],
+      "native_fermi": [
+        -127.70670660000002,
+        53.91088559999998,
+        5.9197204
+      ],
+      "position_role": "exact WMO origin"
+    },
+    {
+      "id": "site.goblin-bridge",
+      "label": "Northern goblin bridge over the channel",
+      "source_xyz": [
+        997.84049,
+        -587.51497,
+        24.2721
+      ],
+      "source_ids": [
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.4198169698113207,
+        0.4021657331280115
+      ],
+      "native_fermi": [
+        -46.74670660000001,
+        43.52490780000001,
+        5.339861999999999
+      ],
+      "position_role": "qualified historical spawn; see owning atlas record"
+    },
+    {
+      "id": "site.alliance-graveyard",
+      "label": "Alliance courtyard graveyard",
+      "source_xyz": [
+        278.42,
+        -883.2,
+        49.89
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h",
+        "src.trinitycore-battlegroundic-cpp",
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.5313962264150943,
+        0.8093848974623863
+      ],
+      "native_fermi": [
+        18.30400000000001,
+        -114.74759999999999,
+        10.9758
+      ],
+      "position_role": "qualified historical spirit-guide spawn; terrain and art context measured separately"
+    },
+    {
+      "id": "site.horde-graveyard",
+      "label": "Horde courtyard graveyard",
+      "source_xyz": [
+        1300.91,
+        -834.04,
+        48.91
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h",
+        "src.trinitycore-battlegroundic-cpp",
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.5128452830188679,
+        0.23061694585698386
+      ],
+      "native_fermi": [
+        7.488799999999992,
+        110.20020000000002,
+        10.7602
+      ],
+      "position_role": "qualified historical spirit-guide spawn; terrain and art context measured separately"
+    },
+    {
+      "id": "site.workshop-graveyard",
+      "label": "Workshop graveyard",
+      "source_xyz": [
+        775.74,
+        -652.77,
+        9.31
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h",
+        "src.trinitycore-battlegroundic-cpp",
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.44444150943396227,
+        0.5278829975001386
+      ],
+      "native_fermi": [
+        -32.390600000000006,
+        -5.337199999999998,
+        2.0482
+      ],
+      "position_role": "qualified historical spirit-guide spawn; terrain and art context measured separately"
+    },
+    {
+      "id": "site.docks-graveyard",
+      "label": "Docks graveyard",
+      "source_xyz": [
+        629.57,
+        -279.83,
+        11.33
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h",
+        "src.trinitycore-battlegroundic-cpp",
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.30370943396226413,
+        0.6106207372200004
+      ],
+      "native_fermi": [
+        -114.43740000000001,
+        -37.49459999999999,
+        2.4926
+      ],
+      "position_role": "qualified historical spirit-guide spawn; terrain and art context measured separately"
+    },
+    {
+      "id": "site.hangar-graveyard",
+      "label": "Hangar graveyard",
+      "source_xyz": [
+        780.729,
+        -1103.08,
+        135.51
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h",
+        "src.trinitycore-battlegroundic-cpp",
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.6143698113207547,
+        0.5250590351038712
+      ],
+      "native_fermi": [
+        66.67759999999998,
+        -4.239619999999991,
+        29.812199999999997
+      ],
+      "position_role": "qualified historical spirit-guide spawn; terrain and art context measured separately"
+    },
+    {
+      "id": "site.alliance-fallback-graveyard",
+      "label": "Alliance southwestern fallback graveyard",
+      "source_xyz": [
+        438.86,
+        -310.04,
+        51.81
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h",
+        "src.trinitycore-battlegroundic-cpp",
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.31510943396226415,
+        0.7185697988740668
+      ],
+      "native_fermi": [
+        -107.79119999999999,
+        -79.4508,
+        11.398200000000001
+      ],
+      "position_role": "qualified historical spirit-guide spawn; terrain and art context measured separately"
+    },
+    {
+      "id": "site.horde-fallback-graveyard",
+      "label": "Horde northeastern fallback graveyard",
+      "source_xyz": [
+        1148.65,
+        -1250.98,
+        16.6
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h",
+        "src.trinitycore-battlegroundic-cpp",
+        "src.client-retail-70783"
+      ],
+      "paper_uv": [
+        0.6701811320754717,
+        0.3168018555494391
+      ],
+      "native_fermi": [
+        99.21560000000001,
+        76.70300000000002,
+        3.652
+      ],
+      "position_role": "qualified historical spirit-guide spawn; terrain and art context measured separately"
+    },
+    {
+      "id": "site.quarry-ship",
+      "label": "Quarry icebreaker WMO origin",
+      "source_xyz": [
+        219.38737,
+        -1175.15169,
+        25.25979
+      ],
+      "source_ids": [
+        "src.client-retail-70783"
+      ],
+      "position_role": "WMO origin; distinct from Quarry banner",
+      "native_fermi": [
+        82.53337179999998,
+        -127.7347786,
+        5.5571538
+      ]
+    }
+  ],
+  "historical_spawns": [
+    {
+      "id": "emulation-spawn.npc-overlord-agmar",
+      "slot": "BG_IC_NPC_OVERLORD_AGMAR",
+      "entry": 34922,
+      "source_xyz": [
+        1295.44,
+        -765.733,
+        70.0541
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 471,
+      "team": "TEAM_HORDE"
+    },
+    {
+      "id": "emulation-spawn.npc-high-commander-halford-wyrmbane",
+      "slot": "BG_IC_NPC_HIGH_COMMANDER_HALFORD_WYRMBANE",
+      "entry": 34924,
+      "source_xyz": [
+        224.983,
+        -831.573,
+        60.9034
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 472,
+      "team": "TEAM_ALLIANCE"
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-1-1",
+      "slot": "BG_IC_GO_TELEPORTER_1_1",
+      "entry": 195314,
+      "source_xyz": [
+        1143.25,
+        -779.599,
+        48.629
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 573,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-1-2",
+      "slot": "BG_IC_GO_TELEPORTER_1_2",
+      "entry": 195314,
+      "source_xyz": [
+        1236.53,
+        -669.415,
+        48.2729
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 574,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-2-1",
+      "slot": "BG_IC_GO_TELEPORTER_2_1",
+      "entry": 195313,
+      "source_xyz": [
+        1233.27,
+        -844.526,
+        48.8824
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 575,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-3-1",
+      "slot": "BG_IC_GO_TELEPORTER_3_1",
+      "entry": 195315,
+      "source_xyz": [
+        311.92,
+        -913.972,
+        48.8159
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 576,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-2-2",
+      "slot": "BG_IC_GO_TELEPORTER_2_2",
+      "entry": 195313,
+      "source_xyz": [
+        1235.53,
+        -683.872,
+        49.304
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 577,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-4-1",
+      "slot": "BG_IC_GO_TELEPORTER_4_1",
+      "entry": 195316,
+      "source_xyz": [
+        397.089,
+        -859.382,
+        48.8993
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 578,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-3-2",
+      "slot": "BG_IC_GO_TELEPORTER_3_2",
+      "entry": 195315,
+      "source_xyz": [
+        324.635,
+        -749.128,
+        49.3602
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 579,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-3-3",
+      "slot": "BG_IC_GO_TELEPORTER_3_3",
+      "entry": 195315,
+      "source_xyz": [
+        425.675,
+        -857.09,
+        48.5104
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 580,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-4-2",
+      "slot": "BG_IC_GO_TELEPORTER_4_2",
+      "entry": 195316,
+      "source_xyz": [
+        323.54,
+        -888.361,
+        48.9197
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 581,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-4-3",
+      "slot": "BG_IC_GO_TELEPORTER_4_3",
+      "entry": 195316,
+      "source_xyz": [
+        326.285,
+        -777.366,
+        49.0208
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 582,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-1-3",
+      "slot": "BG_IC_GO_TELEPORTER_1_3",
+      "entry": 195314,
+      "source_xyz": [
+        1235.09,
+        -857.898,
+        48.9163
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 583,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-2-3",
+      "slot": "BG_IC_GO_TELEPORTER_2_3",
+      "entry": 195313,
+      "source_xyz": [
+        1158.76,
+        -746.182,
+        48.6277
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 584,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-a-1",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_A_1",
+      "entry": 195701,
+      "source_xyz": [
+        425.686,
+        -857.092,
+        48.51
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 589,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-a-2",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_A_2",
+      "entry": 195701,
+      "source_xyz": [
+        324.634,
+        -749.148,
+        49.359
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 590,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-a-3",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_A_3",
+      "entry": 195701,
+      "source_xyz": [
+        311.911,
+        -913.986,
+        48.8157
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 591,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-a-4",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_A_4",
+      "entry": 195701,
+      "source_xyz": [
+        326.266,
+        -777.347,
+        49.0215
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 592,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-a-5",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_A_5",
+      "entry": 195701,
+      "source_xyz": [
+        323.55,
+        -888.347,
+        48.9198
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 593,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-a-6",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_A_6",
+      "entry": 195701,
+      "source_xyz": [
+        397.116,
+        -859.378,
+        48.8989
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 594,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-h-1",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_H_1",
+      "entry": 195702,
+      "source_xyz": [
+        1143.25,
+        -779.623,
+        48.6291
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 596,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-h-2",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_H_2",
+      "entry": 195702,
+      "source_xyz": [
+        1158.64,
+        -746.148,
+        48.6277
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 597,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-h-3",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_H_3",
+      "entry": 195702,
+      "source_xyz": [
+        1233.25,
+        -844.573,
+        48.8836
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 598,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-h-4",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_H_4",
+      "entry": 195702,
+      "source_xyz": [
+        1235.07,
+        -857.957,
+        48.9163
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 599,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-h-5",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_H_5",
+      "entry": 195702,
+      "source_xyz": [
+        1236.46,
+        -669.344,
+        48.2684
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 600,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-teleporter-effects-h-6",
+      "slot": "BG_IC_GO_TELEPORTER_EFFECTS_H_6",
+      "entry": 195702,
+      "source_xyz": [
+        1235.6,
+        -683.806,
+        49.3028
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 601,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-horde-banner",
+      "slot": "BG_IC_GO_HORDE_BANNER",
+      "entry": 195393,
+      "source_xyz": [
+        1284.76,
+        -705.668,
+        48.9163
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 614,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-alliance-banner",
+      "slot": "BG_IC_GO_ALLIANCE_BANNER",
+      "entry": 195396,
+      "source_xyz": [
+        299.153,
+        -784.589,
+        48.9162
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 615,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-workshop-banner",
+      "slot": "BG_IC_GO_WORKSHOP_BANNER",
+      "entry": 195133,
+      "source_xyz": [
+        776.229,
+        -804.283,
+        6.45052
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 617,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-docks-banner",
+      "slot": "BG_IC_GO_DOCKS_BANNER",
+      "entry": 195157,
+      "source_xyz": [
+        726.385,
+        -360.205,
+        17.8153
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 618,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-hangar-banner",
+      "slot": "BG_IC_GO_HANGAR_BANNER",
+      "entry": 195158,
+      "source_xyz": [
+        807.78,
+        -1000.07,
+        132.381
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 619,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-quarry-banner",
+      "slot": "BG_IC_GO_QUARRY_BANNER",
+      "entry": 195338,
+      "source_xyz": [
+        251.016,
+        -1159.32,
+        17.2376
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 620,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-refinery-banner",
+      "slot": "BG_IC_GO_REFINERY_BANNER",
+      "entry": 195343,
+      "source_xyz": [
+        1269.5,
+        -400.809,
+        37.6253
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 621,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-huge-seaforium-bombs-a-1",
+      "slot": "BG_IC_GO_HUGE_SEAFORIUM_BOMBS_A_1",
+      "entry": 195332,
+      "source_xyz": [
+        297.3212,
+        -851.321167,
+        48.91627
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 684,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-huge-seaforium-bombs-a-2",
+      "slot": "BG_IC_GO_HUGE_SEAFORIUM_BOMBS_A_2",
+      "entry": 195332,
+      "source_xyz": [
+        298.104156,
+        -861.026062,
+        48.916275
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 685,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-huge-seaforium-bombs-a-3",
+      "slot": "BG_IC_GO_HUGE_SEAFORIUM_BOMBS_A_3",
+      "entry": 195332,
+      "source_xyz": [
+        300.371521,
+        -818.732666,
+        48.91625
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 686,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-huge-seaforium-bombs-a-4",
+      "slot": "BG_IC_GO_HUGE_SEAFORIUM_BOMBS_A_4",
+      "entry": 195332,
+      "source_xyz": [
+        302.1354,
+        -810.7083,
+        48.91625
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 687,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-huge-seaforium-bombs-h-1",
+      "slot": "BG_IC_GO_HUGE_SEAFORIUM_BOMBS_H_1",
+      "entry": 195333,
+      "source_xyz": [
+        1268.30908,
+        -745.783,
+        48.9187775
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 689,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-huge-seaforium-bombs-h-2",
+      "slot": "BG_IC_GO_HUGE_SEAFORIUM_BOMBS_H_2",
+      "entry": 195333,
+      "source_xyz": [
+        1268.50867,
+        -738.1215,
+        48.9175
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 690,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-huge-seaforium-bombs-h-3",
+      "slot": "BG_IC_GO_HUGE_SEAFORIUM_BOMBS_H_3",
+      "entry": 195333,
+      "source_xyz": [
+        1273.066,
+        -786.572937,
+        48.9419174
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 691,
+      "team": null
+    },
+    {
+      "id": "emulation-spawn.go-huge-seaforium-bombs-h-4",
+      "slot": "BG_IC_GO_HUGE_SEAFORIUM_BOMBS_H_4",
+      "entry": 195333,
+      "source_xyz": [
+        1273.849,
+        -796.2778,
+        48.9364281
+      ],
+      "source_ids": [
+        "src.trinitycore-battlegroundic-h"
+      ],
+      "source_line": 692,
+      "team": null
+    }
+  ],
+  "inputs_sha256": {
+    "tables.json": "16e9786cc46e498231432e767bd4971400d17eb336abbe530bdf5ce1be9c11e6",
+    "chunks.csv": "9a6319460b1944a3f8ca66bdbb62b339458f0fcd1e1e4f511af888d19f951729",
+    "placements.csv": "c165f0d85936b3782648088e9471e27c984e09b6508e4b4db30760d9e4241634",
+    "models.json": "d0d37720221c9a1500d0e8184f3663d880ea82f603c419ee1b0d14a4a51cb328"
+  }
+}

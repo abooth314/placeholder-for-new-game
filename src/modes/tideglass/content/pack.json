@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "tideglass",
+  "dependencies": [
+    "core"
+  ],
+  "replace": false,
+  "sessions": [
+    {
+      "id": "tideglass:reach",
+      "name": "Tideglass Reach",
+      "description": "A Battle for Gilneas reconstruction: Lighthouse, Waterworks and Mines. Eight per crew, Blitz capture and discrete resource awards to 1,500.",
+      "native_rules": "tideglass",
+      "scenario": "tideglass:reach",
+      "order": 35,
+      "rules": "tideglass:reach"
+    }
+  ],
+  "files": [
+    "teams.json",
+    "scenery.json",
+    "details.json",
+    "interiors.json",
+    "sounds.json"
+  ]
+}

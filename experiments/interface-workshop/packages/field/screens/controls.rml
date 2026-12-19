@@ -1,0 +1,4 @@
+<div id="number-settings"></div><div id="choice-settings"></div>
+<div class="actions"><button id="apply-settings" class="primary" data-action="settings-apply">Apply changes</button><button id="discard-settings" data-action="settings-discard">Discard changes</button></div>
+<h3>Keyboard bindings</h3><div id="bind-notice" class="muted"></div><div id="bindings"></div>
+<h3>Mouse and controller</h3><p class="muted">Mouse: left button uses primary, right drag looks, wheel zooms. Controller: left stick moves, right stick looks, south jumps, west interacts, triggers use abilities, Start opens the menu.</p>

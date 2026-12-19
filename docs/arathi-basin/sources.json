@@ -1,0 +1,722 @@
+[
+  {
+    "id": "blizzard-classic",
+    "title": "WoW Classic: Arathi Basin Now Available!",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/23320961/wow-classic-arathi-basin-now-available",
+    "scope": "2020 launch, 15v15, level 20+, 2000, factions, starting positions, mine screenshot."
+  },
+  {
+    "id": "blizzard-anniversary",
+    "title": "WoW 20th Anniversary Edition Phase 3 Honor Cap, Arathi Basin, and More Now Live!",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/24182548/wow-20th-anniversary-edition-phase-3-honor-cap-arathi-basin-and-more-now-live",
+    "scope": "Classic Anniversary phase 3, 2000 target, initial nodes and holiday rules."
+  },
+  {
+    "id": "blizzard-tournament-rules",
+    "title": "WoW Classic Fall Conquest official rules",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://bnetcmsus-a.akamaihd.net/cms/template_resource/2OYRK2FDRI6S1599689519696.pdf",
+    "scope": "Section 4, especially 4.2(f), defines 15-player teams, race to 2000 and replay on tie."
+  },
+  {
+    "id": "blizzard-tournament-finals",
+    "title": "WoW Classic Fall Conquest NA Finals",
+    "creator": "World of Warcraft",
+    "kind": "official-play",
+    "url": "https://www.youtube.com/watch?v=lb9gse3BGG8",
+    "scope": "2020-10-18 official NA broadcast. First match chapter at 1:00:46. Gate, split spectator view, captured base HUD and tactical inset."
+  },
+  {
+    "id": "blizzard-tournament-results",
+    "title": "Meet the WoW Classic Fall Conquest Regional Champions!",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/23548758/meet-the-wow-classic-fall-conquest-regional-champions",
+    "scope": "Confirms 2020 tournament's 15v15 Arathi Basin format and teams."
+  },
+  {
+    "id": "archive-guide",
+    "title": "Arathi Basin archived guide and artwork",
+    "creator": "ArchiveCraft, archiving Blizzard material",
+    "kind": "archived-publisher",
+    "url": "https://archivecraft.com/townhall/pvp/battlegrounds/arathi-basin/",
+    "scope": "Period guide, directional layout, panorama, official trailer and pickup stills. alliancest.jpg visibly depicts the Lumber Mill."
+  },
+  {
+    "id": "archive-trailer",
+    "title": "2005 Arathi Basin gameplay trailer",
+    "creator": "Blizzard Entertainment, hosted by Legacy of Warcraft",
+    "kind": "archived-publisher",
+    "url": "https://legacyofwarcraft.com/media-videos.html",
+    "scope": "Edited 76 s trailer. Gate and banner geometry, landmarks, terrain, music and logo. No continuous timing benchmarks."
+  },
+  {
+    "id": "classic-match",
+    "title": "Live Destro Warlock PvP With Commentary!! Classic WoW Arathi Basin",
+    "creator": "Executus Gaming",
+    "kind": "firsthand",
+    "url": "https://www.youtube.com/watch?v=WjZLPJcmPNM",
+    "scope": "2025-04-18 Classic capture with the 2000 HUD. Edited source, use only continuous windows. Commentary is part of the recording."
+  },
+  {
+    "id": "classic-wowhead",
+    "title": "Arathi Basin Battleground Strategy \u00e2\u20ac\u201d WoW Classic",
+    "creator": "RenataKane, Wowhead",
+    "kind": "reference",
+    "url": "https://www.wowhead.com/classic/guide/arathi-basin-battleground-strategy-wow-classic",
+    "scope": "Classic resources, state, tactics and faction access. Its one and two base intervals conflict with observed footage. Its Lumber Mill compass text conflicts with the map."
+  },
+  {
+    "id": "classic-wowhead-fresh",
+    "title": "The Arathi Basin Battleground is Now Live \u00e2\u20ac\u201d WoW Classic Fresh",
+    "creator": "Wowhead",
+    "kind": "reference",
+    "url": "https://www.wowhead.com/news/the-arathi-basin-battleground-is-now-live-wow-classic-fresh-376225",
+    "scope": "Fresh report lists 11 s and 10 s at one and two bases. Requires a same-realm recording to resolve."
+  },
+  {
+    "id": "classic-icyveins",
+    "title": "Arathi Basin PvP Battleground Guide",
+    "creator": "Icy Veins",
+    "kind": "reference",
+    "url": "https://www.icy-veins.com/wow-classic/arathi-basin-pvp-battleground-guide",
+    "scope": "Strategy, map and Classic capture/defense descriptions. Use timestamped footage for tested scoring claims."
+  },
+  {
+    "id": "classic-core-header",
+    "title": "CMaNGOS Classic Arathi Basin data",
+    "creator": "CMaNGOS",
+    "kind": "reconstruction",
+    "url": "https://github.com/cmangos/mangos-classic/blob/2872ec958f4a16c268f763f8160aa9d787653413/src/game/BattleGround/BattleGroundAB.h",
+    "scope": "Community implementation with 12/9/6/3/1 tick intervals, sound IDs, world states and graveyard IDs."
+  },
+  {
+    "id": "classic-core-logic",
+    "title": "CMaNGOS Classic Arathi Basin logic",
+    "creator": "CMaNGOS",
+    "kind": "reconstruction",
+    "url": "https://github.com/cmangos/mangos-classic/blob/2c1eee6537e071e46c4fcc96446a4a487777b15c/src/game/BattleGround/BattleGroundAB.cpp",
+    "scope": "Community capture transitions and timing accumulator, warning and score clamp. Use the live samples to resolve what is observed."
+  },
+  {
+    "id": "wrath-patch",
+    "title": "Patch 3.2 Call of the Crusade notes and review",
+    "creator": "Wowhead, reporting historical patch notes",
+    "kind": "archived-publisher",
+    "url": "https://www.wowhead.com/classic/news/patch-3-2-call-of-the-crusade-review-112530",
+    "scope": "Wrath-era transition from 2000 to 1600 and flag interaction from 10 s to 8 s, distinct from the settlement timer."
+  },
+  {
+    "id": "wrath-core-data",
+    "title": "AzerothCore Wrath Arathi Basin data",
+    "creator": "AzerothCore",
+    "kind": "reconstruction",
+    "url": "https://github.com/azerothcore/azerothcore-wotlk/blob/f0b348004a07fbda6559cc7c9971bae9859b0901/src/server/game/Battlegrounds/Zones/BattlegroundAB.h",
+    "scope": "Source of legacy coordinates for banners, buff points, spawn gates and spirit guides. 1600 default and 1400 warning."
+  },
+  {
+    "id": "wrath-core-logic",
+    "title": "AzerothCore Wrath Arathi Basin logic",
+    "creator": "AzerothCore",
+    "kind": "reconstruction",
+    "url": "https://github.com/azerothcore/azerothcore-wotlk/blob/master/src/server/game/Battlegrounds/Zones/BattlegroundAB.cpp",
+    "scope": "Community gate and buff logic, scoreboard and ghost handling on status changes."
+  },
+  {
+    "id": "blizzard-rated",
+    "title": "Patch 4.1 Rise of the Zandalari",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/2657803/patch-4-1-rise-of-the-zandalari-updated-5-2",
+    "scope": "AB available as 10v10 Rated, flag interaction reduced to 7 s from 8 for the documented patch."
+  },
+  {
+    "id": "blizzard-remaster",
+    "title": "New Allied Races and More Now Live!",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/22927091/new-allied-races-and-more-now-live",
+    "scope": "March 2019 8.1.5 visual remaster and announcement of AI brawl Comp Stomp."
+  },
+  {
+    "id": "remaster-artist",
+    "title": "Arathi Basin Remaster",
+    "creator": "Sara Wons, Blizzard level designer",
+    "kind": "firsthand",
+    "url": "https://saralwons.artstation.com/projects/baDJrE",
+    "scope": "Artist's portfolio for both spawn compounds and all five objectives, with level design credits."
+  },
+  {
+    "id": "remaster-tour",
+    "title": "Arathi Basin REMASTERED Exploration \u00e2\u20ac\u201d Patch 8.1.5",
+    "creator": "MrGM",
+    "kind": "firsthand",
+    "url": "https://www.youtube.com/watch?v=uoYfP8buKSg",
+    "scope": "2019-02-12 PTR visual tour. Chapters and exact stills in the media manifest. Includes edited music and comparison shots."
+  },
+  {
+    "id": "old-new-tour",
+    "title": "WoW Then and Now: Arathi Basin",
+    "creator": "IS4 Studio",
+    "kind": "firsthand",
+    "url": "https://www.youtube.com/watch?v=HaK36Jt0VL8",
+    "scope": "2019 side-by-side cut between original and remaster, chapter per landmark from 00:27 to 01:29."
+  },
+  {
+    "id": "retail-match",
+    "title": "World of Warcraft: Battleground \u00e2\u20ac\u201d Arathi Basin #1 [No Commentary]",
+    "creator": "Old_Porch_Gaming",
+    "kind": "firsthand",
+    "url": "https://www.youtube.com/watch?v=j26tqYzkrcI",
+    "scope": "2020-12-07 Retail match. Full top score, parchment map, timed 1\u00e2\u20ac\u201c4 base intervals and final results. Addons visible."
+  },
+  {
+    "id": "retail-core",
+    "title": "TrinityCore Arathi Basin battleground script",
+    "creator": "TrinityCore",
+    "kind": "reconstruction",
+    "url": "https://github.com/TrinityCore/TrinityCore/blob/7190ad9ed0231fe8e08ba9e8ac42bb49ebcb1c6d/src/server/scripts/Battlegrounds/ArathiBasin/battleground_arathi_basin.cpp",
+    "scope": "Modern map 2107, 2 s award cadence, score caps and sound/state mapping in a community implementation."
+  },
+  {
+    "id": "retail-wiki",
+    "title": "Arathi Basin resource table and rules",
+    "creator": "Warcraft Wiki contributors",
+    "kind": "reference",
+    "url": "https://warcraft.wiki.gg/wiki/Conflict_in_Arathi_Basin",
+    "scope": "Current documentation for 1500 and standard 2/3/4/7/60 per 2 s. Cross-check with public gameplay and TrinityCore."
+  },
+  {
+    "id": "blizzard-blitz",
+    "title": "Get Ready for the Battleground Blitz Brawl",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/24010909/get-ready-for-the-battleground-blitz-brawl",
+    "scope": "Initial 8v8 Blitz, 4/30/45/5 s timing, higher resources, added tracker and power-up definitions."
+  },
+  {
+    "id": "blizzard-undermine",
+    "title": "Undermine(d) Content Update Notes",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-gb/article/24179386/undermine-d-content-update-notes",
+    "scope": "11.1 Blitz first spawn at Blacksmith, Gold Mine and Lumber Mill shifted 4 s later."
+  },
+  {
+    "id": "blizzard-midnight",
+    "title": "Midnight Content Update Notes",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/24244646/midnight-content-update-notes",
+    "scope": "Training Grounds includes matches against game-controlled teams in Arathi Basin."
+  },
+  {
+    "id": "blizzard-midnight-prepatch",
+    "title": "Midnight Pre-Expansion Content Update Notes",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/24244455/midnight-pre-expansion-content-update-notes",
+    "scope": "Retail Blitz mount-speed reference for large maps in the Eye of the Storm notes."
+  },
+  {
+    "id": "blitz-match",
+    "title": "WoW PvP \u00e2\u20ac\u201d Battleground Blitz \u00e2\u20ac\u201d Arathi Basin \u00e2\u20ac\u201d Healer POV",
+    "creator": "YouTube player recording egT9FL738Ns",
+    "kind": "firsthand",
+    "url": "https://www.youtube.com/watch?v=egT9FL738Ns",
+    "scope": "TWW-era 8v8 footage, 1500 HUD, both factions' early objective tracker and 7-point ticks."
+  },
+  {
+    "id": "blitz-wiki",
+    "title": "Battleground Blitz",
+    "creator": "Warcraft Wiki contributors",
+    "kind": "reference",
+    "url": "https://warcraft.wiki.gg/wiki/Battleground_Blitz",
+    "scope": "Change history with two Blitz scoring tables, node timers, runes and tracker."
+  },
+  {
+    "id": "blitz-capping",
+    "title": "Battleground Blitz AB/DWG Potential Issue #150",
+    "creator": "rbgdevx and Capping maintainers",
+    "kind": "firsthand-report",
+    "url": "https://github.com/BigWigsMods/Capping/issues/150",
+    "scope": "August 2024 report of 65 points per tick at 5 bases, 2 s interval."
+  },
+  {
+    "id": "capping-addon",
+    "title": "Capping",
+    "creator": "BigWigsMods",
+    "kind": "firsthand",
+    "url": "https://github.com/BigWigsMods/Capping",
+    "scope": "Addon documentation establishing that node timers and final score estimates can be third-party overlays."
+  },
+  {
+    "id": "blizzard-frozen",
+    "title": "Jump Into This Week's PvP Brawl",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-us/article/20564524/jump-into-this-week-s-pvp-brawl",
+    "scope": "Frozen Arathi Blizzard has snow, fog, and largely frozen water with the same five named landmarks."
+  },
+  {
+    "id": "blizzard-music",
+    "title": "Follow the Tides of Music From Battle for Azeroth",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://news.blizzard.com/en-gb/article/23492553/follow-the-tides-of-music-from-battle-for-azeroth",
+    "scope": "Official music credit for Glenn Stafford. Tides of Vengeance video suite at 02:43:13."
+  },
+  {
+    "id": "sound-db",
+    "title": "Raid and PvP Sounds",
+    "creator": "TheWoWDB",
+    "kind": "reference",
+    "url": "https://thewowdb.com/sounds/raid-and-pvp/",
+    "scope": "Playable client cue catalog for objective warnings, faction victory samples and PvP audio."
+  },
+  {
+    "id": "movement-paper",
+    "title": "Group Movement in World of Warcraft Battlegrounds",
+    "creator": "John L. Miller and Jon Crowcroft",
+    "kind": "research",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2010/11/WowGroupMovement.pdf",
+    "scope": "Period map and elevated Lumber Mill view, observations of movement, terrain, resurrection and resource race."
+  },
+  {
+    "id": "forever-atlas",
+    "title": "Arathi Basin 3D terrain atlas",
+    "creator": "60.tools",
+    "kind": "reference",
+    "url": "https://www.60.tools/map/terrain/529",
+    "scope": "Map 529, linked Forever beta build 1.60.1.69893, documented terrain heights and overhead art. Surface research, built interiors absent from viewer."
+  },
+  {
+    "id": "wmo-archive",
+    "title": "8.1.5\u00e2\u20ac\u201c10.1.7 WMOs downconverted to WotLK",
+    "creator": "Implave, WoW Modding",
+    "kind": "converted-assets",
+    "url": "https://www.wowmodding.net/files/file/335-815-1017-wmos-downconverted-to-wotlk/",
+    "scope": "User-approved 7-Zip candidate. Multi-zone community conversion. WMO meshes and BLP textures; source reports separate M2 props excluded."
+  },
+  {
+    "id": "wc3-recreation",
+    "title": "(4) Arathi Basin Recreation",
+    "creator": "Argoclips, Hive Workshop",
+    "kind": "fan-work",
+    "url": "https://www.hiveworkshop.com/threads/4-arathi-basin-recreation.351754/",
+    "scope": "Fan adaptation for four-player melee in Warcraft III. Recreation lead with distinct game geometry."
+  },
+  {
+    "id": "fortnite-recreation",
+    "title": "Arathi Clash: Control 12v12",
+    "creator": "torquetechllc, Fortnite",
+    "kind": "fan-work",
+    "url": "https://www.fortnite.com/@torquetechllc/1137-1444-6568",
+    "scope": "Fan adaptation project. Useful as a visual design comparison if needed."
+  },
+  {
+    "id": "faction-archive",
+    "title": "Arathi Basin in World of Warcraft",
+    "creator": "Legacy of Warcraft",
+    "kind": "reference",
+    "url": "https://legacyofwarcraft.com/wiki/arathi-basin.html",
+    "scope": "History, period reputation, associated quests and factions."
+  },
+  {
+    "id": "retail-achievement-bug",
+    "title": "Arathi Basin Perfection Achievement",
+    "creator": "Blizzard forum players",
+    "kind": "firsthand-report",
+    "url": "https://us.forums.blizzard.com/en/wow/t/arathi-basin-perfection-achievement/234559",
+    "scope": "2019 report distinguishes 1500 match HUD from an old 1600 achievement string."
+  },
+  {
+    "id": "legacy-structure-subzones",
+    "title": "Arathi Basin original",
+    "creator": "Warcraft Wiki contributors",
+    "kind": "reference",
+    "url": "https://warcraft.wiki.gg/wiki/Arathi_Basin_(original)",
+    "scope": "Legacy site names and capturable/starting compounds. Trollbane Hall has a separately named Blacksmith."
+  },
+  {
+    "id": "classic-core-common",
+    "title": "CMaNGOS common battleground sound and timer constants",
+    "creator": "CMaNGOS",
+    "kind": "reconstruction",
+    "url": "https://raw.githubusercontent.com/cmangos/mangos-classic/master/src/game/BattleGround/BattleGround.h",
+    "scope": "Shared Classic start and victory cues, resurrection and buff clocks, spirit guide IDs."
+  },
+  {
+    "id": "bfa-comp-stomp-match",
+    "title": "New PvP Brawl: Comp Stomp \u00e2\u20ac\u201d AI opponents",
+    "creator": "Dvalin Gaming",
+    "kind": "firsthand",
+    "url": "https://www.youtube.com/watch?v=Nh2XtZUgjkU",
+    "scope": "2019-03-20 BFA Comp Stomp release match. Five occupied icons, +60 per 2 s, 1500 cap, Stables graveyard and resurrection UI."
+  },
+  {
+    "id": "movement-thesis",
+    "title": "Distributed Virtual Environment Scalability and Security",
+    "creator": "John L. Miller",
+    "kind": "research",
+    "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/edaaa548-d49b-477d-a2d2-2e9e4cd87ef7/content",
+    "scope": "Thesis \u00c2\u00a73.2.2. Map and Lumber Mill viewpoint, observations of movement and graveyard timing."
+  },
+  {
+    "id": "wmo-format",
+    "title": "WMO file format and group geometry",
+    "creator": "warcraft-rs contributors",
+    "kind": "technical-reference",
+    "url": "https://github.com/wowemulation-dev/warcraft-rs/blob/main/docs/src/formats/graphics/wmo.md",
+    "scope": "v17 WMO geometry, indoor flags, portals, doodads and version notes."
+  },
+  {
+    "id": "legacy-wmo-size",
+    "title": "TrinityCore legacy WMO reader",
+    "creator": "TrinityCore",
+    "kind": "technical-reference",
+    "url": "https://335.trinitycore.net/d5/d6b/wmo_8cpp_source",
+    "scope": "Legacy WMO group layout and MOGP sizing quirk."
+  },
+  {
+    "id": "hotfix-rated-respawn",
+    "title": "6.0.3 Hotfixes February 17",
+    "creator": "Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/16561637/603-hotfixes-february-17",
+    "scope": "Historical fixed 25-second Rated Arathi Basin resurrection timer."
+  },
+  {
+    "id": "classic-zone-id",
+    "title": "Arathi Basin legacy zone 3358",
+    "creator": "Wowhead",
+    "kind": "reference",
+    "url": "https://www.wowhead.com/zone=3358/arathi-basin",
+    "scope": "Legacy area ID and subzone lookup."
+  },
+  {
+    "id": "retail-zone-id",
+    "title": "Other Arathi Basin area entry 10440",
+    "creator": "Wowhead",
+    "kind": "reference",
+    "url": "https://www.wowhead.com/zone=10440/arathi-basin",
+    "scope": "Same-name named area associated with map 2177 in the checked retail AreaTable. Standard remastered map 2107 uses root area 10053."
+  },
+  {
+    "id": "classic-core-shared-logic",
+    "title": "CMaNGOS shared battleground lifecycle",
+    "creator": "CMaNGOS",
+    "kind": "reconstruction",
+    "url": "https://raw.githubusercontent.com/cmangos/mangos-classic/master/src/game/BattleGround/BattleGround.cpp",
+    "scope": "Distinct staging and result phases and a configurable short-handed termination path."
+  },
+  {
+    "id": "tbc-anniversary-client-69546",
+    "title": "Local TBC Anniversary Arathi Basin client files",
+    "creator": "Blizzard Entertainment",
+    "kind": "local-client",
+    "url": "https://wago.tools/db2/Map/csv?build=2.5.6.69546",
+    "scope": "Local wow_anniversary build 2.5.6.69546. FileDataID 790377 and the WDT, split ADTs, WMO, M2 and audio files recorded in the evidence receipts. Link is the public corroborating Map table."
+  },
+  {
+    "id": "casc-reader-pin",
+    "title": "CascLib read-only client archive reader",
+    "creator": "Ladislav Zezula and contributors",
+    "kind": "format-implementation",
+    "url": "https://github.com/ladislav-zezula/CascLib/tree/1623348517352ff0d6364d47533c0d7f118b46e1",
+    "scope": "Source pin used to read already installed, local content records by content key."
+  },
+  {
+    "id": "tact-root-parser",
+    "title": "TACTSharp TSFM root index reader",
+    "creator": "wowdev and contributors",
+    "kind": "format-implementation",
+    "url": "https://github.com/wowdev/TACTSharp/blob/ac0a6a3877affd632f73900bedaa6655a935d1a2/TACTSharp/RootInstance.cs",
+    "scope": "Version 2 TSFM root block layout and name hash flags."
+  },
+  {
+    "id": "community-listfile-20261114",
+    "title": "WoW community FileDataID naming list",
+    "creator": "wowdev",
+    "kind": "community-data",
+    "url": "https://github.com/wowdev/wow-listfile/releases/tag/202611141741",
+    "scope": "Release 202611141741. 153950356-byte community-listfile.csv verified with SHA-256 c95a29658b1274d8c7cb33f1d629ffe8be8b6dcb2b7bb9177414dcd5a48e0e21."
+  },
+  {
+    "id": "wowexport-adt-reader",
+    "title": "wow.export ADT loader",
+    "creator": "Kruithne and contributors",
+    "kind": "format-implementation",
+    "url": "https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/loaders/ADTLoader.js",
+    "scope": "Validated terrain, area, liquid and placement decoding."
+  },
+  {
+    "id": "wowexport-wmo-reader",
+    "title": "wow.export WMO loader",
+    "creator": "Kruithne and contributors",
+    "kind": "format-implementation",
+    "url": "https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/loaders/WMOLoader.js",
+    "scope": "Cross-checked WMO group IDs, portals and attachment arrays."
+  },
+  {
+    "id": "wowexport-m2-reader",
+    "title": "wow.export M2 loader",
+    "creator": "Kruithne and contributors",
+    "kind": "format-implementation",
+    "url": "https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/loaders/M2Loader.js",
+    "scope": "Cross-checked M2 collision mesh and static geometry layouts."
+  },
+  {
+    "id": "legacy-ui-map-table",
+    "title": "TBC Anniversary UI map assignment and world extents",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/UiMapAssignment/csv?build=2.5.6.69546",
+    "scope": "Map 529, area 3358, UI map 1461, assignment 64432."
+  },
+  {
+    "id": "legacy-area-table",
+    "title": "TBC Anniversary root and child area IDs",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/AreaTable/csv?build=2.5.6.69546",
+    "scope": "Map 529 area metadata, child names and root ambience."
+  },
+  {
+    "id": "legacy-wmo-area-table",
+    "title": "TBC Anniversary WMO area and group IDs",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/WmoAreaTable/csv?build=2.5.6.69546",
+    "scope": "Eighteen area-table rows for the mine and halls, with name sets, group overrides, ambience and music."
+  },
+  {
+    "id": "legacy-soundkit-entry-table",
+    "title": "TBC Anniversary SoundKit to FileDataID assignments",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/SoundKitEntry/csv?build=2.5.6.69546",
+    "scope": "Build-specific cue and ambience assets. Local CASC audio independently opened and verified."
+  },
+  {
+    "id": "legacy-ambience-table",
+    "title": "TBC Anniversary SoundAmbience day and night kits",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/SoundAmbience/csv?build=2.5.6.69546",
+    "scope": "Outdoor day/night, room tone, mining and underwater kit assignments."
+  },
+  {
+    "id": "legacy-zone-music-table",
+    "title": "TBC Anniversary ZoneMusic records",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/ZoneMusic/csv?build=2.5.6.69546",
+    "scope": "Sets 193, 204 and 219, their music kits and silence-interval fields."
+  },
+  {
+    "id": "legacy-battlemaster-row",
+    "title": "TBC Anniversary BattlemasterList Arathi Basin row",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/BattlemasterList/csv?build=2.5.6.69546",
+    "scope": "ID 3. Levels 20\u00e2\u20ac\u201c70 and player bounds 8\u00e2\u20ac\u201c15. No match-clock field in the examined schema."
+  },
+  {
+    "id": "retail-ui-map-table",
+    "title": "Retail UI map to instance and area assignments",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/UiMapAssignment",
+    "scope": "Snapshot 2026-11-16. UI map 93 points to 529/3358. UI map 1366 points to 2107/10053."
+  },
+  {
+    "id": "retail-area-table",
+    "title": "Retail Arathi Basin remaster AreaTable",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/AreaTable",
+    "scope": "Snapshot 2026-11-16. Map 2107, parent 10053 and seven child areas. Area 10440 is on map 2177."
+  },
+  {
+    "id": "blizzard-classic-terrain-ptr",
+    "title": "Blizzard developer note on Classic battleground terrain tweaks",
+    "creator": "Aggrend, Blizzard Entertainment",
+    "kind": "publisher",
+    "url": "https://us.forums.blizzard.com/en/wow/t/wsg-map-change-in-the-ptr/707787/19",
+    "scope": "2020-11-05. Documents Classic PTR testing for Warsong Gulch and Arathi Basin terrain, with some fixes changed at build 36524."
+  },
+  {
+    "id": "wrath-trollbane-wall",
+    "title": "Wrath 3.3.5 player view of the Trollbane Hall rear wall",
+    "creator": "WTii",
+    "kind": "player-video",
+    "url": "https://www.youtube.com/watch?v=I3JijDeLvkc",
+    "scope": "Historical evidence of a rear staging-perimeter wall, scoped to the 2010 player's Wrath build."
+  },
+  {
+    "id": "classic-five-cap-match",
+    "title": "WoW Classic QUICK 5 Cap Win, Horde player POV",
+    "creator": "MD5 Gaming",
+    "kind": "player-video",
+    "url": "https://www.youtube.com/watch?v=x4nDqAV0Ny8",
+    "scope": "2020-04-30. Native-style occupied-base and 2000-point resource HUD. 7:46\u00e2\u20ac\u201c7:58 gives twelve consecutive one-second samples after 1660, eleven full +30 awards and the final +10."
+  },
+  {
+    "id": "shadowlands-rated-five-cap",
+    "title": "Shadowlands 9.2 rated Arathi Basin five-cap, Alliance POV",
+    "creator": "Shaokahnwar",
+    "kind": "player-video",
+    "url": "https://www.youtube.com/watch?v=_m60Zt6kN_U",
+    "scope": "2022-03-27. Five occupied blue icons, +60 per two seconds, 1500\u00e2\u20ac\u201c74 final. Source labels the match rated."
+  },
+  {
+    "id": "legacy-trigger-volume-table",
+    "title": "TBC Anniversary area trigger volume table",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/AreaTrigger/csv?build=2.5.6.69546",
+    "scope": "Seven AreaTrigger DB2 rows from map 529 in build 2.5.6.69546. Five pickup-area spheres and two boxes at the faction staging sites."
+  },
+  {
+    "id": "retail-trigger-volume-table",
+    "title": "Retail area trigger geometry for the retained legacy Basin",
+    "creator": "Blizzard client data via Wago Tools",
+    "kind": "client-table",
+    "url": "https://wago.tools/db2/AreaTrigger/csv",
+    "scope": "Current snapshot retrieved 2026-11-16. Eleven AreaTrigger rows on 529 including the historical faction exit volumes. No rows in the queried table for 2107."
+  },
+  {
+    "id": "trinity-wrath-exit-triggers",
+    "title": "Wrath reconstruction of faction exit behavior",
+    "creator": "TrinityCore project",
+    "kind": "implementation",
+    "url": "https://335.trinitycore.net/d9/d52/battlegroundab_8cpp_source",
+    "scope": "Arathi Basin handler identifies 3948 as Alliance exit and 3949 as Horde exit. It lists 4020 and 4021 as unknown and delegates their processing."
+  },
+  {
+    "id": "birdfall-period-20070425",
+    "title": "Arathi Basin, or LEAVE THE FRIGGING STABLES ALONE",
+    "creator": "Birdfall",
+    "kind": "firsthand",
+    "url": "https://birdfall.blogspot.com/2007/04/arathi-basin-or-leave-frigging-stables.html",
+    "published": "2007-04-25",
+    "scope": "Period Farm ground screenshots and edited minimap state examples. Exact client build unknown; text explains site aliases and usual faction-side home nodes.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "cynwise-resurrection-vectors-20120720",
+    "title": "Resurrection Vectors in Arathi Basin",
+    "creator": "Cynwise",
+    "kind": "firsthand",
+    "url": "https://cynwise.wordpress.com/2012/07/20/resurrection-vectors-in-arathi-basin/",
+    "published": "2012-07-20",
+    "scope": "Labeled five-site and two-start topology diagrams with resurrection arrows, not movement routes or metric geometry; legacy-era Blacksmith to Trollbane ground view.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "cynwise-graveyard-control-20120719",
+    "title": "Tactical Graveyard Control at Arathi Basin Nodes",
+    "creator": "Cynwise",
+    "kind": "firsthand",
+    "url": "https://cynwise.wordpress.com/2012/07/19/tactical-graveyard-control-at-arathi-basin-nodes/",
+    "published": "2012-07-19",
+    "scope": "Period firsthand graveyard-to-flag obstacle and alternative approach discussion, including Mine ramp/roof. Exact build unknown; topology evidence only.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "classic-horde-arugal-opening-20200312",
+    "title": "First day in Arathi Basin - Classic WoW - Horde Arugal",
+    "creator": "Worst Priest Oceanic",
+    "kind": "player-recording",
+    "url": "https://www.youtube.com/watch?v=E6pWSWb7TZo",
+    "published": "2020-03-12",
+    "queue": "Classic solo queue, Horde, Arugal; author-described",
+    "build": null,
+    "scope": "Opening room floor at 00:11, gate overlooking Farm at 00:20. Creator text and UI obscure parts of the room. Video metadata and 0\u00e2\u20ac\u201c24 s 720p clip retained.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "classic-alliance-wunzy-20200902",
+    "title": "WoW Classic Arathi Basin Winning Strategy | Alliance",
+    "creator": "Wunzy Gaming",
+    "kind": "player-recording",
+    "url": "https://www.youtube.com/watch?v=u56bTb9H5H4",
+    "published": "2020-09-02",
+    "queue": "Classic PUG strategy recording, Alliance; author-described",
+    "build": null,
+    "scope": "Stables paddock, house, tool shed, horses, barrels and shoreline at 11:40. 11:36\u00e2\u20ac\u201c11:58 720p clip retained; not a measured current Retail layout.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "wowexport-adt-doodad-selection",
+    "title": "wow.export placed WMO doodad-set selection",
+    "creator": "Kruithne and contributors",
+    "kind": "format-implementation",
+    "url": "https://github.com/Kruithne/wow.export/blob/81cc25e4c500d2153c503b381eba82a906f52ba8/src/js/3D/exporters/ADTExporter.js",
+    "scope": "Pinned ADTExporter mask includes set zero and selected MODF doodadSet. Distinguishes nameSet and inactive furnishing variants.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "legacy-worldsafelocs-unavailable",
+    "title": "Matching-build WorldSafeLocs unsuccessful lookup",
+    "creator": "Research receipt",
+    "kind": "negative-evidence",
+    "url": "https://wago.tools/db2/WorldSafeLocs/csv?build=2.5.6.69546",
+    "retrieved": "2026-11-18",
+    "scope": "HTTP 400; DBC FileDataID 841731 and DB2 1369425 absent from local pinned root. No matching-build coordinates recovered; do not substitute current Retail.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true
+  },
+  {
+    "id": "local-format.noggit-wmo-placement",
+    "title": "Noggit WMO placement and matrix implementation",
+    "creator": "Noggit contributors",
+    "kind": "primary-format-implementation",
+    "url": "https://github.com/wowdev/noggit3/tree/59e58add868608339fe292970196985d4ce050ff",
+    "revision": "59e58add868608339fe292970196985d4ce050ff",
+    "scope": "External placement-format corroboration. This editor revision is not the pinned game build. The complete rotation is independently tested against 2.5.6.69546 MODF world bounds; no implementation code is imported.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "retrieved_utc": "2026-11-18T17:54:53.544726+00:00"
+  },
+  {
+    "id": "local-format.client-internals-placement",
+    "title": "1.12.1 client model placement internals",
+    "creator": "samwhosung",
+    "kind": "primary-client-research",
+    "url": "https://github.com/samwhosung/wow-1121-client-internals/blob/e0b58261a1f19adcb9a3cf492bd90fb10cc9324a/docs/models.md",
+    "revision": "e0b58261a1f19adcb9a3cf492bd90fb10cc9324a",
+    "scope": "Research of client 1.12.1, not matching-build gameplay evidence. Corroborates placement axis and Euler order; independently checked against pinned Anniversary MODF bounds before deriving dimensions.",
+    "copyright_sensitive": true,
+    "distribution_review_required": true,
+    "retrieved_utc": "2026-11-18T17:54:53.544726+00:00"
+  },
+  {
+    "id": "shem-dawson-arathi-remake",
+    "title": "Arathi Basin Remake",
+    "creator": "Shem Dawson",
+    "kind": "firsthand",
+    "url": "https://www.shemdawson.com/projects/W2gvr3",
+    "scope": "Original 2019 remake artist portfolio: exterior and interior views of stable-style, forge and sawmill structures; captions and depicted object names may differ."
+  },
+  {
+    "id": "sara-wons-arathi-remaster",
+    "title": "Arathi Basin Remaster",
+    "creator": "Sara Wons",
+    "kind": "firsthand",
+    "url": "https://saralwons.artstation.com/projects/baDJrE",
+    "scope": "2019 Retail world-designer portfolio covering both compounds and all five capture areas; supplementary terrain and landscape context, not matching-build legacy measurements. Original images were not archived."
+  }
+]

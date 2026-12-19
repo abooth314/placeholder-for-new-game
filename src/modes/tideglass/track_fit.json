@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "build": "12.1.5.70783",
+  "source_units": "Original local M2 units; native fit is .72 times the placement scale",
+  "measurements": [
+    {
+      "file_data_id": 310683,
+      "url": "https://wago.tools/api/casc/310683?build=12.1.5.70783",
+      "bytes": 9728,
+      "sha256": "fd59bb14c988b2925572fee5a90bf7a04c4e78da813df8c041078aed1b30fba9",
+      "bounds_source_local": [
+        [
+          -3.3204286098480225,
+          3.8506343364715576
+        ],
+        [
+          -3.9833178520202637,
+          2.183293581008911
+        ],
+        [
+          -0.04078282415866852,
+          0.672021210193634
+        ]
+      ]
+    },
+    {
+      "file_data_id": 310684,
+      "url": "https://wago.tools/api/casc/310684?build=12.1.5.70783",
+      "bytes": 16640,
+      "sha256": "f5118bcd4cd0de60da57a0fdf5c42d5188c53146198d4f56c17082659c9c3e68",
+      "bounds_source_local": [
+        [
+          -5.302201271057129,
+          5.993255615234375
+        ],
+        [
+          -2.1775293350219727,
+          2.1775293350219727
+        ],
+        [
+          -0.36501768231391907,
+          0.4872649013996124
+        ]
+      ]
+    },
+    {
+      "file_data_id": 310685,
+      "url": "https://wago.tools/api/casc/310685?build=12.1.5.70783",
+      "bytes": 22688,
+      "sha256": "6b376373531e356159f0fc2124fe783cc3f4c43e6b7f553831a530202968ef0b",
+      "bounds_source_local": [
+        [
+          -5.302200794219971,
+          5.993255615234375
+        ],
+        [
+          -2.1775293350219727,
+          2.1775293350219727
+        ],
+        [
+          -0.4461189806461334,
+          0.6395467519760132
+        ]
+      ]
+    }
+  ],
+  "authored_curve": {
+    "source_center_xy": [
+      -3.32,
+      -3.98
+    ],
+    "source_radii_xy": [
+      5.0,
+      3.98
+    ],
+    "angle_degrees": [
+      90,
+      0
+    ],
+    "qualification": "Editable quarter-ellipse fit to end/rail envelopes, not copied client vertices or triangles"
+  },
+  "runtime_external_asset_dependency": false
+}

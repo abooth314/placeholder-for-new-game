@@ -1,0 +1,75 @@
+edition,source_id,team,held_bases,first_sample_video_seconds,previous_score,new_score,delta,interval_seconds,note
+classic,classic-match,Horde,0,80,0,0,0,,Both home flag claims can precede scoring; sampled scoring base count still zero
+classic,classic-match,Horde,1,88,0,10,10,,First award observed
+classic,classic-match,Horde,1,100,10,20,10,12,
+classic,classic-match,Horde,1,112,20,30,10,12,
+classic,classic-match,Horde,1,124,30,40,10,12,
+classic,blizzard-tournament-finals,Alliance,1,3826,0,10,10,,Approximate source offset from clip plus 3646 seconds
+classic,blizzard-tournament-finals,Alliance,1,3838,10,20,10,12,
+classic,blizzard-tournament-finals,Alliance,1,3850,20,30,10,12,
+classic,classic-match,Alliance,2,227,170,180,10,,Stable 2 versus 3 base window
+classic,classic-match,Alliance,2,236,180,190,10,9,
+classic,classic-match,Alliance,2,245,190,200,10,9,
+classic,classic-match,Alliance,2,254,200,210,10,9,
+classic,classic-match,Alliance,2,263,210,220,10,9,
+classic,classic-match,Horde,3,221,130,140,10,,Stable 2 versus 3 base window
+classic,classic-match,Horde,3,227,140,150,10,6,
+classic,classic-match,Horde,3,233,150,160,10,6,
+classic,classic-match,Horde,3,239,160,170,10,6,
+classic,classic-match,Horde,3,245,170,180,10,6,
+classic,classic-match,Alliance,4,864,1290,1300,10,,Stable 4 versus 1 base window
+classic,classic-match,Alliance,4,867,1300,1310,10,3,
+classic,classic-match,Alliance,4,870,1310,1320,10,3,
+classic,classic-match,Alliance,4,873,1320,1330,10,3,
+classic,classic-match,Alliance,4,876,1330,1340,10,3,
+retail,retail-match,Horde,1,112,4,6,2,,"Single occupied flag, other icons still contesting"
+retail,retail-match,Horde,1,114,6,8,2,2,
+retail,retail-match,Horde,1,116,8,10,2,2,
+retail,retail-match,Horde,1,118,10,12,2,2,
+retail,retail-match,Alliance,2,160,45,48,3,,Stable 2 versus 3 base window
+retail,retail-match,Alliance,2,162,48,51,3,2,
+retail,retail-match,Alliance,2,164,51,54,3,2,
+retail,retail-match,Alliance,2,166,54,57,3,2,
+retail,retail-match,Horde,3,160,71,75,4,,Stable 2 versus 3 base window
+retail,retail-match,Horde,3,162,75,79,4,2,
+retail,retail-match,Horde,3,164,79,83,4,2,
+retail,retail-match,Horde,3,166,83,87,4,2,
+retail,retail-match,Horde,4,251,281,288,7,,Stable 1 versus 4 base window
+retail,retail-match,Horde,4,253,288,295,7,2,
+retail,retail-match,Horde,4,255,295,302,7,2,
+retail,retail-match,Horde,4,257,302,309,7,2,
+blitz,blitz-match,Alliance,1,171,0,7,7,,Stables locked and Farm still settling
+blitz,blitz-match,Alliance,1,173,7,14,7,2,
+blitz,blitz-match,Alliance,1,175,14,21,7,2,
+blitz,blitz-match,Alliance,1,177,21,28,7,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,422,854,914,60,2,First listed 5-base transition
+comp-stomp,bfa-comp-stomp-match,Horde,5,424,914,974,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,426,974,1034,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,428,1034,1094,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,430,1094,1154,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,432,1154,1214,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,434,1214,1274,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,436,1274,1334,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,438,1334,1394,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,440,1394,1454,60,2,
+comp-stomp,bfa-comp-stomp-match,Horde,5,442,1454,1500,46,2,Terminal clamped award
+classic,classic-five-cap-match,Horde,5,467,1660,1690,30,1,
+classic,classic-five-cap-match,Horde,5,468,1690,1720,30,1,
+classic,classic-five-cap-match,Horde,5,469,1720,1750,30,1,
+classic,classic-five-cap-match,Horde,5,470,1750,1780,30,1,
+classic,classic-five-cap-match,Horde,5,471,1780,1810,30,1,
+classic,classic-five-cap-match,Horde,5,472,1810,1840,30,1,
+classic,classic-five-cap-match,Horde,5,473,1840,1870,30,1,
+classic,classic-five-cap-match,Horde,5,474,1870,1900,30,1,
+classic,classic-five-cap-match,Horde,5,475,1900,1930,30,1,
+classic,classic-five-cap-match,Horde,5,476,1930,1960,30,1,
+classic,classic-five-cap-match,Horde,5,477,1960,1990,30,1,
+classic,classic-five-cap-match,Horde,5,478,1990,2000,10,1,Final display clamped to 2000
+shadowlands-rated,shadowlands-rated-five-cap,Alliance,5,329,1041,1101,60,,Prior score observed at second 328
+shadowlands-rated,shadowlands-rated-five-cap,Alliance,5,331,1101,1161,60,2,
+shadowlands-rated,shadowlands-rated-five-cap,Alliance,5,333,1161,1221,60,2,
+shadowlands-rated,shadowlands-rated-five-cap,Alliance,5,335,1221,1281,60,2,
+shadowlands-rated,shadowlands-rated-five-cap,Alliance,5,337,1281,1341,60,2,
+shadowlands-rated,shadowlands-rated-five-cap,Alliance,5,339,1341,1401,60,2,
+shadowlands-rated,shadowlands-rated-five-cap,Alliance,5,341,1401,1461,60,2,
+shadowlands-rated,shadowlands-rated-five-cap,Alliance,5,343,1461,1500,39,2,Final display clamped to 1500; Horde 74

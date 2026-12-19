@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "statuses": [
+    {
+      "id":"qualification:regrowth",
+      "observation_id":4097,
+      "beneficial":true,
+      "healable":true,
+      "duration":5,
+      "amount":4,
+      "period":1,
+      "first_pulse":1,
+      "inclusive_end":true,
+      "scope":"actor",
+      "refresh":"replace",
+      "scale":"healing"
+    },
+    {
+      "id":"qualification:pace",
+      "observation_id":4098,
+      "beneficial":true,
+      "duration":2,
+      "scope":"source",
+      "refresh":"refresh",
+      "modifiers":[{"value":"movement.max_speed","multiplier":1.25}]
+    }
+  ],
+  "abilities": [
+    {
+      "id":"qualification:regrowth",
+      "definition":{"name":"Crossing Regrowth","description":"Restore four health each second for five seconds.","cost":12,"cooldown":7,"range":15,"duration":5,"amount":4},
+      "target":{"relation":"ally","self":false,"healable":true,"injured":true,"bot_health":0.95},
+      "requires":["heal"],
+      "bot":{"rule":"support"},
+      "operations":[{"op":"status","select":"target","status":"qualification:regrowth","amount":"$amount","duration":"$duration","scale":"healing","link":true}],
+      "script":"regrowth.lua"
+    },
+    {
+      "id":"qualification:failed_plan",
+      "definition":{"name":"Rejected plan","cost":13,"cooldown":6,"range":15},
+      "target":{"relation":"ally","self":false,"healable":true,"injured":true},
+      "requires":["heal"],
+      "operations":[{"op":"heal","select":"target","amount":19}],
+      "script":"failed-plan.lua"
+    },
+    {
+      "id":"qualification:pace",
+      "definition":{"name":"Crossing Pace","cost":5,"cooldown":1,"range":15},
+      "target":{"relation":"ally","self":true},
+      "operations":[{"op":"status","select":"target","status":"qualification:pace"}]
+    }
+  ]
+}

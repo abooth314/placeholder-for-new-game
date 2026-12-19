@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "bindings": [
+    {
+      "id": "stormglass:notice:0",
+      "cue": "stormglass:countdown",
+      "gain": 0.75,
+      "audience": "listener",
+      "phase": "preparation"
+    },
+    {
+      "id": "stormglass:notice:1",
+      "cue": "stormglass:signal-gate",
+      "gain": 0.75,
+      "audience": "listener",
+      "phase": "battle",
+      "priority": 8
+    },
+    {
+      "id": "stormglass:notice:2",
+      "cue": "stormglass:signal-drop",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "stormglass:notice:3",
+      "cue": "stormglass:signal-secure",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "stormglass:signal-secure-low"
+    },
+    {
+      "id": "stormglass:notice:4",
+      "cue": "stormglass:signal-lift",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "stormglass:signal-lift-low"
+    },
+    {
+      "id": "stormglass:notice:5",
+      "cue": "stormglass:signal-drop-flag",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "stormglass:notice:6",
+      "cue": "stormglass:signal-return",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "stormglass:notice:7",
+      "cue": "stormglass:signal-capture",
+      "gain": 0.75,
+      "audience": "listener",
+      "priority": 8,
+      "alternate": "stormglass:signal-capture-low"
+    },
+    {
+      "id": "stormglass:notice:8",
+      "cue": "stormglass:cache",
+      "gain": 0.75,
+      "audience": "listener",
+      "own_team_only": true
+    },
+    {
+      "id": "stormglass:notice:9",
+      "cue": "stormglass:signal-victory",
+      "gain": 0.75,
+      "audience": "listener",
+      "alternate": "stormglass:signal-defeat",
+      "phase": "complete",
+      "priority": 9
+    },
+    {
+      "id": "stormglass:outdoors",
+      "cue": "stormglass:charged-air",
+      "gain": 0.8,
+      "audience": "listener",
+      "ambience": true,
+      "priority": 2.8
+    },
+    {
+      "id": "stormglass:draw",
+      "cue": "stormglass:signal-draw",
+      "audience": "listener",
+      "gain": 0.74,
+      "priority": 8,
+      "phase": "complete"
+    }
+  ],
+  "areas": [
+    {
+      "id": "stormglass:field-air",
+      "binding": "stormglass:outdoors",
+      "underground": false,
+      "source_offset": 37
+    }
+  ]
+}

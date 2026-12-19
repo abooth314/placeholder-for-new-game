@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field • Battleground report</title>
+<style>__STYLE__
+button{font:inherit;color:var(--plain);background:none;cursor:pointer;text-decoration:underline;border:0}
+.r{color:var(--plain)}.l{color:var(--ema)}.target{background:var(--cell)}
+tr[data-id]{cursor:pointer}code{word-break:break-all}</style>
+</head><body>
+<main>
+<div class="over" id="badge">Field lab / Battlegrounds</div><h1 id="title">Match record</h1>
+<p id="sub" class="sub"></p><div id="stats" class="cards"></div>
+<section id="chartBox">
+<div class="top"><h2 id="match">Game timeline</h2>
+<div class="legend"><b class="a">Field</b><b class="b">Scripted</b></div></div>
+<div class="controls"><label>Game<select id="game"></select></label><label>Trend<select id="measure"></select></label></div>
+<div class="scroll"><svg id="chart" role="img" aria-label="Score over time" viewBox="0 0 1040 265"></svg></div>
+<p id="note" class="guide"></p></section>
+<section><h2>Both sides of each opening</h2><p>Choose an opening to view its timeline. All paired numbers put Field first. A game still running at the time limit counts as unfinished even when one team leads.</p>
+<div class="scroll" id="games"></div></section>
+<section><h2>Archer accuracy</h2><p>Physical arrows across all games, grouped by distance to the intended target at release. Hits include other enemies struck along the way. A shield block counts separately.</p>
+<div class="scroll" id="bow"></div></section>
+<section><h2>Squad communication</h2><p id="signals"></p>
+<p>For sampled decisions the lab repeated inference with the same memory and local contacts, withholding only the reply. This shows when the information changed the immediate decision. It cannot isolate its effect on the final score.</p></section>
+<section><h2>Verification</h2><p>Each game used the full starting roster, live movement and combat rules. The audit checked controller ownership, Frozen inference, completed scores, physical shot totals and the identities of all six banks.</p><details><summary>File fingerprints</summary><p id="foot" class="mini"></p></details></section>
+<footer class="over">Asterhallow Games · Field lab · Local experiment</footer>
+</main>
+<script type="application/json" id="data">__STUDY__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),study=JSON.parse($("data").textContent),G=study.games;
+const flags=study.size===10,primary=flags?"takes":"captures",secondary=flags?"returns":"defenses";
+const sum=x=>x.reduce((a,b)=>a+b,0),total=(k,i)=>sum(G.map(g=>g[k][i])),record=a=>["W","D","L","unfinished"].map(k=>a.filter(g=>g.result===k).length);
+const pair=a=>a.join(" – "),add=k=>pair([total(k,0),total(k,1)]),pct=(a,b)=>b?(100*a/b).toFixed(1)+"%":"—";
+const clock=t=>Math.floor(t/1800)+":"+String(Math.floor(t/30)%60).padStart(2,"0");
+const lineup=g=>(g.lineup?"Opening "+g.lineup:"Stock opening")+" · "+g.side;
+const cell=(t,v,d)=>'<div class="stat"><small>'+t+'</small><strong>'+v+'</strong><small>'+d+'</small></div>';
+const table=(header,rows,link=false)=>'<table><thead><tr>'+header.map(k=>'<th>'+k+'</th>').join('')+'</tr></thead><tbody>'+
+rows.map((row,i)=>'<tr'+(link?' data-id="'+i+'"':'')+'>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+$("title").textContent=study.name+" • Field vs scripted";
+$("badge").textContent="Battlegrounds / "+study.size+" vs "+study.size+" / "+G.length+" games";
+$("sub").textContent="Each roster plays both colors on the same opening. The game decides the score. No weight updates or teacher actions during play.";
+const [w,d,l,u]=record(G);
+function count(value,noun){return value+" "+noun+(value===1?"":"s")}
+$("stats").innerHTML=cell("Field · wins / draws / losses",[w,d,l].join(" / "),u+" unfinished")+
+cell("Field on blue",count(record(G.filter(g=>g.side==="blue"))[0],"win"),count(G.length/2,"start"))+
+cell("Field on red",count(record(G.filter(g=>g.side==="red"))[0],"win"),count(G.length/2,"start"))+
+cell(flags?"Flag takes":"Site captures",add(primary),"Field · scripted");
+G.forEach((g,i)=>$("game").add(new Option(lineup(g),i)));
+["Score","Kills",flags?"Flag takes":"Site captures"].forEach((s,i)=>$("measure").add(new Option(s,i)));
+const result=g=>({W:"Win",D:"Draw",L:"Loss",unfinished:"Unfinished"})[g.result];
+$("games").innerHTML=table(["Opening","Result","Score",primary,secondary,"Kills","Duration","Team replies"],
+ G.map(g=>['<button>'+lineup(g)+'</button>',result(g),pair(g.scores),pair(g[primary]),pair(g[secondary]),pair(g.kills),clock(g.tick),g.consult.delivered]),true);
+function render(){
+ const id=Number($("game").value),g=G[id],k=1+Number($("measure").value)*2;
+ document.querySelectorAll("tr[data-id]").forEach(el=>el.classList.toggle("target",Number(el.dataset.id)===id));
+ const series=g.trace,top=Math.max(4,...series.map(x=>Math.max(x[k],x[k+1]))),step=Math.ceil(top/4);
+ const X=t=>62+938*t/g.tick,Y=v=>223-195*v/(step*4);
+ const text=(x,y,t,a="middle")=>'<text x="'+x+'" y="'+y+'" fill="#b4c5c9" text-anchor="'+a+'" font-size="13" font-family="system-ui">'+t+'</text>';
+ let parts=[];
+ for(let i=0;i<=4;i++){const y=Y(i*step);parts.push('<path d="M62 '+y+' H1000" stroke="#38515c"/>',text(50,y+5,i*step,"end"))}
+ for(let i=0;i<=8;i++)parts.push(text(X(g.tick*i/8),248,clock(g.tick*i/8)));
+ for(let side=0;side<2;side++){
+  const color=side?"#ffb569":"#67d6d1";
+  const line=series.map((r,j)=>(j?"H"+X(r[0])+"V":"M62 ")+Y(r[k+side])).join(" ");
+  parts.push('<path d="'+line+'" fill="none" stroke="'+color+'" stroke-width="3"'+(side?' stroke-dasharray="7 3"':'')+'/>');
+  parts.push('<circle cx="1000" cy="'+Y(series.at(-1)[k+side])+'" r="5" fill="'+color+'"/>');
+ }
+ $("chart").innerHTML=parts.join("");
+ $("note").textContent=result(g)+" · "+pair(g.scores)+" points · "+pair(g.kills)+" kills · "+clock(g.tick)+
+ " simulated · "+g.consult.delivered.toLocaleString()+" team replies. Lines show the recorded checkpoints.";
+}
+document.querySelectorAll("tr[data-id]").forEach(el=>el.addEventListener("click",()=>{
+ $("game").value=el.dataset.id;render();$("chartBox").scrollIntoView({block:"start"})
+}));
+$("game").addEventListener("change",render);$("measure").addEventListener("change",render);render();
+const bands=["Under 6 m","6 to 14 m","14 to 22 m","22 to 32 m","32 m or more","Unknown focus","All arrows"];
+const stats=bands.map((label,index)=>{
+ const read=(side,key)=>sum(G.flatMap(g=>g.arrows[side].map((b,j)=>(index===6||index===j)?b[key]:0)));
+ const both=fn=>[0,1].map(fn);
+ return [label,...both(i=>read(i,"resolved")),...both(i=>pct(read(i,"hit"),read(i,"resolved"))),
+ ...both(i=>pct(read(i,"on_focus"),read(i,"resolved"))),pair(both(i=>read(i,"shield")))];
+});
+$("bow").innerHTML=table(["Range","Field shots¹","Script shots¹","Field hit","Script hit","Field focus","Script focus","Blocks"],stats)+'<small>¹ Resolved shots. A dash means there were no resolved shots in the band. Focus is the original intended target.</small>';
+const calls=k=>sum(G.map(g=>g.consult[k])).toLocaleString();
+$("signals").textContent="Field requested "+calls("asked")+" team updates and received "+calls("delivered")+
+ " replies. Withholding a reply changed "+calls("redirected")+" goals and "+calls("replanned")+" plans over "+calls("pairs")+" paired decisions.";
+$("foot").innerHTML="Roster <code>"+study.roster+"</code><br>Run SHA-256 <code>"+study.digest+"</code><br>Executable SHA-256 <code>"+study.exe+"</code>";
+</script></body></html>

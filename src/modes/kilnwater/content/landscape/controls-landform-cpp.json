@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "source": "src/modes/kilnwater/landform.cpp",
+  "source_bytes": 16262,
+  "source_sha256": "f2936b7c9c8fc977a084ae7a4e4bf74b2fe6e28d745695c5dccc5c29d609fccb",
+  "attachment_bytes": 993,
+  "attachment_sha256": "a230d8bcd15e95831bca42db7d8799dc56afdccc30f5ba59c57575f170154fc5",
+  "tables": [
+    {
+      "id": "kilnwater/controls-landform-cpp/source_battle_route",
+      "element": "SourcePoint",
+      "rows": 12,
+      "scalar": 0,
+      "payload_bytes": 162,
+      "payload_sha256": "bdd4c73660e39dbec849f31ae9b35f6769e60b005cd9be90354b3e0453228c03"
+    },
+    {
+      "id": "kilnwater/controls-landform-cpp/east_west_road",
+      "element": "SourcePoint",
+      "rows": 13,
+      "scalar": 0,
+      "payload_bytes": 165,
+      "payload_sha256": "d9e0fdb0bee3d62823afb62e76cf1ff3d7ab0fdaa28322d8fbe0fd22cf4f7339"
+    },
+    {
+      "id": "kilnwater/controls-landform-cpp/mill_lane",
+      "element": "SourcePoint",
+      "rows": 7,
+      "scalar": 0,
+      "payload_bytes": 78,
+      "payload_sha256": "6fff13a7a07281b33c7b1bb2dc6bddf852f670dc79cd0a0e0f21ada6b148bfb2"
+    },
+    {
+      "id": "kilnwater/controls-landform-cpp/coastal_lane",
+      "element": "SourcePoint",
+      "rows": 6,
+      "scalar": 0,
+      "payload_bytes": 73,
+      "payload_sha256": "ed2e7321204f78075a65b8b5c7156ee84dea3d3004f7287d4614cab982e0414a"
+    },
+    {
+      "id": "kilnwater/controls-landform-cpp/farm_lane",
+      "element": "SourcePoint",
+      "rows": 9,
+      "scalar": 0,
+      "payload_bytes": 109,
+      "payload_sha256": "b5e0690b4867b4a9946ff49be4165cd072349120b529ab3ef689bc3bfbb9f059"
+    },
+    {
+      "id": "kilnwater/controls-landform-cpp/palette",
+      "element": "std::array<float,3>",
+      "rows": 5,
+      "scalar": 5,
+      "payload_bytes": 60,
+      "payload_sha256": "911e89ca1b444b447efab73d5be7ee5d70cd3d49f3d47549d43b76f68045b947"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 49,
+      "note": "Traced from the original 1536px minimap. These are visual road estimates,"
+    },
+    {
+      "line": 50,
+      "note": "separate from measured placement anchors and the original terrain heights."
+    },
+    {
+      "line": 81,
+      "note": "The source's dirt roads often use the base dirt/grass blend rather than"
+    },
+    {
+      "line": 82,
+      "note": "a material named road. Preserve the independently traced map centerlines"
+    },
+    {
+      "line": 83,
+      "note": "alongside the measured explicit road-material outlines."
+    },
+    {
+      "line": 136,
+      "note": "These authored family chambers are covered, except at the mouth."
+    },
+    {
+      "line": 181,
+      "note": "Authored procedural palettes observe simplified measured vector regions."
+    },
+    {
+      "line": 182,
+      "note": "No original terrain pixels or original alpha arrays are loaded at runtime."
+    },
+    {
+      "line": 224,
+      "note": "Keep the bounded navigation/render lattice independent from the finer"
+    },
+    {
+      "line": 225,
+      "note": "continuous height/water survey. Do not multiply the shared graph budget."
+    },
+    {
+      "line": 229,
+      "note": "namespace"
+    },
+    {
+      "line": 267,
+      "note": "Authored native closure; source server contour is unknown."
+    },
+    {
+      "line": 295,
+      "note": "namespace curved::kilnwater"
+    }
+  ]
+}

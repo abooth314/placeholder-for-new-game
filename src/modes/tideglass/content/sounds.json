@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "sounds": [
+    {"id":"tideglass:release","duration":0.92,"frequency":124,"end_frequency":192,"noise":0.12,"tone":0.82,"gain":0.65,"priority":7,"damping":6},
+    {"id":"tideglass:surf","duration":1.91,"frequency":28,"end_frequency":22,"noise":0.93,"tone":0.04,"gain":0.25,"priority":1,"brightness":-0.78,"damping":4},
+    {"id":"tideglass:claim","duration":0.83,"frequency":311,"end_frequency":415,"noise":0.05,"tone":0.86,"gain":0.48,"priority":6,"brightness":-0.2,"damping":8},
+    {"id":"tideglass:secure","duration":1.15,"frequency":156,"end_frequency":233,"noise":0.09,"tone":0.91,"gain":0.55,"priority":7,"brightness":-0.4,"damping":5},
+    {"id":"tideglass:result","duration":1.83,"frequency":208,"end_frequency":416,"noise":0.07,"tone":0.92,"gain":0.64,"priority":9,"brightness":-0.3,"damping":4}
+  ]
+}

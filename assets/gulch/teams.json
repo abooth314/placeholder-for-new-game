@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "factions": [
+    {"id":"gulch:moonwood","name":"Moonwood Guard","short":"Moonwood","color":[0.30,0.63,1.0]},
+    {"id":"gulch:ember","name":"Ember Axes","short":"Ember","color":[0.98,0.26,0.19]}
+  ],
+  "scenarios": [
+    {"id":"gulch:timberline","factions":["gulch:moonwood","gulch:ember"],"starting_per_faction":0,
+     "relations":[[1,-1],[-1,1]]}
+  ]
+}

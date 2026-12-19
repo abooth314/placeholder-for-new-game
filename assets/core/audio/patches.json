@@ -1,0 +1,508 @@
+{
+  "schema": 1,
+  "patches": {
+    "boot-contact": [
+      {"kind":"noise","seconds":0.108,"band":[113,1280],"gain":0.74,"attack":0.002,"decay":0.024,"release":0.022},
+      {"kind":"noise","seconds":0.051,"band":[470,3300],"gain":0.42,"at":0.009,"attack":0.001,"decay":0.015}
+    ],
+    "field-brass": [
+      {"kind":"tone","seconds":0.35,"hz":[292.8,293.7],"gain":0.73,"partials":[[1,1],[2,0.63],[3,0.42],[4,0.20],[5,0.08]],"attack":0.024,"release":0.15,"decay":0.23,"mod":[5.9,0.1]},
+      {"kind":"noise","seconds":0.16,"band":[480,2190],"gain":0.11,"attack":0.014,"release":0.08,"decay":0.061}
+    ],
+    "mass-thump": [
+      {"kind":"tone","seconds":0.64,"hz":[105,39],"gain":0.78,"partials":[[1,1],[1.56,0.24],[2.31,0.14]],"decay":0.114,"attack":0.002,"release":0.14},
+      {"kind":"noise","seconds":0.42,"band":[28,240],"gain":0.75,"decay":0.11,"attack":0.001,"release":0.13},
+      {"kind":"noise","seconds":0.071,"band":[260,1900],"gain":0.45,"decay":0.019}
+    ],
+    "dirt-punch": [
+      {"kind":"noise","seconds":0.21,"band":[75,620],"gain":0.97,"decay":0.052,"attack":0.001},
+      {"kind":"noise","seconds":0.14,"band":[360,2250],"gain":0.48,"decay":0.042,"at":0.008,"mod":[29,0.4]}
+    ],
+    "grit": [
+      {"kind":"noise","seconds":0.096,"band":[620,4900],"gain":0.9,"decay":0.028,"mod":[68,0.7],"attack":0.001},
+      {"kind":"noise","seconds":0.052,"band":[230,1280],"gain":0.47,"decay":0.018,"at":0.017}
+    ],
+    "sod": [
+      {"kind":"noise","seconds":0.23,"band":[49,310],"gain":0.9,"decay":0.063,"attack":0.004},
+      {"kind":"noise","seconds":0.19,"band":[520,2100],"gain":0.53,"at":0.011,"decay":0.069,"mod":[37,0.62]}
+    ],
+    "mud": [
+      {"kind":"tone","seconds":0.26,"hz":[172,56],"gain":0.39,"partials":[[1,1],[1.58,0.24]],"decay":0.068,"attack":0.012,"mod":[29,0.37]},
+      {"kind":"noise","seconds":0.29,"band":[105,1550],"gain":0.79,"decay":0.065,"attack":0.009,"mod":[16,0.71]},
+      {"kind":"noise","seconds":0.13,"band":[1200,4150],"gain":0.43,"at":0.05,"decay":0.041,"mod":[42,0.69]}
+    ],
+    "splash": [
+      {"kind":"noise","seconds":0.27,"band":[205,6850],"gain":0.95,"attack":0.015,"decay":0.068,"release":0.088},
+      {"kind":"noise","seconds":0.84,"band":[70,1550],"gain":0.75,"at":0.024,"attack":0.105,"decay":0.285,"release":0.2,"mod":[5.6,0.38]},
+      {"kind":"noise","seconds":0.64,"band":[875,6280],"gain":0.52,"at":0.12,"attack":0.077,"decay":0.22,"release":0.22,"mod":[13,0.72]},
+      {"kind":"tone","seconds":0.24,"hz":[73,152],"gain":0.24,"partials":[[1,1],[1.37,0.24]],"at":0.087,"attack":0.032,"decay":0.074}
+    ],
+    "water-lap": [
+      {"kind":"noise","seconds":0.67,"band":[180,1850],"gain":0.74,"attack":0.12,"release":0.25,"decay":0.36,"mod":[4.5,0.58]},
+      {"kind":"noise","seconds":0.43,"band":[920,4700],"gain":0.53,"at":0.07,"attack":0.05,"release":0.22,"mod":[11.2,0.61]}
+    ],
+    "bubble": [
+      {"kind":"tone","seconds":0.13,"hz":[235,590],"gain":0.65,"partials":[[1,1],[1.54,0.13]],"decay":0.029,"attack":0.011,"release":0.025},
+      {"kind":"noise","seconds":0.12,"band":[460,3650],"gain":0.39,"attack":0.005,"decay":0.033,"mod":[37,0.45]}
+    ],
+    "rock-crack": [
+      {"kind":"tone","seconds":0.33,"hz":[316,210],"gain":0.51,"partials":[[1,1],[1.62,0.42],[2.7,0.17],[4.68,0.1]],"decay":0.042,"attack":0.001},
+      {"kind":"noise","seconds":0.18,"band":[450,6150],"gain":1.22,"decay":0.031,"attack":0.001},
+      {"kind":"noise","seconds":0.29,"band":[100,800],"gain":0.74,"at":0.016,"decay":0.077}
+    ],
+    "stone-chip": [
+      {"kind":"tone","seconds":0.106,"hz":1380,"gain":0.4,"partials":[[1,1],[1.7,0.48],[2.31,0.21]],"decay":0.017,"attack":0.001},
+      {"kind":"noise","seconds":0.085,"band":[1120,6430],"gain":0.89,"decay":0.014,"attack":0.001}
+    ],
+    "rubble-roll": [
+      {"kind":"noise","seconds":1.39,"band":[46,315],"gain":1.05,"attack":0.055,"release":0.25,"decay":0.38,"mod":[10,0.66]},
+      {"kind":"noise","seconds":0.93,"band":[210,2180],"gain":0.58,"attack":0.045,"release":0.2,"decay":0.235,"mod":[37,0.62]}
+    ],
+    "wood-knock": [
+      {"kind":"tone","seconds":0.23,"hz":[345,302],"gain":0.61,"partials":[[1,1],[1.39,0.42],[2.04,0.24],[3.05,0.12]],"decay":0.039,"attack":0.001},
+      {"kind":"noise","seconds":0.13,"band":[350,2780],"gain":0.59,"decay":0.022,"attack":0.001}
+    ],
+    "wood-split": [
+      {"kind":"noise","seconds":0.24,"band":[380,4840],"gain":1,"decay":0.054,"attack":0.002,"mod":[29,0.59]},
+      {"kind":"tone","seconds":0.31,"hz":[278,189],"gain":0.64,"partials":[[1,1],[1.72,0.32],[2.56,0.15]],"decay":0.061,"attack":0.004},
+      {"kind":"noise","seconds":0.16,"band":[1050,6280],"gain":0.57,"at":0.052,"decay":0.032,"mod":[52,0.7]}
+    ],
+    "wood-creak": [
+      {"kind":"tone","seconds":0.68,"hz":[168,254],"gain":0.47,"partials":[[1,1],[2.11,0.42],[3.25,0.22],[5.3,0.15]],"attack":0.065,"release":0.27,"decay":0.39,"mod":[12,0.65]},
+      {"kind":"noise","seconds":0.64,"band":[210,2380],"gain":0.66,"attack":0.055,"release":0.24,"decay":0.27,"mod":[28,0.66]}
+    ],
+    "deck-boom": [
+      {"kind":"tone","seconds":0.63,"hz":[118,96],"gain":0.71,"partials":[[1,1],[1.35,0.52],[1.92,0.34],[2.72,0.19]],"decay":0.145,"attack":0.004,"release":0.11},
+      {"kind":"noise","seconds":0.39,"band":[92,1050],"gain":0.75,"decay":0.09,"attack":0.003,"release":0.12}
+    ],
+    "wheel-roll": [
+      {"kind":"noise","seconds":6.5,"band":[40,195],"gain":0.86,"attack":0.07,"release":0.21,"mod":[9.1,0.52]},
+      {"kind":"noise","seconds":6.5,"band":[162,710],"gain":0.54,"attack":0.065,"release":0.18,"mod":[5.6,0.6]},
+      {"kind":"tone","seconds":6.5,"hz":48,"gain":0.07,"partials":[[1,1],[1.5,0.26]],"attack":0.15,"release":0.23,"mod":[2.1,0.83]}
+    ],
+    "rope-strain": [
+      {"kind":"noise","seconds":0.48,"band":[320,2150],"gain":0.68,"attack":0.105,"release":0.14,"mod":[29,0.65]},
+      {"kind":"tone","seconds":0.43,"hz":[145,332],"gain":0.31,"partials":[[1,1],[2.17,0.38],[3.32,0.12]],"at":0.042,"attack":0.1,"release":0.15,"mod":[17,0.81]}
+    ],
+    "metal-click": [
+      {"kind":"tone","seconds":0.13,"hz":1820,"gain":0.55,"partials":[[1,1],[1.63,0.51],[2.38,0.25],[3.12,0.14]],"decay":0.024,"attack":0.001},
+      {"kind":"noise","seconds":0.059,"band":[1800,8300],"gain":0.55,"decay":0.009,"attack":0.001}
+    ],
+    "metal-ring": [
+      {"kind":"tone","seconds":0.62,"hz":661,"gain":0.65,"partials":[[1,1],[1.37,0.44],[2.31,0.58],[2.69,0.31],[4.14,0.25],[5.41,0.17]],"decay":0.14,"attack":0.001,"release":0.13},
+      {"kind":"noise","seconds":0.092,"band":[660,6300],"gain":0.48,"decay":0.022,"attack":0.001}
+    ],
+    "arrow-plate-contact": [
+      {"kind":"noise","seconds":0.058,"band":[2600,11000],"gain":1.22,"decay":0.007,"attack":0.0006,"release":0.011},
+      {"kind":"noise","seconds":0.084,"band":[210,1720],"gain":0.82,"decay":0.017,"attack":0.001,"release":0.023},
+      {"kind":"tone","seconds":0.182,"hz":[923,889],"gain":0.62,"partials":[[1,1],[1.43,0.51],[2.16,0.43],[3.22,0.25],[4.6,0.12]],"decay":0.037,"attack":0.001,"release":0.042},
+      {"kind":"tone","seconds":0.11,"hz":[278,208],"gain":0.48,"partials":[[1,1],[1.82,0.44],[2.66,0.26]],"decay":0.019,"attack":0.001,"release":0.023}
+    ],
+    "arrow-plate-shaft": [
+      {"kind":"tone","seconds":0.145,"hz":[1432,1030],"gain":0.48,"partials":[[1,1],[1.82,0.4],[2.61,0.27]],"decay":0.027,"attack":0.002,"release":0.028,"mod":[62,0.76]},
+      {"kind":"noise","seconds":0.091,"band":[680,5100],"gain":0.69,"decay":0.021,"attack":0.001,"release":0.02,"mod":[54,0.57]}
+    ],
+    "chain-link": [
+      {"kind":"tone","seconds":0.108,"hz":1920,"gain":0.37,"partials":[[1,1],[1.27,0.61],[2.04,0.41],[3.24,0.19]],"decay":0.018,"attack":0.001},
+      {"kind":"noise","seconds":0.07,"band":[1300,6970],"gain":0.55,"decay":0.016,"attack":0.001,"mod":[41,0.5]}
+    ],
+    "armor-plate": [
+      {"kind":"tone","seconds":0.34,"hz":432,"gain":0.55,"partials":[[1,1],[1.67,0.43],[2.18,0.52],[3.08,0.21],[5.13,0.16]],"decay":0.062,"attack":0.001},
+      {"kind":"noise","seconds":0.18,"band":[410,4700],"gain":0.54,"decay":0.033,"attack":0.001}
+    ],
+    "cloth": [
+      {"kind":"noise","seconds":0.32,"band":[360,3600],"gain":0.86,"attack":0.037,"release":0.15,"decay":0.15,"mod":[18,0.71]},
+      {"kind":"noise","seconds":0.17,"band":[100,780],"gain":0.57,"at":0.032,"attack":0.036,"decay":0.071}
+    ],
+    "leather": [
+      {"kind":"noise","seconds":0.26,"band":[275,1800],"gain":0.69,"attack":0.023,"release":0.11,"decay":0.13,"mod":[26,0.58]},
+      {"kind":"tone","seconds":0.22,"hz":[390,240],"gain":0.34,"partials":[[1,1],[1.78,0.27],[2.98,0.14]],"attack":0.026,"release":0.093,"decay":0.086,"mod":[33,0.69]}
+    ],
+    "shaft-tick": [
+      {"kind":"tone","seconds":0.118,"hz":982,"gain":0.45,"partials":[[1,1],[1.49,0.27],[2.57,0.17]],"decay":0.022,"attack":0.001},
+      {"kind":"noise","seconds":0.073,"band":[510,4700],"gain":0.46,"decay":0.014,"attack":0.001}
+    ],
+    "flight-air": [
+      {"kind":"noise","seconds":6.5,"band":[92,530],"gain":0.91,"attack":0.07,"release":0.19,"mod":[2.4,0.48]},
+      {"kind":"noise","seconds":6.5,"band":[430,2760],"gain":0.77,"attack":0.035,"release":0.2,"mod":[11,0.47]},
+      {"kind":"noise","seconds":6.5,"band":[1200,5400],"gain":0.33,"attack":0.075,"release":0.24,"mod":[5.1,0.58]}
+    ],
+    "heavy-whoosh": [
+      {"kind":"noise","seconds":0.97,"band":[73,742],"gain":1.25,"attack":0.32,"release":0.52,"mod":[4.5,0.42]},
+      {"kind":"noise","seconds":0.67,"band":[415,3150],"gain":0.94,"at":0.115,"attack":0.19,"release":0.38,"mod":[13,0.46]},
+      {"kind":"tone","seconds":0.75,"hz":[115,43],"gain":0.16,"partials":[[1,1],[1.31,0.25]],"at":0.06,"attack":0.27,"release":0.41}
+    ],
+    "blade-swipe": [
+      {"kind":"noise","seconds":0.24,"band":[530,5200],"gain":1.1,"attack":0.046,"release":0.14,"mod":[6.1,0.53]},
+      {"kind":"noise","seconds":0.17,"band":[160,1060],"gain":0.45,"attack":0.046,"release":0.094},
+      {"kind":"tone","seconds":0.17,"hz":[1150,670],"gain":0.1,"partials":[[1,1],[1.58,0.2]],"at":0.025,"attack":0.042,"decay":0.055}
+    ],
+    "ear-zip": [
+      {"kind":"noise","seconds":0.24,"band":[1520,8460],"gain":1.12,"attack":0.048,"release":0.146,"mod":[18,0.48]},
+      {"kind":"tone","seconds":0.22,"hz":[3710,1260],"gain":0.26,"partials":[[1,1],[1.51,0.12]],"attack":0.068,"release":0.14,"mod":[23,0.27]}
+    ],
+    "body-hit": [
+      {"kind":"tone","seconds":0.27,"hz":[127,67],"gain":0.67,"partials":[[1,1],[1.57,0.22]],"attack":0.004,"decay":0.062},
+      {"kind":"noise","seconds":0.2,"band":[119,1240],"gain":0.78,"attack":0.002,"decay":0.041},
+      {"kind":"noise","seconds":0.057,"band":[875,3420],"gain":0.38,"attack":0.001,"decay":0.016}
+    ],
+    "blade-slice": [
+      {"kind":"noise","seconds":0.11,"band":[925,5930],"gain":1,"attack":0.009,"decay":0.029,"mod":[22,0.48]},
+      {"kind":"noise","seconds":0.097,"band":[210,1660],"gain":0.52,"at":0.013,"attack":0.004,"decay":0.022}
+    ],
+    "blade-scrape": [
+      {"kind":"noise","seconds":0.27,"band":[1090,7280],"gain":0.87,"attack":0.015,"decay":0.08,"release":0.067,"mod":[29,0.69]},
+      {"kind":"tone","seconds":0.225,"hz":[2420,1700],"gain":0.25,"partials":[[1,1],[1.37,0.23],[2.45,0.13]],"attack":0.009,"decay":0.068,"mod":[17,0.51]}
+    ],
+    "breath-in": [
+      {"kind":"noise","seconds":0.48,"band":[460,3200],"gain":0.86,"attack":0.15,"release":0.21,"mod":[6,0.25]},
+      {"kind":"noise","seconds":0.49,"band":[160,850],"gain":0.43,"attack":0.14,"release":0.24}
+    ],
+    "breath-out": [
+      {"kind":"noise","seconds":0.59,"band":[220,1750],"gain":0.91,"attack":0.06,"release":0.37,"mod":[6,0.38]},
+      {"kind":"noise","seconds":0.38,"band":[1060,4580],"gain":0.45,"at":0.02,"attack":0.045,"release":0.23}
+    ],
+    "grunt": [
+      {"kind":"tone","seconds":0.31,"hz":[148,77],"gain":0.46,"partials":[[1,0.52],[2,0.49],[3,0.94],[4,0.7],[5,0.37],[7,0.25],[9,0.14]],"attack":0.027,"release":0.12,"decay":0.133,"mod":[17,0.35]},
+      {"kind":"noise","seconds":0.38,"band":[260,2250],"gain":0.73,"attack":0.025,"release":0.19,"decay":0.12,"mod":[22,0.39]}
+    ],
+    "strained-breath": [
+      {"kind":"tone","seconds":0.68,"hz":[101,75],"gain":0.22,"partials":[[1,1],[2,0.56],[3,0.32],[6,0.16]],"attack":0.055,"release":0.35,"mod":[11,0.72]},
+      {"kind":"noise","seconds":0.77,"band":[220,2100],"gain":0.88,"attack":0.12,"release":0.39,"decay":0.41,"mod":[8.6,0.49]},
+      {"kind":"noise","seconds":0.63,"band":[1270,4250],"gain":0.36,"at":0.022,"attack":0.095,"release":0.3,"mod":[15,0.58]}
+    ],
+    "grass-step": [
+      {"kind":"noise","seconds":0.19,"band":[72,700],"gain":0.83,"attack":0.009,"decay":0.048},
+      {"kind":"noise","seconds":0.21,"band":[650,4150],"gain":0.63,"attack":0.025,"decay":0.081,"mod":[26,0.63]}
+    ],
+    "boot-heel": [
+      {"kind":"tone","seconds":0.19,"hz":[153,90],"gain":0.48,"partials":[[1,1],[1.81,0.22],[2.27,0.14]],"attack":0.002,"decay":0.034},
+      {"kind":"noise","seconds":0.15,"band":[145,2470],"gain":0.91,"attack":0.002,"decay":0.028}
+    ],
+    "stone-step": [
+      {"kind":"tone","seconds":0.183,"hz":[560,440],"gain":0.51,"partials":[[1,1],[1.62,0.36],[2.65,0.18]],"attack":0.001,"decay":0.034},
+      {"kind":"noise","seconds":0.14,"band":[420,4900],"gain":0.71,"attack":0.001,"decay":0.024},
+      {"kind":"noise","seconds":0.11,"band":[165,1050],"gain":0.49,"at":0.009,"decay":0.037}
+    ],
+    "leaf-crush": [
+      {"kind":"noise","seconds":0.21,"band":[935,6610],"gain":1.04,"attack":0.013,"decay":0.077,"mod":[38,0.78]},
+      {"kind":"noise","seconds":0.12,"band":[230,2300],"gain":0.48,"at":0.028,"attack":0.003,"decay":0.037,"mod":[29,0.65]}
+    ],
+    "boot-scuff": [
+      {"kind":"noise","seconds":0.24,"band":[350,3700],"gain":1,"attack":0.029,"release":0.085,"decay":0.11,"mod":[16,0.67]},
+      {"kind":"noise","seconds":0.16,"band":[135,950],"gain":0.57,"attack":0.013,"release":0.074}
+    ],
+    "bow-creak": [
+      {"kind":"tone","seconds":0.63,"hz":[232,470],"gain":0.38,"partials":[[1,1],[2.03,0.54],[3.41,0.25],[4.9,0.1]],"attack":0.22,"release":0.115,"mod":[16,0.58]},
+      {"kind":"noise","seconds":0.6,"band":[435,3170],"gain":0.65,"attack":0.19,"release":0.13,"mod":[19,0.63]}
+    ],
+    "bow-string": [
+      {"kind":"tone","seconds":0.41,"hz":[293,241],"gain":0.66,"partials":[[1,1],[2.01,0.72],[3.04,0.36],[4.14,0.2],[6.37,0.12]],"attack":0.001,"decay":0.067,"mod":[8.8,0.19]},
+      {"kind":"noise","seconds":0.066,"band":[1200,7640],"gain":0.45,"attack":0.001,"decay":0.013}
+    ],
+    "arrow-rub": [
+      {"kind":"noise","seconds":0.31,"band":[890,4780],"gain":0.78,"attack":0.068,"release":0.118,"decay":0.14,"mod":[26,0.47]},
+      {"kind":"tone","seconds":0.2,"hz":[1270,1750],"gain":0.18,"partials":[[1,1],[1.79,0.16]],"at":0.035,"attack":0.063,"release":0.076}
+    ],
+    "arrow-air": [
+      {"kind":"noise","seconds":6.5,"band":[1150,5670],"gain":0.88,"attack":0.046,"release":0.16,"mod":[31,0.58]},
+      {"kind":"noise","seconds":6.5,"band":[615,2050],"gain":0.52,"attack":0.042,"release":0.18,"mod":[17.2,0.51]}
+    ],
+    "healing-bloom": [
+      {"kind":"tone","seconds":0.91,"hz":[246.94,329.63],"gain":0.56,"partials":[[1,1],[2,0.22],[3,0.07]],"attack":0.23,"release":0.46,"mod":[3.1,0.14]},
+      {"kind":"tone","seconds":0.71,"hz":[370,493.88],"gain":0.26,"partials":[[1,1],[2.001,0.15]],"at":0.091,"attack":0.24,"release":0.36},
+      {"kind":"noise","seconds":0.81,"band":[720,3880],"gain":0.15,"attack":0.19,"release":0.47,"mod":[7.5,0.6]}
+    ],
+    "healing-chime": [
+      {"kind":"tone","seconds":1.05,"hz":523.25,"gain":0.67,"partials":[[1,1],[2.003,0.37],[2.998,0.11],[4.17,0.08]],"attack":0.012,"release":0.22,"decay":0.25},
+      {"kind":"tone","seconds":0.93,"hz":783.99,"gain":0.28,"partials":[[1,1],[2.005,0.13]],"at":0.083,"attack":0.02,"release":0.23,"decay":0.19}
+    ],
+    "glass-tick": [
+      {"kind":"tone","seconds":0.5,"hz":967,"gain":0.51,"partials":[[1,1],[1.61,0.39],[2.31,0.22],[3.21,0.12]],"attack":0.002,"release":0.11,"decay":0.093},
+      {"kind":"noise","seconds":0.064,"band":[1800,7400],"gain":0.34,"attack":0.001,"decay":0.012}
+    ],
+    "electric-charge": [
+      {"kind":"tone","seconds":0.53,"hz":[92,218],"gain":0.53,"partials":[[1,1],[2.04,0.59],[3.12,0.43],[5.31,0.33],[8.72,0.21]],"attack":0.14,"release":0.19,"mod":[14,0.56]},
+      {"kind":"noise","seconds":0.46,"band":[540,6810],"gain":0.75,"at":0.015,"attack":0.1,"release":0.16,"mod":[36,0.73]}
+    ],
+    "electric-strike": [
+      {"kind":"noise","seconds":0.34,"band":[770,9610],"gain":1.19,"attack":0.002,"decay":0.083,"mod":[57,0.82]},
+      {"kind":"tone","seconds":0.34,"hz":[340,122],"gain":0.47,"partials":[[1,1],[1.44,0.45],[2.63,0.26],[5.12,0.18]],"attack":0.004,"decay":0.087,"mod":[20,0.4]}
+    ],
+    "electric-flight": [
+      {"kind":"tone","seconds":6.5,"hz":[286,292],"gain":0.54,"partials":[[1,1],[1.48,0.46],[2.07,0.4],[3.12,0.22],[5.53,0.17]],"attack":0.06,"release":0.17,"mod":[14.7,0.53]},
+      {"kind":"tone","seconds":6.5,"hz":[315,307],"gain":0.34,"partials":[[1,1],[2.13,0.41],[3.19,0.13]],"attack":0.074,"release":0.24,"mod":[9.1,0.41]},
+      {"kind":"noise","seconds":6.5,"band":[630,4800],"gain":0.67,"attack":0.055,"release":0.19,"mod":[21.3,0.62]}
+    ],
+    "electric-warp": [
+      {"kind":"tone","seconds":0.61,"hz":[1260,342],"gain":0.52,"partials":[[1,1],[1.52,0.27],[2.72,0.25]],"attack":0.13,"release":0.32,"mod":[23,0.68]},
+      {"kind":"noise","seconds":0.51,"band":[1120,7500],"gain":0.79,"attack":0.088,"release":0.29,"mod":[36,0.65]}
+    ],
+    "wind": [
+      {"kind":"noise","seconds":6.5,"band":[37,285],"gain":0.91,"attack":0.19,"release":0.29,"mod":[0.36,0.75]},
+      {"kind":"noise","seconds":6.5,"band":[184,1150],"gain":0.66,"attack":0.25,"release":0.27,"mod":[0.59,0.65]},
+      {"kind":"noise","seconds":6.5,"band":[692,3400],"gain":0.36,"attack":0.18,"release":0.25,"mod":[1.16,0.69]}
+    ],
+    "hollow-wind": [
+      {"kind":"noise","seconds":6.5,"band":[29,192],"gain":0.96,"attack":0.17,"release":0.28,"mod":[0.47,0.77]},
+      {"kind":"tone","seconds":6.5,"hz":[96,104],"gain":0.15,"partials":[[1,1],[1.73,0.45],[2.64,0.15]],"attack":0.38,"release":0.4,"mod":[0.61,0.82]},
+      {"kind":"noise","seconds":6.5,"band":[181,902],"gain":0.53,"attack":0.14,"release":0.29,"mod":[0.89,0.67]}
+    ],
+    "wind-whistle": [
+      {"kind":"tone","seconds":1.66,"hz":[548,375],"gain":0.28,"partials":[[1,1],[1.68,0.15],[2.27,0.08]],"attack":0.43,"release":0.67,"mod":[4,0.57]},
+      {"kind":"noise","seconds":1.82,"band":[300,2300],"gain":0.96,"attack":0.4,"release":0.71,"mod":[1.84,0.57]}
+    ],
+    "canopy": [
+      {"kind":"noise","seconds":6.5,"band":[470,4100],"gain":0.83,"attack":0.15,"release":0.24,"mod":[0.84,0.78]},
+      {"kind":"noise","seconds":6.5,"band":[1400,6660],"gain":0.56,"attack":0.21,"release":0.24,"mod":[4.2,0.72]}
+    ],
+    "pine": [
+      {"kind":"noise","seconds":6.5,"band":[880,5080],"gain":0.98,"attack":0.18,"release":0.29,"mod":[0.47,0.48]},
+      {"kind":"noise","seconds":6.5,"band":[215,1530],"gain":0.56,"attack":0.18,"release":0.28,"mod":[1.31,0.69]}
+    ],
+    "bird-up": [
+      {"kind":"tone","seconds":0.22,"hz":[2300,4300],"gain":0.75,"partials":[[1,1],[1.99,0.17]],"attack":0.024,"release":0.09,"mod":[22,0.25]},
+      {"kind":"noise","seconds":0.16,"band":[2250,6400],"gain":0.19,"attack":0.032,"release":0.065}
+    ],
+    "bird-down": [
+      {"kind":"tone","seconds":0.19,"hz":[3910,2590],"gain":0.78,"partials":[[1,1],[2.02,0.15]],"attack":0.016,"release":0.086,"mod":[17,0.4]},
+      {"kind":"noise","seconds":0.17,"band":[1680,5260],"gain":0.18,"attack":0.032,"release":0.082}
+    ],
+    "insect-bed": [
+      {"kind":"noise","seconds":6.5,"band":[2550,6200],"gain":0.83,"attack":0.18,"release":0.26,"mod":[26,0.85]},
+      {"kind":"tone","seconds":6.5,"hz":3610,"gain":0.096,"partials":[[1,1],[1.22,0.13]],"attack":0.24,"release":0.21,"mod":[8.9,0.86]}
+    ],
+    "river": [
+      {"kind":"noise","seconds":6.5,"band":[46,415],"gain":0.82,"attack":0.15,"release":0.22,"mod":[0.46,0.37]},
+      {"kind":"noise","seconds":6.5,"band":[240,1880],"gain":0.99,"attack":0.13,"release":0.24,"mod":[2.2,0.39]},
+      {"kind":"noise","seconds":6.5,"band":[1300,5240],"gain":0.58,"attack":0.16,"release":0.23,"mod":[6.1,0.54]}
+    ],
+    "seep": [
+      {"kind":"noise","seconds":6.5,"band":[580,2510],"gain":0.79,"attack":0.1,"release":0.24,"mod":[8.4,0.54]},
+      {"kind":"noise","seconds":6.5,"band":[2020,7250],"gain":0.5,"attack":0.17,"release":0.23,"mod":[15.4,0.67]}
+    ],
+    "horse-snort": [
+      {"kind":"noise","seconds":0.61,"band":[158,2170],"gain":1.05,"attack":0.085,"release":0.32,"mod":[23,0.82]},
+      {"kind":"noise","seconds":0.39,"band":[690,3830],"gain":0.62,"at":0.062,"attack":0.035,"release":0.19,"mod":[35,0.65]},
+      {"kind":"tone","seconds":0.42,"hz":[116,78],"gain":0.27,"partials":[[1,0.6],[2,0.58],[3,1],[5,0.29]],"attack":0.068,"release":0.19,"mod":[17,0.64]}
+    ],
+    "horse-whinny": [
+      {"kind":"tone","seconds":0.59,"hz":[203,505],"gain":0.58,"partials":[[1,0.61],[2,1],[3,0.56],[4,0.41],[5,0.28],[6,0.13]],"attack":0.12,"release":0.22,"mod":[12,0.69]},
+      {"kind":"tone","seconds":0.83,"hz":[494,176],"gain":0.57,"partials":[[1,0.63],[2,1],[3,0.59],[4,0.31],[5,0.17]],"at":0.35,"attack":0.11,"release":0.46,"mod":[13.8,0.81]},
+      {"kind":"noise","seconds":0.88,"band":[380,2940],"gain":0.33,"at":0.21,"attack":0.19,"release":0.48,"mod":[13.2,0.71]}
+    ],
+    "hoof": [
+      {"kind":"tone","seconds":0.18,"hz":[237,143],"gain":0.48,"partials":[[1,1],[1.51,0.62],[2.41,0.31]],"attack":0.001,"decay":0.028},
+      {"kind":"noise","seconds":0.14,"band":[295,3120],"gain":0.85,"attack":0.001,"decay":0.034}
+    ],
+    "fire": [
+      {"kind":"noise","seconds":6.5,"band":[70,520],"gain":0.82,"attack":0.09,"release":0.23,"mod":[3.2,0.64]},
+      {"kind":"noise","seconds":6.5,"band":[360,1860],"gain":0.61,"attack":0.065,"release":0.21,"mod":[7.1,0.55]},
+      {"kind":"noise","seconds":6.5,"band":[1660,5800],"gain":0.46,"attack":0.077,"release":0.23,"mod":[10.7,0.64]}
+    ],
+    "ember-pop": [
+      {"kind":"noise","seconds":0.079,"band":[1300,8330],"gain":1.09,"attack":0.001,"decay":0.012},
+      {"kind":"tone","seconds":0.065,"hz":[770,420],"gain":0.27,"partials":[[1,1],[1.39,0.34]],"attack":0.001,"decay":0.012}
+    ],
+    "wick": [
+      {"kind":"noise","seconds":6.5,"band":[1540,6210],"gain":0.84,"attack":0.12,"release":0.24,"mod":[12.2,0.52]},
+      {"kind":"noise","seconds":6.5,"band":[390,1870],"gain":0.35,"attack":0.13,"release":0.24,"mod":[5.8,0.72]}
+    ],
+    "cold-lantern": [
+      {"kind":"tone","seconds":6.5,"hz":194,"gain":0.55,"partials":[[1,1],[1.508,0.46],[2.115,0.18],[4.36,0.09]],"attack":0.26,"release":0.25,"mod":[0.9,0.55]},
+      {"kind":"tone","seconds":6.5,"hz":197.4,"gain":0.35,"partials":[[1,1],[1.5,0.28]],"attack":0.21,"release":0.23,"mod":[0.59,0.55]},
+      {"kind":"noise","seconds":6.5,"band":[680,2880],"gain":0.25,"attack":0.23,"release":0.24,"mod":[1.6,0.54]}
+    ],
+    "wing-flap": [
+      {"kind":"noise","seconds":0.15,"band":[270,3120],"gain":0.98,"attack":0.021,"release":0.074,"mod":[15,0.46]},
+      {"kind":"noise","seconds":0.094,"band":[1060,5320],"gain":0.48,"attack":0.014,"release":0.042}
+    ],
+    "bat-call": [
+      {"kind":"tone","seconds":0.084,"hz":[6310,4170],"gain":0.82,"partials":[[1,1],[1.29,0.14]],"attack":0.007,"release":0.031,"decay":0.03},
+      {"kind":"noise","seconds":0.061,"band":[3550,8790],"gain":0.26,"attack":0.004,"release":0.026,"decay":0.021}
+    ],
+    "spider-tap": [
+      {"kind":"noise","seconds":0.033,"band":[980,6580],"gain":0.79,"attack":0.001,"release":0.01,"decay":0.008},
+      {"kind":"tone","seconds":0.038,"hz":[1360,910],"gain":0.23,"partials":[[1,1],[1.61,0.25]],"attack":0.001,"release":0.012,"decay":0.011}
+    ],
+    "wisp": [
+      {"kind":"noise","seconds":1.23,"band":[435,3370],"gain":0.77,"attack":0.31,"release":0.61,"mod":[4.8,0.65]},
+      {"kind":"tone","seconds":1.02,"hz":[335,449],"gain":0.27,"partials":[[1,1],[1.5,0.27],[2.14,0.12]],"at":0.065,"attack":0.31,"release":0.57,"mod":[6.9,0.51]},
+      {"kind":"tone","seconds":0.88,"hz":[478,349],"gain":0.17,"partials":[[1,1],[2.08,0.18]],"at":0.132,"attack":0.19,"release":0.49}
+    ],
+    "drop-stone": [
+      {"kind":"tone","seconds":0.23,"hz":[1030,570],"gain":0.64,"partials":[[1,1],[1.89,0.32],[2.4,0.17]],"attack":0.002,"decay":0.045,"release":0.075},
+      {"kind":"noise","seconds":0.068,"band":[1060,5150],"gain":0.61,"attack":0.001,"decay":0.013}
+    ],
+    "drop-water": [
+      {"kind":"tone","seconds":0.31,"hz":[350,1080],"gain":0.66,"partials":[[1,1],[1.35,0.21],[1.78,0.12]],"attack":0.008,"decay":0.065,"release":0.081},
+      {"kind":"noise","seconds":0.112,"band":[570,3440],"gain":0.54,"attack":0.002,"decay":0.026,"mod":[34,0.51]}
+    ],
+    "bell": [
+      {"kind":"tone","seconds":4.92,"hz":119,"gain":0.58,"partials":[[1,1],[1.713,0.45],[2.874,0.31],[4.67,0.21],[5.79,0.1],[8.84,0.08]],"attack":0.009,"decay":1.19,"release":0.78},
+      {"kind":"tone","seconds":3.9,"hz":203.7,"gain":0.23,"partials":[[1,1],[1.68,0.39],[2.74,0.16]],"attack":0.009,"decay":0.91,"release":0.65}
+    ],
+    "call": [
+      {"kind":"tone","seconds":0.66,"hz":[191,146],"gain":0.52,"partials":[[1,0.46],[2,0.52],[3,0.78],[4,0.93],[5,0.5],[6,0.31],[8,0.16]],"attack":0.049,"release":0.19,"mod":[7.1,0.28]},
+      {"kind":"noise","seconds":0.66,"band":[335,2850],"gain":0.57,"attack":0.044,"release":0.2,"mod":[11,0.32]}
+    ],
+    "horn": [
+      {"kind":"tone","seconds":1.34,"hz":[145.8,146.8],"gain":0.77,"partials":[[1,1],[2,0.58],[3,0.73],[4,0.41],[5,0.19],[6,0.11]],"attack":0.12,"release":0.35,"mod":[3.9,0.23]},
+      {"kind":"noise","seconds":1.2,"band":[280,2010],"gain":0.3,"attack":0.16,"release":0.29,"mod":[7.7,0.52]}
+    ],
+    "battle-air": [
+      {"kind":"noise","seconds":6.5,"band":[115,550],"gain":0.73,"attack":0.18,"release":0.24,"mod":[1.1,0.64]},
+      {"kind":"noise","seconds":6.5,"band":[382,1710],"gain":0.61,"attack":0.2,"release":0.24,"mod":[2.8,0.7]}
+    ],
+    "far-rumble": [
+      {"kind":"tone","seconds":2.62,"hz":[75,29],"gain":0.44,"partials":[[1,1],[1.46,0.21]],"attack":0.052,"decay":0.52,"release":0.57},
+      {"kind":"noise","seconds":2.61,"band":[26,290],"gain":1.06,"attack":0.061,"decay":0.64,"release":0.62,"mod":[2.8,0.46]}
+    ],
+    "heart": [
+      {"kind":"tone","seconds":0.23,"hz":[65,36],"gain":0.71,"partials":[[1,1],[1.61,0.21]],"attack":0.014,"decay":0.051,"release":0.057},
+      {"kind":"noise","seconds":0.21,"band":[29,168],"gain":0.56,"attack":0.018,"decay":0.052,"release":0.063}
+    ],
+    "ui-wood": [
+      {"kind":"tone","seconds":0.118,"hz":730,"gain":0.56,"partials":[[1,1],[1.48,0.36],[2.22,0.14]],"attack":0.002,"decay":0.026},
+      {"kind":"noise","seconds":0.062,"band":[595,3240],"gain":0.46,"attack":0.002,"decay":0.013}
+    ],
+    "ui-note": [
+      {"kind":"tone","seconds":0.32,"hz":440,"gain":0.68,"partials":[[1,1],[2.005,0.17],[3.006,0.07]],"attack":0.014,"decay":0.083,"release":0.081}
+    ],
+    "ui-low": [
+      {"kind":"tone","seconds":0.48,"hz":[196,131],"gain":0.67,"partials":[[1,1],[1.5,0.23],[2.04,0.14]],"attack":0.023,"decay":0.14,"release":0.12},
+      {"kind":"noise","seconds":0.22,"band":[95,505],"gain":0.27,"attack":0.021,"decay":0.056,"release":0.07}
+    ],
+    "ui-air": [
+      {"kind":"noise","seconds":0.52,"band":[300,2500],"gain":0.56,"attack":0.104,"release":0.28,"mod":[3.1,0.42]},
+      {"kind":"tone","seconds":0.49,"hz":[231,304],"gain":0.38,"partials":[[1,1],[1.52,0.24]],"attack":0.13,"release":0.26}
+    ],
+    "ability-steel-edge": [
+      {"kind":"tone","seconds":0.25,"hz":[1770,1230],"gain":0.34,"partials":[[1,1],[1.48,0.38],[2.14,0.18]],"attack":0.001,"decay":0.046,"release":0.06},
+      {"kind":"noise","seconds":0.17,"band":[1950,7800],"gain":0.43,"attack":0.002,"decay":0.033,"release":0.04}
+    ],
+    "ability-hammer-bell": [
+      {"kind":"tone","seconds":0.55,"hz":[255,224],"gain":0.68,"partials":[[1,1],[1.47,0.43],[2.63,0.29],[3.87,0.14]],"attack":0.002,"decay":0.18,"release":0.12},
+      {"kind":"noise","seconds":0.18,"band":[220,3150],"gain":0.42,"attack":0.001,"decay":0.038,"release":0.04}
+    ],
+    "ability-rally-brass": [
+      {"kind":"tone","seconds":0.63,"hz":[220,222],"gain":0.59,"partials":[[1,1],[2,0.48],[3,0.47],[4,0.24]],"attack":0.055,"decay":0.42,"release":0.18,"mod":[5.2,0.15]},
+      {"kind":"noise","seconds":0.37,"band":[250,1830],"gain":0.15,"attack":0.048,"release":0.13,"decay":0.2}
+    ],
+    "ability-shadow-air": [
+      {"kind":"noise","seconds":0.4,"band":[300,3400],"gain":0.45,"attack":0.045,"release":0.19,"mod":[8,0.36]},
+      {"kind":"tone","seconds":0.37,"hz":[310,125],"gain":0.25,"partials":[[1,1],[1.41,0.18]],"attack":0.039,"release":0.19,"decay":0.2}
+    ],
+    "ability-poison": [
+      {"kind":"tone","seconds":0.27,"hz":[560,285],"gain":0.37,"partials":[[1,1],[1.39,0.2],[2.23,0.11]],"attack":0.009,"decay":0.08,"release":0.075,"mod":[22,0.42]},
+      {"kind":"noise","seconds":0.19,"band":[850,4200],"gain":0.29,"attack":0.008,"decay":0.06,"release":0.07,"mod":[33,0.55]}
+    ],
+    "ability-holy": [
+      {"kind":"tone","seconds":0.61,"hz":[370,396],"gain":0.49,"partials":[[1,1],[1.5,0.34],[2,0.22],[3,0.1]],"attack":0.065,"decay":0.4,"release":0.2},
+      {"kind":"tone","seconds":0.51,"hz":[555,594],"gain":0.18,"partials":[[1,1],[2,0.18]],"at":0.035,"attack":0.08,"release":0.19}
+    ],
+    "ability-prayer": [
+      {"kind":"tone","seconds":0.55,"hz":[294,330],"gain":0.42,"partials":[[1,1],[2,0.32],[3,0.13]],"attack":0.07,"release":0.19,"decay":0.34,"mod":[4.3,0.13]},
+      {"kind":"noise","seconds":0.35,"band":[580,2550],"gain":0.13,"attack":0.09,"release":0.16}
+    ],
+    "ability-purify": [
+      {"kind":"tone","seconds":0.4,"hz":[980,1320],"gain":0.43,"partials":[[1,1],[1.99,0.26],[3.01,0.11]],"attack":0.012,"decay":0.14,"release":0.14},
+      {"kind":"noise","seconds":0.22,"band":[2100,7600],"gain":0.19,"attack":0.018,"release":0.1,"decay":0.09}
+    ],
+    "ability-frost": [
+      {"kind":"tone","seconds":0.38,"hz":[2080,1180],"gain":0.36,"partials":[[1,1],[1.72,0.38],[2.63,0.19]],"attack":0.001,"decay":0.095,"release":0.11},
+      {"kind":"noise","seconds":0.26,"band":[2300,9000],"gain":0.4,"attack":0.001,"decay":0.058,"release":0.08}
+    ],
+    "ability-space-fold": [
+      {"kind":"tone","seconds":0.42,"hz":[710,205],"gain":0.42,"partials":[[1,1],[1.52,0.25],[2.37,0.14]],"attack":0.022,"decay":0.21,"release":0.14,"mod":[17,0.5]},
+      {"kind":"noise","seconds":0.35,"band":[300,3700],"gain":0.38,"attack":0.025,"release":0.16,"mod":[13,0.55]}
+    ],
+    "ability-rune-resonance": [
+      {"kind":"tone","seconds":0.53,"hz":[178,134],"gain":0.48,"partials":[[1,1],[1.51,0.36],[2.49,0.23],[4.09,0.1]],"attack":0.011,"decay":0.2,"release":0.18,"mod":[9.3,0.18]},
+      {"kind":"tone","seconds":0.29,"hz":[1060,1320],"gain":0.2,"partials":[[1,1],[2.05,0.24]],"at":0.033,"attack":0.009,"decay":0.09,"release":0.1}
+    ],
+    "ability-focus-rise": [
+      {"kind":"tone","seconds":0.48,"hz":[260,720],"gain":0.42,"partials":[[1,1],[1.5,0.3],[2.01,0.18]],"attack":0.046,"release":0.15,"mod":[16,0.28]},
+      {"kind":"noise","seconds":0.34,"band":[650,5100],"gain":0.23,"attack":0.05,"release":0.13,"mod":[29,0.43]}
+    ],
+    "ability-ward-shell": [
+      {"kind":"tone","seconds":0.48,"hz":[640,505],"gain":0.47,"partials":[[1,1],[1.41,0.34],[2.39,0.21],[3.56,0.09]],"attack":0.009,"decay":0.19,"release":0.17},
+      {"kind":"noise","seconds":0.22,"band":[700,4300],"gain":0.2,"attack":0.006,"decay":0.07,"release":0.08}
+    ],
+    "arcane-held-hum": [
+      {"kind":"tone","seconds":2.28,"hz":[172,176],"gain":0.48,"partials":[[1,1],[2.02,0.36],[3.08,0.20],[4.54,0.09]],"attack":0.04,"release":0.16,"mod":[7.3,0.22]},
+      {"kind":"tone","seconds":2.28,"hz":[258,263],"gain":0.16,"partials":[[1,1],[2.03,0.25],[3.1,0.1]],"attack":0.06,"release":0.18,"mod":[12.1,0.27]},
+      {"kind":"noise","seconds":2.28,"band":[650,3700],"gain":0.17,"attack":0.05,"release":0.18,"mod":[21,0.38]}
+    ],
+    "steel-pressure": [
+      {"kind":"noise","seconds":0.173,"band":[85,620],"gain":1.16,"attack":0.066,"release":0.105,"at":0,"mod":[13,0.13]},
+      {"kind":"noise","seconds":0.13,"band":[485,2370],"gain":0.93,"attack":0.047,"release":0.078,"at":0.026},
+      {"kind":"noise","seconds":0.096,"band":[2700,6800],"gain":0.47,"attack":0.025,"release":0.063,"at":0.049},
+      {"kind":"tone","seconds":0.172,"hz":[328,109],"gain":0.19,"decay":0.129,"partials":[[1,1],[1.034,0.28],[2.72,0.16]],"at":0.016,"attack":0.051,"release":0.096}
+    ],
+    "steel-whistle": [
+      {"kind":"tone","seconds":0.154,"hz":[1540,793],"gain":0.126,"decay":0.087,"partials":[[1,1],[1.93,0.18],[2.61,0.08]],"at":0.012,"attack":0.046,"release":0.079},
+      {"kind":"noise","seconds":0.123,"band":[1800,2560],"gain":0.47,"attack":0.038,"release":0.078,"at":0.016},
+      {"kind":"noise","seconds":0.169,"band":[420,1460],"gain":0.34,"attack":0.025,"release":0.118,"at":0.029}
+    ],
+    "steel-bite": [
+      {"kind":"noise","seconds":0.042,"band":[2240,9340],"gain":1.32,"attack":0.001,"release":0.027,"at":0,"decay":0.012},
+      {"kind":"noise","seconds":0.089,"band":[450,3410],"gain":1.13,"attack":0.002,"release":0.041,"at":0.002,"decay":0.031},
+      {"kind":"tone","seconds":0.149,"hz":[344,155],"gain":0.38,"decay":0.028,"partials":[[1,1],[1.56,0.32],[3.83,0.28],[7.3,0.21]],"at":0.003,"attack":0.001}
+    ],
+    "steel-flex": [
+      {"kind":"tone","seconds":0.432,"hz":[864,848],"gain":0.27,"decay":0.087,"partials":[[1,1],[1.011,0.48],[1.69,0.63],[2.72,0.41],[4.11,0.16],[6.35,0.14]],"at":0.004,"attack":0.001,"mod":[16,0.14]},
+      {"kind":"tone","seconds":0.281,"hz":[2181,2158],"gain":0.105,"decay":0.055,"partials":[[1,1],[1.619,0.35],[2.08,0.11]],"at":0.013,"attack":0.001},
+      {"kind":"noise","seconds":0.127,"band":[1380,4320],"gain":0.33,"attack":0.004,"release":0.074,"at":0.007,"decay":0.042}
+    ],
+    "driven-weight": [
+      {"kind":"tone","seconds":0.157,"hz":[139,47],"gain":0.79,"decay":0.048,"partials":[[1,1],[1.43,0.28],[2.11,0.34],[3.76,0.18]],"at":0.003,"attack":0.003},
+      {"kind":"noise","seconds":0.134,"band":[51,392],"gain":1.2,"attack":0.004,"release":0.093,"at":0.003,"decay":0.054},
+      {"kind":"noise","seconds":0.064,"band":[622,1420],"gain":0.65,"attack":0.002,"release":0.04,"at":0,"decay":0.026}
+    ],
+    "shield-cavity": [
+      {"kind":"tone","seconds":0.367,"hz":[173,151],"gain":0.68,"decay":0.084,"partials":[[1,1],[1.45,0.67],[1.99,0.31],[2.86,0.5],[5.12,0.21]],"at":0.003,"attack":0.001},
+      {"kind":"tone","seconds":0.187,"hz":[522,480],"gain":0.31,"decay":0.036,"partials":[[1,1],[1.4,0.52],[2.63,0.37],[3.3,0.23]],"at":0.013,"attack":0.001},
+      {"kind":"noise","seconds":0.063,"band":[126,2905],"gain":1.03,"attack":0.001,"release":0.047,"at":0,"decay":0.025},
+      {"kind":"noise","seconds":0.212,"band":[85,619],"gain":0.81,"attack":0.005,"release":0.112,"at":0.024,"decay":0.061}
+    ],
+    "rivet-tremor": [
+      {"kind":"tone","seconds":0.083,"hz":1267,"gain":0.39,"decay":0.018,"partials":[[1,1],[1.44,0.61],[2.773,0.28],[4.31,0.19]],"at":0,"attack":0.001},
+      {"kind":"noise","seconds":0.044,"band":[960,5410],"gain":0.68,"attack":0.001,"release":0.026,"at":0,"decay":0.013}
+    ],
+    "bow-laminate": [
+      {"kind":"noise","seconds":0.218,"band":[119,1090],"gain":0.68,"attack":0.065,"release":0.091,"at":0,"mod":[63,0.68]},
+      {"kind":"tone","seconds":0.208,"hz":[209,304],"gain":0.122,"decay":0.16,"partials":[[1,1],[1.61,0.24],[2.5,0.19],[6.11,0.05]],"at":0.01,"attack":0.046,"release":0.09,"mod":[47,0.83]},
+      {"kind":"noise","seconds":0.127,"band":[1436,3430],"gain":0.26,"attack":0.042,"release":0.069,"at":0.065,"mod":[103,0.71]}
+    ],
+    "bow-crack": [
+      {"kind":"noise","seconds":0.034,"band":[1310,8790],"gain":1.17,"attack":0.001,"release":0.021,"at":0,"decay":0.011},
+      {"kind":"noise","seconds":0.092,"band":[278,2300],"gain":0.86,"attack":0.002,"release":0.062,"at":0.004,"decay":0.034},
+      {"kind":"tone","seconds":0.153,"hz":[357,188],"gain":0.42,"decay":0.034,"partials":[[1,1],[1.13,0.43],[2.61,0.33],[5.27,0.16]],"at":0.002,"attack":0.001}
+    ],
+    "bow-hum": [
+      {"kind":"tone","seconds":0.136,"hz":[213,166],"gain":0.39,"decay":0.032,"partials":[[1,1],[2.04,0.56],[3.11,0.34],[4.28,0.25],[6.36,0.09]],"at":0.001,"attack":0.001},
+      {"kind":"tone","seconds":0.418,"hz":[172,164],"gain":0.23,"decay":0.103,"partials":[[1,1],[2.024,0.56],[3.087,0.22],[4.14,0.18]],"at":0.024,"attack":0.008,"mod":[12.3,0.47]},
+      {"kind":"noise","seconds":0.148,"band":[76,601],"gain":0.63,"attack":0.008,"release":0.063,"at":0.011,"decay":0.051}
+    ],
+    "feather-cut": [
+      {"kind":"noise","seconds":0.138,"band":[1290,7830],"gain":0.79,"attack":0.019,"release":0.103,"at":0,"mod":[82,0.28]},
+      {"kind":"tone","seconds":0.098,"hz":[2473,960],"gain":0.049,"decay":0.048,"partials":[[1,1],[1.019,0.44]],"at":0,"attack":0.021,"release":0.052},
+      {"kind":"noise","seconds":0.142,"band":[260,999],"gain":0.56,"attack":0.026,"release":0.105,"at":0}
+    ],
+    "quivering-shaft": [
+      {"kind":"tone","seconds":0.24,"hz":[264,215],"gain":0.27,"decay":0.075,"partials":[[1,1],[2.59,0.47],[5.32,0.24]],"at":0.01,"attack":0.003,"mod":[24,0.84]},
+      {"kind":"noise","seconds":0.142,"band":[460,2010],"gain":0.51,"attack":0.006,"release":0.1,"at":0.014,"mod":[39,0.63]}
+    ],
+    "focus-discharge": [
+      {"kind":"tone","seconds":0.244,"hz":[294,73],"gain":0.41,"decay":0.063,"partials":[[1,1],[1.516,0.51],[2.004,0.31],[3.015,0.21]],"at":0.005,"attack":0.004},
+      {"kind":"tone","seconds":0.212,"hz":[587,1175],"gain":0.186,"decay":0.073,"partials":[[1,1],[1.501,0.49],[2.001,0.2],[3,0.12]],"at":0.01,"attack":0.01,"release":0.118},
+      {"kind":"noise","seconds":0.128,"band":[389,4030],"gain":0.71,"attack":0.009,"release":0.097,"at":0,"mod":[84,0.53]}
+    ],
+    "vow-glass": [
+      {"kind":"tone","seconds":0.51,"hz":587.3,"gain":0.25,"decay":0.123,"partials":[[1,1],[1.502,0.52],[2,0.34],[3.01,0.26],[4.06,0.14]],"at":0.008,"attack":0.005},
+      {"kind":"tone","seconds":0.42,"hz":881,"gain":0.12,"decay":0.149,"partials":[[1,1],[2.01,0.23],[3.032,0.13]],"at":0.052,"attack":0.013,"mod":[6.32,0.29]},
+      {"kind":"noise","seconds":0.118,"band":[2701,7411],"gain":0.33,"attack":0.005,"release":0.081,"at":0,"decay":0.046}
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "provenance": {
+    "source": "assets/valley/source-anchors.json",
+    "sha256": "a32a2595c1b6441c3af935a37d5ba60877162727614dd8b9ba82a60106d71587",
+    "coordinate_basis": "X north, Y west, Z up; 1 source unit per native metre",
+    "index_contract": [
+      {
+        "index": 0,
+        "id": "site.stormpike-aid-station",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1348",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 1,
+        "id": "site.stormpike-graveyard",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1208",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 2,
+        "id": "site.stonehearth-graveyard",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1350",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 3,
+        "id": "site.snowfall-graveyard",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1209",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 4,
+        "id": "site.iceblood-graveyard",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1349",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 5,
+        "id": "site.frostwolf-graveyard",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1210",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 6,
+        "id": "site.frostwolf-relief-hut",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1351",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 7,
+        "id": "site.dun-baldar-south-bunker",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1249",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 8,
+        "id": "site.dun-baldar-north-bunker",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1250",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 9,
+        "id": "site.icewing-bunker",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1251",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 10,
+        "id": "site.stonehearth-bunker",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1347",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 11,
+        "id": "site.iceblood-tower",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1252",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 12,
+        "id": "site.tower-point",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1254",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 13,
+        "id": "site.east-frostwolf-tower",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1255",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 14,
+        "id": "site.west-frostwolf-tower",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1527",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 15,
+        "id": "site.irondeep-mine",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1099",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 16,
+        "id": "site.coldtooth-mine",
+        "role": "client AreaPOI map marker",
+        "reference_id": "AreaPOI.1102",
+        "edition": "Retail 12.1.5.70783 AreaPOI; map 30"
+      },
+      {
+        "index": 17,
+        "id": "npc.11948",
+        "role": "community reconstructed general spawn",
+        "reference_id": "position.trinitycore.BG_AV_StaticCreaturePos.60",
+        "edition": "Wrath reconstruction"
+      },
+      {
+        "index": 18,
+        "id": "npc.11946",
+        "role": "community reconstructed general spawn",
+        "reference_id": "position.trinitycore.BG_AV_CreaturePos.320",
+        "edition": "Wrath reconstruction"
+      }
+    ]
+  },
+  "tables": [
+    {
+      "id": "valley/source-layout/anchors",
+      "scalar": 6,
+      "shape": [
+        19,
+        3
+      ],
+      "values": [
+        640.26098632813,
+        -18.66609954834,
+        51.6987991333,
+        666.92700195313,
+        -305.54400634766,
+        30.29089927673,
+        65.98249816895,
+        -415.57299804688,
+        49.32780075073,
+        -202.69500732422,
+        -112.56900024414,
+        78.49040222168,
+        -531.31597900391,
+        -405.58401489258,
+        30.74939918518,
+        -1083.3100585938,
+        -307.40200805664,
+        57.79199981689,
+        -1415.0500488281,
+        -305.98599243164,
+        93.22660064697,
+        571.53497314453,
+        -80.54299926758,
+        37.91130065918,
+        668.03997802734,
+        -128.17599487305,
+        49.64820098877,
+        217.42500305176,
+        -359.76400756836,
+        42.38230133057,
+        -160.16999816895,
+        -454.10699462891,
+        50.42359924316,
+        -562.17199707031,
+        -273.5539855957,
+        52.32849884033,
+        -760.66400146484,
+        -347.32598876953,
+        68.0353012085,
+        -1312.6500244141,
+        -315.88598632813,
+        91.09870147705,
+        -1288.9000244141,
+        -256.6130065918,
+        127.77899932861,
+        793.7509765625,
+        -330.1969909668,
+        63.02600097656,
+        -946.91198730469,
+        -195.45399475098,
+        76.95970153809,
+        722.43,
+        -10.9982,
+        50.7046,
+        -1370.9,
+        -219.793,
+        98.4258
+      ]
+    }
+  ]
+}

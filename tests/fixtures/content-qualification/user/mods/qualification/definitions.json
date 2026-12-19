@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "maps": [
+    {
+      "id": "qualification:field",
+      "name": "Qualification Crossing",
+      "description": "An independent compact field with authored native supports.",
+      "radius": 40,
+      "relief": 0,
+      "generate_scenery": false,
+      "home_sites": [[-15,0],[15,0]],
+      "grass": [0.18,0.39,0.30],
+      "water": [0.10,0.29,0.47],
+      "buildings": [
+        {"visual":"qualification:platform","name":"Acceptance platform","site":[0,-8],"yaw":0,"pad_radius":8}
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "qualification:platform",
+      "parts": [
+        {"primitive":"box","center":[0,0.4,0],"size":[5,0.8,4],"color":[0.16,0.58,0.62],"finish":"masonry","solid":true,"walkable":true},
+        {"primitive":"box","center":[0,0.83,0],"size":[5.2,0.06,4.2],"color":[0.71,0.53,0.19],"finish":"plain"}
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id":"qualification:medic",
+      "name":"Crossing Medic",
+      "attack":"core:mend",
+      "appearance":"core:cleric",
+      "pose_art":"core:cleric_pose",
+      "rigged":true,
+      "staff_cast":true,
+      "health":100,
+      "health_regen":0,
+      "speed":3.5,
+      "radius":0.58,
+      "mana":100,
+      "mana_regen":0,
+      "capabilities":["move","jump","heal"],
+      "extra_abilities":{"right_bumper":"qualification:regrowth","left_bumper":"qualification:failed_plan","both_bumpers":"qualification:pace"}
+    }
+  ],
+  "scenarios": [
+    {
+      "id":"qualification:duel",
+      "factions":["core:iron","core:ashen"],
+      "relations":[[1,-1],[-1,1]],
+      "starting_per_faction":1,
+      "deployment_script":"deploy.lua",
+      "reinforce_seconds":30
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "attachment_bytes": 3126,
+  "tables": [
+    {
+      "id": "saltwake/extra-trees/scenery",
+      "rows": 33,
+      "scalar": 0,
+      "payload_sha256": "374cdc6ede2639d5b2e9aa294e33d115c86f3267efeffa024a17ad600f218890"
+    }
+  ]
+}

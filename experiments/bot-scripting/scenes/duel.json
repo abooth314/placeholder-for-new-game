@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "geometry": "hyperbolic",
+  "radius": 68,
+  "ticks": 180,
+  "actors": [
+    {"unit":"core:swordsman","faction":0,"east":-1.6,"north":-2.4},
+    {"unit":"core:archer","faction":0,"east":-7,"north":-5},
+    {"unit":"core:cleric","faction":0,"east":-5,"north":-2},
+    {"unit":"core:swordsman","faction":1,"east":1.6,"north":2.4,"yaw":3.141592653589793},
+    {"unit":"core:arcanist","faction":1,"east":5,"north":5,"yaw":3.141592653589793},
+    {"unit":"core:infiltrator","faction":1,"east":7,"north":2,"yaw":3.141592653589793}
+  ],
+  "objectives": []
+}

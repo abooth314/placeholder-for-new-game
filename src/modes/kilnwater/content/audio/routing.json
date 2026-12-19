@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "bindings": [
+    {
+      "id": "kilnwater:notice:0",
+      "cue": "kilnwater:signal-gate",
+      "gain": 0.79,
+      "audience": "listener",
+      "phase": "battle",
+      "priority": 8
+    },
+    {
+      "id": "kilnwater:notice:1",
+      "cue": "kilnwater:signal-rank",
+      "gain": 0.78,
+      "audience": "listener",
+      "priority": 8
+    },
+    {
+      "id": "kilnwater:notice:2",
+      "cue": "kilnwater-respawn",
+      "gain": 0.76,
+      "audience": "listener"
+    },
+    {
+      "id": "kilnwater:notice:3",
+      "cue": "kilnwater-cache",
+      "gain": 0.68,
+      "audience": "listener"
+    },
+    {
+      "id": "kilnwater:notice:4",
+      "cue": "kilnwater:signal-victory",
+      "gain": 0.9,
+      "audience": "listener",
+      "phase": "complete",
+      "priority": 9,
+      "alternate": "kilnwater:signal-victory-low"
+    },
+    {
+      "id": "kilnwater:estuary",
+      "cue": "kilnwater-estuary",
+      "gain": 0.66,
+      "range": 53,
+      "priority": 4,
+      "ambience": true
+    },
+    {
+      "id": "kilnwater:forest",
+      "cue": "kilnwater-forest",
+      "gain": 1,
+      "range": 24,
+      "priority": 1.5,
+      "ambience": true,
+      "audience": "listener"
+    },
+    {
+      "id": "kilnwater:draw",
+      "cue": "kilnwater:signal-draw",
+      "audience": "listener",
+      "gain": 0.74,
+      "priority": 8,
+      "phase": "complete"
+    }
+  ],
+  "music_routes": [
+    {
+      "map": "kilnwater:narrows",
+      "playlist": "kilnwater:field-program"
+    }
+  ]
+}

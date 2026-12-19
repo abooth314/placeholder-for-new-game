@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "title": "Saltwake field signals",
+      "cues": [
+        {"n": 1, "id": "saltwake:signal-gate", "title": "Signal gate", "seconds": 7.9, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.83, "gain": 0.65},
+           {"patch": "long-horn", "at": 0.08, "speed": 0.79, "gain": 1},
+           {"patch": "long-horn", "at": 1.76, "speed": 0.97, "gain": 0.89},
+           {"patch": "long-horn", "at": 3.06, "speed": 0.78, "gain": 0.62},
+           {"patch": "long-horn", "at": 4.27, "speed": 0.78, "gain": 0.12}
+         ]},
+        {"n": 2, "id": "saltwake:signal-lift", "title": "Signal lift", "seconds": 2.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "brush", "at": 0, "speed": 0.94, "gain": 0.26},
+           {"patch": "signal-flare", "at": 0.05, "speed": 1, "gain": 1},
+           {"patch": "signal-flare", "at": 0.42, "speed": 1.19, "gain": 0.85},
+           {"patch": "field-call", "at": 0.71, "speed": 1.65, "gain": 0.24},
+           {"patch": "signal-flare", "at": 1.04, "speed": 1.17, "gain": 0.13}
+         ]},
+        {"n": 3, "id": "saltwake:signal-lift-low", "title": "Signal lift low", "seconds": 2.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "brush", "at": 0, "speed": 0.94, "gain": 0.26},
+           {"patch": "signal-flare", "at": 0.05, "speed": 0.79, "gain": 1},
+           {"patch": "signal-flare", "at": 0.42, "speed": 0.7426, "gain": 0.85},
+           {"patch": "field-call", "at": 0.71, "speed": 1.3035, "gain": 0.24},
+           {"patch": "signal-flare", "at": 1.04, "speed": 0.9243, "gain": 0.13}
+         ]},
+        {"n": 4, "id": "saltwake:signal-secure", "title": "Signal secure", "seconds": 3.58, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 1.06, "gain": 0.69},
+           {"patch": "drum", "at": 0.47, "speed": 1.145, "gain": 0.86},
+           {"patch": "drum", "at": 1.02, "speed": 1.23, "gain": 1},
+           {"patch": "low-resonance", "at": 1.02, "speed": 1.06, "gain": 0.77},
+           {"patch": "field-call", "at": 0.47, "speed": 1.32, "gain": 0.3}
+         ]},
+        {"n": 5, "id": "saltwake:signal-secure-low", "title": "Signal secure low", "seconds": 2.95, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.78, "gain": 0.69},
+           {"patch": "drum", "at": 0.47, "speed": 0.865, "gain": 0.86},
+           {"patch": "drum", "at": 1.02, "speed": 0.95, "gain": 1},
+           {"patch": "low-resonance", "at": 1.02, "speed": 0.93, "gain": 0.77},
+           {"patch": "field-call", "at": 0.47, "speed": 1.0428, "gain": 0.13}
+         ]},
+        {"n": 6, "id": "saltwake:signal-breach", "title": "Signal breach", "seconds": 3.98, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "drum", "at": 0, "speed": 0.57, "gain": 1},
+           {"patch": "brush", "at": 0.025, "speed": 0.46, "gain": 0.82},
+           {"patch": "hardware", "at": 0.21, "speed": 0.61, "gain": 0.81},
+           {"patch": "drum", "at": 0.49, "speed": 0.76, "gain": 0.57},
+           {"patch": "hardware", "at": 0.77, "speed": 1.21, "gain": 0.36},
+           {"patch": "low-resonance", "at": 0.63, "speed": 0.83, "gain": 0.61}
+         ]},
+        {"n": 7, "id": "saltwake:signal-fuse", "title": "Signal fuse", "seconds": 1.54, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "hardware", "at": 0, "speed": 1.67, "gain": 1},
+           {"patch": "brush", "at": 0.08, "speed": 1.63, "gain": 0.62},
+           {"patch": "hardware", "at": 0.35, "speed": 1.16, "gain": 0.46}
+         ]},
+        {"n": 8, "id": "saltwake:signal-victory", "title": "Signal victory", "seconds": 9.25, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0, "speed": 1, "gain": 0.82},
+           {"patch": "field-call", "at": 0.48, "speed": 1.33, "gain": 0.82},
+           {"patch": "field-call", "at": 1.1, "speed": 1.19, "gain": 0.82},
+           {"patch": "long-horn", "at": 2.04, "speed": 1.5, "gain": 0.94},
+           {"patch": "long-horn", "at": 3.65, "speed": 1.33, "gain": 0.94},
+           {"patch": "drum", "at": 0, "speed": 0.8, "gain": 0.49},
+           {"patch": "drum", "at": 0.83, "speed": 0.88, "gain": 0.49},
+           {"patch": "drum", "at": 1.69, "speed": 0.96, "gain": 0.49},
+           {"patch": "drum", "at": 2.76, "speed": 0.8, "gain": 0.49},
+           {"patch": "drum", "at": 3.86, "speed": 0.88, "gain": 0.49},
+           {"patch": "long-horn", "at": 4.76, "speed": 0.9975, "gain": 0.42},
+           {"patch": "long-horn", "at": 6.06, "speed": 1.33, "gain": 0.12}
+         ]},
+        {"n": 9, "id": "saltwake:signal-defeat", "title": "Signal defeat", "seconds": 4.52, "peak": 0.62, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "at": 0, "speed": 0.9, "gain": 0.65},
+           {"patch": "low-resonance", "at": 0.16, "speed": 0.79, "gain": 1},
+           {"patch": "long-horn", "at": 0.76, "speed": 0.73, "gain": 0.75},
+           {"patch": "drum", "at": 1.63, "speed": 0.73, "gain": 0.49}
+         ]},
+        {"n": 10, "id": "saltwake:windward-swell", "title": "Windward swell", "seconds": 8.31, "peak": 0.29, "placement": "area", "loop": true,
+         "layers": [
+           {"patch": "windward-swell", "at": 0, "speed": 1, "gain": 1},
+           {"patch": "windward-swell", "at": 3.9, "speed": 1.58, "gain": 0.38}
+         ]},
+        {"n": 11, "id": "saltwake:signal-draw", "title": "Draw", "seconds": 3.16, "peak": 0.54, "placement": "listener", "loop": false,
+         "layers": [
+           {"patch": "field-call", "speed": 0.87, "gain": 0.64},
+           {"patch": "field-call", "at": 0.51, "speed": 0.87, "gain": 0.45},
+           {"patch": "drum", "at": 0.97, "speed": 0.79, "gain": 0.58}
+         ]}
+      ]
+    }
+  ]
+}

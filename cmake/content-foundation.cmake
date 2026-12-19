@@ -1,0 +1,5 @@
+target_sources(curved_domain PRIVATE src/content/pack_inputs.cpp src/content/prepared_lua.cpp)
+add_executable(curved_content_foundation_tests src/content/foundation_tests.cpp)
+target_link_libraries(curved_content_foundation_tests PRIVATE curved_domain curved_lua nlohmann_json::nlohmann_json)
+add_test(NAME content_foundation COMMAND curved_content_foundation_tests "${CMAKE_SOURCE_DIR}")
+set_tests_properties(content_foundation PROPERTIES TIMEOUT 45)

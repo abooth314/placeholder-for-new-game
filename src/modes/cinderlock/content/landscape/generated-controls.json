@@ -1,0 +1,47 @@
+{
+  "attachment_bytes": 15633,
+  "native_generated": true,
+  "schema": 1,
+  "tables": [
+    {
+      "bytes": 71,
+      "id": "cinderlock/authored/battlefield/gate_other",
+      "rows": 2
+    },
+    {
+      "bytes": 71,
+      "id": "cinderlock/authored/battlefield/gate_source",
+      "rows": 2
+    },
+    {
+      "bytes": 14320,
+      "id": "cinderlock/authored/floor-profiles",
+      "rows": 182
+    },
+    {
+      "bytes": 156,
+      "id": "cinderlock/authored/landform-hpp/depots",
+      "rows": 4
+    },
+    {
+      "bytes": 162,
+      "id": "cinderlock/authored/landform-hpp/pickup_sites",
+      "rows": 4
+    },
+    {
+      "bytes": 292,
+      "id": "cinderlock/authored/landform-hpp/rim",
+      "rows": 8
+    },
+    {
+      "bytes": 69,
+      "id": "cinderlock/authored/landform-hpp/starts",
+      "rows": 2
+    },
+    {
+      "bytes": 69,
+      "id": "cinderlock/authored/landform-hpp/switches",
+      "rows": 2
+    }
+  ]
+}

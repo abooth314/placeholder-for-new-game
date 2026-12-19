@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "maps": [
+    {
+      "id": "core:sunward_basin",
+      "name": "Sunward Basin",
+      "description": "Five keeps stand beyond a sunlit valley and its river crossings.",
+      "underground_light": 0.58,
+      "keep_cellar": {
+        "keep_visual": "core:castle_cellar_upper", "cellar_visual": "core:castle_cellar",
+        "ruin_visual": "core:castle_ruins",
+        "excavation": {"bounds": [-7.79, 4.84, -8.82, 5.74], "opening": [-6.68, -3.22, -3.68, 5.65], "bottom": -4.34}
+      },
+      "buildings": [
+        {"visual": "core:hearth_inn", "name": "Hearth Inn", "site": [24, -10], "yaw": -0.44, "pad_radius": 12.65,
+         "excavation": {"bounds": [-6.96, 7.25, -7.83, 4.78], "opening": [3.65, 6.84, -3.63, 4.66], "bottom": -4.31}},
+        {"visual": "core:river_forge", "name": "River Forge", "site": [25, 22], "yaw": -0.90, "pad_radius": 8.6},
+        {"visual": "core:road_shrine", "name": "Road Shrine", "site": [-26, 16], "yaw": 1.13, "pad_radius": 7.5}
+      ],
+      "geometry": "spherical",
+      "curvature_radius": 96,
+      "closed_ground": true,
+      "radius": 94,
+      "area_scale": 6,
+      "keep_scale": 1.45,
+      "keep_ring_fraction": 0.61,
+      "relief": 3.2,
+      "rolling_hills": true,
+      "rivers": 1,
+      "water_level": 2.18,
+      "grass": [0.48, 0.57, 0.30],
+      "water": [0.18, 0.42, 0.48],
+      "road_color": [0.65, 0.55, 0.37]
+    }
+  ]
+}

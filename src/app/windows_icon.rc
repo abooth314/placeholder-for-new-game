@@ -1,0 +1,3 @@
+#include "windows_resource.h"
+
+CURVED_WORLD_ICON ICON "curved-world-prototype.ico"

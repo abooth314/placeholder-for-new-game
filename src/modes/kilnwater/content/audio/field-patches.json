@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "patches": {
+    "long-horn": [
+      {"kind": "tone", "seconds": 2.42, "hz": [141.12, 147], "gain": 0.82, "partials": [[1, 1], [2, 0.34], [3, 0.23], [4, 0.095]], "attack": 0.115, "release": 0.73, "mod": [4.1, 0.08]},
+      {"kind": "noise", "seconds": 0.38, "band": [280, 1450], "gain": 0.15, "attack": 0.05, "release": 0.25}
+    ],
+    "field-call": [
+      {"kind": "tone", "seconds": 0.84, "hz": [148.47, 147], "gain": 0.85, "partials": [[1, 1], [2, 0.49], [3, 0.28], [5, 0.085]], "attack": 0.053, "release": 0.24},
+      {"kind": "noise", "seconds": 0.16, "band": [270, 1620], "gain": 0.17, "attack": 0.031, "release": 0.095}
+    ],
+    "drum": [
+      {"kind": "tone", "seconds": 1.95, "hz": [94, 58], "gain": 0.95, "partials": [[1, 1], [1.56, 0.22], [2.08, 0.14]], "attack": 0.009, "release": 0.55, "decay": 0.45},
+      {"kind": "noise", "seconds": 0.2, "band": [90, 740], "gain": 0.35, "attack": 0.008, "release": 0.11}
+    ],
+    "hardware": [
+      {"kind": "tone", "seconds": 1.13, "hz": [352.8, 304.29], "gain": 0.42, "partials": [[1, 1], [2.11, 0.49], [4.16, 0.17]], "attack": 0.004, "release": 0.33, "decay": 0.28},
+      {"kind": "noise", "seconds": 0.22, "band": [460, 3300], "gain": 0.49, "attack": 0.004, "release": 0.14, "decay": 0.071}
+    ]
+  }
+}

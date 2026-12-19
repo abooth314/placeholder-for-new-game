@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "source": "src/modes/cinderlock/bridge_water_beds.json",
+  "source_bytes": 8103,
+  "source_sha256": "93ec4d9dc1ef723f7c5aad96f6572ab8ac8e53cdc6d98c4cdfef8d05551164ad",
+  "attachment_bytes": 2436,
+  "attachment_sha256": "07ad28467b1aecc6cfb95c82b5d29dcdf34f563aafe4dd56beffc2a6a2f37273",
+  "tables": [
+    {
+      "id": "cinderlock/bridge_water_beds/samples",
+      "element": "BridgeWaterBed",
+      "rows": 148,
+      "scalar": 0,
+      "payload_bytes": 2308,
+      "payload_sha256": "51cd90b04b23f287e5f68a552f474cf912c93f250c9171243032b33294a231fd"
+    },
+    {
+      "id": "cinderlock/bridge_water_beds/lattice",
+      "element": "double",
+      "rows": 3,
+      "scalar": 6,
+      "payload_bytes": 24,
+      "payload_sha256": "8d5a296d92bac6f57d130b9f5bd671d22eefc54167402063eb6e97ba58358c7b"
+    }
+  ],
+  "coordinates": "Integer water-cell indices and source-space geometric bed elevation; see authoring JSON."
+}

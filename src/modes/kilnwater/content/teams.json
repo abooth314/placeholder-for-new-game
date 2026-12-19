@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "factions": [
+    {"id":"kilnwater:glaziers", "name":"Glaziers", "short":"Glaziers", "color":[0.22,0.48,0.90]},
+    {"id":"kilnwater:sounders", "name":"Sounders", "short":"Sounders", "color":[0.82,0.23,0.19]}
+  ],
+  "scenarios": [
+    {"id":"kilnwater:narrows", "factions":["kilnwater:glaziers","kilnwater:sounders"], "starting_per_faction":0,
+     "relations":[[1,-1],[-1,1]]}
+  ]
+}

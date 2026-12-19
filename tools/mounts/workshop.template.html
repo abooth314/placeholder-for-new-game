@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mount Atelier · Asterhallow Games</title>
+<style>
+  :root{color-scheme:dark;--ink:#e9e6d7;--muted:#a1b1aa;--line:#344841;--gold:#d4bb81;--dark:#0e1b19;--panel:#152722}
+  *{box-sizing:border-box}body{margin:0;background:#0c1817;color:var(--ink);font-family:Segoe UI,system-ui,sans-serif;font-size:14px}
+  button,select,input{font:inherit}button,select{color:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ead49b;outline-offset:2px}
+  .top{height:69px;display:flex;align-items:center;gap:18px;padding:0 24px;border-bottom:1px solid var(--line);background:#10201c}
+  .mark{width:33px;height:33px;border:1px solid #b49a69;transform:rotate(45deg);display:grid;place-items:center;color:#e8d29d}
+  .mark span{transform:rotate(-45deg);font-family:Georgia,serif;font-size:21px}.title{font-family:Georgia,serif;font-size:21px;letter-spacing:.02em}.sub{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+  .status{margin-left:auto;color:#afc5ba;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.status i{display:inline-block;background:#92c798;width:7px;height:7px;border-radius:50%;margin-right:8px}
+  .layout{display:grid;grid-template-columns:242px minmax(400px,1fr) 287px;height:calc(100vh - 69px);min-height:650px}
+  .side{background:#13231f;border-right:1px solid var(--line);overflow:auto;padding:23px 14px}.eyebrow{color:var(--gold);font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}.side .eyebrow{margin:0 10px 12px}
+  .mount-list{display:grid;gap:5px}.mount-card{border:1px solid transparent;background:transparent;border-radius:7px;text-align:left;width:100%;padding:10px;display:flex;gap:10px;align-items:center}
+  .mount-card:hover{background:#1c332b}.mount-card.active{border-color:#617967;background:#243c31}.swatch{width:32px;height:39px;border-radius:15px 15px 5px 5px;box-shadow:inset 0 0 0 1px #ffffff30;flex:none}
+  .mount-name{display:block;font-family:Georgia,serif;font-size:14px}.mount-affinity{display:block;color:#9fb1a7;font-size:11px;margin-top:4px}.side-note{font-size:11px;line-height:1.5;color:#90a79b;margin:20px 10px 0}
+  .main{min-width:0;display:flex;flex-direction:column;background:#172925}.stage{position:relative;flex:1;min-height:360px;overflow:hidden;background:radial-gradient(circle at 50% 42%,#3c5144,#1c3029 60%,#15251f)}
+  canvas{width:100%;height:100%;display:block;touch-action:none}.stage-label{position:absolute;top:23px;left:26px;pointer-events:none;text-shadow:0 1px 6px #0c1817}.stage-label strong{display:block;font-family:Georgia,serif;font-weight:400;font-size:25px;margin-top:5px}.stage-label span{color:#d5c59d;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+  .hint{position:absolute;right:20px;bottom:18px;color:#ced9cbb0;font-size:11px;background:#14251e9e;padding:8px 10px;border-radius:5px;pointer-events:none}
+  .controls{background:#14241f;border-top:1px solid var(--line);padding:15px 20px 18px}.control-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.control-row + .control-row{margin-top:11px}
+  .control-label{color:#a7b8ac;text-transform:uppercase;letter-spacing:.12em;font-size:10px;width:67px;flex:none}.btn{border:1px solid #52695c;background:#233a30;border-radius:5px;padding:7px 10px;font-size:12px}.btn:hover{background:#335041}.btn.active{background:#dccb99;color:#1a2922;border-color:#dccb99}.btn.gold{border-color:#b49c6d;color:#ead8a8}.btn.small{padding:5px 8px}
+  .scrub{min-width:110px;flex:1;accent-color:#d4bd83}.time{font-variant-numeric:tabular-nums;color:#becbbf;font-size:11px;min-width:68px;text-align:right}.direction{display:flex;align-items:center;gap:6px;margin-left:auto}.direction input{width:85px;accent-color:#d4bd83}.direction label{font-size:10px;color:#b4c5b9}
+  .inspector{background:#13231f;border-left:1px solid var(--line);overflow:auto;padding:25px 20px}.inspector h1{font:normal 27px/1.1 Georgia,serif;margin:10px 0 8px}.inspector p{color:#b4c5b9;line-height:1.55;font-size:12px}.badge{display:inline-block;color:#d7c697;border:1px solid #7f795c;border-radius:20px;padding:4px 8px;font-size:10px;letter-spacing:.07em;text-transform:uppercase}
+  .section{border-top:1px solid #354c40;padding-top:18px;margin-top:20px}.section h2{font-size:10px;letter-spacing:.15em;color:#d8c598;text-transform:uppercase;margin:0 0 11px}.section label{display:block;color:#aebfb2;font-size:11px;margin:10px 0 6px}select{width:100%;background:#20372d;border:1px solid #53695c;border-radius:5px;padding:8px}.sound-row{display:flex;gap:6px;flex-wrap:wrap}.sound-row button{flex:1}.muted{font-size:11px;color:#9fb2a5;line-height:1.45}.tip{margin-top:8px;color:#c1d0c2;font-size:11px;line-height:1.5}
+  #error{display:none;position:fixed;bottom:0;left:0;right:0;background:#692f30;padding:10px;z-index:9;white-space:pre-wrap}
+  @media(max-width:1100px){.layout{grid-template-columns:205px minmax(320px,1fr) 245px}.side{padding:18px 8px}.inspector{padding:20px 15px}.direction{margin-left:0}}
+  @media(max-width:760px){.top{padding:0 14px}.status{display:none}.layout{height:auto;min-height:0;display:flex;flex-direction:column}.side{border:0;padding:14px;overflow:visible}.mount-list{display:flex;overflow-x:auto}.mount-card{min-width:170px}.side-note{display:none}.main{height:720px}.inspector{border:0}.stage{min-height:340px}.control-label{width:58px}.hint{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="mark"><span>A</span></div><div><div class="title">Mount Atelier</div><div class="sub">Asterhallow Games · design workshop</div></div><div class="status"><i></i>Standalone preview</div></header>
+<div class="layout">
+  <aside class="side"><div class="eyebrow">The collection · <span id="count"></span></div><div class="mount-list" id="mount-list"></div><div class="side-note">Eight original procedural designs. Choose any rider and turn the model to inspect it.</div></aside>
+  <main class="main">
+    <div class="stage" id="stage"><div class="stage-label"><span id="stage-affinity"></span><strong id="stage-name"></strong></div><div class="hint">Drag to orbit &nbsp;·&nbsp; Scroll to zoom</div></div>
+    <div class="controls">
+      <div class="control-row"><span class="control-label">Animation</span><button class="btn" data-mode="mount">Mount</button><button class="btn" data-mode="dismount">Dismount</button><button class="btn active" data-mode="idle">Idle</button><button class="btn" data-mode="move">Move</button><button class="btn gold" id="special">Space · Call</button></div>
+      <div class="control-row"><span class="control-label">Timeline</span><button class="btn small" id="play">Pause</button><input class="scrub" id="time" aria-label="Animation timeline" type="range" min="0" max="1000" value="0"><span class="time" id="clock">0.00 / 2.80</span></div>
+      <div class="control-row"><span class="control-label">Direction</span><button class="btn small" data-dir="0,1">Forward</button><button class="btn small" data-dir="0,-1">Back</button><button class="btn small" data-dir="-1,0">Left</button><button class="btn small" data-dir="1,0">Right</button><div class="direction"><label for="dir-x">STRAFE</label><input id="dir-x" aria-label="Strafe amount" type="range" min="-100" max="100" value="0"><label for="dir-z">FORWARD</label><input id="dir-z" aria-label="Forward amount" type="range" min="-100" max="100" value="0"></div></div>
+    </div>
+  </main>
+  <aside class="inspector"><div class="eyebrow">Mount study</div><h1 id="name"></h1><div class="badge" id="affinity"></div><p id="description"></p>
+    <section class="section"><h2>Rider</h2><label for="rider">Try any playable class</label><select id="rider"></select><p class="muted">The rider uses the existing editable class art. Saddles and poses are preview studies.</p></section>
+    <section class="section"><h2>Creature sounds</h2><div class="sound-row"><button class="btn small" id="sound-toggle">Sound off</button><button class="btn small" data-sound="voice">Call</button><button class="btn small" data-sound="step">Step</button><button class="btn small" data-sound="tack">Tack</button></div><p class="muted" id="sound-note">Sound starts off. Press a sound button or Space to audition; click Sound off to explicitly mute.</p></section>
+    <section class="section"><h2>How to inspect</h2><p class="tip">Mount and dismount can be played or scrubbed. Choose Move and combine the two direction sliders for every angle. At rest, Space performs the creature's call and flourish.</p></section>
+  </aside>
+</div><div id="error"></div>
+<script>/* THREE_VENDOR */</script>
+<script>/* WORKSHOP_DATA */</script>
+<script>/* WORKSHOP_CODE */</script>
+</body></html>

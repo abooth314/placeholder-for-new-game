@@ -1,0 +1,4 @@
+<div class="panel"><div id="training-phase" class="overline"></div><h2 id="training-lesson"></h2><div id="training-summary"></div><p id="training-checkpoint" class="muted"></p>
+<button id="training-pause" data-action="training-pause">Pause</button><button id="training-speed" data-action="training-speed">Speed</button></div>
+<div class="training-row score-heading"><span class="role">Class</span><span>Updates</span><span>Hits / shots</span><span class="frozen">Frozen</span></div><div id="training-classes"></div>
+<div id="training-frozen" class="notice"></div><div class="muted">Synthetic preview counters. Shots and optimizer updates are separate observations.</div>

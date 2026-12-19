@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "definitions": [
+    {
+      "id": "arena:skirmish",
+      "name": "Skirmish",
+      "capabilities": [
+        "arena"
+      ],
+      "numbers": {
+        "fighters_per_team": 16,
+        "round_seconds": -1,
+        "lives_per_fighter": -1,
+        "round_limit": -1,
+        "respawn_seconds": 5,
+        "score_limit": -1,
+        "kill_points": 1,
+        "death_points": 0,
+        "survival_wins": 1,
+        "randomize_team_spawns": 0,
+        "control_points": 0
+      },
+      "labels": {
+        "description": "Fight across the Arena with unlimited lives. Fallen fighters return after a short delay.",
+        "preset_id": "skirmish"
+      },
+      "tables": {}
+    },
+    {
+      "id": "arena:elimination",
+      "name": "Elimination",
+      "capabilities": [
+        "arena"
+      ],
+      "numbers": {
+        "fighters_per_team": 16,
+        "round_seconds": 300,
+        "lives_per_fighter": 1,
+        "round_limit": -1,
+        "respawn_seconds": 5,
+        "score_limit": -1,
+        "kill_points": 1,
+        "death_points": 0,
+        "survival_wins": 1,
+        "randomize_team_spawns": 0,
+        "control_points": 0
+      },
+      "labels": {
+        "description": "Each fighter gets one life per round. The last team standing wins, or the highest score when time expires.",
+        "preset_id": "elimination"
+      },
+      "tables": {}
+    },
+    {
+      "id": "arena:domination",
+      "name": "Domination",
+      "capabilities": [
+        "arena"
+      ],
+      "numbers": {
+        "fighters_per_team": 12,
+        "round_seconds": 600,
+        "lives_per_fighter": -1,
+        "round_limit": -1,
+        "respawn_seconds": 5,
+        "score_limit": 150,
+        "kill_points": 0,
+        "death_points": 0,
+        "survival_wins": 1,
+        "randomize_team_spawns": 0,
+        "control_points": 1
+      },
+      "labels": {
+        "description": "Dismount and secure three posts, then hold them to score. First to 150 wins each round; unlimited lives and repeating rounds.",
+        "preset_id": "domination"
+      },
+      "tables": {}
+    }
+  ]
+}

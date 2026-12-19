@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "src/modes/saltwake/arsenal.hpp",
+  "source_bytes": 1283,
+  "source_sha256": "d34bd3a46e3fa473cd3354dbd2126bb9a0a22c2169dcea3b3736b057e6d0626f",
+  "attachment_bytes": 589,
+  "attachment_sha256": "aa8c46f6e93dcedbd37f234ef30f9e73deec362b98f67a2484239c9f7dfabab8",
+  "tables": [
+    {
+      "id": "saltwake/controls-arsenal-hpp/arsenal",
+      "element": "RigPlan",
+      "rows": 7,
+      "scalar": 0,
+      "payload_bytes": 532,
+      "payload_sha256": "2bb18318a562b6c45264f626c829d3ab28db54bc466027118cdc080b4f7548bc"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Native control values, order and scalar precision preserved; fixed header table counts preserve public layout extents.",
+  "source_annotations": [
+    {
+      "line": 25,
+      "note": "namespace curved::saltwake"
+    }
+  ]
+}

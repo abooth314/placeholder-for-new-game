@@ -1,0 +1,362 @@
+[
+  {
+    "id": "hud.classic",
+    "title": "Classic player resources, map and tournament overlay",
+    "editions": [
+      "classic"
+    ],
+    "aliases": [
+      "player HUD",
+      "native UI",
+      "resources display",
+      "scoreboard",
+      "minimap",
+      "spectator"
+    ],
+    "summary": "Two gold top-center rows, faction crest, occupied count and score out of 2000. Parchment map and upper-right local minimap. Official split screen adds series score, elapsed time and roster frames.",
+    "media_ids": [
+      "frame.hud-classic-player",
+      "frame.hud-classic-map",
+      "frame.hud-classic-tournament"
+    ],
+    "source_ids": [
+      "classic-match",
+      "blizzard-tournament-finals"
+    ],
+    "read": "hud-audio.md#classic-player-hud"
+  },
+  {
+    "id": "hud.retail",
+    "title": "Retail scoreboard, node icons, map and results",
+    "editions": [
+      "retail"
+    ],
+    "aliases": [
+      "HUD design",
+      "1500",
+      "minimap",
+      "score bars",
+      "scoreboard",
+      "exit timer",
+      "victory panel"
+    ],
+    "summary": "Paired top-center colored progress bars, flank crests, resource totals, below-bar state icons. Final center panel shows match statistics and separate exit clock.",
+    "media_ids": [
+      "frame.hud-retail-player",
+      "frame.hud-retail-map",
+      "frame.hud-retail-results"
+    ],
+    "source_ids": [
+      "retail-match",
+      "capping-addon"
+    ],
+    "read": "hud-audio.md#retail-player-hud-and-results"
+  },
+  {
+    "id": "hud.blitz",
+    "title": "Blitz objective tracker and shield",
+    "editions": [
+      "blitz"
+    ],
+    "aliases": [
+      "Objectives",
+      "locked base",
+      "assault bars",
+      "claim countdown",
+      "shield",
+      "reset"
+    ],
+    "summary": "Faction-colored tracker with name and countdown bars, capture notices in chat, locked objective shield and persistent two-team resource HUD.",
+    "media_ids": [
+      "frame.hud-blitz-objectives",
+      "clip.blitz-1base-ticks"
+    ],
+    "source_ids": [
+      "blitz-match",
+      "blizzard-blitz"
+    ],
+    "read": "hud-audio.md#blitz-objective-tracker"
+  },
+  {
+    "id": "hud.classic-worldstates",
+    "title": "Classic world-state ID lookup",
+    "editions": [
+      "classic",
+      "wrath"
+    ],
+    "aliases": [
+      "worldstate",
+      "map icon",
+      "status ID",
+      "faction banner",
+      "neutral",
+      "contested",
+      "occupied",
+      "score"
+    ],
+    "team_states": {
+      "alliance_resources": 1776,
+      "horde_resources": 1777,
+      "horde_occupied_count": 1778,
+      "alliance_occupied_count": 1779,
+      "resources_max": 1780,
+      "warning": 1955
+    },
+    "node_fields": [
+      "neutral_icon",
+      "alliance_owned",
+      "horde_owned",
+      "alliance_contested",
+      "horde_contested"
+    ],
+    "node_states": {
+      "site.stables": [
+        1842,
+        1767,
+        1768,
+        1769,
+        1770
+      ],
+      "site.gold-mine": [
+        1843,
+        1787,
+        1788,
+        1789,
+        1790
+      ],
+      "site.lumber-mill": [
+        1844,
+        1792,
+        1793,
+        1794,
+        1795
+      ],
+      "site.farm": [
+        1845,
+        1772,
+        1773,
+        1774,
+        1775
+      ],
+      "site.blacksmith": [
+        1846,
+        1782,
+        1783,
+        1784,
+        1785
+      ]
+    },
+    "source_ids": [
+      "classic-core-header"
+    ],
+    "read": "hud-audio.md#what-each-state-communicates"
+  },
+  {
+    "id": "hud.graveyard",
+    "title": "Resurrection panel and spirit guide",
+    "editions": [
+      "classic",
+      "wrath",
+      "retail"
+    ],
+    "aliases": [
+      "resurrection",
+      "death",
+      "release spirit",
+      "return to graveyard",
+      "ghost",
+      "spawn timer"
+    ],
+    "summary": "Spirit guide and graveyard operate with their own timer. 2019 BFA POV shows Return to Graveyard and a final second remaining. CMaNGOS lists NPC 13116 Alliance and 13117 Horde.",
+    "media_ids": [
+      "frame.hud-comp-stomp-five"
+    ],
+    "source_ids": [
+      "bfa-comp-stomp-match",
+      "movement-paper",
+      "classic-core-common",
+      "hotfix-rated-respawn"
+    ],
+    "read": "rules.md#capture-defense-and-graveyards"
+  },
+  {
+    "id": "sound.battle-start",
+    "title": "Battleground start and gates opening",
+    "alliance_sound_id": 3439,
+    "horde_sound_id": 3439,
+    "aliases": [
+      "horn",
+      "gates open",
+      "start sound",
+      "gate cue",
+      "countdown"
+    ],
+    "summary": "Shared Classic start ID. The ordinary gate, UI alert, and any addon audio are separate events.",
+    "source_ids": [
+      "classic-core-common",
+      "sound-db"
+    ],
+    "media_ids": [
+      "audio.retail-open-gates"
+    ],
+    "editions": [
+      "classic",
+      "retail"
+    ],
+    "scope": "Cue IDs from community implementations. Media are contextual match-audio excerpts.",
+    "read": "hud-audio.md#sound-cue-lookup"
+  },
+  {
+    "id": "sound.neutral-claim",
+    "title": "First neutral node claim",
+    "alliance_sound_id": 8192,
+    "horde_sound_id": 8192,
+    "aliases": [
+      "claim",
+      "first flag",
+      "neutral flag",
+      "banner"
+    ],
+    "summary": "Shared neutral claim cue in the Classic reconstruction.",
+    "source_ids": [
+      "classic-core-header",
+      "classic-core-logic"
+    ],
+    "media_ids": [],
+    "editions": [
+      "classic",
+      "retail"
+    ],
+    "scope": "Cue IDs from community implementations. Media are contextual match-audio excerpts.",
+    "read": "hud-audio.md#sound-cue-lookup"
+  },
+  {
+    "id": "sound.assault",
+    "title": "Faction node assault",
+    "alliance_sound_id": 8212,
+    "horde_sound_id": 8174,
+    "aliases": [
+      "assault",
+      "contested",
+      "objective alert",
+      "trumpet"
+    ],
+    "summary": "Team-wide assault cue family. Keep a client and patch tag when comparing faction cues.",
+    "source_ids": [
+      "classic-core-header",
+      "classic-core-logic",
+      "retail-core"
+    ],
+    "media_ids": [
+      "audio.blitz-first-locks"
+    ],
+    "editions": [
+      "classic",
+      "retail"
+    ],
+    "scope": "Cue IDs from community implementations. Media are contextual match-audio excerpts.",
+    "read": "hud-audio.md#sound-cue-lookup"
+  },
+  {
+    "id": "sound.occupied",
+    "title": "Fully captured or defended node",
+    "alliance_sound_id": 8173,
+    "horde_sound_id": 8213,
+    "aliases": [
+      "captured",
+      "taken",
+      "defended",
+      "defense",
+      "settled",
+      "stinger"
+    ],
+    "summary": "Faction capture-family cue when settling or restoring a node in the checked implementations.",
+    "source_ids": [
+      "classic-core-header",
+      "classic-core-logic",
+      "retail-core"
+    ],
+    "media_ids": [
+      "audio.blitz-first-locks"
+    ],
+    "editions": [
+      "classic",
+      "retail"
+    ],
+    "scope": "Cue IDs from community implementations. Media are contextual match-audio excerpts.",
+    "read": "hud-audio.md#sound-cue-lookup"
+  },
+  {
+    "id": "sound.near-victory",
+    "title": "Near-victory warning",
+    "alliance_sound_id": 8457,
+    "horde_sound_id": 8456,
+    "aliases": [
+      "warning",
+      "1800",
+      "1200",
+      "approaching victory"
+    ],
+    "summary": "Reconstruction warning thresholds are 1800 Classic and 1200 modern, with a greater-than comparison. Exact live boundary unverified.",
+    "source_ids": [
+      "classic-core-header",
+      "classic-core-logic",
+      "retail-core"
+    ],
+    "media_ids": [],
+    "editions": [
+      "classic",
+      "retail"
+    ],
+    "scope": "Cue IDs from community implementations. Media are contextual match-audio excerpts.",
+    "read": "hud-audio.md#sound-cue-lookup"
+  },
+  {
+    "id": "sound.victory",
+    "title": "Faction victory fanfare",
+    "alliance_sound_id": 8455,
+    "horde_sound_id": 8454,
+    "aliases": [
+      "win",
+      "fanfare",
+      "drums",
+      "victory sound",
+      "end match"
+    ],
+    "summary": "Common Classic end cues. The public sound catalog provides samples labeled by faction.",
+    "source_ids": [
+      "classic-core-common",
+      "sound-db"
+    ],
+    "media_ids": [
+      "audio.retail-final-audio"
+    ],
+    "editions": [
+      "classic",
+      "retail"
+    ],
+    "scope": "Cue IDs from community implementations. Media are contextual match-audio excerpts.",
+    "read": "hud-audio.md#sound-cue-lookup"
+  },
+  {
+    "id": "sound.remaster-music",
+    "title": "Arathi Basin music by Glenn Stafford",
+    "editions": [
+      "retail",
+      "blitz"
+    ],
+    "aliases": [
+      "ambient music",
+      "soundtrack",
+      "8.1.5",
+      "Tides of Vengeance"
+    ],
+    "summary": "Blizzard's Tides of Vengeance suite at 02:43:13.",
+    "time_seconds": 9793,
+    "url": "https://www.youtube.com/watch?v=WG2MT2iMezo&t=9793s",
+    "source_ids": [
+      "blizzard-music"
+    ],
+    "read": "hud-audio.md#music-and-spatial-sound"
+  }
+]

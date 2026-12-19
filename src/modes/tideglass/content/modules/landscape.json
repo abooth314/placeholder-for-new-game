@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    "landscape/furnishings.lnd",
+    "landscape/mine_layout.lnd",
+    "landscape/reference_placements.lnd",
+    "landscape/routes.lnd",
+    "landscape/ship_furnishings.lnd",
+    "landscape/survey.lnd",
+    "landscape/wall_layout.lnd",
+    "landscape/generated-controls.lnd"
+  ],
+  "required_tables": [
+    "tideglass/authored/battlefield-hpp/supply_kinds",
+    "tideglass/authored/buildings",
+    "tideglass/authored/crossings",
+    "tideglass/authored/landform-hpp/camps",
+    "tideglass/authored/landform-hpp/districts",
+    "tideglass/authored/landform-hpp/rim_sites"
+  ],
+  "schema": 1
+}

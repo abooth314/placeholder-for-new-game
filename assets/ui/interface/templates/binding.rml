@@ -1,0 +1,1 @@
+<div class="setting"><span class="setting-label">{{label}}</span><button id="binding-{{id}}" data-action="bind" data-value="{{id}}">{{key}}</button></div>

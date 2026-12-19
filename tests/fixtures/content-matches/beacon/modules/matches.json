@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "definitions": [
+    {
+      "id": "relay:beacon",
+      "name": "Beacon Relay",
+      "capabilities": ["control", "respawn"],
+      "control": {
+        "teams": 2,
+        "sites": 1,
+        "cap": 30,
+        "channel_ticks": 6,
+        "claim_ticks": 6,
+        "income_period_ticks": 30,
+        "award_order": "capture_then_income",
+        "income": [0, 1]
+      },
+      "preparation_ticks": 1,
+      "wave_ticks": 120,
+      "order_ticks": 6,
+      "script": "beacon.lua",
+      "numbers": {"channel_drift": 0.42, "defend_cost": 0},
+      "labels": {"score": "Signals"},
+      "pickups": [
+        {"id": "haste_status", "status": "core:swiftness"},
+        {"id": "renewal", "duration_ticks": 60, "period_ticks": 30, "first_ticks": 30,
+         "restore_fraction": [0.1, 0, 0]},
+        {"id": "capacity_check", "duration_ticks": 30,
+         "modifiers": [
+           {"source": "relay:check_a", "value": "combat.damage_multiplier", "multiplier": 1.1},
+           {"source": "relay:check_b", "value": "combat.damage_taken_multiplier", "multiplier": 1.1}
+         ]}
+      ],
+      "objectives": [
+        {"id": "beacon", "label": "Relay Beacon", "point": [-9, 0], "radius": 4, "visual": "relay:marker"}
+      ]
+    }
+  ]
+}

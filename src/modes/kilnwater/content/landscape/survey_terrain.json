@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "source": "src/modes/kilnwater/survey_terrain.inc",
+  "source_bytes": 2704450,
+  "source_sha256": "68e75dcc119b4d7ae5b9e2bc23d067b55de01641c438998e718b940c05445548",
+  "attachment_bytes": 1420610,
+  "attachment_sha256": "0a96a9d27449b659195c7d1e49e7ad2ad41671ef02c76d70408ac7e4de6c0bde",
+  "tables": [
+    {
+      "id": "kilnwater/survey_terrain/survey_heights_cm",
+      "element": "std::int16_t",
+      "rows": 284089,
+      "scalar": 3,
+      "payload_bytes": 568178,
+      "payload_sha256": "7ddb1e44101adae2be310c42c819398cd7b18025a405c663cfe9a052d91a875b"
+    },
+    {
+      "id": "kilnwater/survey_terrain/survey_water_cm",
+      "element": "std::int16_t",
+      "rows": 284089,
+      "scalar": 3,
+      "payload_bytes": 568178,
+      "payload_sha256": "dd319d3644d045ef35b03ba0a4a2c6a8f4a717d12910818deab3df95d0572635"
+    },
+    {
+      "id": "kilnwater/survey_terrain/survey_regions",
+      "element": "std::uint8_t",
+      "rows": 284089,
+      "scalar": 1,
+      "payload_bytes": 284089,
+      "payload_sha256": "4034348e54bc9dc7b71bbeb85c526df1538a7b98f3bc9454a214c176a2f6cbaf"
+    }
+  ],
+  "native_expressions_retained": [],
+  "coordinates": "Original Fermi axes, units, scalar precision and ordering preserved. See owning provenance.",
+  "source_annotations": [
+    {
+      "line": 1,
+      "note": "Generated numeric controls. See survey/receipt.json."
+    }
+  ]
+}

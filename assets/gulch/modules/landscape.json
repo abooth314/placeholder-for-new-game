@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    "landscape/liquid.lnd",
+    "landscape/relief.lnd",
+    "landscape/scenery_placements.lnd",
+    "landscape/tree_placements.lnd",
+    "landscape/controls-landform-cpp.lnd",
+    "landscape/controls-landform-hpp.lnd",
+    "landscape/generated-controls.lnd"
+  ],
+  "required_tables": [
+    "gulch/authored/battlefield/field_landmarks",
+    "gulch/authored/battlefield/inside_depths",
+    "gulch/authored/landform-cpp/east_track",
+    "gulch/authored/landform-cpp/north_ramp",
+    "gulch/authored/landform-cpp/north_roof",
+    "gulch/authored/landform-cpp/north_yard",
+    "gulch/authored/landform-cpp/south_ramp",
+    "gulch/authored/landform-cpp/south_roof",
+    "gulch/authored/landform-cpp/south_yard",
+    "gulch/authored/landform-cpp/west_track",
+    "gulch/authored/landform-hpp/bases",
+    "gulch/authored/landform-hpp/ramp_crossings",
+    "gulch/authored/landform-hpp/speed_room_entries",
+    "gulch/authored/landform-hpp/supplies",
+    "gulch/authored/midfield",
+    "gulch/authored/north_entrance_fork",
+    "gulch/authored/south_entrance_fork"
+  ],
+  "schema": 1
+}

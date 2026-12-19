@@ -1,0 +1,11 @@
+<div class="menu-stack">
+  <button id="resume" class="primary" data-action="resume">Resume</button>
+  <button id="pause-character" data-action="navigate" data-value="deployment">Character and team</button>
+  <button id="pause-teams" data-action="navigate" data-value="teams">Team settings</button>
+  <button data-action="navigate" data-value="settings">Settings</button>
+  <button id="pause-map" data-action="session-map">Battle map</button>
+  <button id="pause-restart" data-action="restart">New battle</button>
+  <button id="pause-console" data-action="console-open">Developer console</button>
+  <button id="pause-watch" data-action="watch">Watch the battle</button>
+  <button id="pause-leave" class="danger" data-action="leave">Return to title</button>
+</div>

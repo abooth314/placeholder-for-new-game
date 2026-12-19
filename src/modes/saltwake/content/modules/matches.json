@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "definitions": [
+    {
+      "id": "saltwake:strait",
+      "name": "Saltwake Strait",
+      "capabilities": [
+        "control",
+        "destruction",
+        "respawn"
+      ],
+      "numbers": {
+        "preparation": 3600,
+        "opening": 240,
+        "capture": 1800,
+        "resource_period": 600,
+        "resurrection_wave": 900,
+        "assembly": 5400,
+        "vehicle_respawn": 3600,
+        "bomb_fuse": 300,
+        "disarm": 150,
+        "supply_respawn": 900,
+        "target": 400,
+        "gate_penalty": 50,
+        "resource_award": 1,
+        "population_cap": 40,
+        "gate_health": 1000,
+        "commander_health": 1800,
+        "channel_reach": 4,
+        "channel_drift": 0.5,
+        "heavy_bomb_damage": 400,
+        "bomb_damage": 180,
+        "bomb_radius": 3.8,
+        "bomb_actor_damage": 90,
+        "vehicle_slots": 10,
+        "assault_slot": 25,
+        "hold_contact": 7,
+        "assault_contact": 50
+      },
+      "labels": {
+        "score": "Reinforcements",
+        "result": "wins Saltwake Strait!",
+        "site_0": "Workshop",
+        "site_1": "Docks",
+        "site_2": "Hangar",
+        "site_3": "Quarry",
+        "site_4": "Refinery",
+        "site_5": "Alliance Keep",
+        "site_6": "Horde Keep"
+      },
+      "tables": {},
+      "script": "matches/rules.lua"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "patches": {
+    "gate-drop": [
+      {"kind":"noise","seconds":0.64,"band":[45,970],"gain":0.85,"attack":0.009,"decay":0.22,"release":0.2},
+      {"kind":"tone","seconds":0.44,"hz":[96,60],"gain":0.64,"partials":[[1,1],[1.7,0.35],[2.91,0.18]],"attack":0.012,"decay":0.13}
+    ],
+    "reed-call": [
+      {"kind":"tone","seconds":0.48,"hz":[310,316],"gain":0.77,"partials":[[1,1],[2,0.30],[3,0.25]],"attack":0.033,"decay":0.28,"release":0.17,"mod":[5.0,0.08]}
+    ],
+    "glass-chime": [
+      {"kind":"tone","seconds":0.58,"hz":533,"gain":0.78,"partials":[[1,1],[2.23,0.33],[3.74,0.11]],"attack":0.009,"decay":0.16,"release":0.17}
+    ],
+    "canopy-wind": [
+      {"kind":"noise","seconds":8.68,"band":[180,1680],"gain":0.47,"attack":0.22,"release":0.25,"mod":[0.27,0.38]},
+      {"kind":"noise","seconds":4.78,"at":1.48,"band":[1020,3480],"gain":0.18,"attack":1.27,"release":1.45}
+    ],
+    "wren": [
+      {"kind":"tone","seconds":0.091,"hz":[2480,3190],"gain":0.51,"partials":[[1,1],[2,0.07]],"attack":0.017,"release":0.05},
+      {"kind":"tone","seconds":0.14,"at":0.16,"hz":[3100,2240],"gain":0.38,"partials":[[1,1],[2,0.1]],"attack":0.022,"release":0.061}
+    ],
+    "tidal-swell": [
+      {"kind":"noise","seconds":2.92,"band":[94,1230],"gain":0.91,"attack":0.79,"release":0.92,"mod":[1.17,0.32]},
+      {"kind":"noise","seconds":1.68,"at":0.42,"band":[790,2950],"gain":0.42,"attack":0.32,"release":0.77,"mod":[2.41,0.38]}
+    ]
+  }
+}

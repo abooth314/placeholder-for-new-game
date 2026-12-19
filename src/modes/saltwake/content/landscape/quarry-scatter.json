@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "attachment_bytes": 4575,
+  "tables": [
+    {
+      "id": "saltwake/quarry-scatter/placements",
+      "rows": 39,
+      "scalar": 0,
+      "payload_sha256": "5777381ca676cd67ea8074861031d750835948332ec3f4a5ea77e9aa2269139d"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "gulch",
+  "dependencies": [
+    "core"
+  ],
+  "replace": false,
+  "sessions": [
+    {
+      "id": "gulch:timberline",
+      "name": "Timberline Gulch",
+      "description": "Two teams race to capture three flags across a wooded gorge and a lumber camp.",
+      "native_rules": "gulch",
+      "scenario": "gulch:timberline",
+      "order": 30,
+      "rules": "gulch:timberline"
+    }
+  ],
+  "files": [
+    "teams.json",
+    "scenery.json",
+    "remaster.json",
+    "trees.json",
+    "landmarks.json",
+    "base-fidelity.json",
+    "moonwood-upper-pass.json",
+    "ember-upper-pass.json"
+  ]
+}

@@ -1,0 +1,1566 @@
+{
+  "schema": 1,
+  "legacy_coordinate_space": {
+    "source_id": "wrath-core-data",
+    "tuple": [
+      "x_north",
+      "y_west",
+      "z_up",
+      "orientation_radians"
+    ],
+    "scope": "Wrath-era reconstruction in game-map coordinates. These are prop origins or NPC placements. Use them for relative position, height and search, never as native prototype positions."
+  },
+  "sites": [
+    {
+      "id": "site.basin",
+      "title": "Arathi Basin",
+      "aliases": [
+        "AB",
+        "Basin",
+        "map 529",
+        "map 2107",
+        "zone 3358",
+        "zone 10053",
+        "battlefield"
+      ],
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "kind": "map",
+      "section": "basin-overview",
+      "summary": "Five flags arranged around a central water-cut rise, with northwest Alliance and southeast Horde starts. High southwestern Lumber Mill and low northeastern Gold Mine.",
+      "source_ids": [
+        "archive-guide",
+        "remaster-artist",
+        "movement-paper",
+        "retail-match",
+        "retail-core",
+        "forever-atlas",
+        "retail-area-table",
+        "retail-ui-map-table",
+        "legacy-ui-map-table"
+      ],
+      "media_ids": [
+        "photo.classic-panorama",
+        "frame.hud-retail-map",
+        "frame.hud-classic-map",
+        "survey-map.legacy-boundaries"
+      ],
+      "instances": {
+        "legacy": {
+          "map": 529,
+          "zone": 3358,
+          "tbc_anniversary_ui_map": 1461
+        },
+        "remaster": {
+          "map": 2107,
+          "zone": 10053,
+          "retail_ui_map": 1366
+        }
+      },
+      "read": "atlas.md#basin-overview"
+    },
+    {
+      "id": "site.trollbane-hall",
+      "title": "Trollbane Hall",
+      "aliases": [
+        "Alliance spawn",
+        "Alliance base",
+        "northwest base",
+        "Troll Bane",
+        "Trollbane"
+      ],
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "kind": "faction-start",
+      "section": "trollbane-hall",
+      "map_region": "northwest shelf",
+      "faction": "Alliance",
+      "scoring": false,
+      "summary": "Fortified start with timber-and-blue-roofed legacy tower, staging fence, main entrance, remaster stone/wood connector, interior arch, supply yard and downhill Stables route.",
+      "legacy_position": {
+        "gate": [
+          1284.597,
+          1281.167,
+          -15.97792,
+          0.7068594
+        ],
+        "spirit_guide": [
+          1354.05,
+          1275.48,
+          -11.3,
+          4.77
+        ],
+        "related_graveyard_ids": [
+          898,
+          890
+        ]
+      },
+      "source_ids": [
+        "blizzard-classic",
+        "archive-guide",
+        "remaster-tour",
+        "old-new-tour",
+        "wrath-core-data",
+        "classic-core-header",
+        "blizzard-tournament-finals"
+      ],
+      "media_ids": [
+        "frame.classic-trollbane-hall",
+        "frame.trollbane-hall-front",
+        "frame.trollbane-hall-interior",
+        "frame.trollbane-gate",
+        "frame.trollbane-hall-canopy"
+      ],
+      "read": "atlas.md#trollbane-hall"
+    },
+    {
+      "id": "site.stables",
+      "title": "Stables",
+      "aliases": [
+        "ST",
+        "Stable",
+        "Alliance home flag",
+        "paddock",
+        "horse",
+        "stalls",
+        "Alliance home node"
+      ],
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "kind": "capture-node",
+      "section": "stables",
+      "map_region": "northwestern quarter below Trollbane Hall",
+      "scoring": true,
+      "summary": "Low stable house and annex beside an oval rail paddock, worn central dirt, stone doorway, window lights and low banks. Separate flag, pickup and graveyard.",
+      "legacy_position": {
+        "flag": [
+          1166.785,
+          1200.132,
+          -56.70859,
+          0.9075713
+        ],
+        "pickup": [
+          1185.71,
+          1185.24,
+          -56.36,
+          2.56
+        ],
+        "spirit_guide": [
+          1200.03,
+          1171.09,
+          -56.47,
+          5.15
+        ],
+        "graveyard_id": 895
+      },
+      "source_ids": [
+        "old-new-tour",
+        "remaster-tour",
+        "wrath-core-data",
+        "classic-core-header"
+      ],
+      "media_ids": [
+        "frame.classic-stables-yard",
+        "frame.stables-paddock",
+        "frame.stables-shelter-side",
+        "frame.stables-doorway",
+        "model-view.stables01"
+      ],
+      "read": "atlas.md#stables"
+    },
+    {
+      "id": "site.gold-mine",
+      "title": "Gold Mine",
+      "aliases": [
+        "GM",
+        "Mine",
+        "Goldmine",
+        "mine shaft",
+        "tunnel",
+        "adit",
+        "rail yard",
+        "Gold Mines"
+      ],
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "kind": "capture-node",
+      "section": "gold-mine",
+      "map_region": "northeastern low cleft",
+      "scoring": true,
+      "summary": "Lowest flag, dark gabled mine portal, railroad or haul fixtures and retaining timbers. Grade change from flag through buff to graveyard. Converted mine mesh includes an interior.",
+      "legacy_position": {
+        "flag": [
+          1146.923,
+          848.1782,
+          -110.917,
+          -0.7330382
+        ],
+        "pickup": [
+          1146.62,
+          816.94,
+          -98.49,
+          6.14
+        ],
+        "spirit_guide": [
+          1207.48,
+          787,
+          -83.36,
+          5.51
+        ],
+        "graveyard_id": 896
+      },
+      "source_ids": [
+        "blizzard-classic",
+        "old-new-tour",
+        "remaster-tour",
+        "wrath-core-data",
+        "classic-core-header",
+        "wmo-archive"
+      ],
+      "media_ids": [
+        "photo.classic-blizzard-launch",
+        "frame.classic-gold-mine-overlook",
+        "frame.gold-mine-terraces",
+        "frame.gold-mine-headworks",
+        "model-view.mine01"
+      ],
+      "read": "atlas.md#gold-mine"
+    },
+    {
+      "id": "site.blacksmith",
+      "title": "Blacksmith",
+      "aliases": [
+        "BS",
+        "Smithy",
+        "Forge",
+        "Central island",
+        "smith",
+        "Black Smith"
+      ],
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "kind": "capture-node",
+      "section": "blacksmith",
+      "map_region": "central island",
+      "scoring": true,
+      "summary": "Two central dry approaches. Forge roof and smokestack above open flag ground. Legacy stone furnace building, remastered wood/stone shell, workyard, and interior with two visibility portals in the model.",
+      "legacy_position": {
+        "flag": [
+          977.0156,
+          1046.616,
+          -44.80923,
+          -2.600541
+        ],
+        "pickup": [
+          990.75,
+          1008.18,
+          -42.6,
+          2.43
+        ],
+        "spirit_guide": [
+          1017.43,
+          960.61,
+          -42.95,
+          4.88
+        ],
+        "graveyard_id": 894
+      },
+      "source_ids": [
+        "archive-guide",
+        "remaster-tour",
+        "wrath-core-data",
+        "classic-core-header",
+        "wmo-archive"
+      ],
+      "media_ids": [
+        "photo.classic-blacksmith-official",
+        "frame.blacksmith-forge-front",
+        "frame.blacksmith-forge-interior",
+        "frame.blacksmith-forge-reverse",
+        "model-view.blacksmith01"
+      ],
+      "read": "atlas.md#blacksmith"
+    },
+    {
+      "id": "site.lumber-mill",
+      "title": "Lumber Mill",
+      "aliases": [
+        "LM",
+        "Lumbermill",
+        "Sawmill",
+        "Lumberyard",
+        "saw mill",
+        "plateau"
+      ],
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "kind": "capture-node",
+      "section": "lumber-mill",
+      "map_region": "southwestern high plateau",
+      "scoring": true,
+      "summary": "Highest flag, exposed cliff lip and down-valley sightline. Roofed open workshop with saw wheel, raised working floor, timber hoist and log storage. Graded ground approaches from the rim.",
+      "legacy_position": {
+        "flag": [
+          856.1419,
+          1148.902,
+          11.18469,
+          -2.303835
+        ],
+        "pickup": [
+          807.46,
+          1189.16,
+          11.92,
+          5.44
+        ],
+        "spirit_guide": [
+          775.17,
+          1206.4,
+          15.79,
+          1.9
+        ],
+        "graveyard_id": 897
+      },
+      "source_ids": [
+        "archive-guide",
+        "remaster-tour",
+        "movement-paper",
+        "wrath-core-data",
+        "classic-core-header",
+        "wmo-archive"
+      ],
+      "media_ids": [
+        "photo.classic-lumber-mill-official",
+        "frame.lumber-mill-saw",
+        "frame.lumber-mill-log-hoist",
+        "frame.lumber-mill-interior",
+        "model-view.lumbermill01"
+      ],
+      "read": "atlas.md#lumber-mill"
+    },
+    {
+      "id": "site.farm",
+      "title": "Farm",
+      "aliases": [
+        "FM",
+        "Horde home flag",
+        "Horde home node",
+        "farmstead",
+        "crop field"
+      ],
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "kind": "capture-node",
+      "section": "farm",
+      "map_region": "southeastern quarter below Defiler's Den",
+      "scoring": true,
+      "summary": "Gabled house, lined crops, fences, yard, silo and windmill base models. Paths to starting den, Lumber Mill, East bridge and the island's south approach.",
+      "legacy_position": {
+        "flag": [
+          806.1821,
+          874.2723,
+          -55.99371,
+          -2.303835
+        ],
+        "pickup": [
+          817.66,
+          843.34,
+          -56.54,
+          3.01
+        ],
+        "spirit_guide": [
+          833,
+          793,
+          -57.25,
+          5.27
+        ],
+        "graveyard_id": 893
+      },
+      "source_ids": [
+        "archive-guide",
+        "remaster-tour",
+        "old-new-tour",
+        "wrath-core-data",
+        "classic-core-header",
+        "wmo-archive"
+      ],
+      "media_ids": [
+        "frame.classic-farm-overlook",
+        "frame.farm-roofs-and-fields",
+        "frame.farm-crop-rows",
+        "frame.farm-backyard",
+        "model-view.farm01",
+        "model-view.silo01",
+        "model-view.windmillbase01"
+      ],
+      "read": "atlas.md#farm"
+    },
+    {
+      "id": "site.defilers-den",
+      "title": "Defiler's Den",
+      "aliases": [
+        "Horde spawn",
+        "Horde base",
+        "Defilers Den",
+        "southeast base",
+        "Defilers' Den"
+      ],
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "kind": "faction-start",
+      "section": "defilers-den",
+      "map_region": "southeast shelf",
+      "scoring": false,
+      "faction": "Horde",
+      "summary": "Horde starting compound with weathered legacy hall and tower, remastered fortification, huts with provisions, timber fence, red banners and downhill Farm route.",
+      "legacy_position": {
+        "gate": [
+          708.0903,
+          708.4479,
+          -17.8342,
+          -2.391099
+        ],
+        "spirit_guide": [
+          714.61,
+          646.15,
+          -10.87,
+          4.34
+        ],
+        "related_graveyard_ids": [
+          899,
+          889
+        ]
+      },
+      "source_ids": [
+        "blizzard-classic",
+        "archive-guide",
+        "old-new-tour",
+        "remaster-tour",
+        "wrath-core-data",
+        "classic-core-header",
+        "wmo-archive"
+      ],
+      "media_ids": [
+        "frame.classic-defilers-den",
+        "frame.defilers-den-front",
+        "frame.defilers-den-yard",
+        "frame.defilers-den-gate",
+        "frame.defilers-den-supply-house",
+        "model-view.hordefence"
+      ],
+      "read": "atlas.md#defilers-den"
+    }
+  ],
+  "structures": [
+    {
+      "id": "structure.trollbane-hall-main",
+      "title": "Trollbane Hall main building and towers",
+      "site_id": "site.trollbane-hall",
+      "aliases": [
+        "hall",
+        "connector",
+        "interior",
+        "room",
+        "tower",
+        "arch"
+      ],
+      "summary": "Timber tower with blue pyramidal roof in the legacy; remaster stronghold adds stone footing, steps, framed interior arch and an elevated connector.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#trollbane-hall",
+      "media_ids": [
+        "frame.classic-trollbane-hall",
+        "frame.trollbane-hall-front",
+        "frame.trollbane-hall-interior",
+        "model-view.townhall01",
+        "model-view.townhall02"
+      ],
+      "source_ids": [
+        "remaster-tour",
+        "old-new-tour",
+        "remaster-artist"
+      ],
+      "model_ids": [
+        "model.townhall01",
+        "model.townhall02"
+      ]
+    },
+    {
+      "id": "structure.trollbane-yard",
+      "title": "Trollbane Hall blue canopy and staging yard",
+      "site_id": "site.trollbane-hall",
+      "aliases": [
+        "supply",
+        "tents",
+        "provisions",
+        "courtyard",
+        "lantern",
+        "bench"
+      ],
+      "summary": "Cloth canopy over tables/seating, warm lights, provision props and grass-to-cobble transition above Stables.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#trollbane-hall",
+      "media_ids": [
+        "frame.trollbane-hall-canopy"
+      ],
+      "source_ids": [
+        "remaster-tour"
+      ]
+    },
+    {
+      "id": "structure.trollbane-start-smith",
+      "title": "Trollbane Hall legacy blacksmith landmark",
+      "site_id": "site.trollbane-hall",
+      "aliases": [
+        "blacksmith",
+        "outbuilding",
+        "Trollbane Hall's Blacksmith"
+      ],
+      "summary": "Historical subzone name inside the Alliance start. Building envelope, room and identifiers beyond the subzone name are open.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#trollbane-hall",
+      "media_ids": [],
+      "source_ids": [
+        "legacy-structure-subzones"
+      ]
+    },
+    {
+      "id": "structure.alliance-gate",
+      "title": "Alliance start gate and fence",
+      "site_id": "site.trollbane-hall",
+      "aliases": [
+        "opening gate",
+        "gate",
+        "barrier",
+        "iron fence",
+        "fence",
+        "wall"
+      ],
+      "summary": "Curved perimeter fence and timed launch barrier. Shot from the yard and in Classic observer staging.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#trollbane-hall",
+      "media_ids": [
+        "frame.trollbane-gate",
+        "frame.hud-classic-tournament",
+        "model-view.alliancefence"
+      ],
+      "source_ids": [
+        "blizzard-tournament-finals",
+        "remaster-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.alliancefence"
+      ]
+    },
+    {
+      "id": "structure.stables-house",
+      "title": "Stable house and annex",
+      "site_id": "site.stables",
+      "aliases": [
+        "stable",
+        "stalls",
+        "door",
+        "interior",
+        "shelter",
+        "loft",
+        "shed"
+      ],
+      "summary": "Stone lower story, broad eaves, upper timber work and window openings. Close doorway shot plus one indoor mesh group; loft access unverified.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#stables",
+      "media_ids": [
+        "frame.stables-shelter-side",
+        "frame.stables-doorway",
+        "model-view.stables01"
+      ],
+      "source_ids": [
+        "remaster-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.stables01"
+      ]
+    },
+    {
+      "id": "structure.stables-paddock",
+      "title": "Stables paddock and rails",
+      "site_id": "site.stables",
+      "aliases": [
+        "fence",
+        "pen",
+        "horse paddock",
+        "ground",
+        "rail"
+      ],
+      "summary": "Curved fence with access gaps, trampled dirt floor, open sightline and lower grass bank.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#stables",
+      "media_ids": [
+        "frame.classic-stables-yard",
+        "frame.stables-paddock"
+      ],
+      "source_ids": [
+        "old-new-tour",
+        "remaster-tour"
+      ]
+    },
+    {
+      "id": "structure.mine-portal",
+      "title": "Gold Mine headframe and exterior entrance",
+      "site_id": "site.gold-mine",
+      "aliases": [
+        "timber mouth",
+        "adit",
+        "entry",
+        "shaft",
+        "opening",
+        "door"
+      ],
+      "summary": "Gabled legacy entrance with square timbers and red roof edge, facing an open downhill flag. Modern mine file provides portal geometry.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#gold-mine",
+      "media_ids": [
+        "photo.classic-blizzard-launch",
+        "frame.gold-mine-headworks",
+        "model-view.mine01"
+      ],
+      "source_ids": [
+        "blizzard-classic",
+        "wmo-archive",
+        "remaster-tour"
+      ],
+      "model_ids": [
+        "model.mine01"
+      ]
+    },
+    {
+      "id": "structure.mine-interior",
+      "title": "Gold Mine cavern and interior surfaces",
+      "site_id": "site.gold-mine",
+      "aliases": [
+        "tunnel",
+        "interior",
+        "rooms",
+        "geometry",
+        "cave",
+        "portal"
+      ],
+      "summary": "Converted mine indoor mesh supports inspection of the interior and its visibility connection. A player traversal of its full length and secondary exits remains open.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#gold-mine",
+      "media_ids": [
+        "model-view.mine01"
+      ],
+      "source_ids": [
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.mine01"
+      ]
+    },
+    {
+      "id": "structure.mine-yard",
+      "title": "Gold Mine terracing, rails and haul yard",
+      "site_id": "site.gold-mine",
+      "aliases": [
+        "rail",
+        "cart",
+        "retaining timbers",
+        "approach",
+        "ramp",
+        "haul",
+        "platform"
+      ],
+      "summary": "Cut slopes and earth ramps with rail/haul features, timber platforms and rock edges around the approach and flag.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#gold-mine",
+      "media_ids": [
+        "frame.gold-mine-terraces",
+        "frame.gold-mine-headworks"
+      ],
+      "source_ids": [
+        "remaster-tour",
+        "old-new-tour"
+      ]
+    },
+    {
+      "id": "structure.blacksmith-forge",
+      "title": "Central forge and interior",
+      "site_id": "site.blacksmith",
+      "aliases": [
+        "smithy",
+        "exhaust",
+        "chimney",
+        "inside",
+        "interior",
+        "stairs",
+        "arch",
+        "fire"
+      ],
+      "summary": "Legacy masonry forge with characteristic deep curved roof and large flue. Remaster clusters several darker roof volumes, with a warm interior and two mesh visibility portals.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#blacksmith",
+      "media_ids": [
+        "photo.classic-blacksmith-official",
+        "frame.blacksmith-forge-front",
+        "frame.blacksmith-forge-interior",
+        "frame.blacksmith-forge-reverse",
+        "model-view.blacksmith01"
+      ],
+      "source_ids": [
+        "archive-guide",
+        "remaster-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.blacksmith01"
+      ]
+    },
+    {
+      "id": "structure.blacksmith-yard",
+      "title": "Blacksmith island yard",
+      "site_id": "site.blacksmith",
+      "aliases": [
+        "workyard",
+        "flag",
+        "clearance",
+        "fences",
+        "props",
+        "tools",
+        "cover"
+      ],
+      "summary": "Outside workyard and grass area around the flag, low enclosure and graded footpaths to the bridge approaches.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#blacksmith",
+      "media_ids": [
+        "frame.blacksmith-forge-front",
+        "photo.classic-blacksmith-official",
+        "frame.hud-retail-map"
+      ],
+      "source_ids": [
+        "archive-guide",
+        "remaster-tour",
+        "retail-match"
+      ]
+    },
+    {
+      "id": "structure.lumber-sawhouse",
+      "title": "Lumber Mill saw house and work bay",
+      "site_id": "site.lumber-mill",
+      "aliases": [
+        "mill",
+        "saw",
+        "interior",
+        "bay",
+        "loading deck",
+        "walkway",
+        "stair"
+      ],
+      "summary": "Covered work deck on steps/platform with open sides, framed heavy posts, wheel, and back wall. Inside-tour frame documents masonry and timber braces at human height.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#lumber-mill",
+      "media_ids": [
+        "photo.classic-lumber-mill-official",
+        "frame.lumber-mill-saw",
+        "frame.lumber-mill-interior",
+        "model-view.lumbermill01"
+      ],
+      "source_ids": [
+        "archive-guide",
+        "remaster-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.lumbermill01"
+      ]
+    },
+    {
+      "id": "structure.lumber-hoist",
+      "title": "Lumber Mill derrick, log hoist and stock",
+      "site_id": "site.lumber-mill",
+      "aliases": [
+        "crane",
+        "derrick",
+        "logs",
+        "stumps",
+        "planks",
+        "cover",
+        "yard"
+      ],
+      "summary": "Projecting timber arm suspends cut logs in the legacy view. Stumps, racks, barrels and a circular saw area flank the mill structure.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#lumber-mill",
+      "media_ids": [
+        "photo.classic-lumber-mill-official",
+        "frame.lumber-mill-log-hoist"
+      ],
+      "source_ids": [
+        "archive-guide",
+        "remaster-tour"
+      ]
+    },
+    {
+      "id": "structure.farm-house",
+      "title": "Farmhouse envelope and interior group",
+      "site_id": "site.farm",
+      "aliases": [
+        "gabled",
+        "rooms",
+        "porch",
+        "door",
+        "house",
+        "interior"
+      ],
+      "summary": "Gabled farm volume with darker beams, yard and lit window. Converted file contributes an indoor group and one visibility portal, with in-world access unverified.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#farm",
+      "media_ids": [
+        "frame.farm-backyard",
+        "frame.farm-roofs-and-fields",
+        "model-view.farm01"
+      ],
+      "source_ids": [
+        "remaster-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.farm01"
+      ]
+    },
+    {
+      "id": "structure.farm-field",
+      "title": "Farm rows and enclosure",
+      "site_id": "site.farm",
+      "aliases": [
+        "crops",
+        "fence",
+        "furrows",
+        "hay",
+        "grass"
+      ],
+      "summary": "Parallel fields beside the yard, hillside base and water edge. Fences, tall agricultural equipment and plot gaps create cover and guiding lines.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#farm",
+      "media_ids": [
+        "frame.classic-farm-overlook",
+        "frame.farm-crop-rows",
+        "frame.farm-roofs-and-fields"
+      ],
+      "source_ids": [
+        "old-new-tour",
+        "remaster-tour"
+      ]
+    },
+    {
+      "id": "structure.farm-shed",
+      "title": "Utility shed model",
+      "site_id": "site.farm",
+      "aliases": [
+        "outbuilding",
+        "shed",
+        "storage",
+        "shed01"
+      ],
+      "summary": "Standalone shed archive geometry. Footage placement and number of placed instances are open.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#farm",
+      "media_ids": [
+        "model-view.shed01"
+      ],
+      "source_ids": [
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.shed01"
+      ]
+    },
+    {
+      "id": "structure.farm-silo",
+      "title": "Farm silo model",
+      "site_id": "site.farm",
+      "aliases": [
+        "silo",
+        "tower",
+        "silo01"
+      ],
+      "summary": "Separate named agricultural tower geometry. Geometry reference and field silhouette establish a feature class; exact instance mapping is open.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#farm",
+      "media_ids": [
+        "frame.farm-crop-rows",
+        "model-view.silo01"
+      ],
+      "source_ids": [
+        "remaster-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.silo01"
+      ]
+    },
+    {
+      "id": "structure.farm-windmill",
+      "title": "Windmill base model",
+      "site_id": "site.farm",
+      "aliases": [
+        "windmill",
+        "sails",
+        "tower",
+        "windmillbase01"
+      ],
+      "summary": "Separate tower/base model to correlate with the windmill silhouette near the field. Sails, rotation, and placement transforms need additional evidence.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#farm",
+      "media_ids": [
+        "frame.farm-backyard",
+        "model-view.windmillbase01"
+      ],
+      "source_ids": [
+        "remaster-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.windmillbase01"
+      ]
+    },
+    {
+      "id": "structure.defilers-compound",
+      "title": "Defiler's Den faction hall and towers",
+      "site_id": "site.defilers-den",
+      "aliases": [
+        "Horde",
+        "spawn",
+        "tower",
+        "Fort",
+        "hall",
+        "steps",
+        "interiors"
+      ],
+      "summary": "Legacy dark tower and tawny roof. Remastered fortification uses heavy portal masses, ramp/stair detail, red heraldry and timber palisade. Full indoor traversal is open.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#defilers-den",
+      "media_ids": [
+        "frame.classic-defilers-den",
+        "frame.defilers-den-front",
+        "frame.defilers-den-yard"
+      ],
+      "source_ids": [
+        "old-new-tour",
+        "remaster-tour"
+      ]
+    },
+    {
+      "id": "structure.defilers-yard",
+      "title": "Defiler's Den supply side building",
+      "site_id": "site.defilers-den",
+      "aliases": [
+        "courtyard",
+        "staging",
+        "provisions",
+        "fire",
+        "supplies",
+        "side house"
+      ],
+      "summary": "Side building and exterior staging yard with dark eaves, red doorway, lantern light and supply props. Available exterior angle at 09:28.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#defilers-den",
+      "media_ids": [
+        "frame.defilers-den-supply-house"
+      ],
+      "source_ids": [
+        "remaster-tour"
+      ]
+    },
+    {
+      "id": "structure.horde-gate",
+      "title": "Horde start gate and fence",
+      "site_id": "site.defilers-den",
+      "aliases": [
+        "palisade",
+        "barrier",
+        "gate",
+        "fence",
+        "departure",
+        "gates opening"
+      ],
+      "summary": "Barrier enclosing the staging yard. Legacy iron bars; remaster timber rail and red trim. Archive includes the Horde fence WMO.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#defilers-den",
+      "media_ids": [
+        "frame.defilers-den-gate",
+        "model-view.hordefence"
+      ],
+      "source_ids": [
+        "remaster-tour",
+        "blizzard-tournament-finals",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.hordefence"
+      ]
+    },
+    {
+      "id": "structure.bridges",
+      "title": "Four dry crossing marks and two mesh families",
+      "site_id": "site.basin",
+      "aliases": [
+        "bridge",
+        "river crossings",
+        "wood bridge",
+        "stone bridge",
+        "waterfall",
+        "west bridge",
+        "east bridge",
+        "causeway"
+      ],
+      "summary": "Two central bridge connections plus two outer charted crossings. Remastered arched rails and posts; two named separate world model variants.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "media_ids": [
+        "frame.hud-retail-map",
+        "frame.west-bridge",
+        "frame.east-bridge-waterfall",
+        "model-view.bridge01",
+        "model-view.bridge02"
+      ],
+      "source_ids": [
+        "retail-match",
+        "remaster-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.bridge01",
+        "model.bridge02"
+      ]
+    },
+    {
+      "id": "structure.waterfalls",
+      "title": "Waterways, waterfall banks and river edge",
+      "site_id": "site.basin",
+      "aliases": [
+        "waterfall",
+        "water",
+        "river",
+        "lake",
+        "swim",
+        "shallows",
+        "rapids",
+        "undercrossing"
+      ],
+      "summary": "Channels wrap the Blacksmith and separate north/south travel. Landscape evidence includes a visible cataract beneath a remastered crossing.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "media_ids": [
+        "frame.hud-retail-map",
+        "frame.east-bridge-waterfall",
+        "photo.classic-panorama"
+      ],
+      "source_ids": [
+        "retail-match",
+        "remaster-tour",
+        "movement-paper"
+      ]
+    },
+    {
+      "id": "structure.boundary",
+      "title": "Perimeter, rock shelves and collision geometry",
+      "site_id": "site.basin",
+      "aliases": [
+        "cliffs",
+        "slope",
+        "rocks",
+        "boundary",
+        "collision",
+        "grass",
+        "trees"
+      ],
+      "summary": "Layered cliff enclosure and treadable shelves on the approaches. Converted collision mesh is a distinct untextured technical reference.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "media_ids": [
+        "photo.classic-panorama",
+        "model-view.collision"
+      ],
+      "source_ids": [
+        "archive-guide",
+        "old-new-tour",
+        "wmo-archive"
+      ],
+      "model_ids": [
+        "model.collision"
+      ]
+    },
+    {
+      "id": "structure.banners",
+      "title": "Stationary resource flags and claim presentation",
+      "site_id": "site.basin",
+      "aliases": [
+        "banners",
+        "flag",
+        "flagpole",
+        "Alliance",
+        "Horde",
+        "neutral",
+        "contested",
+        "occupied",
+        "beacon"
+      ],
+      "summary": "Two plaques of colored fabric on a timber crossbar and stone plinth in legacy screenshots. Neutral, two claimant states and two occupied states map to HUD and audio events.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#flags-graveyards-and-small-objects",
+      "media_ids": [
+        "photo.classic-blacksmith-official",
+        "photo.classic-blizzard-launch",
+        "photo.classic-lumber-mill-official"
+      ],
+      "source_ids": [
+        "archive-guide",
+        "blizzard-classic",
+        "classic-core-header"
+      ]
+    },
+    {
+      "id": "structure.graveyards",
+      "title": "Seven graveyard placements and spirit guides",
+      "site_id": "site.basin",
+      "aliases": [
+        "respawn",
+        "resurrection",
+        "graveyard",
+        "ghost",
+        "spirit healer",
+        "spirit guide"
+      ],
+      "summary": "Five objective-linked sites and two faction starts in legacy data, with separate resurrection waves and routing.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#flags-graveyards-and-small-objects",
+      "media_ids": [],
+      "source_ids": [
+        "movement-paper",
+        "classic-core-header",
+        "wrath-core-data"
+      ]
+    },
+    {
+      "id": "structure.pickup",
+      "title": "Battleground pickup fixtures",
+      "site_id": "site.basin",
+      "aliases": [
+        "berserking",
+        "restoration",
+        "speed",
+        "power up",
+        "power-up",
+        "buff hut",
+        "buff spawn",
+        "regen"
+      ],
+      "summary": "Walk-over pickup classes and one legacy position at each resource node. Modern Blitz runes use their own rules.",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "read": "atlas.md#flags-graveyards-and-small-objects",
+      "media_ids": [
+        "photo.classic-pickup-berserking",
+        "photo.classic-pickup-restoration",
+        "photo.classic-pickup-speed"
+      ],
+      "source_ids": [
+        "archive-guide",
+        "wrath-core-logic",
+        "blizzard-blitz"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "route.alliance-stables",
+      "title": "Trollbane Hall to Stables",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.trollbane-hall",
+      "to": "site.stables",
+      "type": "launch road",
+      "summary": "Down from the Alliance gate and into the northern paddock approaches.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.trollbane-gate",
+        "frame.hud-retail-map"
+      ]
+    },
+    {
+      "id": "route.horde-farm",
+      "title": "Defiler's Den to Farm",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.defilers-den",
+      "to": "site.farm",
+      "type": "launch road",
+      "summary": "Down from the Horde gate toward the fields and flag clearing.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.defilers-den-front",
+        "frame.hud-retail-map"
+      ]
+    },
+    {
+      "id": "route.stables-mine",
+      "title": "Stables to Gold Mine",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.stables",
+      "to": "site.gold-mine",
+      "type": "north-side land and descent",
+      "summary": "Eastward over the north shelf, then into the mine cut.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.hud-retail-map",
+        "frame.gold-mine-terraces"
+      ]
+    },
+    {
+      "id": "route.stables-lumber",
+      "title": "Stables to Lumber Mill via western crossing",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.stables",
+      "to": "site.lumber-mill",
+      "type": "west crossing and graded shelf",
+      "summary": "Outer west route with bridge and climb toward the high southwest plateau.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.hud-retail-map",
+        "frame.west-bridge"
+      ]
+    },
+    {
+      "id": "route.mine-farm",
+      "title": "Gold Mine to Farm via eastern crossing",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.gold-mine",
+      "to": "site.farm",
+      "type": "east crossing and bypass",
+      "summary": "Natural land/bridge link along the east side that bypasses central Blacksmith.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.hud-retail-map",
+        "frame.east-bridge-waterfall"
+      ]
+    },
+    {
+      "id": "route.lumber-farm",
+      "title": "Lumber Mill to Farm",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.lumber-mill",
+      "to": "site.farm",
+      "type": "southern outer road",
+      "summary": "Road following the southern terrain around the central channels.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.hud-retail-map",
+        "frame.farm-roofs-and-fields"
+      ]
+    },
+    {
+      "id": "route.north-blacksmith",
+      "title": "Northern roads to Blacksmith",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.stables",
+      "to": "site.blacksmith",
+      "type": "north island bridge",
+      "summary": "Mapped junction north of the island feeds from the Stables and mine approaches.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.hud-retail-map",
+        "frame.blacksmith-forge-reverse"
+      ]
+    },
+    {
+      "id": "route.south-blacksmith",
+      "title": "Southern roads to Blacksmith",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.farm",
+      "to": "site.blacksmith",
+      "type": "south island bridge",
+      "summary": "Mapped junction south of the island feeds from the Farm and mill approaches.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.hud-retail-map",
+        "frame.blacksmith-forge-reverse"
+      ]
+    },
+    {
+      "id": "route.mill-overlook",
+      "title": "Lumber Mill overlook toward Blacksmith",
+      "editions": [
+        "classic",
+        "wrath",
+        "retail",
+        "blitz"
+      ],
+      "from": "site.lumber-mill",
+      "to": "site.blacksmith",
+      "type": "sightline",
+      "summary": "High line of sight across the cliff and water. Cliff and surface traversal depend on the version and movement abilities.",
+      "status": "observed chart topology, route width and game collision unverified",
+      "read": "atlas.md#bridges-water-and-perimeter",
+      "source_ids": [
+        "retail-match",
+        "movement-paper",
+        "remaster-tour"
+      ],
+      "media_ids": [
+        "frame.remaster-lumber-mill-overlook",
+        "frame.hud-retail-map"
+      ]
+    }
+  ]
+}
